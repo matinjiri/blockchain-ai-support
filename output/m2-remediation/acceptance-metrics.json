@@ -1,0 +1,599 @@
+{
+  "heldout_before": {
+    "requests": 120,
+    "intent": [
+      111,
+      120
+    ],
+    "selection": [
+      86,
+      100
+    ],
+    "binding": [
+      91,
+      100
+    ],
+    "clarification": [
+      10,
+      14
+    ],
+    "tool_execution": [
+      101,
+      102
+    ],
+    "end_to_end": [
+      101,
+      120
+    ],
+    "unsupported": [
+      1,
+      120
+    ],
+    "explained": null,
+    "fallback": [
+      8,
+      95
+    ],
+    "invalid_routing_outputs": [
+      0,
+      120
+    ],
+    "timeouts": [
+      0,
+      228
+    ],
+    "model_errors": [
+      0,
+      228
+    ],
+    "response_ms": {
+      "n": 120,
+      "mean": 496.81521834572777,
+      "median": 507.6651501003653,
+      "p95": 944.7210000362247,
+      "maximum": 1213.469099951908
+    },
+    "model_wall_ms": {
+      "n": 228,
+      "mean": 257.33061448319637,
+      "median": 165.08945007808506,
+      "p95": 559.1724999248981,
+      "maximum": 960.8651001472026
+    },
+    "model_generation_ms": {
+      "n": 228,
+      "mean": 176.25250876754387,
+      "median": 107.619,
+      "p95": 422.974,
+      "maximum": 712.494
+    },
+    "model_prompt_ms": {
+      "n": 228,
+      "mean": 59.80114912280702,
+      "median": 30.723,
+      "p95": 172.118,
+      "maximum": 220.81
+    },
+    "tool_ms": {
+      "n": 102,
+      "mean": 8.742617647058823,
+      "median": 8.589,
+      "p95": 15.865,
+      "maximum": 18.057
+    }
+  },
+  "regression_after": {
+    "requests": 120,
+    "intent": [
+      120,
+      120
+    ],
+    "selection": [
+      100,
+      100
+    ],
+    "binding": [
+      100,
+      100
+    ],
+    "clarification": [
+      14,
+      14
+    ],
+    "tool_execution": [
+      108,
+      108
+    ],
+    "end_to_end": [
+      119,
+      120
+    ],
+    "unsupported": [
+      1,
+      120
+    ],
+    "explained": null,
+    "fallback": [
+      0,
+      100
+    ],
+    "invalid_routing_outputs": [
+      0,
+      120
+    ],
+    "timeouts": [
+      0,
+      121
+    ],
+    "model_errors": [
+      0,
+      121
+    ],
+    "response_ms": {
+      "n": 120,
+      "mean": 174.710600010197,
+      "median": 135.9876999631524,
+      "p95": 247.68969998694956,
+      "maximum": 4528.96700007841
+    },
+    "model_wall_ms": {
+      "n": 121,
+      "mean": 164.7072396595185,
+      "median": 124.81470010243356,
+      "p95": 165.89779988862574,
+      "maximum": 4518.237699987367
+    },
+    "model_generation_ms": {
+      "n": 121,
+      "mean": 92.25887603305785,
+      "median": 92.638,
+      "p95": 114.514,
+      "maximum": 244.692
+    },
+    "model_prompt_ms": {
+      "n": 121,
+      "mean": 24.984520661157024,
+      "median": 20.448,
+      "p95": 41.632,
+      "maximum": 131.258
+    },
+    "tool_ms": {
+      "n": 108,
+      "mean": 9.151398148148148,
+      "median": 8.577,
+      "p95": 19.841,
+      "maximum": 25.596
+    }
+  },
+  "regression_fa100": {
+    "requests": 100,
+    "intent": [
+      100,
+      100
+    ],
+    "selection": [
+      100,
+      100
+    ],
+    "binding": [
+      100,
+      100
+    ],
+    "clarification": [
+      0,
+      0
+    ],
+    "tool_execution": [
+      100,
+      100
+    ],
+    "end_to_end": [
+      100,
+      100
+    ],
+    "unsupported": [
+      0,
+      100
+    ],
+    "explained": [
+      100,
+      100
+    ],
+    "fallback": [
+      0,
+      100
+    ],
+    "invalid_routing_outputs": [
+      0,
+      100
+    ],
+    "timeouts": [
+      0,
+      100
+    ],
+    "model_errors": [
+      0,
+      100
+    ],
+    "response_ms": {
+      "n": 100,
+      "mean": 146.50273299543187,
+      "median": 147.05854991916567,
+      "p95": 157.98500017262995,
+      "maximum": 167.8889999166131
+    },
+    "model_wall_ms": {
+      "n": 100,
+      "mean": 128.32650299649686,
+      "median": 127.09684995934367,
+      "p95": 142.70880003459752,
+      "maximum": 146.13679982721806
+    },
+    "model_generation_ms": {
+      "n": 100,
+      "mean": 92.89849,
+      "median": 92.876,
+      "p95": 94.081,
+      "maximum": 95.934
+    },
+    "model_prompt_ms": {
+      "n": 100,
+      "mean": 22.5487,
+      "median": 22.6755,
+      "p95": 26.274,
+      "maximum": 26.88
+    },
+    "tool_ms": {
+      "n": 100,
+      "mean": 17.79068,
+      "median": 19.261000000000003,
+      "p95": 23.929,
+      "maximum": 32.335
+    }
+  },
+  "fresh_hybrid": {
+    "requests": 222,
+    "intent": [
+      219,
+      222
+    ],
+    "selection": [
+      180,
+      184
+    ],
+    "binding": [
+      182,
+      184
+    ],
+    "clarification": [
+      23,
+      24
+    ],
+    "tool_execution": [
+      190,
+      190
+    ],
+    "end_to_end": [
+      216,
+      222
+    ],
+    "unsupported": [
+      0,
+      222
+    ],
+    "explained": null,
+    "fallback": [
+      0,
+      182
+    ],
+    "invalid_routing_outputs": [
+      0,
+      222
+    ],
+    "timeouts": [
+      0,
+      214
+    ],
+    "model_errors": [
+      0,
+      214
+    ],
+    "response_ms": {
+      "n": 222,
+      "mean": 132.44327341378371,
+      "median": 131.63399999029934,
+      "p95": 191.2319997791201,
+      "maximum": 442.75819999165833
+    },
+    "model_wall_ms": {
+      "n": 214,
+      "mean": 128.53528223561872,
+      "median": 122.901999973692,
+      "p95": 171.1238999851048,
+      "maximum": 430.9245999902487
+    },
+    "model_generation_ms": {
+      "n": 214,
+      "mean": 92.96378504672897,
+      "median": 92.51,
+      "p95": 116.961,
+      "maximum": 196.707
+    },
+    "model_prompt_ms": {
+      "n": 214,
+      "mean": 24.42181308411215,
+      "median": 20.615,
+      "p95": 37.517,
+      "maximum": 284.476
+    },
+    "tool_ms": {
+      "n": 190,
+      "mean": 9.543784210526315,
+      "median": 8.6425,
+      "p95": 21.562,
+      "maximum": 27.014
+    },
+    "identifier_extraction_correct": [
+      178,
+      178
+    ],
+    "corrected": [
+      27,
+      184
+    ],
+    "binding_when_tool_selected": [
+      180,
+      180
+    ]
+  },
+  "fresh_raw": {
+    "requests": 222,
+    "intent": [
+      198,
+      222
+    ],
+    "selection": [
+      156,
+      184
+    ],
+    "binding": [
+      164,
+      184
+    ],
+    "clarification": [
+      16,
+      24
+    ],
+    "tool_execution": [
+      180,
+      181
+    ],
+    "end_to_end": [
+      184,
+      222
+    ],
+    "unsupported": [
+      0,
+      222
+    ],
+    "explained": null,
+    "fallback": [
+      0,
+      173
+    ],
+    "invalid_routing_outputs": [
+      0,
+      222
+    ],
+    "timeouts": [
+      0,
+      240
+    ],
+    "model_errors": [
+      0,
+      240
+    ],
+    "response_ms": {
+      "n": 222,
+      "mean": 166.6402932453632,
+      "median": 133.44969996251166,
+      "p95": 503.0276000034064,
+      "maximum": 783.1015000119805
+    },
+    "model_wall_ms": {
+      "n": 240,
+      "mean": 146.70173291136356,
+      "median": 127.69764999393374,
+      "p95": 343.92650006338954,
+      "maximum": 381.67839986272156
+    },
+    "model_generation_ms": {
+      "n": 240,
+      "mean": 108.93258333333333,
+      "median": 93.71199999999999,
+      "p95": 289.901,
+      "maximum": 312.876
+    },
+    "model_prompt_ms": {
+      "n": 240,
+      "mean": 24.988,
+      "median": 21.231,
+      "p95": 43.49,
+      "maximum": 48.507
+    },
+    "tool_ms": {
+      "n": 181,
+      "mean": 9.520767955801105,
+      "median": 8.636,
+      "p95": 19.57,
+      "maximum": 27.3
+    },
+    "identifier_extraction_correct": [
+      178,
+      178
+    ],
+    "corrected": [
+      17,
+      184
+    ],
+    "binding_when_tool_selected": [
+      155,
+      156
+    ]
+  },
+  "raw_proposal_exact_tool_multiset": [
+    157,
+    184
+  ],
+  "fresh_misses": [
+    {
+      "id": "en-standard-2-5",
+      "expected_action": "tools",
+      "expected_calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0xd8f731992d6a120de5d4f64e6163d9c78942b37517c44558a2a6ef9fb90ecef6"
+          }
+        }
+      ],
+      "actual_action": "tools",
+      "actual_calls": [
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0xd8f731992d6a120de5d4f64e6163d9c78942b37517c44558a2a6ef9fb90ecef6"
+          }
+        }
+      ],
+      "expected_language": "en",
+      "text": "Transaction: 0xd8f731992d6a120de5d4f64e6163d9c78942b37517c44558a2a6ef9fb90ecef6\nStatus: SUCCESS\nEvidence: VERIFIED"
+    },
+    {
+      "id": "en-standard-8-6",
+      "expected_action": "tools",
+      "expected_calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x42bdb345d742ce25ba2073e57f6c0df8d039ca00a89559e572c30c84ad278738"
+          }
+        }
+      ],
+      "actual_action": "identifier",
+      "actual_calls": [],
+      "expected_language": "en",
+      "text": "Provide the rejected scenario ID or the request ID and run ID."
+    },
+    {
+      "id": "en-edge-7",
+      "expected_action": "intent",
+      "expected_calls": [],
+      "actual_action": "unsupported",
+      "actual_calls": [],
+      "expected_language": "en",
+      "text": "I can only look up verified blockchain information and recorded rejections."
+    },
+    {
+      "id": "en-conversation-2-2",
+      "expected_action": "tools",
+      "expected_calls": [
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0x2676b857bdc29aaacdd88510e913d5f2fdc162ebb648ef736af808cf00e09d70"
+          }
+        }
+      ],
+      "actual_action": "tools",
+      "actual_calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0x2676b857bdc29aaacdd88510e913d5f2fdc162ebb648ef736af808cf00e09d70"
+          }
+        }
+      ],
+      "expected_language": "en",
+      "text": "Transaction: 0x2676b857bdc29aaacdd88510e913d5f2fdc162ebb648ef736af808cf00e09d70\nStatus: FAILED\nSender: 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266\nRecipient: 0xe7f1725e7734ce288f8367e1bb143e90bb3f0512\nBlock number: 190\nNonce: 150\nGas limit: 200000\nValue (wei): 0\nValue (ETH): 0\nEvidence: VERIFIED"
+    },
+    {
+      "id": "fa-standard-7-2",
+      "expected_action": "tools",
+      "expected_calls": [
+        {
+          "tool": "calculate_transaction_fee",
+          "arguments": {
+            "transaction_hash": "0x09b9132d0d8b18a0436b49b480bdf2fb9d463e6eca8179fabd4c6aef4966508a"
+          }
+        }
+      ],
+      "actual_action": "address",
+      "actual_calls": [],
+      "expected_language": "fa",
+      "text": "آدرس کیف پول را وارد کنید."
+    },
+    {
+      "id": "fa-conversation-4-3",
+      "expected_action": "intent",
+      "expected_calls": [],
+      "actual_action": "intent",
+      "actual_calls": [],
+      "expected_language": "fa",
+      "text": "Which blockchain information would you like to check?"
+    }
+  ],
+  "operating": {
+    "regression_first_call": {
+      "client_ms": 4518.237699987367,
+      "error": null,
+      "timeout": false,
+      "load_ms": 4279.8561,
+      "eval_ms": 86.949,
+      "prompt_ms": 131.258,
+      "done_reason": "stop",
+      "output_tokens": 7,
+      "stage": "routing"
+    },
+    "regression_warm_responses": {
+      "n": 119,
+      "mean": 138.1202100936574,
+      "median": 135.97499998286366,
+      "p95": 247.68969998694956,
+      "maximum": 515.6038999557495
+    },
+    "warm_process_memory": {
+      "available_ram_mib": 3311.4765625,
+      "total_ram_mib": 16106.79296875,
+      "working_sets_kib": {
+        "ollama.exe:27672": 53580,
+        "python.exe:12068": 83088
+      },
+      "gpu_used_mib": 2169,
+      "gpu_total_mib": 4096
+    },
+    "validation_and_composition": {
+      "evidence_validation": {
+        "n": 114,
+        "mean": 0.05022630610160137,
+        "median": 0.04725006874650717,
+        "p95": 0.063000014051795,
+        "maximum": 0.27849990874528885
+      },
+      "response_composition": {
+        "n": 182,
+        "mean": 0.026606578523149856,
+        "median": 0.02519995905458927,
+        "p95": 0.049800146371126175,
+        "maximum": 0.07560010999441147
+      }
+    },
+    "gpu_peak_mib": 2169,
+    "ram_available_min_mib": 3348.89453125
+  },
+  "stability": {
+    "passed_route": 8,
+    "passed_text": 8,
+    "total": 8
+  }
+}

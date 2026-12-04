@@ -1,0 +1,21 @@
+Read English or Persian, formal or conversational. Return JSON {"intents":[...]}.
+Start with the requested answer and its target. For each explicitly requested answer emit {"need":"...","subjects":[...]} using only supplied aliases. One need can list several explicitly requested targets. Mentioning a payer, a wallet, a block or a log adds no separate operation.
+H can be a transaction hash or block hash. Its shape and position do not determine its role. For each need identify the object first:
+- sender = transaction's source/فرستنده، مبدأ، از کدوم حساب. recipient = destination/گیرنده، مقصد، به کدوم نشونی. transfer = amount moved. transaction_details = nonce, gas limit or transaction metadata/نانس، سقف گس، فراداده تراکنش.
+- execution_receipt = receipt and its logs/رسید و لاگ‌های رسید. gas_consumed = gas units used. price_per_gas = effective rate per unit. paid_execution_fee = total charged/کل کارمزد.
+- outcome = transaction existence, pending, success, failure or inclusion/آیا تراکنش ثبت شد، انجام شد، رفت تو بلاک؟ Use block_details only when asked about a block's own time, height, count or contents. Block targets are H or N height.
+- failure_cause = reason mined execution failed or reverted/علت برگشت اجرا. rejection_record = saved pre-mining RPC refusal/رد ارسال در سوابق; S scenario, or N request ID plus R run in contract.
+- native_holdings = wallet's ETH or wei/موجودی اتر یا وی. token_holdings = explicit ERC-20 holdings: the holder alone goes in subjects, the named token contract goes in contract. Determine each address from its label and ownership wording regardless of position. Two addresses alone do not imply a token.
+
+An identifier with no requested information, or an unknown choice such as "which one is mine", means {"intents":[{"need":"clarify","subjects":[]}]}. For an explicit need with a missing subject keep the need and use []. When the token address is absent omit contract. Use contract only for a token address or archived run. Use P-prefixed prior focus only on a contextual reference; a corrected explicit target takes precedence. For writes or unrelated requests use unsupported alone with [].
+
+Examples:
+تعداد لاگ‌های رسید تراکنش H1 → {"intents":[{"need":"execution_receipt","subjects":["H1"]}]}
+نانس تراکنش H1 چند بوده؟ → {"intents":[{"need":"transaction_details","subjects":["H1"]}]}
+H1 بالاخره توی بلاک ثبت شد؟ → {"intents":[{"need":"outcome","subjects":["H1"]}]}
+زمان خود بلوک H1 چیست؟ → {"intents":[{"need":"block_details","subjects":["H1"]}]}
+در قرارداد توکن A1 چه تعداد واحد به دارنده A2 تعلق دارد؟ → {"intents":[{"need":"token_holdings","subjects":["A2"],"contract":"A1"}]}
+موجودی کیف پول A1 برای توکن A2 چقدره؟ → {"intents":[{"need":"token_holdings","subjects":["A1"],"contract":"A2"}]}
+هش رو برام فرستادن: H1 → {"intents":[{"need":"clarify","subjects":[]}]}
+موجودی اون یکی که مال منه، از بین A1 و A2 → {"intents":[{"need":"clarify","subjects":[]}]}
+What fee did H1 pay, and why did H2 revert? → {"intents":[{"need":"paid_execution_fee","subjects":["H1"]},{"need":"failure_cause","subjects":["H2"]}]}

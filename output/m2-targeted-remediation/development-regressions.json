@@ -1,0 +1,405 @@
+[
+  {
+    "id": "en-single-7-1",
+    "old_action": "tools",
+    "new_action": "tools",
+    "calls": [
+      {
+        "tool": "calculate_transaction_fee",
+        "arguments": {
+          "transaction_hash": "0xc1dcb307765edc3d11b0c053038078b6c4dc56ca41359f33b08c41a3b6214012"
+        }
+      }
+    ],
+    "proposals": [
+      [
+        "UNSUPPORTED"
+      ]
+    ],
+    "overrides": [
+      {
+        "clause": "How many wei did the sender pay in total fees for HASH_1?",
+        "original": [
+          "UNSUPPORTED"
+        ],
+        "corrected": [
+          "calculate_transaction_fee"
+        ],
+        "rule": "execution-fee-field",
+        "support": [
+          "transaction hash",
+          "paid execution cost",
+          "no separately requested party"
+        ],
+        "reason": "Explicit capability and subject evidence defines a different plan"
+      }
+    ],
+    "expected": [
+      {
+        "tool": "calculate_transaction_fee",
+        "arguments": {
+          "transaction_hash": "0xc1dcb307765edc3d11b0c053038078b6c4dc56ca41359f33b08c41a3b6214012"
+        }
+      }
+    ]
+  },
+  {
+    "id": "en-single-7-6",
+    "old_action": "tools",
+    "new_action": "tools",
+    "calls": [
+      {
+        "tool": "calculate_transaction_fee",
+        "arguments": {
+          "transaction_hash": "0x7979df65b58f156efdccc1dedba66e8d509319a92781c9999ca126e2e8b1ac83"
+        }
+      }
+    ],
+    "proposals": [
+      [
+        "CLARIFY"
+      ]
+    ],
+    "overrides": [
+      {
+        "clause": "How many wei did the sender pay in total fees for HASH_1, please.",
+        "original": [
+          "CLARIFY"
+        ],
+        "corrected": [
+          "calculate_transaction_fee"
+        ],
+        "rule": "execution-fee-field",
+        "support": [
+          "transaction hash",
+          "paid execution cost",
+          "no separately requested party"
+        ],
+        "reason": "Explicit capability and subject evidence defines a different plan"
+      }
+    ],
+    "expected": [
+      {
+        "tool": "calculate_transaction_fee",
+        "arguments": {
+          "transaction_hash": "0x7979df65b58f156efdccc1dedba66e8d509319a92781c9999ca126e2e8b1ac83"
+        }
+      }
+    ]
+  },
+  {
+    "id": "en-single-9-1",
+    "old_action": "invalid",
+    "new_action": "tools",
+    "calls": [
+      {
+        "tool": "get_rejected_attempt",
+        "arguments": {
+          "identifier": "rejected-009"
+        }
+      }
+    ],
+    "proposals": [
+      [
+        "CLARIFY"
+      ]
+    ],
+    "overrides": [
+      {
+        "clause": "Read the stored rejection entry SCENARIO_1 and its error code?",
+        "original": [
+          "CLARIFY"
+        ],
+        "corrected": [
+          "get_rejected_attempt"
+        ],
+        "rule": "recorded-submission",
+        "support": [
+          "scenario identifier",
+          "recorded rejection wording"
+        ],
+        "reason": "Explicit capability and subject evidence defines a different plan"
+      }
+    ],
+    "expected": [
+      {
+        "tool": "get_rejected_attempt",
+        "arguments": {
+          "identifier": "rejected-009"
+        }
+      }
+    ]
+  },
+  {
+    "id": "fa-single-1-3",
+    "old_action": "tools",
+    "new_action": "tools",
+    "calls": [
+      {
+        "tool": "get_transaction",
+        "arguments": {
+          "transaction_hash": "0x6982e33a5a072b24804bdb8e53c49d6f1c1b383314d5b1e67b14a7b6e8b1a30c"
+        }
+      }
+    ],
+    "proposals": [
+      [
+        "CLARIFY"
+      ]
+    ],
+    "overrides": [
+      {
+        "clause": "نانس ثبت شده برای تراکنش HASH_1 را می‌خواهم؟",
+        "original": [
+          "CLARIFY"
+        ],
+        "corrected": [
+          "get_transaction"
+        ],
+        "rule": "explicit-nonce-field",
+        "support": [
+          "transaction hash",
+          "nonce",
+          "no separate status predicate"
+        ],
+        "reason": "Explicit capability and subject evidence defines a different plan"
+      }
+    ],
+    "expected": [
+      {
+        "tool": "get_transaction",
+        "arguments": {
+          "transaction_hash": "0x6982e33a5a072b24804bdb8e53c49d6f1c1b383314d5b1e67b14a7b6e8b1a30c"
+        }
+      }
+    ]
+  },
+  {
+    "id": "fa-single-1-8",
+    "old_action": "tools",
+    "new_action": "tools",
+    "calls": [
+      {
+        "tool": "get_transaction",
+        "arguments": {
+          "transaction_hash": "0x383ff431878b06543884a8a2047dc4e66b28e73ffad8b7b914c18df0f34d3ec6"
+        }
+      }
+    ],
+    "proposals": [
+      [
+        "CLARIFY"
+      ]
+    ],
+    "overrides": [
+      {
+        "clause": "نانس ثبت شده برای تراکنش HASH_1 را می‌خواهم لطفاً.",
+        "original": [
+          "CLARIFY"
+        ],
+        "corrected": [
+          "get_transaction"
+        ],
+        "rule": "explicit-nonce-field",
+        "support": [
+          "transaction hash",
+          "nonce",
+          "no separate status predicate"
+        ],
+        "reason": "Explicit capability and subject evidence defines a different plan"
+      }
+    ],
+    "expected": [
+      {
+        "tool": "get_transaction",
+        "arguments": {
+          "transaction_hash": "0x383ff431878b06543884a8a2047dc4e66b28e73ffad8b7b914c18df0f34d3ec6"
+        }
+      }
+    ]
+  },
+  {
+    "id": "fa-single-5-3",
+    "old_action": "hash",
+    "new_action": "tools",
+    "calls": [
+      {
+        "tool": "get_token_balance",
+        "arguments": {
+          "address": "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC",
+          "token_address": "0x5FbDB2315678afecb367f032d93F642f64180aa3"
+        }
+      }
+    ],
+    "proposals": [
+      [
+        "CLARIFY"
+      ]
+    ],
+    "overrides": [
+      {
+        "clause": "از توکن ADDRESS_1 چه مقدار در کیف پول ADDRESS_2 ثبت شده؟",
+        "original": [
+          "CLARIFY"
+        ],
+        "corrected": [
+          "get_token_balance"
+        ],
+        "rule": "token-holder-contract",
+        "support": [
+          "token context",
+          "requested holding",
+          "wallet/contract role"
+        ],
+        "reason": "Explicit capability and subject evidence defines a different plan"
+      }
+    ],
+    "expected": [
+      {
+        "tool": "get_token_balance",
+        "arguments": {
+          "address": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc",
+          "token_address": "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+        }
+      }
+    ]
+  },
+  {
+    "id": "fa-single-5-4",
+    "old_action": "intent",
+    "new_action": "tools",
+    "calls": [
+      {
+        "tool": "get_token_balance",
+        "arguments": {
+          "address": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+          "token_address": "0x5FbDB2315678afecb367f032d93F642f64180aa3"
+        }
+      }
+    ],
+    "proposals": [
+      [
+        "CLARIFY"
+      ]
+    ],
+    "overrides": [
+      {
+        "clause": "به قرارداد توکن ADDRESS_1 سر بزن و موجودی حساب ADDRESS_2 را دربیار؟",
+        "original": [
+          "CLARIFY"
+        ],
+        "corrected": [
+          "get_token_balance"
+        ],
+        "rule": "token-holder-contract",
+        "support": [
+          "token context",
+          "requested holding",
+          "wallet/contract role"
+        ],
+        "reason": "Explicit capability and subject evidence defines a different plan"
+      }
+    ],
+    "expected": [
+      {
+        "tool": "get_token_balance",
+        "arguments": {
+          "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+          "token_address": "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+        }
+      }
+    ]
+  },
+  {
+    "id": "fa-single-5-8",
+    "old_action": "hash",
+    "new_action": "tools",
+    "calls": [
+      {
+        "tool": "get_token_balance",
+        "arguments": {
+          "address": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+          "token_address": "0x5FbDB2315678afecb367f032d93F642f64180aa3"
+        }
+      }
+    ],
+    "proposals": [
+      [
+        "CLARIFY"
+      ]
+    ],
+    "overrides": [
+      {
+        "clause": "از توکن ADDRESS_1 چه مقدار در کیف پول ADDRESS_2 ثبت شده لطفاً.",
+        "original": [
+          "CLARIFY"
+        ],
+        "corrected": [
+          "get_token_balance"
+        ],
+        "rule": "token-holder-contract",
+        "support": [
+          "token context",
+          "requested holding",
+          "wallet/contract role"
+        ],
+        "reason": "Explicit capability and subject evidence defines a different plan"
+      }
+    ],
+    "expected": [
+      {
+        "tool": "get_token_balance",
+        "arguments": {
+          "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+          "token_address": "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+        }
+      }
+    ]
+  },
+  {
+    "id": "fa-single-5-9",
+    "old_action": "intent",
+    "new_action": "tools",
+    "calls": [
+      {
+        "tool": "get_token_balance",
+        "arguments": {
+          "address": "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC",
+          "token_address": "0x5FbDB2315678afecb367f032d93F642f64180aa3"
+        }
+      }
+    ],
+    "proposals": [
+      [
+        "CLARIFY"
+      ]
+    ],
+    "overrides": [
+      {
+        "clause": "به قرارداد توکن ADDRESS_1 سر بزن و موجودی حساب ADDRESS_2 را دربیار لطفاً.",
+        "original": [
+          "CLARIFY"
+        ],
+        "corrected": [
+          "get_token_balance"
+        ],
+        "rule": "token-holder-contract",
+        "support": [
+          "token context",
+          "requested holding",
+          "wallet/contract role"
+        ],
+        "reason": "Explicit capability and subject evidence defines a different plan"
+      }
+    ],
+    "expected": [
+      {
+        "tool": "get_token_balance",
+        "arguments": {
+          "address": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc",
+          "token_address": "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+        }
+      }
+    ]
+  }
+]

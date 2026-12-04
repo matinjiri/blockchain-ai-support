@@ -1,0 +1,723 @@
+{
+  "initial_model_residency": {
+    "models": [
+      {
+        "name": "qwen2.5:3b",
+        "model": "qwen2.5:3b",
+        "size": 2163568803,
+        "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "qwen2",
+          "families": [
+            "qwen2"
+          ],
+          "parameter_size": "3.1B",
+          "quantization_level": "Q4_K_M"
+        },
+        "expires_at": "2026-12-04T12:20:45.7047403+03:30",
+        "size_vram": 2163568803,
+        "context_length": 4096,
+        "runner": "llamacpp"
+      }
+    ]
+  },
+  "first_call": {
+    "client_ms": 305.76190003193915,
+    "error": null,
+    "timeout": false,
+    "load_ms": 2.6371,
+    "eval_ms": 82.763,
+    "prompt_ms": 183.314,
+    "done_reason": "stop",
+    "output_tokens": 7,
+    "stage": "routing"
+  },
+  "last_model_residency": {
+    "models": [
+      {
+        "name": "qwen2.5:3b",
+        "model": "qwen2.5:3b",
+        "size": 2163568803,
+        "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "qwen2",
+          "families": [
+            "qwen2"
+          ],
+          "parameter_size": "3.1B",
+          "quantization_level": "Q4_K_M"
+        },
+        "expires_at": "2026-12-04T12:24:05.5858185+03:30",
+        "size_vram": 2163568803,
+        "context_length": 4096,
+        "runner": "llamacpp"
+      }
+    ]
+  },
+  "samples": [
+    {
+      "available_ram_mib": 2643.16796875,
+      "total_ram_mib": 16106.79296875,
+      "working_sets_kib": {
+        "ollama.exe:27672": 56520,
+        "python.exe:940": 74864
+      },
+      "gpu_used_mib": 2173,
+      "gpu_total_mib": 4096
+    },
+    {
+      "available_ram_mib": 2619.02734375,
+      "total_ram_mib": 16106.79296875,
+      "working_sets_kib": {
+        "ollama.exe:27672": 56944,
+        "python.exe:940": 75312
+      },
+      "gpu_used_mib": 2173,
+      "gpu_total_mib": 4096
+    },
+    {
+      "available_ram_mib": 2620.078125,
+      "total_ram_mib": 16106.79296875,
+      "working_sets_kib": {
+        "ollama.exe:27672": 57388,
+        "python.exe:940": 75448
+      },
+      "gpu_used_mib": 2173,
+      "gpu_total_mib": 4096
+    },
+    {
+      "available_ram_mib": 2616.3046875,
+      "total_ram_mib": 16106.79296875,
+      "working_sets_kib": {
+        "ollama.exe:27672": 56808,
+        "python.exe:940": 75480
+      },
+      "gpu_used_mib": 2173,
+      "gpu_total_mib": 4096
+    },
+    {
+      "available_ram_mib": 2625.30859375,
+      "total_ram_mib": 16106.79296875,
+      "working_sets_kib": {
+        "ollama.exe:27672": 57428,
+        "python.exe:940": 75564
+      },
+      "gpu_used_mib": 2173,
+      "gpu_total_mib": 4096
+    },
+    {
+      "available_ram_mib": 2622.7109375,
+      "total_ram_mib": 16106.79296875,
+      "working_sets_kib": {
+        "ollama.exe:27672": 57136,
+        "python.exe:940": 75604
+      },
+      "gpu_used_mib": 2173,
+      "gpu_total_mib": 4096
+    },
+    {
+      "available_ram_mib": 2595.3359375,
+      "total_ram_mib": 16106.79296875,
+      "working_sets_kib": {
+        "ollama.exe:27672": 57204,
+        "python.exe:940": 76516
+      },
+      "gpu_used_mib": 2173,
+      "gpu_total_mib": 4096
+    },
+    {
+      "available_ram_mib": 2554.45703125,
+      "total_ram_mib": 16106.79296875,
+      "working_sets_kib": {
+        "ollama.exe:27672": 57360,
+        "python.exe:940": 76524
+      },
+      "gpu_used_mib": 2173,
+      "gpu_total_mib": 4096
+    },
+    {
+      "available_ram_mib": 2574.2578125,
+      "total_ram_mib": 16106.79296875,
+      "working_sets_kib": {
+        "ollama.exe:27672": 56952,
+        "python.exe:940": 76532
+      },
+      "gpu_used_mib": 2173,
+      "gpu_total_mib": 4096
+    },
+    {
+      "available_ram_mib": 2536.51953125,
+      "total_ram_mib": 16106.79296875,
+      "working_sets_kib": {
+        "ollama.exe:27672": 57300,
+        "python.exe:940": 75732
+      },
+      "gpu_used_mib": 2173,
+      "gpu_total_mib": 4096
+    },
+    {
+      "available_ram_mib": 2507.69921875,
+      "total_ram_mib": 16106.79296875,
+      "working_sets_kib": {
+        "ollama.exe:27672": 56788,
+        "python.exe:940": 76032
+      },
+      "gpu_used_mib": 2173,
+      "gpu_total_mib": 4096
+    },
+    {
+      "available_ram_mib": 2489.765625,
+      "total_ram_mib": 16106.79296875,
+      "working_sets_kib": {
+        "ollama.exe:27672": 56820,
+        "python.exe:940": 76036
+      },
+      "gpu_used_mib": 2173,
+      "gpu_total_mib": 4096
+    },
+    {
+      "available_ram_mib": 2458.3515625,
+      "total_ram_mib": 16106.79296875,
+      "working_sets_kib": {
+        "ollama.exe:27672": 56800,
+        "python.exe:940": 78596
+      },
+      "gpu_used_mib": 2173,
+      "gpu_total_mib": 4096
+    },
+    {
+      "available_ram_mib": 2437.765625,
+      "total_ram_mib": 16106.79296875,
+      "working_sets_kib": {
+        "ollama.exe:27672": 57460,
+        "python.exe:940": 77920
+      },
+      "gpu_used_mib": 2173,
+      "gpu_total_mib": 4096
+    },
+    {
+      "available_ram_mib": 2409.140625,
+      "total_ram_mib": 16106.79296875,
+      "working_sets_kib": {
+        "ollama.exe:27672": 57164,
+        "python.exe:940": 78108
+      },
+      "gpu_used_mib": 2173,
+      "gpu_total_mib": 4096
+    },
+    {
+      "available_ram_mib": 2376.15234375,
+      "total_ram_mib": 16106.79296875,
+      "working_sets_kib": {
+        "ollama.exe:27672": 57472,
+        "python.exe:940": 78108
+      },
+      "gpu_used_mib": 2173,
+      "gpu_total_mib": 4096
+    },
+    {
+      "available_ram_mib": 2262.625,
+      "total_ram_mib": 16106.79296875,
+      "working_sets_kib": {
+        "ollama.exe:27672": 57188,
+        "python.exe:940": 78124
+      },
+      "gpu_used_mib": 2173,
+      "gpu_total_mib": 4096
+    },
+    {
+      "available_ram_mib": 2210.328125,
+      "total_ram_mib": 16106.79296875,
+      "working_sets_kib": {
+        "ollama.exe:27672": 56772,
+        "python.exe:940": 78124
+      },
+      "gpu_used_mib": 2173,
+      "gpu_total_mib": 4096
+    },
+    {
+      "available_ram_mib": 2230.90625,
+      "total_ram_mib": 16106.79296875,
+      "working_sets_kib": {
+        "ollama.exe:27672": 57084,
+        "python.exe:940": 78140
+      },
+      "gpu_used_mib": 2173,
+      "gpu_total_mib": 4096
+    },
+    {
+      "available_ram_mib": 2187.1796875,
+      "total_ram_mib": 16106.79296875,
+      "working_sets_kib": {
+        "ollama.exe:27672": 56960,
+        "python.exe:940": 78144
+      },
+      "gpu_used_mib": 2173,
+      "gpu_total_mib": 4096
+    },
+    {
+      "available_ram_mib": 2169.32421875,
+      "total_ram_mib": 16106.79296875,
+      "working_sets_kib": {
+        "ollama.exe:27672": 56992,
+        "python.exe:940": 78172
+      },
+      "gpu_used_mib": 2173,
+      "gpu_total_mib": 4096
+    },
+    {
+      "available_ram_mib": 2184.296875,
+      "total_ram_mib": 16106.79296875,
+      "working_sets_kib": {
+        "ollama.exe:27672": 56700,
+        "python.exe:940": 78172
+      },
+      "gpu_used_mib": 2173,
+      "gpu_total_mib": 4096
+    },
+    {
+      "available_ram_mib": 2230.23046875,
+      "total_ram_mib": 16106.79296875,
+      "working_sets_kib": {
+        "ollama.exe:27672": 56840,
+        "python.exe:940": 78584
+      },
+      "gpu_used_mib": 2173,
+      "gpu_total_mib": 4096
+    },
+    {
+      "available_ram_mib": 2214.28125,
+      "total_ram_mib": 16106.79296875,
+      "working_sets_kib": {
+        "ollama.exe:27672": 56716,
+        "python.exe:940": 78588
+      },
+      "gpu_used_mib": 2173,
+      "gpu_total_mib": 4096
+    },
+    {
+      "available_ram_mib": 2182.91015625,
+      "total_ram_mib": 16106.79296875,
+      "working_sets_kib": {
+        "ollama.exe:27672": 57060,
+        "python.exe:940": 78592
+      },
+      "gpu_used_mib": 2173,
+      "gpu_total_mib": 4096
+    },
+    {
+      "available_ram_mib": 2169.203125,
+      "total_ram_mib": 16106.79296875,
+      "working_sets_kib": {
+        "ollama.exe:27672": 57388,
+        "python.exe:940": 78592
+      },
+      "gpu_used_mib": 2173,
+      "gpu_total_mib": 4096
+    },
+    {
+      "available_ram_mib": 2109.77734375,
+      "total_ram_mib": 16106.79296875,
+      "working_sets_kib": {
+        "ollama.exe:27672": 57208,
+        "python.exe:940": 78592
+      },
+      "gpu_used_mib": 2173,
+      "gpu_total_mib": 4096
+    },
+    {
+      "available_ram_mib": 2077.44921875,
+      "total_ram_mib": 16106.79296875,
+      "working_sets_kib": {
+        "ollama.exe:27672": 56908,
+        "python.exe:940": 78620
+      },
+      "gpu_used_mib": 2173,
+      "gpu_total_mib": 4096
+    },
+    {
+      "available_ram_mib": 2052.55078125,
+      "total_ram_mib": 16106.79296875,
+      "working_sets_kib": {
+        "ollama.exe:27672": 57136,
+        "python.exe:940": 79268
+      },
+      "gpu_used_mib": 2173,
+      "gpu_total_mib": 4096
+    },
+    {
+      "available_ram_mib": 2013.83984375,
+      "total_ram_mib": 16106.79296875,
+      "working_sets_kib": {
+        "ollama.exe:27672": 57008,
+        "python.exe:940": 79296
+      },
+      "gpu_used_mib": 2173,
+      "gpu_total_mib": 4096
+    },
+    {
+      "available_ram_mib": 1999.4375,
+      "total_ram_mib": 16106.79296875,
+      "working_sets_kib": {
+        "ollama.exe:27672": 57484,
+        "python.exe:940": 79296
+      },
+      "gpu_used_mib": 2173,
+      "gpu_total_mib": 4096
+    },
+    {
+      "available_ram_mib": 1964.00390625,
+      "total_ram_mib": 16106.79296875,
+      "working_sets_kib": {
+        "ollama.exe:27672": 57148,
+        "python.exe:940": 79236
+      },
+      "gpu_used_mib": 2173,
+      "gpu_total_mib": 4096
+    },
+    {
+      "available_ram_mib": 1934.24609375,
+      "total_ram_mib": 16106.79296875,
+      "working_sets_kib": {
+        "ollama.exe:27672": 57292,
+        "python.exe:940": 76840
+      },
+      "gpu_used_mib": 2173,
+      "gpu_total_mib": 4096
+    },
+    {
+      "available_ram_mib": 1907.91015625,
+      "total_ram_mib": 16106.79296875,
+      "working_sets_kib": {
+        "ollama.exe:27672": 57304,
+        "python.exe:940": 76988
+      },
+      "gpu_used_mib": 2173,
+      "gpu_total_mib": 4096
+    },
+    {
+      "available_ram_mib": 1874.46875,
+      "total_ram_mib": 16106.79296875,
+      "working_sets_kib": {
+        "ollama.exe:27672": 56804,
+        "python.exe:940": 77152
+      },
+      "gpu_used_mib": 2173,
+      "gpu_total_mib": 4096
+    },
+    {
+      "available_ram_mib": 1860.8203125,
+      "total_ram_mib": 16106.79296875,
+      "working_sets_kib": {
+        "ollama.exe:27672": 56336,
+        "python.exe:940": 77156
+      },
+      "gpu_used_mib": 2173,
+      "gpu_total_mib": 4096
+    },
+    {
+      "available_ram_mib": 1878.578125,
+      "total_ram_mib": 16106.79296875,
+      "working_sets_kib": {
+        "ollama.exe:27672": 57052,
+        "python.exe:940": 77164
+      },
+      "gpu_used_mib": 2173,
+      "gpu_total_mib": 4096
+    },
+    {
+      "available_ram_mib": 1861.3984375,
+      "total_ram_mib": 16106.79296875,
+      "working_sets_kib": {
+        "ollama.exe:27672": 57032,
+        "python.exe:940": 77176
+      },
+      "gpu_used_mib": 2173,
+      "gpu_total_mib": 4096
+    },
+    {
+      "available_ram_mib": 1829.078125,
+      "total_ram_mib": 16106.79296875,
+      "working_sets_kib": {
+        "ollama.exe:27672": 56776,
+        "python.exe:940": 77188
+      },
+      "gpu_used_mib": 2173,
+      "gpu_total_mib": 4096
+    },
+    {
+      "available_ram_mib": 1853.41796875,
+      "total_ram_mib": 16106.79296875,
+      "working_sets_kib": {
+        "ollama.exe:27672": 56744,
+        "python.exe:940": 77192
+      },
+      "gpu_used_mib": 2173,
+      "gpu_total_mib": 4096
+    },
+    {
+      "available_ram_mib": 1827.71875,
+      "total_ram_mib": 16106.79296875,
+      "working_sets_kib": {
+        "ollama.exe:27672": 57036,
+        "python.exe:940": 77244
+      },
+      "gpu_used_mib": 2173,
+      "gpu_total_mib": 4096
+    },
+    {
+      "available_ram_mib": 1799.703125,
+      "total_ram_mib": 16106.79296875,
+      "working_sets_kib": {
+        "ollama.exe:27672": 57260,
+        "python.exe:940": 77252
+      },
+      "gpu_used_mib": 2173,
+      "gpu_total_mib": 4096
+    },
+    {
+      "available_ram_mib": 1805.1484375,
+      "total_ram_mib": 16106.79296875,
+      "working_sets_kib": {
+        "ollama.exe:27672": 56612,
+        "python.exe:940": 77256
+      },
+      "gpu_used_mib": 2173,
+      "gpu_total_mib": 4096
+    },
+    {
+      "available_ram_mib": 1805.96484375,
+      "total_ram_mib": 16106.79296875,
+      "working_sets_kib": {
+        "ollama.exe:27672": 56752,
+        "python.exe:940": 77264
+      },
+      "gpu_used_mib": 2173,
+      "gpu_total_mib": 4096
+    },
+    {
+      "available_ram_mib": 1799.05859375,
+      "total_ram_mib": 16106.79296875,
+      "working_sets_kib": {
+        "ollama.exe:27672": 56236,
+        "python.exe:940": 77264
+      },
+      "gpu_used_mib": 2173,
+      "gpu_total_mib": 4096
+    },
+    {
+      "available_ram_mib": 1780.66015625,
+      "total_ram_mib": 16106.79296875,
+      "working_sets_kib": {
+        "ollama.exe:27672": 56880,
+        "python.exe:940": 77272
+      },
+      "gpu_used_mib": 2173,
+      "gpu_total_mib": 4096
+    },
+    {
+      "available_ram_mib": 1749.18359375,
+      "total_ram_mib": 16106.79296875,
+      "working_sets_kib": {
+        "ollama.exe:27672": 56740,
+        "python.exe:940": 77276
+      },
+      "gpu_used_mib": 2173,
+      "gpu_total_mib": 4096
+    },
+    {
+      "available_ram_mib": 1738.3359375,
+      "total_ram_mib": 16106.79296875,
+      "working_sets_kib": {
+        "ollama.exe:27672": 56744,
+        "python.exe:940": 77316
+      },
+      "gpu_used_mib": 2173,
+      "gpu_total_mib": 4096
+    },
+    {
+      "available_ram_mib": 1716.37890625,
+      "total_ram_mib": 16106.79296875,
+      "working_sets_kib": {
+        "ollama.exe:27672": 56164,
+        "python.exe:940": 77316
+      },
+      "gpu_used_mib": 2173,
+      "gpu_total_mib": 4096
+    },
+    {
+      "available_ram_mib": 1704.671875,
+      "total_ram_mib": 16106.79296875,
+      "working_sets_kib": {
+        "ollama.exe:27672": 56320,
+        "python.exe:940": 77316
+      },
+      "gpu_used_mib": 2173,
+      "gpu_total_mib": 4096
+    },
+    {
+      "available_ram_mib": 1691.37890625,
+      "total_ram_mib": 16106.79296875,
+      "working_sets_kib": {
+        "ollama.exe:27672": 56324,
+        "python.exe:940": 77324
+      },
+      "gpu_used_mib": 2173,
+      "gpu_total_mib": 4096
+    },
+    {
+      "available_ram_mib": 2033.26953125,
+      "total_ram_mib": 16106.79296875,
+      "working_sets_kib": {
+        "ollama.exe:27672": 56268,
+        "python.exe:940": 77324
+      },
+      "gpu_used_mib": 2173,
+      "gpu_total_mib": 4096
+    },
+    {
+      "available_ram_mib": 2456.609375,
+      "total_ram_mib": 16106.79296875,
+      "working_sets_kib": {
+        "ollama.exe:27672": 56300,
+        "python.exe:940": 77324
+      },
+      "gpu_used_mib": 2173,
+      "gpu_total_mib": 4096
+    },
+    {
+      "available_ram_mib": 2455.78515625,
+      "total_ram_mib": 16106.79296875,
+      "working_sets_kib": {
+        "ollama.exe:27672": 56492,
+        "python.exe:940": 77324
+      },
+      "gpu_used_mib": 2173,
+      "gpu_total_mib": 4096
+    },
+    {
+      "available_ram_mib": 2462.0234375,
+      "total_ram_mib": 16106.79296875,
+      "working_sets_kib": {
+        "ollama.exe:27672": 56772,
+        "python.exe:940": 77324
+      },
+      "gpu_used_mib": 2173,
+      "gpu_total_mib": 4096
+    },
+    {
+      "available_ram_mib": 2408.8125,
+      "total_ram_mib": 16106.79296875,
+      "working_sets_kib": {
+        "ollama.exe:27672": 56240,
+        "python.exe:940": 77336
+      },
+      "gpu_used_mib": 2173,
+      "gpu_total_mib": 4096
+    },
+    {
+      "available_ram_mib": 2426.30859375,
+      "total_ram_mib": 16106.79296875,
+      "working_sets_kib": {
+        "ollama.exe:27672": 56784,
+        "python.exe:940": 77464
+      },
+      "gpu_used_mib": 2173,
+      "gpu_total_mib": 4096
+    },
+    {
+      "available_ram_mib": 2416.23828125,
+      "total_ram_mib": 16106.79296875,
+      "working_sets_kib": {
+        "ollama.exe:27672": 56536,
+        "python.exe:940": 77468
+      },
+      "gpu_used_mib": 2173,
+      "gpu_total_mib": 4096
+    },
+    {
+      "available_ram_mib": 2407.1015625,
+      "total_ram_mib": 16106.79296875,
+      "working_sets_kib": {
+        "ollama.exe:27672": 56336,
+        "python.exe:940": 77492
+      },
+      "gpu_used_mib": 2173,
+      "gpu_total_mib": 4096
+    },
+    {
+      "available_ram_mib": 2403.40625,
+      "total_ram_mib": 16106.79296875,
+      "working_sets_kib": {
+        "ollama.exe:27672": 56296,
+        "python.exe:940": 79748
+      },
+      "gpu_used_mib": 2173,
+      "gpu_total_mib": 4096
+    },
+    {
+      "available_ram_mib": 2399.515625,
+      "total_ram_mib": 16106.79296875,
+      "working_sets_kib": {
+        "ollama.exe:27672": 56800,
+        "python.exe:940": 77708
+      },
+      "gpu_used_mib": 2173,
+      "gpu_total_mib": 4096
+    },
+    {
+      "available_ram_mib": 2376.94140625,
+      "total_ram_mib": 16106.79296875,
+      "working_sets_kib": {
+        "ollama.exe:27672": 56536,
+        "python.exe:940": 80048
+      },
+      "gpu_used_mib": 2173,
+      "gpu_total_mib": 4096
+    },
+    {
+      "available_ram_mib": 2362.05078125,
+      "total_ram_mib": 16106.79296875,
+      "working_sets_kib": {
+        "ollama.exe:27672": 56828,
+        "python.exe:940": 78352
+      },
+      "gpu_used_mib": 2173,
+      "gpu_total_mib": 4096
+    },
+    {
+      "available_ram_mib": 2355.94140625,
+      "total_ram_mib": 16106.79296875,
+      "working_sets_kib": {
+        "ollama.exe:27672": 56712,
+        "python.exe:940": 78372
+      },
+      "gpu_used_mib": 2173,
+      "gpu_total_mib": 4096
+    },
+    {
+      "available_ram_mib": 2360.0625,
+      "total_ram_mib": 16106.79296875,
+      "working_sets_kib": {
+        "ollama.exe:27672": 56756,
+        "python.exe:940": 78380
+      },
+      "gpu_used_mib": 2173,
+      "gpu_total_mib": 4096
+    },
+    {
+      "available_ram_mib": 2335.73046875,
+      "total_ram_mib": 16106.79296875,
+      "working_sets_kib": {
+        "ollama.exe:27672": 56476,
+        "python.exe:940": 78380
+      },
+      "gpu_used_mib": 2173,
+      "gpu_total_mib": 4096
+    }
+  ]
+}

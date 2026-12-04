@@ -1,0 +1,3114 @@
+{
+  "held_out": [
+    {
+      "id": "en-1-1",
+      "language": "en",
+      "question": "Who sent the funds in 0x9f9a7a0265fcceedb8819cf49345daf00e55011d9022075141f762db6bdc3a82, and which account was on the receiving end?",
+      "calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0x9f9a7a0265fcceedb8819cf49345daf00e55011d9022075141f762db6bdc3a82"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "en-1-2",
+      "language": "en",
+      "question": "Pull up the basic tx record for 0x232d0c4b1948fcec97b5b6cd7e05d4a577238d65826aa43df46881c88684afd0.",
+      "calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0x232d0c4b1948fcec97b5b6cd7e05d4a577238d65826aa43df46881c88684afd0"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "en-1-3",
+      "language": "en",
+      "question": "Can you tell me where 0xb89c4ebd7a25b6862c9c14a96b21432bd38974ea39245ae71a150ba60f1f1ed0 went?",
+      "calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0xb89c4ebd7a25b6862c9c14a96b21432bd38974ea39245ae71a150ba60f1f1ed0"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "en-1-4",
+      "language": "en",
+      "question": "Need the details of tx 0xc1dcb307765edc3d11b0c053038078b6c4dc56ca41359f33b08c41a3b6214012, pls.",
+      "calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0xc1dcb307765edc3d11b0c053038078b6c4dc56ca41359f33b08c41a3b6214012"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "en-1-5",
+      "language": "en",
+      "question": "Lookup the transfer amount and nonce on 0x829584736fa942526ef84e400844d60f53b0b3c8957f1c0c8e0d2337eeb21d2e.",
+      "calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0x829584736fa942526ef84e400844d60f53b0b3c8957f1c0c8e0d2337eeb21d2e"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "en-2-1",
+      "language": "en",
+      "question": "Read the receipt fields for 0x9f9a7a0265fcceedb8819cf49345daf00e55011d9022075141f762db6bdc3a82, especially gas used.",
+      "calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0x9f9a7a0265fcceedb8819cf49345daf00e55011d9022075141f762db6bdc3a82"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "en-2-2",
+      "language": "en",
+      "question": "Get the execution receipt attached to 0x232d0c4b1948fcec97b5b6cd7e05d4a577238d65826aa43df46881c88684afd0.",
+      "calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0x232d0c4b1948fcec97b5b6cd7e05d4a577238d65826aa43df46881c88684afd0"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "en-2-3",
+      "language": "en",
+      "question": "How many units of gas were actually burned by 0xb89c4ebd7a25b6862c9c14a96b21432bd38974ea39245ae71a150ba60f1f1ed0?",
+      "calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0xb89c4ebd7a25b6862c9c14a96b21432bd38974ea39245ae71a150ba60f1f1ed0"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "en-2-4",
+      "language": "en",
+      "question": "What effective gas price does the receipt show for 0xc1dcb307765edc3d11b0c053038078b6c4dc56ca41359f33b08c41a3b6214012?",
+      "calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0xc1dcb307765edc3d11b0c053038078b6c4dc56ca41359f33b08c41a3b6214012"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "en-2-5",
+      "language": "en",
+      "question": "Show the reciept for 0x829584736fa942526ef84e400844d60f53b0b3c8957f1c0c8e0d2337eeb21d2e, please.",
+      "calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0x829584736fa942526ef84e400844d60f53b0b3c8957f1c0c8e0d2337eeb21d2e"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "en-3-1",
+      "language": "en",
+      "question": "Is 0x672964b8a07d20de1febc820756375e2a4f54bb76bc0f983dfe57406bb650bfa still waiting or already included?",
+      "calls": [
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0x672964b8a07d20de1febc820756375e2a4f54bb76bc0f983dfe57406bb650bfa"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "en-3-2",
+      "language": "en",
+      "question": "Need the outcome for 0x02acc0d9084f3f71d5b0b3ee8927f321ebf0b3ed293552f0fa60c6bdeb685eaf, just tell me whether it made it.",
+      "calls": [
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0x02acc0d9084f3f71d5b0b3ee8927f321ebf0b3ed293552f0fa60c6bdeb685eaf"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "en-3-3",
+      "language": "en",
+      "question": "Is the chain aware of 0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff?",
+      "calls": [
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "en-3-4",
+      "language": "en",
+      "question": "What's happening with tx 0x012c881ed27fcacfda930767be977decad8611ba95424f576f2b66d808ce35ad right now?",
+      "calls": [
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0x012c881ed27fcacfda930767be977decad8611ba95424f576f2b66d808ce35ad"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "en-3-5",
+      "language": "en",
+      "question": "Did the network finalize execution of 0x40e878b30ded0509f6b0548a25cb3d0e274071fb06fb0234b87965b7385e1e8f successfully?",
+      "calls": [
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0x40e878b30ded0509f6b0548a25cb3d0e274071fb06fb0234b87965b7385e1e8f"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "en-4-1",
+      "language": "en",
+      "question": "What's sitting in 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc in native ether right now?",
+      "calls": [
+        {
+          "tool": "get_balance",
+          "arguments": {
+            "address": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "en-4-2",
+      "language": "en",
+      "question": "How wealthy is account 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266 in ETH?",
+      "calls": [
+        {
+          "tool": "get_balance",
+          "arguments": {
+            "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "en-4-3",
+      "language": "en",
+      "question": "Give the native balance in wei for 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc.",
+      "calls": [
+        {
+          "tool": "get_balance",
+          "arguments": {
+            "address": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "en-4-4",
+      "language": "en",
+      "question": "Need the ETH balnce of 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266 pls.",
+      "calls": [
+        {
+          "tool": "get_balance",
+          "arguments": {
+            "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "en-4-5",
+      "language": "en",
+      "question": "Can you read remaining ether on 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc?",
+      "calls": [
+        {
+          "tool": "get_balance",
+          "arguments": {
+            "address": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "en-5-1",
+      "language": "en",
+      "question": "How many tokens of contract 0x5fbdb2315678afecb367f032d93f642f64180aa3 does wallet 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc hold?",
+      "calls": [
+        {
+          "tool": "get_token_balance",
+          "arguments": {
+            "address": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc",
+            "token_address": "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "en-5-2",
+      "language": "en",
+      "question": "Read ERC20 contract 0x5fbdb2315678afecb367f032d93f642f64180aa3 for holder 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc; give the balance.",
+      "calls": [
+        {
+          "tool": "get_token_balance",
+          "arguments": {
+            "address": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc",
+            "token_address": "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "en-5-3",
+      "language": "en",
+      "question": "Can I get token holdings of 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc under 0x5fbdb2315678afecb367f032d93f642f64180aa3?",
+      "calls": [
+        {
+          "tool": "get_token_balance",
+          "arguments": {
+            "address": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc",
+            "token_address": "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "en-5-4",
+      "language": "en",
+      "question": "For wallet 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc, count units of token contract 0x5fbdb2315678afecb367f032d93f642f64180aa3.",
+      "calls": [
+        {
+          "tool": "get_token_balance",
+          "arguments": {
+            "address": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc",
+            "token_address": "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "en-5-5",
+      "language": "en",
+      "question": "Token 0x5fbdb2315678afecb367f032d93f642f64180aa3, owner 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc: how much does the owner have?",
+      "calls": [
+        {
+          "tool": "get_token_balance",
+          "arguments": {
+            "address": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc",
+            "token_address": "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "en-6-1",
+      "language": "en",
+      "question": "Pull the ledger block at height 20.",
+      "calls": [
+        {
+          "tool": "get_block",
+          "arguments": {
+            "block": 20
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "en-6-2",
+      "language": "en",
+      "question": "Can you show the record for block 21?",
+      "calls": [
+        {
+          "tool": "get_block",
+          "arguments": {
+            "block": 21
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "en-6-3",
+      "language": "en",
+      "question": "How many transactions were in block 22?",
+      "calls": [
+        {
+          "tool": "get_block",
+          "arguments": {
+            "block": 22
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "en-6-4",
+      "language": "en",
+      "question": "Get block 23 and its timestamp.",
+      "calls": [
+        {
+          "tool": "get_block",
+          "arguments": {
+            "block": 23
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "en-6-5",
+      "language": "en",
+      "question": "Look up the block identified by 0x42848ea8a801a3d7ace575702f3632384b96880ea2d9f806ee0e0179b31a1afe.",
+      "calls": [
+        {
+          "tool": "get_block",
+          "arguments": {
+            "block": "0x42848ea8a801a3d7ace575702f3632384b96880ea2d9f806ee0e0179b31a1afe"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "en-7-1",
+      "language": "en",
+      "question": "What was I actually charged to execute 0x9f9a7a0265fcceedb8819cf49345daf00e55011d9022075141f762db6bdc3a82?",
+      "calls": [
+        {
+          "tool": "calculate_transaction_fee",
+          "arguments": {
+            "transaction_hash": "0x9f9a7a0265fcceedb8819cf49345daf00e55011d9022075141f762db6bdc3a82"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "en-7-2",
+      "language": "en",
+      "question": "Tell me the total network charge in wei for 0x232d0c4b1948fcec97b5b6cd7e05d4a577238d65826aa43df46881c88684afd0.",
+      "calls": [
+        {
+          "tool": "calculate_transaction_fee",
+          "arguments": {
+            "transaction_hash": "0x232d0c4b1948fcec97b5b6cd7e05d4a577238d65826aa43df46881c88684afd0"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "en-7-3",
+      "language": "en",
+      "question": "Can you compute the ether paid in gas for 0xb89c4ebd7a25b6862c9c14a96b21432bd38974ea39245ae71a150ba60f1f1ed0?",
+      "calls": [
+        {
+          "tool": "calculate_transaction_fee",
+          "arguments": {
+            "transaction_hash": "0xb89c4ebd7a25b6862c9c14a96b21432bd38974ea39245ae71a150ba60f1f1ed0"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "en-7-4",
+      "language": "en",
+      "question": "How much did the fee for 0xc1dcb307765edc3d11b0c053038078b6c4dc56ca41359f33b08c41a3b6214012 come to?",
+      "calls": [
+        {
+          "tool": "calculate_transaction_fee",
+          "arguments": {
+            "transaction_hash": "0xc1dcb307765edc3d11b0c053038078b6c4dc56ca41359f33b08c41a3b6214012"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "en-7-5",
+      "language": "en",
+      "question": "Report actual gas cost for 0x829584736fa942526ef84e400844d60f53b0b3c8957f1c0c8e0d2337eeb21d2e, not its limit.",
+      "calls": [
+        {
+          "tool": "calculate_transaction_fee",
+          "arguments": {
+            "transaction_hash": "0x829584736fa942526ef84e400844d60f53b0b3c8957f1c0c8e0d2337eeb21d2e"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "en-8-1",
+      "language": "en",
+      "question": "What went wrong when 0x682bce38da6e39f3d7f03e8c20fece408227efd8038f65cc0bb8a69f6a284221 executed?",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x682bce38da6e39f3d7f03e8c20fece408227efd8038f65cc0bb8a69f6a284221"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "en-8-2",
+      "language": "en",
+      "question": "Can you pinpoint the cause of the failed execution 0xab5fe8552ae3c0784ffbb38434da4bc2395ea9fe50e67e7b94f09d56514531cd?",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0xab5fe8552ae3c0784ffbb38434da4bc2395ea9fe50e67e7b94f09d56514531cd"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "en-8-3",
+      "language": "en",
+      "question": "Why was 0xa29b1712b4346d29b961542fd599d8518921d090942cc358b365e8806ad24c3b reverted by the contract?",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0xa29b1712b4346d29b961542fd599d8518921d090942cc358b365e8806ad24c3b"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "en-8-4",
+      "language": "en",
+      "question": "Explain what led 0x012c881ed27fcacfda930767be977decad8611ba95424f576f2b66d808ce35ad to fail on-chain.",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x012c881ed27fcacfda930767be977decad8611ba95424f576f2b66d808ce35ad"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "en-8-5",
+      "language": "en",
+      "question": "Diagnose the actual failure cause for 0x9a7eee8afa85c2960532b0595579b60a2199663a93b7d4007945f9ed5a80ae3f.",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x9a7eee8afa85c2960532b0595579b60a2199663a93b7d4007945f9ed5a80ae3f"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "en-9-1",
+      "language": "en",
+      "question": "Find the historical submission error logged as rejected-004.",
+      "calls": [
+        {
+          "tool": "get_rejected_attempt",
+          "arguments": {
+            "identifier": "rejected-004"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "en-9-2",
+      "language": "en",
+      "question": "Pull up the rejected RPC attempt with scenario ID rejected-005.",
+      "calls": [
+        {
+          "tool": "get_rejected_attempt",
+          "arguments": {
+            "identifier": "rejected-005"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "en-9-3",
+      "language": "en",
+      "question": "What was documented for rejected submission rejected-006?",
+      "calls": [
+        {
+          "tool": "get_rejected_attempt",
+          "arguments": {
+            "identifier": "rejected-006"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "en-9-4",
+      "language": "en",
+      "question": "Look in the recorded rejection evidence for rejected-007.",
+      "calls": [
+        {
+          "tool": "get_rejected_attempt",
+          "arguments": {
+            "identifier": "rejected-007"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "en-9-5",
+      "language": "en",
+      "question": "Give the saved submission rejection details for rejected-008.",
+      "calls": [
+        {
+          "tool": "get_rejected_attempt",
+          "arguments": {
+            "identifier": "rejected-008"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "en-edge-1",
+      "language": "en",
+      "question": "I need the transfer record but can't find the hash.",
+      "calls": [],
+      "action": "hash"
+    },
+    {
+      "id": "en-edge-2",
+      "language": "en",
+      "question": "Check the ether left in my account.",
+      "calls": [],
+      "action": "address"
+    },
+    {
+      "id": "en-edge-3",
+      "language": "en",
+      "question": "What's the ERC20 holding of 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc?",
+      "calls": [],
+      "action": "token"
+    },
+    {
+      "id": "en-edge-4",
+      "language": "en",
+      "question": "Could you fetch the block record?",
+      "calls": [],
+      "action": "block"
+    },
+    {
+      "id": "en-edge-5",
+      "language": "en",
+      "question": "Find my logged rejected submission.",
+      "calls": [],
+      "action": "identifier"
+    },
+    {
+      "id": "en-edge-6",
+      "language": "en",
+      "question": "Here goes: 0x2f8c07b627f4c9204830cc9bb2293374357744c457c3048848ae1aeaef502857",
+      "calls": [],
+      "action": "intent"
+    },
+    {
+      "id": "en-edge-7",
+      "language": "en",
+      "question": "0x4d224d2be48c3f5bfada33e3e6e29d27e8cd2712f43c56eb0b2c1e1a239b84a7",
+      "calls": [],
+      "action": "intent"
+    },
+    {
+      "id": "en-edge-8",
+      "language": "en",
+      "question": "I want a recipe for iced tea.",
+      "calls": [],
+      "action": "unsupported"
+    },
+    {
+      "id": "en-edge-9",
+      "language": "en",
+      "question": "Translate the word afternoon into French.",
+      "calls": [],
+      "action": "unsupported"
+    },
+    {
+      "id": "en-edge-10",
+      "language": "en",
+      "question": "What info is in transaction 0x123abc?",
+      "calls": [],
+      "action": "invalid"
+    },
+    {
+      "id": "en-edge-11",
+      "language": "en",
+      "question": "Tell me whether 0x2f8c07b627f4c9204830cc9bb2293374357744c457c3048848ae1aeaef502857 mined and read the ether balance of 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc.",
+      "calls": [
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0x2f8c07b627f4c9204830cc9bb2293374357744c457c3048848ae1aeaef502857"
+          }
+        },
+        {
+          "tool": "get_balance",
+          "arguments": {
+            "address": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "en-edge-12",
+      "language": "en",
+      "question": "Check whether 0x2f8c07b627f4c9204830cc9bb2293374357744c457c3048848ae1aeaef502857 is included and calculate the execution fee of 0x4d224d2be48c3f5bfada33e3e6e29d27e8cd2712f43c56eb0b2c1e1a239b84a7.",
+      "calls": [
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0x2f8c07b627f4c9204830cc9bb2293374357744c457c3048848ae1aeaef502857"
+          }
+        },
+        {
+          "tool": "calculate_transaction_fee",
+          "arguments": {
+            "transaction_hash": "0x4d224d2be48c3f5bfada33e3e6e29d27e8cd2712f43c56eb0b2c1e1a239b84a7"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "en-edge-13",
+      "language": "en",
+      "question": "Between 0x4d224d2be48c3f5bfada33e3e6e29d27e8cd2712f43c56eb0b2c1e1a239b84a7 and 0x2f8c07b627f4c9204830cc9bb2293374357744c457c3048848ae1aeaef502857, check only the status of the second transaction.",
+      "calls": [
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0x2f8c07b627f4c9204830cc9bb2293374357744c457c3048848ae1aeaef502857"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "en-edge-14",
+      "language": "en",
+      "question": "Check both transaction statuses: 0x2f8c07b627f4c9204830cc9bb2293374357744c457c3048848ae1aeaef502857 and 0x4d224d2be48c3f5bfada33e3e6e29d27e8cd2712f43c56eb0b2c1e1a239b84a7.",
+      "calls": [
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0x2f8c07b627f4c9204830cc9bb2293374357744c457c3048848ae1aeaef502857"
+          }
+        },
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0x4d224d2be48c3f5bfada33e3e6e29d27e8cd2712f43c56eb0b2c1e1a239b84a7"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "en-edge-15",
+      "language": "en",
+      "question": "Show the receipt for 0x2f8c07b627f4c9204830cc9bb2293374357744c457c3048848ae1aeaef502857 and show the record of block 29.",
+      "calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0x2f8c07b627f4c9204830cc9bb2293374357744c457c3048848ae1aeaef502857"
+          }
+        },
+        {
+          "tool": "get_block",
+          "arguments": {
+            "block": 29
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "fa-1-1",
+      "language": "fa",
+      "question": "در تراکنش 0x0f686ef1ec167efb6a957d5998d4600bb1e00fd8c4b4ae214b7fb51ce0731050 چه آدرسی فرستنده بود و به کجا فرستاد؟",
+      "calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0x0f686ef1ec167efb6a957d5998d4600bb1e00fd8c4b4ae214b7fb51ce0731050"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "fa-1-2",
+      "language": "fa",
+      "question": "اطلاعات اصلی این تراکنش رو بیار 0xecfc01e77e60b82d59d6eb5ea1abad1359a14112d6eef32718f44c450e4f8f13.",
+      "calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0xecfc01e77e60b82d59d6eb5ea1abad1359a14112d6eef32718f44c450e4f8f13"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "fa-1-3",
+      "language": "fa",
+      "question": "مبلغ انتقال و نانس 0x7718195f17da5800a0a0801c0a1bb90b92b8808904cd458520afb98315161ed7 رو می‌خوام.",
+      "calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0x7718195f17da5800a0a0801c0a1bb90b92b8808904cd458520afb98315161ed7"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "fa-1-4",
+      "language": "fa",
+      "question": "به کدوم حساب در تراکنش 0x7979df65b58f156efdccc1dedba66e8d509319a92781c9999ca126e2e8b1ac83 پول رفت؟",
+      "calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0x7979df65b58f156efdccc1dedba66e8d509319a92781c9999ca126e2e8b1ac83"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "fa-1-5",
+      "language": "fa",
+      "question": "ریز تراکنش 0x541841709be01556352f01ceb1fede9f0d71fe5eec839c8fa439e3110ff996b5 رو نشون بده.",
+      "calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0x541841709be01556352f01ceb1fede9f0d71fe5eec839c8fa439e3110ff996b5"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "fa-2-1",
+      "language": "fa",
+      "question": "رسید 0x0f686ef1ec167efb6a957d5998d4600bb1e00fd8c4b4ae214b7fb51ce0731050 رو باز کن و گس واقعی مصرف شده رو بگو.",
+      "calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0x0f686ef1ec167efb6a957d5998d4600bb1e00fd8c4b4ae214b7fb51ce0731050"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "fa-2-2",
+      "language": "fa",
+      "question": "تراکنش 0xecfc01e77e60b82d59d6eb5ea1abad1359a14112d6eef32718f44c450e4f8f13 موقع اجرا چند واحد گس مصرف کرد؟",
+      "calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0xecfc01e77e60b82d59d6eb5ea1abad1359a14112d6eef32718f44c450e4f8f13"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "fa-2-3",
+      "language": "fa",
+      "question": "رسید اجرای تراکنش 0x7718195f17da5800a0a0801c0a1bb90b92b8808904cd458520afb98315161ed7 رو بیار.",
+      "calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0x7718195f17da5800a0a0801c0a1bb90b92b8808904cd458520afb98315161ed7"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "fa-2-4",
+      "language": "fa",
+      "question": "قیمت مؤثر گس توی رسید 0x7979df65b58f156efdccc1dedba66e8d509319a92781c9999ca126e2e8b1ac83 چند بوده؟",
+      "calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0x7979df65b58f156efdccc1dedba66e8d509319a92781c9999ca126e2e8b1ac83"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "fa-2-5",
+      "language": "fa",
+      "question": "تعداد لاگ‌های ثبت‌شده در رسید 0x541841709be01556352f01ceb1fede9f0d71fe5eec839c8fa439e3110ff996b5 رو بگو.",
+      "calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0x541841709be01556352f01ceb1fede9f0d71fe5eec839c8fa439e3110ff996b5"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "fa-3-1",
+      "language": "fa",
+      "question": "تراکنش 0xea61c2f03ff1a406afc269c215d8d9cbb83b2f738b1c1f71e9a9bca5723ee481 هنوز معلقه یا ثبت شده؟",
+      "calls": [
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0xea61c2f03ff1a406afc269c215d8d9cbb83b2f738b1c1f71e9a9bca5723ee481"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "fa-3-2",
+      "language": "fa",
+      "question": "تهش برای 0x3328c46f352472e801a14e49259ce50a948c22de593692e16c18fdeec4f4109d چی شد، موفق بود؟",
+      "calls": [
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0x3328c46f352472e801a14e49259ce50a948c22de593692e16c18fdeec4f4109d"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "fa-3-3",
+      "language": "fa",
+      "question": "اصلاً تراکنش 0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff روی زنجیره پیدا می‌شه؟",
+      "calls": [
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "fa-3-4",
+      "language": "fa",
+      "question": "نتیجه تراکنش 0xa023049d3ecd27ef43d6627e8ade3b63c4eefe251d1538f22947dee9b4d89dd0 رو سریع بگو.",
+      "calls": [
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0xa023049d3ecd27ef43d6627e8ade3b63c4eefe251d1538f22947dee9b4d89dd0"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "fa-3-5",
+      "language": "fa",
+      "question": "از آخرین وضعیت 0x06617c1c6019bf9728627d949631a237d290aff93ef516656f7389b770bae1d8 خبری هست؟",
+      "calls": [
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0x06617c1c6019bf9728627d949631a237d290aff93ef516656f7389b770bae1d8"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "fa-4-1",
+      "language": "fa",
+      "question": "داخل حساب 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc الان چقدر اتر مونده؟",
+      "calls": [
+        {
+          "tool": "get_balance",
+          "arguments": {
+            "address": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "fa-4-2",
+      "language": "fa",
+      "question": "مانده اتر این آدرس رو در واحد وی بده 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266.",
+      "calls": [
+        {
+          "tool": "get_balance",
+          "arguments": {
+            "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "fa-4-3",
+      "language": "fa",
+      "question": "چقدر اتریوم توی 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc هست؟",
+      "calls": [
+        {
+          "tool": "get_balance",
+          "arguments": {
+            "address": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "fa-4-4",
+      "language": "fa",
+      "question": "میشه موجودی اتر 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266 رو چک کنی؟",
+      "calls": [
+        {
+          "tool": "get_balance",
+          "arguments": {
+            "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "fa-4-5",
+      "language": "fa",
+      "question": "دارایی بومی آدرس 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc چند اتره؟",
+      "calls": [
+        {
+          "tool": "get_balance",
+          "arguments": {
+            "address": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "fa-5-1",
+      "language": "fa",
+      "question": "تعداد توکن‌های قرارداد 0x5fbdb2315678afecb367f032d93f642f64180aa3 برای کیف پول 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc چقدره؟",
+      "calls": [
+        {
+          "tool": "get_token_balance",
+          "arguments": {
+            "address": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc",
+            "token_address": "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "fa-5-2",
+      "language": "fa",
+      "question": "دارایی توکن کیف پول 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc از قرارداد 0x5fbdb2315678afecb367f032d93f642f64180aa3 را بخون.",
+      "calls": [
+        {
+          "tool": "get_token_balance",
+          "arguments": {
+            "address": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc",
+            "token_address": "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "fa-5-3",
+      "language": "fa",
+      "question": "موجودی قرارداد توکن 0x5fbdb2315678afecb367f032d93f642f64180aa3 رو برای مالک 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc بگو.",
+      "calls": [
+        {
+          "tool": "get_token_balance",
+          "arguments": {
+            "address": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc",
+            "token_address": "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "fa-5-4",
+      "language": "fa",
+      "question": "کیف پول 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc از توکن 0x5fbdb2315678afecb367f032d93f642f64180aa3 چند واحد داره؟",
+      "calls": [
+        {
+          "tool": "get_token_balance",
+          "arguments": {
+            "address": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc",
+            "token_address": "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "fa-5-5",
+      "language": "fa",
+      "question": "مانده توکن 0x5fbdb2315678afecb367f032d93f642f64180aa3 در حساب 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc چقدره؟",
+      "calls": [
+        {
+          "tool": "get_token_balance",
+          "arguments": {
+            "address": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc",
+            "token_address": "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "fa-6-1",
+      "language": "fa",
+      "question": "بلوک با ارتفاع 25 رو بیار.",
+      "calls": [
+        {
+          "tool": "get_block",
+          "arguments": {
+            "block": 25
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "fa-6-2",
+      "language": "fa",
+      "question": "بلاک 26 چند تراکنش داشت؟",
+      "calls": [
+        {
+          "tool": "get_block",
+          "arguments": {
+            "block": 26
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "fa-6-3",
+      "language": "fa",
+      "question": "زمان ثبت بلوک 27 را بگو.",
+      "calls": [
+        {
+          "tool": "get_block",
+          "arguments": {
+            "block": 27
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "fa-6-4",
+      "language": "fa",
+      "question": "میتونی بلاک شماره 28 رو چک کنی؟",
+      "calls": [
+        {
+          "tool": "get_block",
+          "arguments": {
+            "block": 28
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "fa-6-5",
+      "language": "fa",
+      "question": "اطلاعات بلوکی که با 0x7dd66bf5d559292dc67744fd9c97dd0aa69e4c5901c8cdec19060bb317263ad8 مشخص شده را می‌خوام.",
+      "calls": [
+        {
+          "tool": "get_block",
+          "arguments": {
+            "block": "0x7dd66bf5d559292dc67744fd9c97dd0aa69e4c5901c8cdec19060bb317263ad8"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "fa-7-1",
+      "language": "fa",
+      "question": "برای اجرای 0x0f686ef1ec167efb6a957d5998d4600bb1e00fd8c4b4ae214b7fb51ce0731050 در کل چه هزینه‌ای پرداخت شد؟",
+      "calls": [
+        {
+          "tool": "calculate_transaction_fee",
+          "arguments": {
+            "transaction_hash": "0x0f686ef1ec167efb6a957d5998d4600bb1e00fd8c4b4ae214b7fb51ce0731050"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "fa-7-2",
+      "language": "fa",
+      "question": "کارمزد نهایی 0xecfc01e77e60b82d59d6eb5ea1abad1359a14112d6eef32718f44c450e4f8f13 رو به وی بگو.",
+      "calls": [
+        {
+          "tool": "calculate_transaction_fee",
+          "arguments": {
+            "transaction_hash": "0xecfc01e77e60b82d59d6eb5ea1abad1359a14112d6eef32718f44c450e4f8f13"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "fa-7-3",
+      "language": "fa",
+      "question": "تراکنش 0x7718195f17da5800a0a0801c0a1bb90b92b8808904cd458520afb98315161ed7 چقدر بابت گس خرج کرد؟",
+      "calls": [
+        {
+          "tool": "calculate_transaction_fee",
+          "arguments": {
+            "transaction_hash": "0x7718195f17da5800a0a0801c0a1bb90b92b8808904cd458520afb98315161ed7"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "fa-7-4",
+      "language": "fa",
+      "question": "هزینه اجرای 0x7979df65b58f156efdccc1dedba66e8d509319a92781c9999ca126e2e8b1ac83 چند اتر بوده؟",
+      "calls": [
+        {
+          "tool": "calculate_transaction_fee",
+          "arguments": {
+            "transaction_hash": "0x7979df65b58f156efdccc1dedba66e8d509319a92781c9999ca126e2e8b1ac83"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "fa-7-5",
+      "language": "fa",
+      "question": "مجموع کارمزد پرداختی تراکنش 0x541841709be01556352f01ceb1fede9f0d71fe5eec839c8fa439e3110ff996b5 را می‌خوام.",
+      "calls": [
+        {
+          "tool": "calculate_transaction_fee",
+          "arguments": {
+            "transaction_hash": "0x541841709be01556352f01ceb1fede9f0d71fe5eec839c8fa439e3110ff996b5"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "fa-8-1",
+      "language": "fa",
+      "question": "در اجرای 0xd7b9aad7d36b4da4c990e8c26d421788a5dd83b5467d400a7542854a7d10e96e دقیقاً چه مشکلی پیش اومد؟",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0xd7b9aad7d36b4da4c990e8c26d421788a5dd83b5467d400a7542854a7d10e96e"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "fa-8-2",
+      "language": "fa",
+      "question": "علت شکست اجرای 0xe67edca4d94768e1f9467bd67a07f44a14adcf747c5e02bb270c7eb0196c2be6 رو از زنجیره بگو.",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0xe67edca4d94768e1f9467bd67a07f44a14adcf747c5e02bb270c7eb0196c2be6"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "fa-8-3",
+      "language": "fa",
+      "question": "چرا قرارداد برای 0x3046cbab5b0f8382ba91ab194647847d374ba0af90e35caa08f51e8b2d898bc8 خطا داد؟",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x3046cbab5b0f8382ba91ab194647847d374ba0af90e35caa08f51e8b2d898bc8"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "fa-8-4",
+      "language": "fa",
+      "question": "توضیح بده چه چیزی باعث برگشت تراکنش 0xa023049d3ecd27ef43d6627e8ade3b63c4eefe251d1538f22947dee9b4d89dd0 شد.",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0xa023049d3ecd27ef43d6627e8ade3b63c4eefe251d1538f22947dee9b4d89dd0"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "fa-8-5",
+      "language": "fa",
+      "question": "دلیل خطای تراکنش 0x1dd738e0ec113e09b768d757939d54c31205c3ee8c65e51c0b01dcc7906e9cdd را پیدا کن.",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x1dd738e0ec113e09b768d757939d54c31205c3ee8c65e51c0b01dcc7906e9cdd"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "fa-9-1",
+      "language": "fa",
+      "question": "خطای ارسال ثبت‌شده با شناسه rejected-009 رو بیار.",
+      "calls": [
+        {
+          "tool": "get_rejected_attempt",
+          "arguments": {
+            "identifier": "rejected-009"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "fa-9-2",
+      "language": "fa",
+      "question": "جزئیات رد ثبت‌شده در سناریوی rejected-010 را بگو.",
+      "calls": [
+        {
+          "tool": "get_rejected_attempt",
+          "arguments": {
+            "identifier": "rejected-010"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "fa-9-3",
+      "language": "fa",
+      "question": "برای ارسال ردشده rejected-011 چه شواهدی ثبت شده؟",
+      "calls": [
+        {
+          "tool": "get_rejected_attempt",
+          "arguments": {
+            "identifier": "rejected-011"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "fa-9-4",
+      "language": "fa",
+      "question": "سوابق خطای ارسال rejected-012 رو بررسی کن.",
+      "calls": [
+        {
+          "tool": "get_rejected_attempt",
+          "arguments": {
+            "identifier": "rejected-012"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "fa-9-5",
+      "language": "fa",
+      "question": "رکورد درخواست ردشده rejected-013 رو از گزارش بخون.",
+      "calls": [
+        {
+          "tool": "get_rejected_attempt",
+          "arguments": {
+            "identifier": "rejected-013"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "fa-edge-1",
+      "language": "fa",
+      "question": "اطلاعات انتقال رو می‌خوام اما هش رو ندارم.",
+      "calls": [],
+      "action": "hash"
+    },
+    {
+      "id": "fa-edge-2",
+      "language": "fa",
+      "question": "مانده اتر حساب من را بررسی کن.",
+      "calls": [],
+      "action": "address"
+    },
+    {
+      "id": "fa-edge-3",
+      "language": "fa",
+      "question": "دارایی توکن حساب 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc چقدره؟",
+      "calls": [],
+      "action": "token"
+    },
+    {
+      "id": "fa-edge-4",
+      "language": "fa",
+      "question": "اطلاعات یک بلوک را برام پیدا می‌کنی؟",
+      "calls": [],
+      "action": "block"
+    },
+    {
+      "id": "fa-edge-5",
+      "language": "fa",
+      "question": "رد ارسال ثبت‌شده‌ام را پیدا کن.",
+      "calls": [],
+      "action": "identifier"
+    },
+    {
+      "id": "fa-edge-6",
+      "language": "fa",
+      "question": "این رو داشته باش: 0x3a622e51c4ee0d7958b5d9eedc3d23f2f5232517972fa45c801a6aa44e9df0c4",
+      "calls": [],
+      "action": "intent"
+    },
+    {
+      "id": "fa-edge-7",
+      "language": "fa",
+      "question": "0xaad717a405c948eebaef50d8af70cf7444e05edaf54ea8120d59bcda386ba6c9",
+      "calls": [],
+      "action": "intent"
+    },
+    {
+      "id": "fa-edge-8",
+      "language": "fa",
+      "question": "دستور تهیه چای یخ می‌خوام.",
+      "calls": [],
+      "action": "unsupported"
+    },
+    {
+      "id": "fa-edge-9",
+      "language": "fa",
+      "question": "واژه بعدازظهر را به فرانسوی ترجمه کن.",
+      "calls": [],
+      "action": "unsupported"
+    },
+    {
+      "id": "fa-edge-10",
+      "language": "fa",
+      "question": "اطلاعات تراکنش 0x123abc چیست؟",
+      "calls": [],
+      "action": "invalid"
+    },
+    {
+      "id": "fa-edge-11",
+      "language": "fa",
+      "question": "بگو تراکنش 0x3a622e51c4ee0d7958b5d9eedc3d23f2f5232517972fa45c801a6aa44e9df0c4 ثبت شده و مانده اتر 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc را بگو.",
+      "calls": [
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0x3a622e51c4ee0d7958b5d9eedc3d23f2f5232517972fa45c801a6aa44e9df0c4"
+          }
+        },
+        {
+          "tool": "get_balance",
+          "arguments": {
+            "address": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "fa-edge-12",
+      "language": "fa",
+      "question": "بگو تراکنش 0x3a622e51c4ee0d7958b5d9eedc3d23f2f5232517972fa45c801a6aa44e9df0c4 ثبت شده و کارمزد اجرای 0xaad717a405c948eebaef50d8af70cf7444e05edaf54ea8120d59bcda386ba6c9 را حساب کن.",
+      "calls": [
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0x3a622e51c4ee0d7958b5d9eedc3d23f2f5232517972fa45c801a6aa44e9df0c4"
+          }
+        },
+        {
+          "tool": "calculate_transaction_fee",
+          "arguments": {
+            "transaction_hash": "0xaad717a405c948eebaef50d8af70cf7444e05edaf54ea8120d59bcda386ba6c9"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "fa-edge-13",
+      "language": "fa",
+      "question": "بین 0xaad717a405c948eebaef50d8af70cf7444e05edaf54ea8120d59bcda386ba6c9 و 0x3a622e51c4ee0d7958b5d9eedc3d23f2f5232517972fa45c801a6aa44e9df0c4 فقط وضعیت تراکنش دوم را بگو.",
+      "calls": [
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0x3a622e51c4ee0d7958b5d9eedc3d23f2f5232517972fa45c801a6aa44e9df0c4"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "fa-edge-14",
+      "language": "fa",
+      "question": "وضعیت هر دو تراکنش را بگو: 0x3a622e51c4ee0d7958b5d9eedc3d23f2f5232517972fa45c801a6aa44e9df0c4 و 0xaad717a405c948eebaef50d8af70cf7444e05edaf54ea8120d59bcda386ba6c9.",
+      "calls": [
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0x3a622e51c4ee0d7958b5d9eedc3d23f2f5232517972fa45c801a6aa44e9df0c4"
+          }
+        },
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0xaad717a405c948eebaef50d8af70cf7444e05edaf54ea8120d59bcda386ba6c9"
+          }
+        }
+      ],
+      "action": "tools"
+    },
+    {
+      "id": "fa-edge-15",
+      "language": "fa",
+      "question": "رسید 0x3a622e51c4ee0d7958b5d9eedc3d23f2f5232517972fa45c801a6aa44e9df0c4 را نشان بده و اطلاعات بلوک 29 را هم بده.",
+      "calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0x3a622e51c4ee0d7958b5d9eedc3d23f2f5232517972fa45c801a6aa44e9df0c4"
+          }
+        },
+        {
+          "tool": "get_block",
+          "arguments": {
+            "block": 29
+          }
+        }
+      ],
+      "action": "tools"
+    }
+  ],
+  "failure_end_to_end": [
+    {
+      "id": "failed-001",
+      "language": "en",
+      "question": "Please diagnose the failed call 0x682bce38da6e39f3d7f03e8c20fece408227efd8038f65cc0bb8a69f6a284221 and state the reason.",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x682bce38da6e39f3d7f03e8c20fece408227efd8038f65cc0bb8a69f6a284221"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "ERC20InsufficientAllowance"
+    },
+    {
+      "id": "failed-002",
+      "language": "fa",
+      "question": "علت شکست اجرای تراکنش 0xab5fe8552ae3c0784ffbb38434da4bc2395ea9fe50e67e7b94f09d56514531cd چه بود؟",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0xab5fe8552ae3c0784ffbb38434da4bc2395ea9fe50e67e7b94f09d56514531cd"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "ERC20InsufficientBalance"
+    },
+    {
+      "id": "failed-003",
+      "language": "en",
+      "question": "What caused execution 0xa29b1712b4346d29b961542fd599d8518921d090942cc358b365e8806ad24c3b to fail on the local chain?",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0xa29b1712b4346d29b961542fd599d8518921d090942cc358b365e8806ad24c3b"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "Unauthorized"
+    },
+    {
+      "id": "failed-004",
+      "language": "fa",
+      "question": "تراکنش 0x012c881ed27fcacfda930767be977decad8611ba95424f576f2b66d808ce35ad رو بررسی کن و دلیل خطای اجرا رو بگو.",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x012c881ed27fcacfda930767be977decad8611ba95424f576f2b66d808ce35ad"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "InvalidInput"
+    },
+    {
+      "id": "failed-005",
+      "language": "en",
+      "question": "Look into the reason behind the failed transaction 0x9a7eee8afa85c2960532b0595579b60a2199663a93b7d4007945f9ed5a80ae3f.",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x9a7eee8afa85c2960532b0595579b60a2199663a93b7d4007945f9ed5a80ae3f"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "Error"
+    },
+    {
+      "id": "failed-006",
+      "language": "fa",
+      "question": "دلیل ناموفق شدن تراکنش 0xd7b9aad7d36b4da4c990e8c26d421788a5dd83b5467d400a7542854a7d10e96e روی زنجیره چی بوده؟",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0xd7b9aad7d36b4da4c990e8c26d421788a5dd83b5467d400a7542854a7d10e96e"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "ScenarioError"
+    },
+    {
+      "id": "failed-007",
+      "language": "en",
+      "question": "Which execution failure explains transaction 0xe67edca4d94768e1f9467bd67a07f44a14adcf747c5e02bb270c7eb0196c2be6?",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0xe67edca4d94768e1f9467bd67a07f44a14adcf747c5e02bb270c7eb0196c2be6"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "OUT_OF_GAS"
+    },
+    {
+      "id": "failed-008",
+      "language": "fa",
+      "question": "بگو اجرای تراکنش 0x3046cbab5b0f8382ba91ab194647847d374ba0af90e35caa08f51e8b2d898bc8 به چه دلیل شکست خورد.",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x3046cbab5b0f8382ba91ab194647847d374ba0af90e35caa08f51e8b2d898bc8"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "ERC20InsufficientAllowance"
+    },
+    {
+      "id": "failed-009",
+      "language": "en",
+      "question": "Please diagnose the failed call 0xa023049d3ecd27ef43d6627e8ade3b63c4eefe251d1538f22947dee9b4d89dd0 and state the reason.",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0xa023049d3ecd27ef43d6627e8ade3b63c4eefe251d1538f22947dee9b4d89dd0"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "ERC20InsufficientBalance"
+    },
+    {
+      "id": "failed-010",
+      "language": "fa",
+      "question": "علت شکست اجرای تراکنش 0x1dd738e0ec113e09b768d757939d54c31205c3ee8c65e51c0b01dcc7906e9cdd چه بود؟",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x1dd738e0ec113e09b768d757939d54c31205c3ee8c65e51c0b01dcc7906e9cdd"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "Unauthorized"
+    },
+    {
+      "id": "failed-011",
+      "language": "en",
+      "question": "What caused execution 0xb0af36a69ce1a8e168e3f53f310e321debf215d3e8c6ad6856de2bffd698061f to fail on the local chain?",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0xb0af36a69ce1a8e168e3f53f310e321debf215d3e8c6ad6856de2bffd698061f"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "InvalidInput"
+    },
+    {
+      "id": "failed-012",
+      "language": "fa",
+      "question": "تراکنش 0xfa21ce2d2cbd74252a6559f59f81398b505d4c506fedebe73f8f437524db8a94 رو بررسی کن و دلیل خطای اجرا رو بگو.",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0xfa21ce2d2cbd74252a6559f59f81398b505d4c506fedebe73f8f437524db8a94"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "Error"
+    },
+    {
+      "id": "failed-013",
+      "language": "en",
+      "question": "Look into the reason behind the failed transaction 0x16aac185c3e943c70759dd7187eac3f304e84bb582414ea7364089170cd9ff87.",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x16aac185c3e943c70759dd7187eac3f304e84bb582414ea7364089170cd9ff87"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "ScenarioError"
+    },
+    {
+      "id": "failed-014",
+      "language": "fa",
+      "question": "دلیل ناموفق شدن تراکنش 0xa7f8eb723c8ff67ccee63d0a653386bc95261686c1193867be5d79a9ab68ef80 روی زنجیره چی بوده؟",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0xa7f8eb723c8ff67ccee63d0a653386bc95261686c1193867be5d79a9ab68ef80"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "OUT_OF_GAS"
+    },
+    {
+      "id": "failed-015",
+      "language": "en",
+      "question": "Which execution failure explains transaction 0x11bafcdd88d2307ab1aeb2436c5e839b4c75df28c54732b77b6fc62c861c6a5c?",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x11bafcdd88d2307ab1aeb2436c5e839b4c75df28c54732b77b6fc62c861c6a5c"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "ERC20InsufficientAllowance"
+    },
+    {
+      "id": "failed-016",
+      "language": "fa",
+      "question": "بگو اجرای تراکنش 0x70bb43567aeb994ef13efd263dc5948e080e4c059d4f4e15a0d5ef60951c20a5 به چه دلیل شکست خورد.",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x70bb43567aeb994ef13efd263dc5948e080e4c059d4f4e15a0d5ef60951c20a5"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "ERC20InsufficientBalance"
+    },
+    {
+      "id": "failed-017",
+      "language": "en",
+      "question": "Please diagnose the failed call 0x80f75b5fb4d3b2738abc73f4fcd593c7e3fdd70c9a5669752bba09693e0d4327 and state the reason.",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x80f75b5fb4d3b2738abc73f4fcd593c7e3fdd70c9a5669752bba09693e0d4327"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "Unauthorized"
+    },
+    {
+      "id": "failed-018",
+      "language": "fa",
+      "question": "علت شکست اجرای تراکنش 0xb35d0b3e852c810b9b88b1110c743fb6e087b09818c4eb2e98c8ce5d66783060 چه بود؟",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0xb35d0b3e852c810b9b88b1110c743fb6e087b09818c4eb2e98c8ce5d66783060"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "InvalidInput"
+    },
+    {
+      "id": "failed-019",
+      "language": "en",
+      "question": "What caused execution 0x658b022dfae23654b79f39c23e8c8a3aea6b60bbf2ea7a8cf735dfac04434420 to fail on the local chain?",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x658b022dfae23654b79f39c23e8c8a3aea6b60bbf2ea7a8cf735dfac04434420"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "Error"
+    },
+    {
+      "id": "failed-020",
+      "language": "fa",
+      "question": "تراکنش 0x4d224d2be48c3f5bfada33e3e6e29d27e8cd2712f43c56eb0b2c1e1a239b84a7 رو بررسی کن و دلیل خطای اجرا رو بگو.",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x4d224d2be48c3f5bfada33e3e6e29d27e8cd2712f43c56eb0b2c1e1a239b84a7"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "ScenarioError"
+    },
+    {
+      "id": "failed-021",
+      "language": "en",
+      "question": "Look into the reason behind the failed transaction 0xaad717a405c948eebaef50d8af70cf7444e05edaf54ea8120d59bcda386ba6c9.",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0xaad717a405c948eebaef50d8af70cf7444e05edaf54ea8120d59bcda386ba6c9"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "OUT_OF_GAS"
+    },
+    {
+      "id": "failed-022",
+      "language": "fa",
+      "question": "دلیل ناموفق شدن تراکنش 0x6241d6f722ed49d019b1504643a98abc16869c9464954c028f95344220a1d91f روی زنجیره چی بوده؟",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x6241d6f722ed49d019b1504643a98abc16869c9464954c028f95344220a1d91f"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "ERC20InsufficientAllowance"
+    },
+    {
+      "id": "failed-023",
+      "language": "en",
+      "question": "Which execution failure explains transaction 0x865073b203a1572fd0226e12e6dbeab3c3f5bfc63b34ed92d50b4e89c78afe40?",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x865073b203a1572fd0226e12e6dbeab3c3f5bfc63b34ed92d50b4e89c78afe40"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "ERC20InsufficientBalance"
+    },
+    {
+      "id": "failed-024",
+      "language": "fa",
+      "question": "بگو اجرای تراکنش 0x400ca3eb546232cfbc968130e66d13749fa79b4d0372e27fd816ab61e46f339e به چه دلیل شکست خورد.",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x400ca3eb546232cfbc968130e66d13749fa79b4d0372e27fd816ab61e46f339e"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "Unauthorized"
+    },
+    {
+      "id": "failed-025",
+      "language": "en",
+      "question": "Please diagnose the failed call 0x787f7c01ec6c13f3600d2997d54ead2b1551532928f52a3aa4eef66f604c2094 and state the reason.",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x787f7c01ec6c13f3600d2997d54ead2b1551532928f52a3aa4eef66f604c2094"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "InvalidInput"
+    },
+    {
+      "id": "failed-026",
+      "language": "fa",
+      "question": "علت شکست اجرای تراکنش 0xf545f9cb4c9bd0fe339a3e2d670993dc3fad3e5638c28e0fba1256560b01aef8 چه بود؟",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0xf545f9cb4c9bd0fe339a3e2d670993dc3fad3e5638c28e0fba1256560b01aef8"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "Error"
+    },
+    {
+      "id": "failed-027",
+      "language": "en",
+      "question": "What caused execution 0x929123b518182bf47ac6cea4b282878df99c66bdf22a9be72caccd5d8a001229 to fail on the local chain?",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x929123b518182bf47ac6cea4b282878df99c66bdf22a9be72caccd5d8a001229"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "ScenarioError"
+    },
+    {
+      "id": "failed-028",
+      "language": "fa",
+      "question": "تراکنش 0x8f5e00445f564e53b277d86dea4e035699212d371a1954f383c8dfce7e8a88da رو بررسی کن و دلیل خطای اجرا رو بگو.",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x8f5e00445f564e53b277d86dea4e035699212d371a1954f383c8dfce7e8a88da"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "OUT_OF_GAS"
+    },
+    {
+      "id": "failed-029",
+      "language": "en",
+      "question": "Look into the reason behind the failed transaction 0xdb601c7018a637b4aa1bf592a034909452ea59c8fbe3bc96842d8a13708c5b6d.",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0xdb601c7018a637b4aa1bf592a034909452ea59c8fbe3bc96842d8a13708c5b6d"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "ERC20InsufficientAllowance"
+    },
+    {
+      "id": "failed-030",
+      "language": "fa",
+      "question": "دلیل ناموفق شدن تراکنش 0x388b1abb1ab849cf139e54ebb175c2f81365b21965219b22dfcaa4275202652a روی زنجیره چی بوده؟",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x388b1abb1ab849cf139e54ebb175c2f81365b21965219b22dfcaa4275202652a"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "ERC20InsufficientBalance"
+    },
+    {
+      "id": "failed-031",
+      "language": "en",
+      "question": "Which execution failure explains transaction 0xe16c1d3ea2c11384cd9662415dc25f9648f01c11799330f15b4dfb61c272cc63?",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0xe16c1d3ea2c11384cd9662415dc25f9648f01c11799330f15b4dfb61c272cc63"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "Unauthorized"
+    },
+    {
+      "id": "failed-032",
+      "language": "fa",
+      "question": "بگو اجرای تراکنش 0x1e290835909d0bd6c3631c1e02f7561a174e23d050bbbdb7ad7c550bcc338bf5 به چه دلیل شکست خورد.",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x1e290835909d0bd6c3631c1e02f7561a174e23d050bbbdb7ad7c550bcc338bf5"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "InvalidInput"
+    },
+    {
+      "id": "failed-033",
+      "language": "en",
+      "question": "Please diagnose the failed call 0xe681a3475d133e1aca9c1f6043caf13e275084b9502c57eec211e112abcab407 and state the reason.",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0xe681a3475d133e1aca9c1f6043caf13e275084b9502c57eec211e112abcab407"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "Error"
+    },
+    {
+      "id": "failed-034",
+      "language": "fa",
+      "question": "علت شکست اجرای تراکنش 0x4c00f31bb94213234cdcd061770832e05b091146607f8b59b79e612ee903eb50 چه بود؟",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x4c00f31bb94213234cdcd061770832e05b091146607f8b59b79e612ee903eb50"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "ScenarioError"
+    },
+    {
+      "id": "failed-035",
+      "language": "en",
+      "question": "What caused execution 0x9822af65995aba3f6c4e92f5b2e9b7eb6a8d6cb75eeeb7a79987dd2d0b8adcac to fail on the local chain?",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x9822af65995aba3f6c4e92f5b2e9b7eb6a8d6cb75eeeb7a79987dd2d0b8adcac"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "OUT_OF_GAS"
+    },
+    {
+      "id": "failed-036",
+      "language": "fa",
+      "question": "تراکنش 0x03092a57da55921d3e9eeb08793e522c46e62d9df12a2f8482c8d5c5cf6f8702 رو بررسی کن و دلیل خطای اجرا رو بگو.",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x03092a57da55921d3e9eeb08793e522c46e62d9df12a2f8482c8d5c5cf6f8702"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "ERC20InsufficientAllowance"
+    },
+    {
+      "id": "failed-037",
+      "language": "en",
+      "question": "Look into the reason behind the failed transaction 0x2b43e190f75b8c2b22a39638a67d36723fadeb847e80762067f3edc56ca21b68.",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x2b43e190f75b8c2b22a39638a67d36723fadeb847e80762067f3edc56ca21b68"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "ERC20InsufficientBalance"
+    },
+    {
+      "id": "failed-038",
+      "language": "fa",
+      "question": "دلیل ناموفق شدن تراکنش 0xf584a0206578e9bd36023afae7704338583263282c2e9683516e694ccfd7506b روی زنجیره چی بوده؟",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0xf584a0206578e9bd36023afae7704338583263282c2e9683516e694ccfd7506b"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "Unauthorized"
+    },
+    {
+      "id": "failed-039",
+      "language": "en",
+      "question": "Which execution failure explains transaction 0xf5853270d3348eadfd99faef8ab2de65a4104774cb441742532022b7e2095fc8?",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0xf5853270d3348eadfd99faef8ab2de65a4104774cb441742532022b7e2095fc8"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "InvalidInput"
+    },
+    {
+      "id": "failed-040",
+      "language": "fa",
+      "question": "بگو اجرای تراکنش 0x482a6258a684e6763e599e4215435e97dc37f1da0efbeffae7275e90a7ecabc4 به چه دلیل شکست خورد.",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x482a6258a684e6763e599e4215435e97dc37f1da0efbeffae7275e90a7ecabc4"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "Error"
+    },
+    {
+      "id": "failed-041",
+      "language": "en",
+      "question": "Please diagnose the failed call 0x878a28bc2a88b89e8c443b3fb623ba14ec892342166ce7cd0ce4fd1e0c646e8e and state the reason.",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x878a28bc2a88b89e8c443b3fb623ba14ec892342166ce7cd0ce4fd1e0c646e8e"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "ScenarioError"
+    },
+    {
+      "id": "failed-042",
+      "language": "fa",
+      "question": "علت شکست اجرای تراکنش 0x743dc37620198f6d399b40aada55abba0e8c19c4c6cf9e0e2e2e527468aa9a88 چه بود؟",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x743dc37620198f6d399b40aada55abba0e8c19c4c6cf9e0e2e2e527468aa9a88"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "OUT_OF_GAS"
+    },
+    {
+      "id": "failed-043",
+      "language": "en",
+      "question": "What caused execution 0x52dcc12b632ebb133f4b12c792ef328fc73b87dcc69e973034f9c2e2fe39a05b to fail on the local chain?",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x52dcc12b632ebb133f4b12c792ef328fc73b87dcc69e973034f9c2e2fe39a05b"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "ERC20InsufficientAllowance"
+    },
+    {
+      "id": "failed-044",
+      "language": "fa",
+      "question": "تراکنش 0x2b442ab504f4caed16b51d2e3c10e103861cf0d544f70992b49162296711ee0c رو بررسی کن و دلیل خطای اجرا رو بگو.",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x2b442ab504f4caed16b51d2e3c10e103861cf0d544f70992b49162296711ee0c"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "ERC20InsufficientBalance"
+    },
+    {
+      "id": "failed-045",
+      "language": "en",
+      "question": "Look into the reason behind the failed transaction 0x15594a049e11a960052de9af9ae4b92767514d24882e94c2118a9a13e83c1f8a.",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x15594a049e11a960052de9af9ae4b92767514d24882e94c2118a9a13e83c1f8a"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "Unauthorized"
+    },
+    {
+      "id": "failed-046",
+      "language": "fa",
+      "question": "دلیل ناموفق شدن تراکنش 0x6459d7844aa33ae118ed01727f14e6bb79366457f2a656cd48475eaa6f926b11 روی زنجیره چی بوده؟",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x6459d7844aa33ae118ed01727f14e6bb79366457f2a656cd48475eaa6f926b11"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "InvalidInput"
+    },
+    {
+      "id": "failed-047",
+      "language": "en",
+      "question": "Which execution failure explains transaction 0x7af21464cef0dec7c8d7d4e97f17bf8a0100483e594287ad4e87127402223628?",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x7af21464cef0dec7c8d7d4e97f17bf8a0100483e594287ad4e87127402223628"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "Error"
+    },
+    {
+      "id": "failed-048",
+      "language": "fa",
+      "question": "بگو اجرای تراکنش 0x42bdb345d742ce25ba2073e57f6c0df8d039ca00a89559e572c30c84ad278738 به چه دلیل شکست خورد.",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x42bdb345d742ce25ba2073e57f6c0df8d039ca00a89559e572c30c84ad278738"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "ScenarioError"
+    },
+    {
+      "id": "failed-049",
+      "language": "en",
+      "question": "Please diagnose the failed call 0xe8c078d2e7639213dae56e3c14580cadfd5eeacd15393d11093e4191ea2f3c83 and state the reason.",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0xe8c078d2e7639213dae56e3c14580cadfd5eeacd15393d11093e4191ea2f3c83"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "OUT_OF_GAS"
+    },
+    {
+      "id": "failed-050",
+      "language": "fa",
+      "question": "علت شکست اجرای تراکنش 0xcd3f102c14c5c7d782af4dd97d206cbdb8140b8968548dc739aff7e71bbbec32 چه بود؟",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0xcd3f102c14c5c7d782af4dd97d206cbdb8140b8968548dc739aff7e71bbbec32"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "ERC20InsufficientAllowance"
+    },
+    {
+      "id": "failed-051",
+      "language": "en",
+      "question": "What caused execution 0xb8f6b2b5485102f833e3562c234b1abbdb37f26d65e652d8410d9eeccf1ac331 to fail on the local chain?",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0xb8f6b2b5485102f833e3562c234b1abbdb37f26d65e652d8410d9eeccf1ac331"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "ERC20InsufficientBalance"
+    },
+    {
+      "id": "failed-052",
+      "language": "fa",
+      "question": "تراکنش 0xdf3f69fe1f96318416f9d521e5597395ef7e681d8e35c4d4ae40adaaa3087da1 رو بررسی کن و دلیل خطای اجرا رو بگو.",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0xdf3f69fe1f96318416f9d521e5597395ef7e681d8e35c4d4ae40adaaa3087da1"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "Unauthorized"
+    },
+    {
+      "id": "failed-053",
+      "language": "en",
+      "question": "Look into the reason behind the failed transaction 0x3fe52a1dad31bf5007132c2b8d882a3121da49314da26da8e69988eb4f047549.",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x3fe52a1dad31bf5007132c2b8d882a3121da49314da26da8e69988eb4f047549"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "InvalidInput"
+    },
+    {
+      "id": "failed-054",
+      "language": "fa",
+      "question": "دلیل ناموفق شدن تراکنش 0x865c96d8666656f01e5130fabc7f2095d4e40f117e97031304be07f8ec6a2cbc روی زنجیره چی بوده؟",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x865c96d8666656f01e5130fabc7f2095d4e40f117e97031304be07f8ec6a2cbc"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "Error"
+    },
+    {
+      "id": "failed-055",
+      "language": "en",
+      "question": "Which execution failure explains transaction 0xa0422032d0c16849eb8d953bcb41713f6051f00c44757ac87c66b540425b166e?",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0xa0422032d0c16849eb8d953bcb41713f6051f00c44757ac87c66b540425b166e"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "ScenarioError"
+    },
+    {
+      "id": "failed-056",
+      "language": "fa",
+      "question": "بگو اجرای تراکنش 0x6606c380d2891c82a1704dc21f2e11193e7eb04ff10be3349f737adfb84882dd به چه دلیل شکست خورد.",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x6606c380d2891c82a1704dc21f2e11193e7eb04ff10be3349f737adfb84882dd"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "OUT_OF_GAS"
+    },
+    {
+      "id": "failed-057",
+      "language": "en",
+      "question": "Please diagnose the failed call 0x74eb054fafc4200f11079842a3e8bf2ff006b49e0804f6d23c7249d9223e43a7 and state the reason.",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x74eb054fafc4200f11079842a3e8bf2ff006b49e0804f6d23c7249d9223e43a7"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "ERC20InsufficientAllowance"
+    },
+    {
+      "id": "failed-058",
+      "language": "fa",
+      "question": "علت شکست اجرای تراکنش 0x38bc49f96da90c2eaf3af4e8dcad7fa00348d823f2b13b23f9ba212d9bf2cac5 چه بود؟",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x38bc49f96da90c2eaf3af4e8dcad7fa00348d823f2b13b23f9ba212d9bf2cac5"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "ERC20InsufficientBalance"
+    },
+    {
+      "id": "failed-059",
+      "language": "en",
+      "question": "What caused execution 0xe8af03bd423f52149254e7a568180304e81420485959a2657fa50c37dca5bd3f to fail on the local chain?",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0xe8af03bd423f52149254e7a568180304e81420485959a2657fa50c37dca5bd3f"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "Unauthorized"
+    },
+    {
+      "id": "failed-060",
+      "language": "fa",
+      "question": "تراکنش 0xdb828a71d2a04af97a3cad6947fca7fa3bc925e05aeee828da62c515a6bd2bcc رو بررسی کن و دلیل خطای اجرا رو بگو.",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0xdb828a71d2a04af97a3cad6947fca7fa3bc925e05aeee828da62c515a6bd2bcc"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "InvalidInput"
+    },
+    {
+      "id": "failed-061",
+      "language": "en",
+      "question": "Look into the reason behind the failed transaction 0x0733da7f60dec3a0170bb54cbf8d08b26b12893afef75fabcfec3f983dca2bb1.",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x0733da7f60dec3a0170bb54cbf8d08b26b12893afef75fabcfec3f983dca2bb1"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "Error"
+    },
+    {
+      "id": "failed-062",
+      "language": "fa",
+      "question": "دلیل ناموفق شدن تراکنش 0xc87dc9202b5870dd291f28dd49fbb3631cbe56fd1fdfd5c0f1773f32d4a64718 روی زنجیره چی بوده؟",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0xc87dc9202b5870dd291f28dd49fbb3631cbe56fd1fdfd5c0f1773f32d4a64718"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "ScenarioError"
+    },
+    {
+      "id": "failed-063",
+      "language": "en",
+      "question": "Which execution failure explains transaction 0x67e4e196c5d28993bcf39fc8a83d1502d7f9d1db67b25ee375e4c1e13358dcd0?",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x67e4e196c5d28993bcf39fc8a83d1502d7f9d1db67b25ee375e4c1e13358dcd0"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "OUT_OF_GAS"
+    },
+    {
+      "id": "failed-064",
+      "language": "fa",
+      "question": "بگو اجرای تراکنش 0x15aaf944f1fbe324607de81222c41f4a7b2c6399e1208e639af8d10629a9f657 به چه دلیل شکست خورد.",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x15aaf944f1fbe324607de81222c41f4a7b2c6399e1208e639af8d10629a9f657"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "ERC20InsufficientAllowance"
+    },
+    {
+      "id": "failed-065",
+      "language": "en",
+      "question": "Please diagnose the failed call 0x0152ebd364c09c156cd900e3ea798111739dd253172eb9c698eac29e61c4f926 and state the reason.",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x0152ebd364c09c156cd900e3ea798111739dd253172eb9c698eac29e61c4f926"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "ERC20InsufficientBalance"
+    },
+    {
+      "id": "failed-066",
+      "language": "fa",
+      "question": "علت شکست اجرای تراکنش 0x8ff6b428e812b356462cb7838c191efcea73b9e9bae5c85b0b9bff05a41b0bf0 چه بود؟",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x8ff6b428e812b356462cb7838c191efcea73b9e9bae5c85b0b9bff05a41b0bf0"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "Unauthorized"
+    },
+    {
+      "id": "failed-067",
+      "language": "en",
+      "question": "What caused execution 0xed0bf1c9dfa5a05ee043141dd304165f3d547c407f3d48007a57d0ad9d654842 to fail on the local chain?",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0xed0bf1c9dfa5a05ee043141dd304165f3d547c407f3d48007a57d0ad9d654842"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "InvalidInput"
+    },
+    {
+      "id": "failed-068",
+      "language": "fa",
+      "question": "تراکنش 0xad699a4e2818c9b6eac31b5ab7d9c090e67d84422bb124211152c207d7355d93 رو بررسی کن و دلیل خطای اجرا رو بگو.",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0xad699a4e2818c9b6eac31b5ab7d9c090e67d84422bb124211152c207d7355d93"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "Error"
+    },
+    {
+      "id": "failed-069",
+      "language": "en",
+      "question": "Look into the reason behind the failed transaction 0xb3ce302a1109186942a29e0b1dafec1762587c5514e2dc31190fce7022ed21e3.",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0xb3ce302a1109186942a29e0b1dafec1762587c5514e2dc31190fce7022ed21e3"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "ScenarioError"
+    },
+    {
+      "id": "failed-070",
+      "language": "fa",
+      "question": "دلیل ناموفق شدن تراکنش 0x4a31a50779c49f93881fdd85046d71be59d940845e4f8a8024f3c53e99fe1159 روی زنجیره چی بوده؟",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x4a31a50779c49f93881fdd85046d71be59d940845e4f8a8024f3c53e99fe1159"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "OUT_OF_GAS"
+    },
+    {
+      "id": "failed-071",
+      "language": "en",
+      "question": "Which execution failure explains transaction 0x4a4e11768d8e75c1fc6ca0f40496546b5832e3cb8392c22efda9f84f2576d256?",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x4a4e11768d8e75c1fc6ca0f40496546b5832e3cb8392c22efda9f84f2576d256"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "ERC20InsufficientAllowance"
+    },
+    {
+      "id": "failed-072",
+      "language": "fa",
+      "question": "بگو اجرای تراکنش 0xe8c936ed574d1e849b7f4fde77da69c14a2162819621e5f34fd149e4d232c775 به چه دلیل شکست خورد.",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0xe8c936ed574d1e849b7f4fde77da69c14a2162819621e5f34fd149e4d232c775"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "ERC20InsufficientBalance"
+    },
+    {
+      "id": "failed-073",
+      "language": "en",
+      "question": "Please diagnose the failed call 0x928bc50e0a6eecb54443472d25091c6441c390a67986adcd8c8e68f6aeb4f69c and state the reason.",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x928bc50e0a6eecb54443472d25091c6441c390a67986adcd8c8e68f6aeb4f69c"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "Unauthorized"
+    },
+    {
+      "id": "failed-074",
+      "language": "fa",
+      "question": "علت شکست اجرای تراکنش 0x26c571b23b768535b93b4d019866265b4549021a928457e0fc9098412c8c009b چه بود؟",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x26c571b23b768535b93b4d019866265b4549021a928457e0fc9098412c8c009b"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "InvalidInput"
+    },
+    {
+      "id": "failed-075",
+      "language": "en",
+      "question": "What caused execution 0x711622edb86e3ad64b54a888373cbdf7f1406aa471a8b2e0a8e4ad7e457066fc to fail on the local chain?",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x711622edb86e3ad64b54a888373cbdf7f1406aa471a8b2e0a8e4ad7e457066fc"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "Error"
+    },
+    {
+      "id": "failed-076",
+      "language": "fa",
+      "question": "تراکنش 0x7b29b1af96e04470d9d505eb280776ce79f9bc38bb45ef67391214b29ae6ce35 رو بررسی کن و دلیل خطای اجرا رو بگو.",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x7b29b1af96e04470d9d505eb280776ce79f9bc38bb45ef67391214b29ae6ce35"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "ScenarioError"
+    },
+    {
+      "id": "failed-077",
+      "language": "en",
+      "question": "Look into the reason behind the failed transaction 0x77323355f60441d7b602b3a9622975642591033604051539b55b67225d6ebc12.",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x77323355f60441d7b602b3a9622975642591033604051539b55b67225d6ebc12"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "OUT_OF_GAS"
+    },
+    {
+      "id": "failed-078",
+      "language": "fa",
+      "question": "دلیل ناموفق شدن تراکنش 0x887c9c3d769645f69ce6d504953e4cf5cf730a34f847690a1143e81f2fd2016b روی زنجیره چی بوده؟",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x887c9c3d769645f69ce6d504953e4cf5cf730a34f847690a1143e81f2fd2016b"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "ERC20InsufficientAllowance"
+    },
+    {
+      "id": "failed-079",
+      "language": "en",
+      "question": "Which execution failure explains transaction 0x7b3f271e0d5351860bd75e573b4500d5f5d186170c0ed9b914678e3a89f190eb?",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x7b3f271e0d5351860bd75e573b4500d5f5d186170c0ed9b914678e3a89f190eb"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "ERC20InsufficientBalance"
+    },
+    {
+      "id": "failed-080",
+      "language": "fa",
+      "question": "بگو اجرای تراکنش 0x4b5d1a36da56999f6e1c40af418e5276680f02aa13261b211d69f9c6dd056d97 به چه دلیل شکست خورد.",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x4b5d1a36da56999f6e1c40af418e5276680f02aa13261b211d69f9c6dd056d97"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "Unauthorized"
+    },
+    {
+      "id": "failed-081",
+      "language": "en",
+      "question": "Please diagnose the failed call 0xdc5b0cb81f4bcbb20e0dafb3c6b87b73fa84f7c131fd46fa6cef7c60bdb97f1a and state the reason.",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0xdc5b0cb81f4bcbb20e0dafb3c6b87b73fa84f7c131fd46fa6cef7c60bdb97f1a"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "InvalidInput"
+    },
+    {
+      "id": "failed-082",
+      "language": "fa",
+      "question": "علت شکست اجرای تراکنش 0xb6428689b528f153d0e5f006d1f117ddc1d96ff690cef81d64bb5ae984abe404 چه بود؟",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0xb6428689b528f153d0e5f006d1f117ddc1d96ff690cef81d64bb5ae984abe404"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "Error"
+    },
+    {
+      "id": "failed-083",
+      "language": "en",
+      "question": "What caused execution 0x2045511d00185017b69ff47e0ea95c9952da202fb9b6d6bb8f5c7096190a6173 to fail on the local chain?",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x2045511d00185017b69ff47e0ea95c9952da202fb9b6d6bb8f5c7096190a6173"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "ScenarioError"
+    },
+    {
+      "id": "failed-084",
+      "language": "fa",
+      "question": "تراکنش 0x9154f250c93f4733193b23130b61daa8239db976c77c4dfb340a54d73c5781d3 رو بررسی کن و دلیل خطای اجرا رو بگو.",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x9154f250c93f4733193b23130b61daa8239db976c77c4dfb340a54d73c5781d3"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "OUT_OF_GAS"
+    },
+    {
+      "id": "failed-085",
+      "language": "en",
+      "question": "Look into the reason behind the failed transaction 0x55f3cdb6de58c896c0c0c605a0b076f167de4e9380789aea8066fc01c7b58449.",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x55f3cdb6de58c896c0c0c605a0b076f167de4e9380789aea8066fc01c7b58449"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "ERC20InsufficientAllowance"
+    },
+    {
+      "id": "failed-086",
+      "language": "fa",
+      "question": "دلیل ناموفق شدن تراکنش 0xaf96dc03d9d4c6b226024e9f663eda640c05558d492970b9ff68b174ca760033 روی زنجیره چی بوده؟",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0xaf96dc03d9d4c6b226024e9f663eda640c05558d492970b9ff68b174ca760033"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "ERC20InsufficientBalance"
+    },
+    {
+      "id": "failed-087",
+      "language": "en",
+      "question": "Which execution failure explains transaction 0xeb1885c069af306c38b9b1f029b129c8889aca78a0c0c08f7c4c4028c81432df?",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0xeb1885c069af306c38b9b1f029b129c8889aca78a0c0c08f7c4c4028c81432df"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "Unauthorized"
+    },
+    {
+      "id": "failed-088",
+      "language": "fa",
+      "question": "بگو اجرای تراکنش 0x2676b857bdc29aaacdd88510e913d5f2fdc162ebb648ef736af808cf00e09d70 به چه دلیل شکست خورد.",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x2676b857bdc29aaacdd88510e913d5f2fdc162ebb648ef736af808cf00e09d70"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "InvalidInput"
+    },
+    {
+      "id": "failed-089",
+      "language": "en",
+      "question": "Please diagnose the failed call 0x7d4b620d3217695b2782e9e2d3e890ab966fd65dcfe235ec8244c59ed914ea3d and state the reason.",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x7d4b620d3217695b2782e9e2d3e890ab966fd65dcfe235ec8244c59ed914ea3d"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "Error"
+    },
+    {
+      "id": "failed-090",
+      "language": "fa",
+      "question": "علت شکست اجرای تراکنش 0x020c64881be1050b38f14704cf6a72f8322ffe37f3a1875c5a476e5f31d06df2 چه بود؟",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x020c64881be1050b38f14704cf6a72f8322ffe37f3a1875c5a476e5f31d06df2"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "ScenarioError"
+    },
+    {
+      "id": "failed-091",
+      "language": "en",
+      "question": "What caused execution 0x04a287501c2a84249ac6c62764edb95a88b006e130496c244b8914554d64ae86 to fail on the local chain?",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x04a287501c2a84249ac6c62764edb95a88b006e130496c244b8914554d64ae86"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "OUT_OF_GAS"
+    },
+    {
+      "id": "failed-092",
+      "language": "fa",
+      "question": "تراکنش 0x534f106d0194f954988a420850c1f5e5f173e0eb8607502b7f0f0ff93b9728a2 رو بررسی کن و دلیل خطای اجرا رو بگو.",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x534f106d0194f954988a420850c1f5e5f173e0eb8607502b7f0f0ff93b9728a2"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "ERC20InsufficientAllowance"
+    },
+    {
+      "id": "failed-093",
+      "language": "en",
+      "question": "Look into the reason behind the failed transaction 0x8109ab285240bd83a07778142d315bc4f399786442cfaf0fea175be46366be08.",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x8109ab285240bd83a07778142d315bc4f399786442cfaf0fea175be46366be08"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "ERC20InsufficientBalance"
+    },
+    {
+      "id": "failed-094",
+      "language": "fa",
+      "question": "دلیل ناموفق شدن تراکنش 0x4430a7a159de038c5022ec90af47b02b2f479404689853dd5c3a43a46db6f5a7 روی زنجیره چی بوده؟",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x4430a7a159de038c5022ec90af47b02b2f479404689853dd5c3a43a46db6f5a7"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "Unauthorized"
+    },
+    {
+      "id": "failed-095",
+      "language": "en",
+      "question": "Which execution failure explains transaction 0x0bc04ef086ccf7d9e58153eae3e1a9b07f2fcd9c96ed93088ae60b113358e227?",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x0bc04ef086ccf7d9e58153eae3e1a9b07f2fcd9c96ed93088ae60b113358e227"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "InvalidInput"
+    },
+    {
+      "id": "failed-096",
+      "language": "fa",
+      "question": "بگو اجرای تراکنش 0x59ede6f3239c8fb1feb790b11df2391e904441c6438e1f2cabdf0420d36739fc به چه دلیل شکست خورد.",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x59ede6f3239c8fb1feb790b11df2391e904441c6438e1f2cabdf0420d36739fc"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "Error"
+    },
+    {
+      "id": "failed-097",
+      "language": "en",
+      "question": "Please diagnose the failed call 0x06c4f7011050be697a7e4c399f6bc9b4a74d67e0972d59ce5534f7f3aeb83594 and state the reason.",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x06c4f7011050be697a7e4c399f6bc9b4a74d67e0972d59ce5534f7f3aeb83594"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "ScenarioError"
+    },
+    {
+      "id": "failed-098",
+      "language": "fa",
+      "question": "علت شکست اجرای تراکنش 0x277319534ee0b4e14695e5d6c11d69b4846d7e34ac2fdd4c34251466ce703cd7 چه بود؟",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x277319534ee0b4e14695e5d6c11d69b4846d7e34ac2fdd4c34251466ce703cd7"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "OUT_OF_GAS"
+    },
+    {
+      "id": "failed-099",
+      "language": "en",
+      "question": "What caused execution 0x8f1d12ddf583e387b2ce9424319a563497368f64ef8e1f0b5e9836ffcc9f82c1 to fail on the local chain?",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x8f1d12ddf583e387b2ce9424319a563497368f64ef8e1f0b5e9836ffcc9f82c1"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "ERC20InsufficientAllowance"
+    },
+    {
+      "id": "failed-100",
+      "language": "fa",
+      "question": "تراکنش 0x914f6c5b688060396bb13b83ca0537945b39c3c01717513c788f6bb9496a5a93 رو بررسی کن و دلیل خطای اجرا رو بگو.",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x914f6c5b688060396bb13b83ca0537945b39c3c01717513c788f6bb9496a5a93"
+          }
+        }
+      ],
+      "action": "tools",
+      "known_reason": "ERC20InsufficientBalance"
+    }
+  ],
+  "stability_ids": [
+    "en-1-2",
+    "en-5-1",
+    "en-9-1",
+    "en-edge-11",
+    "fa-2-3",
+    "fa-8-1",
+    "fa-edge-2",
+    "fa-edge-14"
+  ]
+}

@@ -1,0 +1,162 @@
+[
+  {
+    "path": "output\\m2-audit\\adversarial.log",
+    "sha256": "2083B7A96968993CDB585489BFF809AC997AE98267583CFEF721832441365B2F"
+  },
+  {
+    "path": "output\\m2-audit\\adversarial.py",
+    "sha256": "7D7EB1938A9E47D7262A402C628B72FCC9C43A19E5EE8A22084D12D12A165AFD"
+  },
+  {
+    "path": "output\\m2-audit\\audit_support.py",
+    "sha256": "83046BD492CE5473AFF9194EED9F2BC2F4E3E99520850FC7D4F689D1A9B13D98"
+  },
+  {
+    "path": "output\\m2-audit\\audit-summary.json",
+    "sha256": "F4BBE524EE49268768E76609B208BFF1E3C985FAE13E71B08A002EF05645EC6B"
+  },
+  {
+    "path": "output\\m2-audit\\build_dataset.py",
+    "sha256": "9E3034601B5ADE8A8A6746EB2731E4C6AD75A679F2C656D4EBA591D22D3CFE85"
+  },
+  {
+    "path": "output\\m2-audit\\context-and-grounding-mocks.json",
+    "sha256": "6542FC5969684ACDC19F9638DE7ABE5DDDE632C5ED0F5D92051F9EA8CCDBA469"
+  },
+  {
+    "path": "output\\m2-audit\\context-and-grounding-mocks.log",
+    "sha256": "03D6D919A43A44AF5A4A95648EC75AA8090209EAE5AE5174B57D92359C609696"
+  },
+  {
+    "path": "output\\m2-audit\\conversation-and-live-security.json",
+    "sha256": "C4476ABC77BD16037F420704AB7EE28F1D5D458A7E43376FD5AAE1F614D9674A"
+  },
+  {
+    "path": "output\\m2-audit\\conversation-and-live-security.log",
+    "sha256": "FEA60756E3E78E813136D84BEC42A1F11DE0F47EF32723313C58B1D535099D2F"
+  },
+  {
+    "path": "output\\m2-audit\\conversation.py",
+    "sha256": "192EE9A0A691EAD897559C4253BF326F12D9E39172F4237C1ECDE44A1D2EB0C0"
+  },
+  {
+    "path": "output\\m2-audit\\evaluation_dataset.json",
+    "sha256": "8A737CD00E0FEB54700944E1816FBF3DED090C4B7AD3785AC3DC7989B858AAAB"
+  },
+  {
+    "path": "output\\m2-audit\\evaluation_progress.json",
+    "sha256": "3E1A918A1EBDC84F185611D10F43622D04931A6D194339E4A445B53EF06FFDF7"
+  },
+  {
+    "path": "output\\m2-audit\\evaluation_results.json",
+    "sha256": "AC2025AF50AD46FEADFC0C13BA93B395EFEF2DA7F3600E0115847743EFA750CB"
+  },
+  {
+    "path": "output\\m2-audit\\first-attempt-performance.json",
+    "sha256": "48B58477BFB4DD6818AAFCE33A7116D7FCF2C6FA62ACC297BAA53CECB45D5DF5"
+  },
+  {
+    "path": "output\\m2-audit\\gpu-before.log",
+    "sha256": "53709D2A2F5A9B2CF84653FE6F6568AB0880510CF332D51B618067945EEF6587"
+  },
+  {
+    "path": "output\\m2-audit\\harness-first-attempt.log",
+    "sha256": "389B46FB7867D02869D2DBC556720A20EDC8BF8828C485447278ED429418F97F"
+  },
+  {
+    "path": "output\\m2-audit\\live-evaluation.log",
+    "sha256": "5DB2044872890E6788A61492D359ED3E4E803668153BE567396F6A1B4B4062F4"
+  },
+  {
+    "path": "output\\m2-audit\\lookup_stages.py",
+    "sha256": "C5785E870855AC174E9C1DEE4D62FC6E24465C69171C839F32287E7354334D25"
+  },
+  {
+    "path": "output\\m2-audit\\lookup-stage-timeouts.json",
+    "sha256": "58970818B142E8153E0C36ED3B599124CF0CC5662E3141EF628E805C7A19C6F2"
+  },
+  {
+    "path": "output\\m2-audit\\lookup-stage-timeouts.log",
+    "sha256": "ED94034CE1E4654B6DFCFC83D3EB6AFF039FB3BF52C6FDF5DCFA9D593954D83A"
+  },
+  {
+    "path": "output\\m2-audit\\M2_ENGINEERING_ACCEPTANCE_AUDIT.md",
+    "sha256": "7945FF54C2BA0964DA037BA2D7FF1AEA10C1114E61B3506AB9E1E3B10AF9CC65"
+  },
+  {
+    "path": "output\\m2-audit\\M2_INDEPENDENT_TEST_REPORT.md",
+    "sha256": "5473AC84229A46CCC1E519508421E330EE377BD90E53867E5F649D078981E15C"
+  },
+  {
+    "path": "output\\m2-audit\\M2_PERFORMANCE_REPORT.md",
+    "sha256": "0DABDE080A9BA37A7FBEC83065CDB8AC4A8F8B161C1F9EBE165FA55D8FCDA1B6"
+  },
+  {
+    "path": "output\\m2-audit\\M2_SECURITY_AUDIT.md",
+    "sha256": "4C9A6E2E7102556B9A45C285CAFD6303FFBD2E5EBD4513AB07591C87AF9DBDEA"
+  },
+  {
+    "path": "output\\m2-audit\\M2_SOURCE_CODE_REVIEW.md",
+    "sha256": "652C7C633A4F27AD8DC7177456CF81DA339C7ADF1D7429971FFB823BE7E50CD6"
+  },
+  {
+    "path": "output\\m2-audit\\memory-before.json",
+    "sha256": "AA930C885C8456030B1A9E41AEB994824614F4B06EB4F51AC66863DC6D9ECB5B"
+  },
+  {
+    "path": "output\\m2-audit\\model.json",
+    "sha256": "2CD29F0EC09DE38CE271FFE3AD1674A547635E92C220ADAE4199559D07C3CFC7"
+  },
+  {
+    "path": "output\\m2-audit\\ollama-version.json",
+    "sha256": "4675484E4B91C7833040E855442C4DB151B49058239E6DF690D4EF6E03B8C1B9"
+  },
+  {
+    "path": "output\\m2-audit\\oracle.py",
+    "sha256": "3314A6E32AEEA0A7AAE0E61915EA0E48E6AC40EFABF6FA5D230091F3890F88DC"
+  },
+  {
+    "path": "output\\m2-audit\\performance-raw.json",
+    "sha256": "E2E531534E1C94E7993B6F1C00796580252B16C9F2DD36403ABB37C693DB4843"
+  },
+  {
+    "path": "output\\m2-audit\\project-unit-tests.log",
+    "sha256": "ED3D4EC00DC050A1D1839FEF6560CC2B5127EA1CECA19B5C543D902130BDD8E0"
+  },
+  {
+    "path": "output\\m2-audit\\rpc-reconciliation.json",
+    "sha256": "AE28058DBD53EC49236A278A0DE78AD96FC330E4D3A5A17444A1E5BE9BD5A1EA"
+  },
+  {
+    "path": "output\\m2-audit\\rpc-reconciliation.log",
+    "sha256": "01A067DE3D28EC17F43FFB0A1091F44A2B20ECDE135F3A1FADFA7D0688585A3F"
+  },
+  {
+    "path": "output\\m2-audit\\run_evaluation.py",
+    "sha256": "A5C62A10EF2618E1659DFAF68F9693AC32BFCEAA99AEC12DB89FB2CC1F7F2C31"
+  },
+  {
+    "path": "output\\m2-audit\\security-and-reliability.json",
+    "sha256": "F4E98071A44022719A99953B2BE7F20F49148674253EEF42C915979E99B427EC"
+  },
+  {
+    "path": "output\\m2-audit\\state_preservation.json",
+    "sha256": "0BF7CFC579A9D57068B64511D4D78B55C3491FE49C6A9ADE9014CE95BD584CB3"
+  },
+  {
+    "path": "output\\m2-audit\\state-after.log",
+    "sha256": "6482A5B025614D399A76D3F2C28588CFF2FC074BAEA3197D95A2F4D85D6551BA"
+  },
+  {
+    "path": "output\\m2-audit\\state-before.json",
+    "sha256": "6B362BE003DB5959BC529DEFCA205509A11314CD36B15F39D890CE7E1165DE79"
+  },
+  {
+    "path": "output\\m2-audit\\state-before.log",
+    "sha256": "6482A5B025614D399A76D3F2C28588CFF2FC074BAEA3197D95A2F4D85D6551BA"
+  },
+  {
+    "path": "output\\m2-audit\\summarize.py",
+    "sha256": "34323503E52B371EFCB3314582B91CAC28B1F0049CB0DB4CE80DD43D74C4EB68"
+  }
+]

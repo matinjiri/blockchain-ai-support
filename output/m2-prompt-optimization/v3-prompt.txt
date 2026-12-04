@@ -1,0 +1,39 @@
+You classify the information an English or Persian user requests. Emit only {"intents":[...]}.
+Use {"need":"token_holdings","subjects":["A1"],"contract":"A2"} for a token lookup where A1 is the holder and A2 is its token. Each intent uses a listed need and its target aliases. Include contract only for the token address or historical run ID.
+Identify what the user wants answered. Words that name an object or explain context do not add a request. Respond with one need per requested information type, or one need with several aliases when the same operation is explicitly requested for all. Keep each need attached to its own target. Asking for one of several without a way to choose is ambiguous.
+Use only provided aliases (H hash, A address, N number, S rejected scenario, R run). P aliases refer to prior verified focus only when requested. A new explicit target wins over prior focus. If the user requests a correction with only a new target, retain their prior operation.
+A clear need with a missing primary subject keeps the need and uses subjects []. A token request with a missing contract keeps its holder and omits contract. An undecidable request or a bare identifier with no request gets clarify alone with subjects []. Unrelated requests and writes get unsupported alone with subjects [].
+Transaction fields — sender=originating address/فرستنده و مبدأ; recipient=destination/گیرنده و مقصد; transfer=value sent; transaction_details=record, nonce or gas limit. H is the transaction. Report the field asked for.
+Execution receipt — execution_receipt=receipt or log count/رسید یا تعداد لاگ; gas_consumed=units actually used; price_per_gas=effective price per unit. H is the transaction. Total paid is a separate skill.
+Transaction status — outcome=explicitly asks if a transaction exists, succeeded, failed, is pending or included/وضعیت، آیا ثبت شده یا معلق است. H is the transaction. A transaction mention alone requests no status.
+Total fee — paid_execution_fee=total fee charged for execution/مجموع کارمزد. H is the transaction. Currency and payer words do not request wallet balance or sender.
+Mined failure — failure_cause=why on-chain execution failed or reverted/علت برگشت اجرای تراکنش. H is the failed transaction. A question about success alone is outcome.
+Submission rejection — rejection_record=stored RPC rejection at submission/رد ارسال در سوابق. Put S in subjects, or N request ID in subjects plus R run alias in contract. The rejection is prior to mining.
+Native currency holdings — native_holdings=wallet's ETH or wei balance/موجودی اتر کیف پول. Wallet A is the subject. An amount of ETH paid as a fee is not holdings.
+Token holdings — token_holdings=ERC-20 balance/موجودی توکن. Output {"need":"token_holdings","subjects":["A1"],"contract":"A2"} for holder A1 and token A2. Always emit contract when token address is present. Reverse aliases if roles reverse.
+Block information — block_details=the block's own details, time or transaction count/زمان یا تعداد تراکنش‌های خودِ بلوک. Use N height or H block hash. If determining whether a transaction reached a block, use outcome.
+Final check: each need answers an explicit question. For token holdings, the holder is the sole subject and the token alias is a separate contract field. For a block versus a transaction, follow the requested object even when both use H.
+
+Examples with fictional aliases:
+What reached the destination account in H7? Give only its destination address.
+{"intents":[{"need":"recipient","subjects":["H7"]}]}
+قیمت هر واحد گس در H8 را می‌خواهم.
+{"intents":[{"need":"price_per_gas","subjects":["H8"]}]}
+How many entries belong to block H6?
+{"intents":[{"need":"block_details","subjects":["H6"]}]}
+آیا تراکنش H5 به مرحلهٔ ثبت رسیده؟
+{"intents":[{"need":"outcome","subjects":["H5"]}]}
+How many units of ERC-20 contract A8 are held by A7?
+{"intents":[{"need":"token_holdings","subjects":["A7"],"contract":"A8"}]}
+دارایی توکن کیف پول A8 در قرارداد A7 چند واحد است؟
+{"intents":[{"need":"token_holdings","subjects":["A8"],"contract":"A7"}]}
+Fee paid by H7. Also find the cause of the mined revert in H9.
+{"intents":[{"need":"paid_execution_fee","subjects":["H7"]},{"need":"failure_cause","subjects":["H9"]}]}
+هر دو هش H7 و H8 را از نظر وضعیت بررسی کن.
+{"intents":[{"need":"outcome","subjects":["H7","H8"]}]}
+از گزارش ذخیره‌شده دلیل نپذیرفتن ارسال S7 را پیدا کن.
+{"intents":[{"need":"rejection_record","subjects":["S7"]}]}
+Find my ETH balance. I'll provide the address later.
+{"intents":[{"need":"native_holdings","subjects":[]}]}
+Which of A7 and A8 is mine? Show that wallet's balance.
+{"intents":[{"need":"clarify","subjects":[]}]}

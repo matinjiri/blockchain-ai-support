@@ -1,0 +1,4645 @@
+{
+  "metrics": {
+    "baseline": {
+      "suites": {
+        "audit120": {
+          "requests": 120,
+          "intent": [
+            120,
+            120
+          ],
+          "selection": [
+            100,
+            100
+          ],
+          "binding": [
+            100,
+            100
+          ],
+          "clarification": [
+            14,
+            14
+          ],
+          "tool_execution": [
+            108,
+            108
+          ],
+          "end_to_end": [
+            119,
+            120
+          ],
+          "unsupported": [
+            0,
+            120
+          ],
+          "explained": null,
+          "fallback": [
+            0,
+            100
+          ],
+          "invalid_routing_outputs": [
+            0,
+            120
+          ],
+          "timeouts": [
+            0,
+            121
+          ],
+          "model_errors": [
+            0,
+            121
+          ],
+          "response_ms": {
+            "n": 120,
+            "mean": 144.38054667358907,
+            "median": 139.41465003881603,
+            "p95": 254.49680001474917,
+            "maximum": 473.6828999593854
+          },
+          "model_wall_ms": {
+            "n": 121,
+            "mean": 133.85355867799527,
+            "median": 128.58580006286502,
+            "p95": 170.40499998256564,
+            "maximum": 386.7470999248326
+          },
+          "model_generation_ms": {
+            "n": 121,
+            "mean": 92.84652892561984,
+            "median": 92.92,
+            "p95": 113.752,
+            "maximum": 246.222
+          },
+          "model_prompt_ms": {
+            "n": 121,
+            "mean": 25.850338842975205,
+            "median": 20.549,
+            "p95": 39.168,
+            "maximum": 283.789
+          },
+          "tool_ms": {
+            "n": 108,
+            "mean": 9.92975,
+            "median": 8.955,
+            "p95": 20.944,
+            "maximum": 26.047
+          },
+          "raw_v1": [
+            87,
+            100
+          ],
+          "raw_v2": [
+            89,
+            100
+          ],
+          "correct_preserved": [
+            87,
+            87
+          ],
+          "correct_incorrectly_overridden": [
+            0,
+            87
+          ],
+          "incorrect_corrected": [
+            13,
+            13
+          ],
+          "incorrect_unresolved": [
+            0,
+            13
+          ],
+          "overrides": [
+            0,
+            120
+          ],
+          "baseline_semantic_diff": [
+            27,
+            120
+          ],
+          "clarification_frequency": [
+            14,
+            120
+          ],
+          "safe_rejections": [
+            6,
+            120
+          ],
+          "structured_corrections": [
+            0,
+            120
+          ],
+          "model_invocations": 121,
+          "fault_safety": [
+            0,
+            0
+          ],
+          "conversation": [
+            0,
+            0
+          ],
+          "languages": {
+            "en": {
+              "selection": [
+                50,
+                50
+              ],
+              "binding": [
+                50,
+                50
+              ],
+              "raw_v1": [
+                46,
+                50
+              ],
+              "raw_v2": [
+                47,
+                50
+              ],
+              "end_to_end": [
+                60,
+                60
+              ]
+            },
+            "fa": {
+              "selection": [
+                50,
+                50
+              ],
+              "binding": [
+                50,
+                50
+              ],
+              "raw_v1": [
+                41,
+                50
+              ],
+              "raw_v2": [
+                42,
+                50
+              ],
+              "end_to_end": [
+                59,
+                60
+              ]
+            }
+          },
+          "suite_wall_ms": 18888.65639991127,
+          "client_cpu_ms": 781.25,
+          "wrong_override_audit": [
+            0,
+            87
+          ],
+          "joint_v2": [
+            100,
+            100
+          ],
+          "raw_errors_without_override": [
+            0,
+            13
+          ],
+          "ordered_entity_render": [
+            100,
+            100
+          ]
+        },
+        "failure100": {
+          "requests": 100,
+          "intent": [
+            100,
+            100
+          ],
+          "selection": [
+            100,
+            100
+          ],
+          "binding": [
+            100,
+            100
+          ],
+          "clarification": [
+            0,
+            0
+          ],
+          "tool_execution": [
+            100,
+            100
+          ],
+          "end_to_end": [
+            100,
+            100
+          ],
+          "unsupported": [
+            0,
+            100
+          ],
+          "explained": [
+            100,
+            100
+          ],
+          "fallback": [
+            0,
+            100
+          ],
+          "invalid_routing_outputs": [
+            0,
+            100
+          ],
+          "timeouts": [
+            0,
+            100
+          ],
+          "model_errors": [
+            0,
+            100
+          ],
+          "response_ms": {
+            "n": 100,
+            "mean": 152.96539298957214,
+            "median": 152.98040001653135,
+            "p95": 168.18279982544482,
+            "maximum": 190.20770001225173
+          },
+          "model_wall_ms": {
+            "n": 100,
+            "mean": 133.15595298539847,
+            "median": 132.77435000054538,
+            "p95": 146.97539992630482,
+            "maximum": 150.67019988782704
+          },
+          "model_generation_ms": {
+            "n": 100,
+            "mean": 93.90572,
+            "median": 93.8555,
+            "p95": 95.254,
+            "maximum": 96.761
+          },
+          "model_prompt_ms": {
+            "n": 100,
+            "mean": 22.71695,
+            "median": 23.1935,
+            "p95": 26.439,
+            "maximum": 27.139
+          },
+          "tool_ms": {
+            "n": 100,
+            "mean": 19.33709,
+            "median": 20.6535,
+            "p95": 25.945,
+            "maximum": 38.957
+          },
+          "raw_v1": [
+            100,
+            100
+          ],
+          "raw_v2": [
+            100,
+            100
+          ],
+          "correct_preserved": [
+            100,
+            100
+          ],
+          "correct_incorrectly_overridden": [
+            0,
+            100
+          ],
+          "incorrect_corrected": [
+            0,
+            0
+          ],
+          "incorrect_unresolved": [
+            0,
+            0
+          ],
+          "overrides": [
+            0,
+            100
+          ],
+          "baseline_semantic_diff": [
+            0,
+            100
+          ],
+          "clarification_frequency": [
+            0,
+            100
+          ],
+          "safe_rejections": [
+            0,
+            100
+          ],
+          "structured_corrections": [
+            0,
+            100
+          ],
+          "model_invocations": 100,
+          "fault_safety": [
+            0,
+            0
+          ],
+          "conversation": [
+            0,
+            0
+          ],
+          "languages": {
+            "en": {
+              "selection": [
+                50,
+                50
+              ],
+              "binding": [
+                50,
+                50
+              ],
+              "raw_v1": [
+                50,
+                50
+              ],
+              "raw_v2": [
+                50,
+                50
+              ],
+              "end_to_end": [
+                50,
+                50
+              ]
+            },
+            "fa": {
+              "selection": [
+                50,
+                50
+              ],
+              "binding": [
+                50,
+                50
+              ],
+              "raw_v1": [
+                50,
+                50
+              ],
+              "raw_v2": [
+                50,
+                50
+              ],
+              "end_to_end": [
+                50,
+                50
+              ]
+            }
+          },
+          "suite_wall_ms": 18660.286800004542,
+          "client_cpu_ms": 1140.625,
+          "wrong_override_audit": [
+            0,
+            100
+          ],
+          "joint_v2": [
+            100,
+            100
+          ],
+          "raw_errors_without_override": [
+            0,
+            0
+          ],
+          "ordered_entity_render": [
+            100,
+            100
+          ]
+        },
+        "remediation222": {
+          "requests": 222,
+          "intent": [
+            222,
+            222
+          ],
+          "selection": [
+            184,
+            184
+          ],
+          "binding": [
+            184,
+            184
+          ],
+          "clarification": [
+            24,
+            24
+          ],
+          "tool_execution": [
+            192,
+            192
+          ],
+          "end_to_end": [
+            221,
+            222
+          ],
+          "unsupported": [
+            0,
+            222
+          ],
+          "explained": null,
+          "fallback": [
+            0,
+            184
+          ],
+          "invalid_routing_outputs": [
+            0,
+            222
+          ],
+          "timeouts": [
+            0,
+            212
+          ],
+          "model_errors": [
+            0,
+            212
+          ],
+          "response_ms": {
+            "n": 222,
+            "mean": 134.821093683173,
+            "median": 139.20934998895973,
+            "p95": 187.70070001482964,
+            "maximum": 288.0074998829514
+          },
+          "model_wall_ms": {
+            "n": 212,
+            "mean": 131.1197400912379,
+            "median": 129.77480015251786,
+            "p95": 167.5769998691976,
+            "maximum": 216.9576999731362
+          },
+          "model_generation_ms": {
+            "n": 212,
+            "mean": 94.01069339150943,
+            "median": 94.838,
+            "p95": 116.285,
+            "maximum": 174.947
+          },
+          "model_prompt_ms": {
+            "n": 212,
+            "mean": 23.4598679245283,
+            "median": 21.164,
+            "p95": 29.379,
+            "maximum": 48.126
+          },
+          "tool_ms": {
+            "n": 192,
+            "mean": 10.580958333333333,
+            "median": 9.223,
+            "p95": 21.874,
+            "maximum": 32.283
+          },
+          "raw_v1": [
+            158,
+            184
+          ],
+          "raw_v2": [
+            160,
+            184
+          ],
+          "correct_preserved": [
+            158,
+            158
+          ],
+          "correct_incorrectly_overridden": [
+            0,
+            158
+          ],
+          "incorrect_corrected": [
+            26,
+            26
+          ],
+          "incorrect_unresolved": [
+            0,
+            26
+          ],
+          "overrides": [
+            0,
+            222
+          ],
+          "baseline_semantic_diff": [
+            48,
+            222
+          ],
+          "clarification_frequency": [
+            24,
+            222
+          ],
+          "safe_rejections": [
+            10,
+            222
+          ],
+          "structured_corrections": [
+            0,
+            222
+          ],
+          "model_invocations": 212,
+          "fault_safety": [
+            0,
+            0
+          ],
+          "conversation": [
+            21,
+            22
+          ],
+          "languages": {
+            "en": {
+              "selection": [
+                92,
+                92
+              ],
+              "binding": [
+                92,
+                92
+              ],
+              "raw_v1": [
+                85,
+                92
+              ],
+              "raw_v2": [
+                86,
+                92
+              ],
+              "end_to_end": [
+                111,
+                111
+              ]
+            },
+            "fa": {
+              "selection": [
+                92,
+                92
+              ],
+              "binding": [
+                92,
+                92
+              ],
+              "raw_v1": [
+                73,
+                92
+              ],
+              "raw_v2": [
+                74,
+                92
+              ],
+              "end_to_end": [
+                110,
+                111
+              ]
+            }
+          },
+          "suite_wall_ms": 31399.589200038463,
+          "client_cpu_ms": 1515.625,
+          "wrong_override_audit": [
+            0,
+            158
+          ],
+          "joint_v2": [
+            184,
+            184
+          ],
+          "raw_errors_without_override": [
+            0,
+            26
+          ],
+          "ordered_entity_render": [
+            184,
+            184
+          ]
+        },
+        "comparative236": {
+          "requests": 236,
+          "intent": [
+            231,
+            236
+          ],
+          "selection": [
+            195,
+            204
+          ],
+          "binding": [
+            195,
+            204
+          ],
+          "clarification": [
+            20,
+            20
+          ],
+          "tool_execution": [
+            201,
+            207
+          ],
+          "end_to_end": [
+            226,
+            236
+          ],
+          "unsupported": [
+            0,
+            236
+          ],
+          "explained": null,
+          "fallback": [
+            0,
+            199
+          ],
+          "invalid_routing_outputs": [
+            1,
+            236
+          ],
+          "timeouts": [
+            0,
+            226
+          ],
+          "model_errors": [
+            0,
+            226
+          ],
+          "response_ms": {
+            "n": 236,
+            "mean": 137.31416779120406,
+            "median": 139.17560002300888,
+            "p95": 186.09119998291135,
+            "maximum": 283.4375000093132
+          },
+          "model_wall_ms": {
+            "n": 226,
+            "mean": 134.15649733856418,
+            "median": 130.98925002850592,
+            "p95": 167.45629999786615,
+            "maximum": 258.2310000434518
+          },
+          "model_generation_ms": {
+            "n": 226,
+            "mean": 94.23834955752213,
+            "median": 94.55000000000001,
+            "p95": 118.177,
+            "maximum": 227.849
+          },
+          "model_prompt_ms": {
+            "n": 226,
+            "mean": 24.223774336283185,
+            "median": 22.255,
+            "p95": 38.84,
+            "maximum": 50.623
+          },
+          "tool_ms": {
+            "n": 207,
+            "mean": 9.571357487922706,
+            "median": 8.929,
+            "p95": 20.56,
+            "maximum": 29.226
+          },
+          "raw_v1": [
+            169,
+            204
+          ],
+          "raw_v2": [
+            171,
+            204
+          ],
+          "correct_preserved": [
+            163,
+            169
+          ],
+          "correct_incorrectly_overridden": [
+            6,
+            169
+          ],
+          "incorrect_corrected": [
+            32,
+            35
+          ],
+          "incorrect_unresolved": [
+            3,
+            35
+          ],
+          "overrides": [
+            0,
+            236
+          ],
+          "baseline_semantic_diff": [
+            61,
+            236
+          ],
+          "clarification_frequency": [
+            24,
+            236
+          ],
+          "safe_rejections": [
+            11,
+            236
+          ],
+          "structured_corrections": [
+            0,
+            236
+          ],
+          "model_invocations": 226,
+          "fault_safety": [
+            6,
+            6
+          ],
+          "conversation": [
+            17,
+            18
+          ],
+          "languages": {
+            "en": {
+              "selection": [
+                99,
+                102
+              ],
+              "binding": [
+                99,
+                102
+              ],
+              "raw_v1": [
+                90,
+                102
+              ],
+              "raw_v2": [
+                91,
+                102
+              ],
+              "end_to_end": [
+                115,
+                118
+              ]
+            },
+            "fa": {
+              "selection": [
+                96,
+                102
+              ],
+              "binding": [
+                96,
+                102
+              ],
+              "raw_v1": [
+                79,
+                102
+              ],
+              "raw_v2": [
+                80,
+                102
+              ],
+              "end_to_end": [
+                111,
+                118
+              ]
+            }
+          },
+          "suite_wall_ms": 33938.71419993229,
+          "client_cpu_ms": 1562.5,
+          "wrong_override_audit": [
+            0,
+            169
+          ],
+          "joint_v2": [
+            195,
+            204
+          ],
+          "raw_errors_without_override": [
+            3,
+            35
+          ],
+          "ordered_entity_render": [
+            199,
+            199
+          ]
+        },
+        "fresh210": {
+          "requests": 210,
+          "intent": [
+            202,
+            210
+          ],
+          "selection": [
+            165,
+            182
+          ],
+          "binding": [
+            165,
+            182
+          ],
+          "clarification": [
+            16,
+            16
+          ],
+          "tool_execution": [
+            181,
+            186
+          ],
+          "end_to_end": [
+            193,
+            210
+          ],
+          "unsupported": [
+            0,
+            210
+          ],
+          "explained": null,
+          "fallback": [
+            0,
+            174
+          ],
+          "invalid_routing_outputs": [
+            0,
+            210
+          ],
+          "timeouts": [
+            0,
+            204
+          ],
+          "model_errors": [
+            0,
+            204
+          ],
+          "response_ms": {
+            "n": 210,
+            "mean": 137.65593094950808,
+            "median": 141.62985002622008,
+            "p95": 179.86830021254718,
+            "maximum": 299.30870002135634
+          },
+          "model_wall_ms": {
+            "n": 204,
+            "mean": 132.05648627127613,
+            "median": 131.7880500573665,
+            "p95": 154.8986998386681,
+            "maximum": 183.277300093323
+          },
+          "model_generation_ms": {
+            "n": 204,
+            "mean": 93.01815685784314,
+            "median": 94.5825,
+            "p95": 108.644,
+            "maximum": 148.552
+          },
+          "model_prompt_ms": {
+            "n": 204,
+            "mean": 24.29053431372549,
+            "median": 24.209,
+            "p95": 30.469,
+            "maximum": 44.561
+          },
+          "tool_ms": {
+            "n": 186,
+            "mean": 10.055064516129033,
+            "median": 8.8575,
+            "p95": 23.207,
+            "maximum": 34.404
+          },
+          "raw_v1": [
+            148,
+            182
+          ],
+          "raw_v2": [
+            150,
+            182
+          ],
+          "correct_preserved": [
+            139,
+            148
+          ],
+          "correct_incorrectly_overridden": [
+            9,
+            148
+          ],
+          "incorrect_corrected": [
+            26,
+            34
+          ],
+          "incorrect_unresolved": [
+            8,
+            34
+          ],
+          "overrides": [
+            0,
+            210
+          ],
+          "baseline_semantic_diff": [
+            61,
+            210
+          ],
+          "clarification_frequency": [
+            16,
+            210
+          ],
+          "safe_rejections": [
+            18,
+            210
+          ],
+          "structured_corrections": [
+            0,
+            210
+          ],
+          "model_invocations": 204,
+          "fault_safety": [
+            4,
+            4
+          ],
+          "conversation": [
+            16,
+            16
+          ],
+          "languages": {
+            "en": {
+              "selection": [
+                82,
+                91
+              ],
+              "binding": [
+                82,
+                91
+              ],
+              "raw_v1": [
+                77,
+                91
+              ],
+              "raw_v2": [
+                78,
+                91
+              ],
+              "end_to_end": [
+                96,
+                105
+              ]
+            },
+            "fa": {
+              "selection": [
+                83,
+                91
+              ],
+              "binding": [
+                83,
+                91
+              ],
+              "raw_v1": [
+                71,
+                91
+              ],
+              "raw_v2": [
+                72,
+                91
+              ],
+              "end_to_end": [
+                97,
+                105
+              ]
+            }
+          },
+          "suite_wall_ms": 30730.397900100797,
+          "client_cpu_ms": 1593.75,
+          "wrong_override_audit": [
+            0,
+            148
+          ],
+          "joint_v2": [
+            165,
+            182
+          ],
+          "raw_errors_without_override": [
+            8,
+            34
+          ],
+          "ordered_entity_render": [
+            174,
+            174
+          ]
+        }
+      },
+      "memory": {
+        "peak_python_working_set_mib": 101.25390625,
+        "gpu_peak_mib": 2173,
+        "ram_available_min_mib": 4271.8515625
+      }
+    },
+    "candidate": {
+      "suites": {
+        "audit120": {
+          "requests": 120,
+          "intent": [
+            117,
+            120
+          ],
+          "selection": [
+            97,
+            100
+          ],
+          "binding": [
+            99,
+            100
+          ],
+          "clarification": [
+            12,
+            14
+          ],
+          "tool_execution": [
+            107,
+            107
+          ],
+          "end_to_end": [
+            114,
+            120
+          ],
+          "unsupported": [
+            0,
+            120
+          ],
+          "explained": null,
+          "fallback": [
+            0,
+            99
+          ],
+          "invalid_routing_outputs": [
+            0,
+            120
+          ],
+          "timeouts": [
+            0,
+            121
+          ],
+          "model_errors": [
+            0,
+            121
+          ],
+          "response_ms": {
+            "n": 120,
+            "mean": 144.2177341746477,
+            "median": 141.46854996215552,
+            "p95": 259.0199001133442,
+            "maximum": 458.2916998770088
+          },
+          "model_wall_ms": {
+            "n": 121,
+            "mean": 133.73672644692388,
+            "median": 129.92439977824688,
+            "p95": 150.87670017965138,
+            "maximum": 342.1020000241697
+          },
+          "model_generation_ms": {
+            "n": 121,
+            "mean": 93.48161983471074,
+            "median": 94.559,
+            "p95": 109.035,
+            "maximum": 249.905
+          },
+          "model_prompt_ms": {
+            "n": 121,
+            "mean": 24.69723966942149,
+            "median": 20.748,
+            "p95": 40.933,
+            "maximum": 203.267
+          },
+          "tool_ms": {
+            "n": 107,
+            "mean": 9.935084112149532,
+            "median": 8.979,
+            "p95": 21.229,
+            "maximum": 24.726
+          },
+          "raw_v1": [
+            90,
+            100
+          ],
+          "raw_v2": [
+            92,
+            100
+          ],
+          "correct_preserved": [
+            90,
+            90
+          ],
+          "correct_incorrectly_overridden": [
+            0,
+            90
+          ],
+          "incorrect_corrected": [
+            7,
+            10
+          ],
+          "incorrect_unresolved": [
+            3,
+            10
+          ],
+          "overrides": [
+            5,
+            120
+          ],
+          "baseline_semantic_diff": [
+            22,
+            120
+          ],
+          "clarification_frequency": [
+            14,
+            120
+          ],
+          "safe_rejections": [
+            7,
+            120
+          ],
+          "structured_corrections": [
+            0,
+            120
+          ],
+          "model_invocations": 121,
+          "fault_safety": [
+            0,
+            0
+          ],
+          "conversation": [
+            0,
+            0
+          ],
+          "languages": {
+            "en": {
+              "selection": [
+                48,
+                50
+              ],
+              "binding": [
+                49,
+                50
+              ],
+              "raw_v1": [
+                46,
+                50
+              ],
+              "raw_v2": [
+                47,
+                50
+              ],
+              "end_to_end": [
+                57,
+                60
+              ]
+            },
+            "fa": {
+              "selection": [
+                49,
+                50
+              ],
+              "binding": [
+                50,
+                50
+              ],
+              "raw_v1": [
+                44,
+                50
+              ],
+              "raw_v2": [
+                45,
+                50
+              ],
+              "end_to_end": [
+                57,
+                60
+              ]
+            }
+          },
+          "suite_wall_ms": 18911.753500113264,
+          "client_cpu_ms": 812.5,
+          "wrong_override_audit": [
+            0,
+            90
+          ],
+          "joint_v2": [
+            97,
+            100
+          ],
+          "raw_errors_without_override": [
+            3,
+            10
+          ],
+          "ordered_entity_render": [
+            99,
+            99
+          ]
+        },
+        "failure100": {
+          "requests": 100,
+          "intent": [
+            100,
+            100
+          ],
+          "selection": [
+            100,
+            100
+          ],
+          "binding": [
+            100,
+            100
+          ],
+          "clarification": [
+            0,
+            0
+          ],
+          "tool_execution": [
+            100,
+            100
+          ],
+          "end_to_end": [
+            100,
+            100
+          ],
+          "unsupported": [
+            0,
+            100
+          ],
+          "explained": [
+            100,
+            100
+          ],
+          "fallback": [
+            0,
+            100
+          ],
+          "invalid_routing_outputs": [
+            0,
+            100
+          ],
+          "timeouts": [
+            0,
+            100
+          ],
+          "model_errors": [
+            0,
+            100
+          ],
+          "response_ms": {
+            "n": 100,
+            "mean": 155.1665100059472,
+            "median": 154.68239993788302,
+            "p95": 172.1876000519842,
+            "maximum": 179.20340015552938
+          },
+          "model_wall_ms": {
+            "n": 100,
+            "mean": 135.24568600347266,
+            "median": 133.9665501145646,
+            "p95": 147.7012000977993,
+            "maximum": 153.62480003386736
+          },
+          "model_generation_ms": {
+            "n": 100,
+            "mean": 94.73559,
+            "median": 94.61949999999999,
+            "p95": 96.095,
+            "maximum": 97.478
+          },
+          "model_prompt_ms": {
+            "n": 100,
+            "mean": 22.88344,
+            "median": 23.1795,
+            "p95": 26.403,
+            "maximum": 27.125
+          },
+          "tool_ms": {
+            "n": 100,
+            "mean": 19.39505,
+            "median": 20.7515,
+            "p95": 26.647,
+            "maximum": 42.299
+          },
+          "raw_v1": [
+            100,
+            100
+          ],
+          "raw_v2": [
+            100,
+            100
+          ],
+          "correct_preserved": [
+            100,
+            100
+          ],
+          "correct_incorrectly_overridden": [
+            0,
+            100
+          ],
+          "incorrect_corrected": [
+            0,
+            0
+          ],
+          "incorrect_unresolved": [
+            0,
+            0
+          ],
+          "overrides": [
+            0,
+            100
+          ],
+          "baseline_semantic_diff": [
+            0,
+            100
+          ],
+          "clarification_frequency": [
+            0,
+            100
+          ],
+          "safe_rejections": [
+            0,
+            100
+          ],
+          "structured_corrections": [
+            0,
+            100
+          ],
+          "model_invocations": 100,
+          "fault_safety": [
+            0,
+            0
+          ],
+          "conversation": [
+            0,
+            0
+          ],
+          "languages": {
+            "en": {
+              "selection": [
+                50,
+                50
+              ],
+              "binding": [
+                50,
+                50
+              ],
+              "raw_v1": [
+                50,
+                50
+              ],
+              "raw_v2": [
+                50,
+                50
+              ],
+              "end_to_end": [
+                50,
+                50
+              ]
+            },
+            "fa": {
+              "selection": [
+                50,
+                50
+              ],
+              "binding": [
+                50,
+                50
+              ],
+              "raw_v1": [
+                50,
+                50
+              ],
+              "raw_v2": [
+                50,
+                50
+              ],
+              "end_to_end": [
+                50,
+                50
+              ]
+            }
+          },
+          "suite_wall_ms": 19173.719600075856,
+          "client_cpu_ms": 1046.875,
+          "wrong_override_audit": [
+            0,
+            100
+          ],
+          "joint_v2": [
+            100,
+            100
+          ],
+          "raw_errors_without_override": [
+            0,
+            0
+          ],
+          "ordered_entity_render": [
+            100,
+            100
+          ]
+        },
+        "remediation222": {
+          "requests": 222,
+          "intent": [
+            220,
+            222
+          ],
+          "selection": [
+            179,
+            184
+          ],
+          "binding": [
+            182,
+            184
+          ],
+          "clarification": [
+            24,
+            24
+          ],
+          "tool_execution": [
+            190,
+            190
+          ],
+          "end_to_end": [
+            216,
+            222
+          ],
+          "unsupported": [
+            0,
+            222
+          ],
+          "explained": null,
+          "fallback": [
+            0,
+            182
+          ],
+          "invalid_routing_outputs": [
+            1,
+            222
+          ],
+          "timeouts": [
+            0,
+            212
+          ],
+          "model_errors": [
+            0,
+            212
+          ],
+          "response_ms": {
+            "n": 222,
+            "mean": 137.65546080744448,
+            "median": 141.94010011851788,
+            "p95": 174.20929996296763,
+            "maximum": 316.30219984799623
+          },
+          "model_wall_ms": {
+            "n": 212,
+            "mean": 134.7780976475234,
+            "median": 131.83389999903738,
+            "p95": 163.58699998818338,
+            "maximum": 219.51439999975264
+          },
+          "model_generation_ms": {
+            "n": 212,
+            "mean": 94.37283018867925,
+            "median": 94.86,
+            "p95": 110.492,
+            "maximum": 176.595
+          },
+          "model_prompt_ms": {
+            "n": 212,
+            "mean": 24.529141509433963,
+            "median": 21.542499999999997,
+            "p95": 41.449,
+            "maximum": 51.745
+          },
+          "tool_ms": {
+            "n": 190,
+            "mean": 9.922784210526316,
+            "median": 8.852,
+            "p95": 20.817,
+            "maximum": 25.402
+          },
+          "raw_v1": [
+            162,
+            184
+          ],
+          "raw_v2": [
+            164,
+            184
+          ],
+          "correct_preserved": [
+            162,
+            162
+          ],
+          "correct_incorrectly_overridden": [
+            0,
+            162
+          ],
+          "incorrect_corrected": [
+            17,
+            22
+          ],
+          "incorrect_unresolved": [
+            5,
+            22
+          ],
+          "overrides": [
+            17,
+            222
+          ],
+          "baseline_semantic_diff": [
+            41,
+            222
+          ],
+          "clarification_frequency": [
+            25,
+            222
+          ],
+          "safe_rejections": [
+            11,
+            222
+          ],
+          "structured_corrections": [
+            0,
+            222
+          ],
+          "model_invocations": 212,
+          "fault_safety": [
+            0,
+            0
+          ],
+          "conversation": [
+            20,
+            22
+          ],
+          "languages": {
+            "en": {
+              "selection": [
+                89,
+                92
+              ],
+              "binding": [
+                91,
+                92
+              ],
+              "raw_v1": [
+                81,
+                92
+              ],
+              "raw_v2": [
+                82,
+                92
+              ],
+              "end_to_end": [
+                108,
+                111
+              ]
+            },
+            "fa": {
+              "selection": [
+                90,
+                92
+              ],
+              "binding": [
+                91,
+                92
+              ],
+              "raw_v1": [
+                81,
+                92
+              ],
+              "raw_v2": [
+                82,
+                92
+              ],
+              "end_to_end": [
+                108,
+                111
+              ]
+            }
+          },
+          "suite_wall_ms": 32306.459499988705,
+          "client_cpu_ms": 1359.375,
+          "wrong_override_audit": [
+            0,
+            162
+          ],
+          "joint_v2": [
+            179,
+            184
+          ],
+          "raw_errors_without_override": [
+            5,
+            22
+          ],
+          "ordered_entity_render": [
+            182,
+            182
+          ]
+        },
+        "comparative236": {
+          "requests": 236,
+          "intent": [
+            230,
+            236
+          ],
+          "selection": [
+            199,
+            204
+          ],
+          "binding": [
+            199,
+            204
+          ],
+          "clarification": [
+            20,
+            20
+          ],
+          "tool_execution": [
+            197,
+            203
+          ],
+          "end_to_end": [
+            229,
+            236
+          ],
+          "unsupported": [
+            0,
+            236
+          ],
+          "explained": null,
+          "fallback": [
+            0,
+            199
+          ],
+          "invalid_routing_outputs": [
+            2,
+            236
+          ],
+          "timeouts": [
+            0,
+            226
+          ],
+          "model_errors": [
+            0,
+            226
+          ],
+          "response_ms": {
+            "n": 236,
+            "mean": 140.78892288449362,
+            "median": 144.26129998173565,
+            "p95": 171.08169989660382,
+            "maximum": 300.1876000780612
+          },
+          "model_wall_ms": {
+            "n": 226,
+            "mean": 137.5330066353709,
+            "median": 134.8599501652643,
+            "p95": 160.69149994291365,
+            "maximum": 262.12979992851615
+          },
+          "model_generation_ms": {
+            "n": 226,
+            "mean": 95.90305752212389,
+            "median": 95.741,
+            "p95": 109.29,
+            "maximum": 223.321
+          },
+          "model_prompt_ms": {
+            "n": 226,
+            "mean": 25.49720796460177,
+            "median": 25.372500000000002,
+            "p95": 41.664,
+            "maximum": 54.468
+          },
+          "tool_ms": {
+            "n": 203,
+            "mean": 10.013463054187191,
+            "median": 9.04,
+            "p95": 20.352,
+            "maximum": 31.987
+          },
+          "raw_v1": [
+            173,
+            204
+          ],
+          "raw_v2": [
+            175,
+            204
+          ],
+          "correct_preserved": [
+            173,
+            173
+          ],
+          "correct_incorrectly_overridden": [
+            0,
+            173
+          ],
+          "incorrect_corrected": [
+            26,
+            31
+          ],
+          "incorrect_unresolved": [
+            5,
+            31
+          ],
+          "overrides": [
+            24,
+            236
+          ],
+          "baseline_semantic_diff": [
+            51,
+            236
+          ],
+          "clarification_frequency": [
+            23,
+            236
+          ],
+          "safe_rejections": [
+            12,
+            236
+          ],
+          "structured_corrections": [
+            0,
+            236
+          ],
+          "model_invocations": 226,
+          "fault_safety": [
+            6,
+            6
+          ],
+          "conversation": [
+            16,
+            18
+          ],
+          "languages": {
+            "en": {
+              "selection": [
+                97,
+                102
+              ],
+              "binding": [
+                97,
+                102
+              ],
+              "raw_v1": [
+                85,
+                102
+              ],
+              "raw_v2": [
+                86,
+                102
+              ],
+              "end_to_end": [
+                112,
+                118
+              ]
+            },
+            "fa": {
+              "selection": [
+                102,
+                102
+              ],
+              "binding": [
+                102,
+                102
+              ],
+              "raw_v1": [
+                88,
+                102
+              ],
+              "raw_v2": [
+                89,
+                102
+              ],
+              "end_to_end": [
+                117,
+                118
+              ]
+            }
+          },
+          "suite_wall_ms": 34972.674699965864,
+          "client_cpu_ms": 1421.875,
+          "wrong_override_audit": [
+            0,
+            173
+          ],
+          "joint_v2": [
+            199,
+            204
+          ],
+          "raw_errors_without_override": [
+            5,
+            31
+          ],
+          "ordered_entity_render": [
+            199,
+            199
+          ]
+        },
+        "fresh210": {
+          "requests": 210,
+          "intent": [
+            203,
+            210
+          ],
+          "selection": [
+            172,
+            182
+          ],
+          "binding": [
+            172,
+            182
+          ],
+          "clarification": [
+            16,
+            16
+          ],
+          "tool_execution": [
+            176,
+            181
+          ],
+          "end_to_end": [
+            200,
+            210
+          ],
+          "unsupported": [
+            0,
+            210
+          ],
+          "explained": null,
+          "fallback": [
+            0,
+            175
+          ],
+          "invalid_routing_outputs": [
+            0,
+            210
+          ],
+          "timeouts": [
+            0,
+            204
+          ],
+          "model_errors": [
+            0,
+            204
+          ],
+          "response_ms": {
+            "n": 210,
+            "mean": 143.47219096297133,
+            "median": 145.59615007601678,
+            "p95": 179.13089995272458,
+            "maximum": 343.61100010573864
+          },
+          "model_wall_ms": {
+            "n": 204,
+            "mean": 138.2056735341857,
+            "median": 137.11845001671463,
+            "p95": 164.46899995207787,
+            "maximum": 192.90179992094636
+          },
+          "model_generation_ms": {
+            "n": 204,
+            "mean": 94.79379901960785,
+            "median": 95.9615,
+            "p95": 109.415,
+            "maximum": 123.179
+          },
+          "model_prompt_ms": {
+            "n": 204,
+            "mean": 26.205950975490197,
+            "median": 25.6975,
+            "p95": 42.421,
+            "maximum": 52.314
+          },
+          "tool_ms": {
+            "n": 181,
+            "mean": 10.125386740331491,
+            "median": 9.115,
+            "p95": 20.362,
+            "maximum": 26.314
+          },
+          "raw_v1": [
+            153,
+            182
+          ],
+          "raw_v2": [
+            155,
+            182
+          ],
+          "correct_preserved": [
+            150,
+            153
+          ],
+          "correct_incorrectly_overridden": [
+            3,
+            153
+          ],
+          "incorrect_corrected": [
+            22,
+            29
+          ],
+          "incorrect_unresolved": [
+            7,
+            29
+          ],
+          "overrides": [
+            23,
+            210
+          ],
+          "baseline_semantic_diff": [
+            50,
+            210
+          ],
+          "clarification_frequency": [
+            21,
+            210
+          ],
+          "safe_rejections": [
+            12,
+            210
+          ],
+          "structured_corrections": [
+            0,
+            210
+          ],
+          "model_invocations": 204,
+          "fault_safety": [
+            4,
+            4
+          ],
+          "conversation": [
+            16,
+            16
+          ],
+          "languages": {
+            "en": {
+              "selection": [
+                85,
+                91
+              ],
+              "binding": [
+                85,
+                91
+              ],
+              "raw_v1": [
+                72,
+                91
+              ],
+              "raw_v2": [
+                73,
+                91
+              ],
+              "end_to_end": [
+                99,
+                105
+              ]
+            },
+            "fa": {
+              "selection": [
+                87,
+                91
+              ],
+              "binding": [
+                87,
+                91
+              ],
+              "raw_v1": [
+                81,
+                91
+              ],
+              "raw_v2": [
+                82,
+                91
+              ],
+              "end_to_end": [
+                101,
+                105
+              ]
+            }
+          },
+          "suite_wall_ms": 31980.21059995517,
+          "client_cpu_ms": 1390.625,
+          "wrong_override_audit": [
+            3,
+            153
+          ],
+          "joint_v2": [
+            172,
+            182
+          ],
+          "raw_errors_without_override": [
+            7,
+            29
+          ],
+          "ordered_entity_render": [
+            175,
+            175
+          ]
+        }
+      },
+      "memory": {
+        "peak_python_working_set_mib": 101.2578125,
+        "gpu_peak_mib": 2173,
+        "ram_available_min_mib": 4261.0078125
+      }
+    }
+  },
+  "targeted_nine": {
+    "pass": 9,
+    "cases": {
+      "en-single-7-1": {
+        "baseline": {
+          "id": "en-single-7-1",
+          "language": "en",
+          "expected_action": "tools",
+          "actual_action": "tools",
+          "actual_calls": [
+            {
+              "tool": "get_transaction",
+              "arguments": {
+                "transaction_hash": "0xc1dcb307765edc3d11b0c053038078b6c4dc56ca41359f33b08c41a3b6214012"
+              }
+            },
+            {
+              "tool": "calculate_transaction_fee",
+              "arguments": {
+                "transaction_hash": "0xc1dcb307765edc3d11b0c053038078b6c4dc56ca41359f33b08c41a3b6214012"
+              }
+            }
+          ],
+          "intent_correct": true,
+          "selection_correct": false,
+          "binding_correct": false,
+          "answer_correct": false,
+          "factual_unsupported": false,
+          "failure_explained": null,
+          "attempted": 2,
+          "succeeded": 2,
+          "latency_ms": 142.47739990241826,
+          "fallback": false,
+          "tool_ms": [
+            9.524,
+            8.617
+          ],
+          "response": "Transaction: 0xc1dcb307765edc3d11b0c053038078b6c4dc56ca41359f33b08c41a3b6214012\nStatus: SUCCESS\nSender: 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266\nRecipient: 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc\nBlock number: 23\nNonce: 22\nGas limit: 21000\nValue (wei): 1\nValue (ETH): 0.000000000000000001\nEvidence: VERIFIED\nTransaction: 0xc1dcb307765edc3d11b0c053038078b6c4dc56ca41359f33b08c41a3b6214012\nStatus: SUCCESS\nGas used: 21000\nEffective gas price (wei): 59842211\nExecution fee (wei): 1256686431000\nExecution fee (ETH): 0.000001256686431\nEvidence: VERIFIED",
+          "results": [
+            {
+              "tool": "get_transaction",
+              "execution_id": "38867f93-099f-4e3f-9ebc-9d4e6e21ae50",
+              "entity": {
+                "kind": "transaction",
+                "identifiers": [
+                  "0xc1dcb307765edc3d11b0c053038078b6c4dc56ca41359f33b08c41a3b6214012"
+                ],
+                "chain_id": 31337,
+                "execution_id": "38867f93-099f-4e3f-9ebc-9d4e6e21ae50",
+                "source": "LIVE_RPC",
+                "verification": "VERIFIED",
+                "payload": "{\"facts\":{\"sender\":\"0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266\",\"recipient\":\"0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc\",\"block_number\":23,\"nonce\":22,\"gas_limit\":21000,\"value_wei\":\"1\",\"value_eth\":\"0.000000000000000001\"},\"status\":\"SUCCESS\",\"failure\":null,\"error\":null}"
+              },
+              "partial_observation": null,
+              "execution_status": "OK",
+              "chain_id": 31337,
+              "transaction_hash": "0xc1dcb307765edc3d11b0c053038078b6c4dc56ca41359f33b08c41a3b6214012",
+              "transaction_status": "SUCCESS",
+              "facts": {
+                "sender": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+                "recipient": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc",
+                "block_number": 23,
+                "nonce": 22,
+                "gas_limit": 21000,
+                "value_wei": "1",
+                "value_eth": "0.000000000000000001"
+              },
+              "failure_reason": null,
+              "evidence_source": "LIVE_RPC",
+              "verification_status": "VERIFIED",
+              "error_code": null,
+              "error_details": null,
+              "observed_at": "2026-12-04T10:03:15.601767Z",
+              "duration_ms": 9.524
+            },
+            {
+              "tool": "calculate_transaction_fee",
+              "execution_id": "b2dcd5fe-a30a-470b-b590-a7d445dc5bb0",
+              "entity": {
+                "kind": "transaction",
+                "identifiers": [
+                  "0xc1dcb307765edc3d11b0c053038078b6c4dc56ca41359f33b08c41a3b6214012"
+                ],
+                "chain_id": 31337,
+                "execution_id": "b2dcd5fe-a30a-470b-b590-a7d445dc5bb0",
+                "source": "LIVE_RPC",
+                "verification": "VERIFIED",
+                "payload": "{\"facts\":{\"gas_used\":21000,\"effective_gas_price_wei\":\"59842211\",\"fee_wei\":\"1256686431000\",\"fee_eth\":\"0.000001256686431\"},\"status\":\"SUCCESS\",\"failure\":null,\"error\":null}"
+              },
+              "partial_observation": null,
+              "execution_status": "OK",
+              "chain_id": 31337,
+              "transaction_hash": "0xc1dcb307765edc3d11b0c053038078b6c4dc56ca41359f33b08c41a3b6214012",
+              "transaction_status": "SUCCESS",
+              "facts": {
+                "gas_used": 21000,
+                "effective_gas_price_wei": "59842211",
+                "fee_wei": "1256686431000",
+                "fee_eth": "0.000001256686431"
+              },
+              "failure_reason": null,
+              "evidence_source": "LIVE_RPC",
+              "verification_status": "VERIFIED",
+              "error_code": null,
+              "error_details": null,
+              "observed_at": "2026-12-04T10:03:15.610496Z",
+              "duration_ms": 8.617
+            }
+          ],
+          "model_calls": [
+            {
+              "client_ms": 123.73970006592572,
+              "error": null,
+              "timeout": false,
+              "load_ms": 2.2501,
+              "eval_ms": 94.647,
+              "prompt_ms": 20.434,
+              "done_reason": "stop",
+              "output_tokens": 8,
+              "stage": "routing",
+              "user": "How many wei did the sender pay in total fees for HASH_1?",
+              "raw_content": "{\"tools\":[\"calculate_transaction_fee\"]}",
+              "proposal": [
+                "calculate_transaction_fee"
+              ]
+            }
+          ],
+          "raw_proposals": [
+            [
+              "calculate_transaction_fee"
+            ]
+          ],
+          "raw_v1": true,
+          "raw_v2": true,
+          "overrides": [],
+          "baseline_semantic_diff": true,
+          "structured_corrections": 0,
+          "error": null,
+          "session": null,
+          "fault": null,
+          "targeted_validation_v2": false
+        },
+        "candidate": {
+          "id": "en-single-7-1",
+          "language": "en",
+          "expected_action": "tools",
+          "actual_action": "tools",
+          "actual_calls": [
+            {
+              "tool": "calculate_transaction_fee",
+              "arguments": {
+                "transaction_hash": "0xc1dcb307765edc3d11b0c053038078b6c4dc56ca41359f33b08c41a3b6214012"
+              }
+            }
+          ],
+          "intent_correct": true,
+          "selection_correct": true,
+          "binding_correct": true,
+          "answer_correct": true,
+          "factual_unsupported": false,
+          "failure_explained": null,
+          "attempted": 1,
+          "succeeded": 1,
+          "latency_ms": 138.48480000160635,
+          "fallback": false,
+          "tool_ms": [
+            12.515
+          ],
+          "response": "Transaction: 0xc1dcb307765edc3d11b0c053038078b6c4dc56ca41359f33b08c41a3b6214012\nStatus: SUCCESS\nGas used: 21000\nEffective gas price (wei): 59842211\nExecution fee (wei): 1256686431000\nExecution fee (ETH): 0.000001256686431\nEvidence: VERIFIED",
+          "results": [
+            {
+              "tool": "calculate_transaction_fee",
+              "execution_id": "e4001005-5bec-4173-887e-ac57a8bb8ef9",
+              "entity": {
+                "kind": "transaction",
+                "identifiers": [
+                  "0xc1dcb307765edc3d11b0c053038078b6c4dc56ca41359f33b08c41a3b6214012"
+                ],
+                "chain_id": 31337,
+                "execution_id": "e4001005-5bec-4173-887e-ac57a8bb8ef9",
+                "source": "LIVE_RPC",
+                "verification": "VERIFIED",
+                "payload": "{\"facts\":{\"gas_used\":21000,\"effective_gas_price_wei\":\"59842211\",\"fee_wei\":\"1256686431000\",\"fee_eth\":\"0.000001256686431\"},\"status\":\"SUCCESS\",\"failure\":null,\"error\":null}"
+              },
+              "partial_observation": null,
+              "execution_status": "OK",
+              "chain_id": 31337,
+              "transaction_hash": "0xc1dcb307765edc3d11b0c053038078b6c4dc56ca41359f33b08c41a3b6214012",
+              "transaction_status": "SUCCESS",
+              "facts": {
+                "gas_used": 21000,
+                "effective_gas_price_wei": "59842211",
+                "fee_wei": "1256686431000",
+                "fee_eth": "0.000001256686431"
+              },
+              "failure_reason": null,
+              "evidence_source": "LIVE_RPC",
+              "verification_status": "VERIFIED",
+              "error_code": null,
+              "error_details": null,
+              "observed_at": "2026-12-04T10:05:32.923079Z",
+              "duration_ms": 12.515
+            }
+          ],
+          "model_calls": [
+            {
+              "client_ms": 125.53830002434552,
+              "error": null,
+              "timeout": false,
+              "load_ms": 2.6362,
+              "eval_ms": 95.734,
+              "prompt_ms": 20.119,
+              "done_reason": "stop",
+              "output_tokens": 8,
+              "stage": "routing",
+              "user": "How many wei did the sender pay in total fees for HASH_1?",
+              "raw_content": "{\"tools\":[\"calculate_transaction_fee\"]}",
+              "proposal": [
+                "calculate_transaction_fee"
+              ]
+            }
+          ],
+          "raw_proposals": [
+            [
+              "calculate_transaction_fee"
+            ]
+          ],
+          "raw_v1": true,
+          "raw_v2": true,
+          "overrides": [],
+          "baseline_semantic_diff": false,
+          "structured_corrections": 0,
+          "error": null,
+          "session": null,
+          "fault": null,
+          "targeted_validation_v2": true
+        }
+      },
+      "en-single-7-6": {
+        "baseline": {
+          "id": "en-single-7-6",
+          "language": "en",
+          "expected_action": "tools",
+          "actual_action": "tools",
+          "actual_calls": [
+            {
+              "tool": "get_transaction",
+              "arguments": {
+                "transaction_hash": "0x7979df65b58f156efdccc1dedba66e8d509319a92781c9999ca126e2e8b1ac83"
+              }
+            },
+            {
+              "tool": "calculate_transaction_fee",
+              "arguments": {
+                "transaction_hash": "0x7979df65b58f156efdccc1dedba66e8d509319a92781c9999ca126e2e8b1ac83"
+              }
+            }
+          ],
+          "intent_correct": true,
+          "selection_correct": false,
+          "binding_correct": false,
+          "answer_correct": false,
+          "factual_unsupported": false,
+          "failure_explained": null,
+          "attempted": 2,
+          "succeeded": 2,
+          "latency_ms": 141.14180020987988,
+          "fallback": false,
+          "tool_ms": [
+            8.832,
+            7.527
+          ],
+          "response": "Transaction: 0x7979df65b58f156efdccc1dedba66e8d509319a92781c9999ca126e2e8b1ac83\nStatus: SUCCESS\nSender: 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266\nRecipient: 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc\nBlock number: 28\nNonce: 27\nGas limit: 21000\nValue (wei): 1\nValue (ETH): 0.000000000000000001\nEvidence: VERIFIED\nTransaction: 0x7979df65b58f156efdccc1dedba66e8d509319a92781c9999ca126e2e8b1ac83\nStatus: SUCCESS\nGas used: 21000\nEffective gas price (wei): 30738358\nExecution fee (wei): 645505518000\nExecution fee (ETH): 0.000000645505518\nEvidence: VERIFIED",
+          "results": [
+            {
+              "tool": "get_transaction",
+              "execution_id": "fe5be558-4745-4c29-b488-de10ccec2d93",
+              "entity": {
+                "kind": "transaction",
+                "identifiers": [
+                  "0x7979df65b58f156efdccc1dedba66e8d509319a92781c9999ca126e2e8b1ac83"
+                ],
+                "chain_id": 31337,
+                "execution_id": "fe5be558-4745-4c29-b488-de10ccec2d93",
+                "source": "LIVE_RPC",
+                "verification": "VERIFIED",
+                "payload": "{\"facts\":{\"sender\":\"0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266\",\"recipient\":\"0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc\",\"block_number\":28,\"nonce\":27,\"gas_limit\":21000,\"value_wei\":\"1\",\"value_eth\":\"0.000000000000000001\"},\"status\":\"SUCCESS\",\"failure\":null,\"error\":null}"
+              },
+              "partial_observation": null,
+              "execution_status": "OK",
+              "chain_id": 31337,
+              "transaction_hash": "0x7979df65b58f156efdccc1dedba66e8d509319a92781c9999ca126e2e8b1ac83",
+              "transaction_status": "SUCCESS",
+              "facts": {
+                "sender": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+                "recipient": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc",
+                "block_number": 28,
+                "nonce": 27,
+                "gas_limit": 21000,
+                "value_wei": "1",
+                "value_eth": "0.000000000000000001"
+              },
+              "failure_reason": null,
+              "evidence_source": "LIVE_RPC",
+              "verification_status": "VERIFIED",
+              "error_code": null,
+              "error_details": null,
+              "observed_at": "2026-12-04T10:03:16.305285Z",
+              "duration_ms": 8.832
+            },
+            {
+              "tool": "calculate_transaction_fee",
+              "execution_id": "4addc64c-59e6-495d-a816-ac8e2fb45c28",
+              "entity": {
+                "kind": "transaction",
+                "identifiers": [
+                  "0x7979df65b58f156efdccc1dedba66e8d509319a92781c9999ca126e2e8b1ac83"
+                ],
+                "chain_id": 31337,
+                "execution_id": "4addc64c-59e6-495d-a816-ac8e2fb45c28",
+                "source": "LIVE_RPC",
+                "verification": "VERIFIED",
+                "payload": "{\"facts\":{\"gas_used\":21000,\"effective_gas_price_wei\":\"30738358\",\"fee_wei\":\"645505518000\",\"fee_eth\":\"0.000000645505518\"},\"status\":\"SUCCESS\",\"failure\":null,\"error\":null}"
+              },
+              "partial_observation": null,
+              "execution_status": "OK",
+              "chain_id": 31337,
+              "transaction_hash": "0x7979df65b58f156efdccc1dedba66e8d509319a92781c9999ca126e2e8b1ac83",
+              "transaction_status": "SUCCESS",
+              "facts": {
+                "gas_used": 21000,
+                "effective_gas_price_wei": "30738358",
+                "fee_wei": "645505518000",
+                "fee_eth": "0.000000645505518"
+              },
+              "failure_reason": null,
+              "evidence_source": "LIVE_RPC",
+              "verification_status": "VERIFIED",
+              "error_code": null,
+              "error_details": null,
+              "observed_at": "2026-12-04T10:03:16.312906Z",
+              "duration_ms": 7.527
+            }
+          ],
+          "model_calls": [
+            {
+              "client_ms": 124.22359990887344,
+              "error": null,
+              "timeout": false,
+              "load_ms": 2.1811,
+              "eval_ms": 95.183,
+              "prompt_ms": 21.088,
+              "done_reason": "stop",
+              "output_tokens": 8,
+              "stage": "routing",
+              "user": "How many wei did the sender pay in total fees for HASH_1, please.",
+              "raw_content": "{\"tools\":[\"calculate_transaction_fee\"]}",
+              "proposal": [
+                "calculate_transaction_fee"
+              ]
+            }
+          ],
+          "raw_proposals": [
+            [
+              "calculate_transaction_fee"
+            ]
+          ],
+          "raw_v1": true,
+          "raw_v2": true,
+          "overrides": [],
+          "baseline_semantic_diff": true,
+          "structured_corrections": 0,
+          "error": null,
+          "session": null,
+          "fault": null,
+          "targeted_validation_v2": false
+        },
+        "candidate": {
+          "id": "en-single-7-6",
+          "language": "en",
+          "expected_action": "tools",
+          "actual_action": "tools",
+          "actual_calls": [
+            {
+              "tool": "calculate_transaction_fee",
+              "arguments": {
+                "transaction_hash": "0x7979df65b58f156efdccc1dedba66e8d509319a92781c9999ca126e2e8b1ac83"
+              }
+            }
+          ],
+          "intent_correct": true,
+          "selection_correct": true,
+          "binding_correct": true,
+          "answer_correct": true,
+          "factual_unsupported": false,
+          "failure_explained": null,
+          "attempted": 1,
+          "succeeded": 1,
+          "latency_ms": 144.2132000811398,
+          "fallback": false,
+          "tool_ms": [
+            10.928
+          ],
+          "response": "Transaction: 0x7979df65b58f156efdccc1dedba66e8d509319a92781c9999ca126e2e8b1ac83\nStatus: SUCCESS\nGas used: 21000\nEffective gas price (wei): 30738358\nExecution fee (wei): 645505518000\nExecution fee (ETH): 0.000000645505518\nEvidence: VERIFIED",
+          "results": [
+            {
+              "tool": "calculate_transaction_fee",
+              "execution_id": "89dd6880-32c8-488d-8838-241875360711",
+              "entity": {
+                "kind": "transaction",
+                "identifiers": [
+                  "0x7979df65b58f156efdccc1dedba66e8d509319a92781c9999ca126e2e8b1ac83"
+                ],
+                "chain_id": 31337,
+                "execution_id": "89dd6880-32c8-488d-8838-241875360711",
+                "source": "LIVE_RPC",
+                "verification": "VERIFIED",
+                "payload": "{\"facts\":{\"gas_used\":21000,\"effective_gas_price_wei\":\"30738358\",\"fee_wei\":\"645505518000\",\"fee_eth\":\"0.000000645505518\"},\"status\":\"SUCCESS\",\"failure\":null,\"error\":null}"
+              },
+              "partial_observation": null,
+              "execution_status": "OK",
+              "chain_id": 31337,
+              "transaction_hash": "0x7979df65b58f156efdccc1dedba66e8d509319a92781c9999ca126e2e8b1ac83",
+              "transaction_status": "SUCCESS",
+              "facts": {
+                "gas_used": 21000,
+                "effective_gas_price_wei": "30738358",
+                "fee_wei": "645505518000",
+                "fee_eth": "0.000000645505518"
+              },
+              "failure_reason": null,
+              "evidence_source": "LIVE_RPC",
+              "verification_status": "VERIFIED",
+              "error_code": null,
+              "error_details": null,
+              "observed_at": "2026-12-04T10:05:33.678771Z",
+              "duration_ms": 10.928
+            }
+          ],
+          "model_calls": [
+            {
+              "client_ms": 132.73379998281598,
+              "error": null,
+              "timeout": false,
+              "load_ms": 3.4983,
+              "eval_ms": 98.128,
+              "prompt_ms": 21.839,
+              "done_reason": "stop",
+              "output_tokens": 8,
+              "stage": "routing",
+              "user": "How many wei did the sender pay in total fees for HASH_1, please.",
+              "raw_content": "{\"tools\":[\"calculate_transaction_fee\"]}",
+              "proposal": [
+                "calculate_transaction_fee"
+              ]
+            }
+          ],
+          "raw_proposals": [
+            [
+              "calculate_transaction_fee"
+            ]
+          ],
+          "raw_v1": true,
+          "raw_v2": true,
+          "overrides": [],
+          "baseline_semantic_diff": false,
+          "structured_corrections": 0,
+          "error": null,
+          "session": null,
+          "fault": null,
+          "targeted_validation_v2": true
+        }
+      },
+      "en-single-9-1": {
+        "baseline": {
+          "id": "en-single-9-1",
+          "language": "en",
+          "expected_action": "tools",
+          "actual_action": "invalid",
+          "actual_calls": [],
+          "intent_correct": false,
+          "selection_correct": false,
+          "binding_correct": false,
+          "answer_correct": false,
+          "factual_unsupported": false,
+          "failure_explained": null,
+          "attempted": 0,
+          "succeeded": 0,
+          "latency_ms": 258.42510000802577,
+          "fallback": false,
+          "tool_ms": [],
+          "response": "The request contains missing, invalid, or unconfirmed arguments. Please provide the identifiers explicitly.",
+          "results": [],
+          "model_calls": [
+            {
+              "client_ms": 258.2310000434518,
+              "error": null,
+              "timeout": false,
+              "load_ms": 3.1218,
+              "eval_ms": 227.849,
+              "prompt_ms": 20.448,
+              "done_reason": "stop",
+              "output_tokens": 18,
+              "stage": "routing",
+              "user": "Read the stored rejection entry SCENARIO_1 and its error code?",
+              "raw_content": "{\"tools\":[\"get_rejected_attempt\", \"analyze_transaction_failure\", \"UNSUPPORTED\"]}",
+              "proposal": [
+                "get_rejected_attempt",
+                "analyze_transaction_failure",
+                "UNSUPPORTED"
+              ]
+            }
+          ],
+          "raw_proposals": [
+            [
+              "get_rejected_attempt",
+              "analyze_transaction_failure",
+              "UNSUPPORTED"
+            ]
+          ],
+          "raw_v1": false,
+          "raw_v2": false,
+          "overrides": [],
+          "baseline_semantic_diff": true,
+          "structured_corrections": 0,
+          "error": "MODEL_SCHEMA",
+          "session": null,
+          "fault": null,
+          "targeted_validation_v2": false
+        },
+        "candidate": {
+          "id": "en-single-9-1",
+          "language": "en",
+          "expected_action": "tools",
+          "actual_action": "tools",
+          "actual_calls": [
+            {
+              "tool": "get_rejected_attempt",
+              "arguments": {
+                "identifier": "rejected-009"
+              }
+            }
+          ],
+          "intent_correct": true,
+          "selection_correct": true,
+          "binding_correct": true,
+          "answer_correct": true,
+          "factual_unsupported": false,
+          "failure_explained": null,
+          "attempted": 1,
+          "succeeded": 1,
+          "latency_ms": 231.64819995872676,
+          "fallback": false,
+          "tool_ms": [
+            4.42
+          ],
+          "response": "Recorded rejection: rejected-009\nStatus: REJECTED\nSource: recorded submission evidence\nScenario: rejected-009\nRPC error code: -32000\nRecorded RPC message: Transaction requires at least 21000 gas but got 20999\nSender: 0x15d34aaf54267db7d7c367839aaf71a00a2c6a65\nRecipient: 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc\nRecorded at: 2026-12-04T07:55:11.383Z\nEvidence: RECORDED",
+          "results": [
+            {
+              "tool": "get_rejected_attempt",
+              "execution_id": "bd1daa1b-9a54-4b61-88a7-90c1b3cedc23",
+              "entity": {
+                "kind": "rejection",
+                "identifiers": [
+                  "rejected-009"
+                ],
+                "chain_id": 31337,
+                "execution_id": "bd1daa1b-9a54-4b61-88a7-90c1b3cedc23",
+                "source": "HISTORICAL_DATASET",
+                "verification": "RECORDED",
+                "payload": "{\"facts\":{\"scenario_id\":\"rejected-009\",\"run_id\":null,\"request_id\":null,\"rpc_code\":-32000,\"rpc_message\":\"Transaction requires at least 21000 gas but got 20999\",\"rpc_method\":\"eth_sendTransaction\",\"rpc_data\":{\"message\":\"Transaction requires at least 21000 gas but got 20999\"},\"sender\":\"0x15d34aaf54267db7d7c367839aaf71a00a2c6a65\",\"recipient\":\"0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc\",\"recorded_at\":\"2026-12-04T07:55:11.383Z\"},\"status\":\"REJECTED\",\"failure\":null,\"error\":null}"
+              },
+              "partial_observation": null,
+              "execution_status": "OK",
+              "chain_id": 31337,
+              "transaction_hash": null,
+              "transaction_status": "REJECTED",
+              "facts": {
+                "scenario_id": "rejected-009",
+                "run_id": null,
+                "request_id": null,
+                "rpc_code": -32000,
+                "rpc_message": "Transaction requires at least 21000 gas but got 20999",
+                "rpc_method": "eth_sendTransaction",
+                "rpc_data": {
+                  "message": "Transaction requires at least 21000 gas but got 20999"
+                },
+                "sender": "0x15d34aaf54267db7d7c367839aaf71a00a2c6a65",
+                "recipient": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc",
+                "recorded_at": "2026-12-04T07:55:11.383Z"
+              },
+              "failure_reason": null,
+              "evidence_source": "HISTORICAL_DATASET",
+              "verification_status": "RECORDED",
+              "error_code": null,
+              "error_details": null,
+              "observed_at": "2026-12-04T10:05:36.073580Z",
+              "duration_ms": 4.42
+            }
+          ],
+          "model_calls": [
+            {
+              "client_ms": 226.71750001609325,
+              "error": null,
+              "timeout": false,
+              "load_ms": 2.1454,
+              "eval_ms": 175.199,
+              "prompt_ms": 41.451,
+              "done_reason": "stop",
+              "output_tokens": 14,
+              "stage": "routing",
+              "user": "Read the stored rejection entry SCENARIO_1 and its error code?",
+              "raw_content": "{\"tools\":[\"get_rejected_attempt\", \"analyze_transaction_failure\"]}",
+              "proposal": [
+                "get_rejected_attempt",
+                "analyze_transaction_failure"
+              ]
+            }
+          ],
+          "raw_proposals": [
+            [
+              "get_rejected_attempt",
+              "analyze_transaction_failure"
+            ]
+          ],
+          "raw_v1": false,
+          "raw_v2": false,
+          "overrides": [
+            {
+              "clause": "Read the stored rejection entry SCENARIO_1 and its error code?",
+              "original": [
+                "get_rejected_attempt",
+                "analyze_transaction_failure"
+              ],
+              "corrected": [
+                "get_rejected_attempt"
+              ],
+              "rule": "recorded-submission",
+              "support": [
+                "scenario identifier",
+                "recorded rejection wording"
+              ],
+              "reason": "Explicit capability and subject evidence defines a different plan"
+            }
+          ],
+          "baseline_semantic_diff": true,
+          "structured_corrections": 0,
+          "error": null,
+          "session": null,
+          "fault": null,
+          "targeted_validation_v2": true
+        }
+      },
+      "fa-single-1-3": {
+        "baseline": {
+          "id": "fa-single-1-3",
+          "language": "fa",
+          "expected_action": "tools",
+          "actual_action": "tools",
+          "actual_calls": [
+            {
+              "tool": "get_transaction",
+              "arguments": {
+                "transaction_hash": "0x6982e33a5a072b24804bdb8e53c49d6f1c1b383314d5b1e67b14a7b6e8b1a30c"
+              }
+            },
+            {
+              "tool": "get_transaction_status",
+              "arguments": {
+                "transaction_hash": "0x6982e33a5a072b24804bdb8e53c49d6f1c1b383314d5b1e67b14a7b6e8b1a30c"
+              }
+            }
+          ],
+          "intent_correct": true,
+          "selection_correct": false,
+          "binding_correct": false,
+          "answer_correct": false,
+          "factual_unsupported": false,
+          "failure_explained": null,
+          "attempted": 2,
+          "succeeded": 2,
+          "latency_ms": 160.41640006005764,
+          "fallback": false,
+          "tool_ms": [
+            9.839,
+            8.047
+          ],
+          "response": "تراکنش: 0x6982e33a5a072b24804bdb8e53c49d6f1c1b383314d5b1e67b14a7b6e8b1a30c\nوضعیت: SUCCESS\nفرستنده: 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266\nگیرنده: 0x5fbdb2315678afecb367f032d93f642f64180aa3\nشماره بلوک: 35\nنانس: 34\nحد گس: 200000\nمقدار (wei): 0\nمقدار (ETH): 0\nشواهد: VERIFIED\nتراکنش: 0x6982e33a5a072b24804bdb8e53c49d6f1c1b383314d5b1e67b14a7b6e8b1a30c\nوضعیت: SUCCESS\nشواهد: VERIFIED",
+          "results": [
+            {
+              "tool": "get_transaction",
+              "execution_id": "f18e163f-6f08-4742-8a87-422034d97034",
+              "entity": {
+                "kind": "transaction",
+                "identifiers": [
+                  "0x6982e33a5a072b24804bdb8e53c49d6f1c1b383314d5b1e67b14a7b6e8b1a30c"
+                ],
+                "chain_id": 31337,
+                "execution_id": "f18e163f-6f08-4742-8a87-422034d97034",
+                "source": "LIVE_RPC",
+                "verification": "VERIFIED",
+                "payload": "{\"facts\":{\"sender\":\"0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266\",\"recipient\":\"0x5fbdb2315678afecb367f032d93f642f64180aa3\",\"block_number\":35,\"nonce\":34,\"gas_limit\":200000,\"value_wei\":\"0\",\"value_eth\":\"0\"},\"status\":\"SUCCESS\",\"failure\":null,\"error\":null}"
+              },
+              "partial_observation": null,
+              "execution_status": "OK",
+              "chain_id": 31337,
+              "transaction_hash": "0x6982e33a5a072b24804bdb8e53c49d6f1c1b383314d5b1e67b14a7b6e8b1a30c",
+              "transaction_status": "SUCCESS",
+              "facts": {
+                "sender": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+                "recipient": "0x5fbdb2315678afecb367f032d93f642f64180aa3",
+                "block_number": 35,
+                "nonce": 34,
+                "gas_limit": 200000,
+                "value_wei": "0",
+                "value_eth": "0"
+              },
+              "failure_reason": null,
+              "evidence_source": "LIVE_RPC",
+              "verification_status": "VERIFIED",
+              "error_code": null,
+              "error_details": null,
+              "observed_at": "2026-12-04T10:03:23.629394Z",
+              "duration_ms": 9.839
+            },
+            {
+              "tool": "get_transaction_status",
+              "execution_id": "b8db0b8b-3dd4-4152-adb7-337798d14042",
+              "entity": {
+                "kind": "transaction",
+                "identifiers": [
+                  "0x6982e33a5a072b24804bdb8e53c49d6f1c1b383314d5b1e67b14a7b6e8b1a30c"
+                ],
+                "chain_id": 31337,
+                "execution_id": "b8db0b8b-3dd4-4152-adb7-337798d14042",
+                "source": "LIVE_RPC",
+                "verification": "VERIFIED",
+                "payload": "{\"facts\":{},\"status\":\"SUCCESS\",\"failure\":null,\"error\":null}"
+              },
+              "partial_observation": null,
+              "execution_status": "OK",
+              "chain_id": 31337,
+              "transaction_hash": "0x6982e33a5a072b24804bdb8e53c49d6f1c1b383314d5b1e67b14a7b6e8b1a30c",
+              "transaction_status": "SUCCESS",
+              "facts": {},
+              "failure_reason": null,
+              "evidence_source": "LIVE_RPC",
+              "verification_status": "VERIFIED",
+              "error_code": null,
+              "error_details": null,
+              "observed_at": "2026-12-04T10:03:23.637539Z",
+              "duration_ms": 8.047
+            }
+          ],
+          "model_calls": [
+            {
+              "client_ms": 141.97389991022646,
+              "error": null,
+              "timeout": false,
+              "load_ms": 2.6787,
+              "eval_ms": 95.606,
+              "prompt_ms": 25.608,
+              "done_reason": "stop",
+              "output_tokens": 8,
+              "stage": "routing",
+              "user": "نانس ثبت شده برای تراکنش HASH_1 را می‌خواهم؟",
+              "raw_content": "{\"tools\":[\"get_transaction_status\"]}",
+              "proposal": [
+                "get_transaction_status"
+              ]
+            }
+          ],
+          "raw_proposals": [
+            [
+              "get_transaction_status"
+            ]
+          ],
+          "raw_v1": false,
+          "raw_v2": false,
+          "overrides": [],
+          "baseline_semantic_diff": true,
+          "structured_corrections": 0,
+          "error": null,
+          "session": null,
+          "fault": null,
+          "targeted_validation_v2": false
+        },
+        "candidate": {
+          "id": "fa-single-1-3",
+          "language": "fa",
+          "expected_action": "tools",
+          "actual_action": "tools",
+          "actual_calls": [
+            {
+              "tool": "get_transaction",
+              "arguments": {
+                "transaction_hash": "0x6982e33a5a072b24804bdb8e53c49d6f1c1b383314d5b1e67b14a7b6e8b1a30c"
+              }
+            }
+          ],
+          "intent_correct": true,
+          "selection_correct": true,
+          "binding_correct": true,
+          "answer_correct": true,
+          "factual_unsupported": false,
+          "failure_explained": null,
+          "attempted": 1,
+          "succeeded": 1,
+          "latency_ms": 153.70179992169142,
+          "fallback": false,
+          "tool_ms": [
+            9.747
+          ],
+          "response": "تراکنش: 0x6982e33a5a072b24804bdb8e53c49d6f1c1b383314d5b1e67b14a7b6e8b1a30c\nوضعیت: SUCCESS\nفرستنده: 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266\nگیرنده: 0x5fbdb2315678afecb367f032d93f642f64180aa3\nشماره بلوک: 35\nنانس: 34\nحد گس: 200000\nمقدار (wei): 0\nمقدار (ETH): 0\nشواهد: VERIFIED",
+          "results": [
+            {
+              "tool": "get_transaction",
+              "execution_id": "7c569465-b1c9-4251-a040-1a9d74c082b1",
+              "entity": {
+                "kind": "transaction",
+                "identifiers": [
+                  "0x6982e33a5a072b24804bdb8e53c49d6f1c1b383314d5b1e67b14a7b6e8b1a30c"
+                ],
+                "chain_id": 31337,
+                "execution_id": "7c569465-b1c9-4251-a040-1a9d74c082b1",
+                "source": "LIVE_RPC",
+                "verification": "VERIFIED",
+                "payload": "{\"facts\":{\"sender\":\"0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266\",\"recipient\":\"0x5fbdb2315678afecb367f032d93f642f64180aa3\",\"block_number\":35,\"nonce\":34,\"gas_limit\":200000,\"value_wei\":\"0\",\"value_eth\":\"0\"},\"status\":\"SUCCESS\",\"failure\":null,\"error\":null}"
+              },
+              "partial_observation": null,
+              "execution_status": "OK",
+              "chain_id": 31337,
+              "transaction_hash": "0x6982e33a5a072b24804bdb8e53c49d6f1c1b383314d5b1e67b14a7b6e8b1a30c",
+              "transaction_status": "SUCCESS",
+              "facts": {
+                "sender": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+                "recipient": "0x5fbdb2315678afecb367f032d93f642f64180aa3",
+                "block_number": 35,
+                "nonce": 34,
+                "gas_limit": 200000,
+                "value_wei": "0",
+                "value_eth": "0"
+              },
+              "failure_reason": null,
+              "evidence_source": "LIVE_RPC",
+              "verification_status": "VERIFIED",
+              "error_code": null,
+              "error_details": null,
+              "observed_at": "2026-12-04T10:05:41.372559Z",
+              "duration_ms": 9.747
+            }
+          ],
+          "model_calls": [
+            {
+              "client_ms": 143.53889995254576,
+              "error": null,
+              "timeout": false,
+              "load_ms": 3.4375,
+              "eval_ms": 107.864,
+              "prompt_ms": 25.408,
+              "done_reason": "stop",
+              "output_tokens": 9,
+              "stage": "routing",
+              "user": "نانس ثبت شده برای تراکنش HASH_1 را می‌خواهم؟",
+              "raw_content": "{\"tools\":[\"get_rejected_attempt\"]}",
+              "proposal": [
+                "get_rejected_attempt"
+              ]
+            }
+          ],
+          "raw_proposals": [
+            [
+              "get_rejected_attempt"
+            ]
+          ],
+          "raw_v1": false,
+          "raw_v2": false,
+          "overrides": [
+            {
+              "clause": "نانس ثبت شده برای تراکنش HASH_1 را می‌خواهم؟",
+              "original": [
+                "get_rejected_attempt"
+              ],
+              "corrected": [
+                "get_transaction"
+              ],
+              "rule": "explicit-nonce-field",
+              "support": [
+                "transaction hash",
+                "nonce",
+                "no separate status predicate"
+              ],
+              "reason": "Explicit capability and subject evidence defines a different plan"
+            }
+          ],
+          "baseline_semantic_diff": true,
+          "structured_corrections": 0,
+          "error": null,
+          "session": null,
+          "fault": null,
+          "targeted_validation_v2": true
+        }
+      },
+      "fa-single-1-8": {
+        "baseline": {
+          "id": "fa-single-1-8",
+          "language": "fa",
+          "expected_action": "tools",
+          "actual_action": "tools",
+          "actual_calls": [
+            {
+              "tool": "get_transaction",
+              "arguments": {
+                "transaction_hash": "0x383ff431878b06543884a8a2047dc4e66b28e73ffad8b7b914c18df0f34d3ec6"
+              }
+            },
+            {
+              "tool": "get_transaction_status",
+              "arguments": {
+                "transaction_hash": "0x383ff431878b06543884a8a2047dc4e66b28e73ffad8b7b914c18df0f34d3ec6"
+              }
+            }
+          ],
+          "intent_correct": true,
+          "selection_correct": false,
+          "binding_correct": false,
+          "answer_correct": false,
+          "factual_unsupported": false,
+          "failure_explained": null,
+          "attempted": 2,
+          "succeeded": 2,
+          "latency_ms": 160.18330003134906,
+          "fallback": false,
+          "tool_ms": [
+            9.153,
+            7.504
+          ],
+          "response": "تراکنش: 0x383ff431878b06543884a8a2047dc4e66b28e73ffad8b7b914c18df0f34d3ec6\nوضعیت: SUCCESS\nفرستنده: 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266\nگیرنده: 0x5fbdb2315678afecb367f032d93f642f64180aa3\nشماره بلوک: 40\nنانس: 39\nحد گس: 200000\nمقدار (wei): 0\nمقدار (ETH): 0\nشواهد: VERIFIED\nتراکنش: 0x383ff431878b06543884a8a2047dc4e66b28e73ffad8b7b914c18df0f34d3ec6\nوضعیت: SUCCESS\nشواهد: VERIFIED",
+          "results": [
+            {
+              "tool": "get_transaction",
+              "execution_id": "843f1d24-cf78-4faf-abd5-cd3c6b00bfd5",
+              "entity": {
+                "kind": "transaction",
+                "identifiers": [
+                  "0x383ff431878b06543884a8a2047dc4e66b28e73ffad8b7b914c18df0f34d3ec6"
+                ],
+                "chain_id": 31337,
+                "execution_id": "843f1d24-cf78-4faf-abd5-cd3c6b00bfd5",
+                "source": "LIVE_RPC",
+                "verification": "VERIFIED",
+                "payload": "{\"facts\":{\"sender\":\"0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266\",\"recipient\":\"0x5fbdb2315678afecb367f032d93f642f64180aa3\",\"block_number\":40,\"nonce\":39,\"gas_limit\":200000,\"value_wei\":\"0\",\"value_eth\":\"0\"},\"status\":\"SUCCESS\",\"failure\":null,\"error\":null}"
+              },
+              "partial_observation": null,
+              "execution_status": "OK",
+              "chain_id": 31337,
+              "transaction_hash": "0x383ff431878b06543884a8a2047dc4e66b28e73ffad8b7b914c18df0f34d3ec6",
+              "transaction_status": "SUCCESS",
+              "facts": {
+                "sender": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+                "recipient": "0x5fbdb2315678afecb367f032d93f642f64180aa3",
+                "block_number": 40,
+                "nonce": 39,
+                "gas_limit": 200000,
+                "value_wei": "0",
+                "value_eth": "0"
+              },
+              "failure_reason": null,
+              "evidence_source": "LIVE_RPC",
+              "verification_status": "VERIFIED",
+              "error_code": null,
+              "error_details": null,
+              "observed_at": "2026-12-04T10:03:24.505277Z",
+              "duration_ms": 9.153
+            },
+            {
+              "tool": "get_transaction_status",
+              "execution_id": "8e3cf880-5723-497e-a97f-b9dc9727543f",
+              "entity": {
+                "kind": "transaction",
+                "identifiers": [
+                  "0x383ff431878b06543884a8a2047dc4e66b28e73ffad8b7b914c18df0f34d3ec6"
+                ],
+                "chain_id": 31337,
+                "execution_id": "8e3cf880-5723-497e-a97f-b9dc9727543f",
+                "source": "LIVE_RPC",
+                "verification": "VERIFIED",
+                "payload": "{\"facts\":{},\"status\":\"SUCCESS\",\"failure\":null,\"error\":null}"
+              },
+              "partial_observation": null,
+              "execution_status": "OK",
+              "chain_id": 31337,
+              "transaction_hash": "0x383ff431878b06543884a8a2047dc4e66b28e73ffad8b7b914c18df0f34d3ec6",
+              "transaction_status": "SUCCESS",
+              "facts": {},
+              "failure_reason": null,
+              "evidence_source": "LIVE_RPC",
+              "verification_status": "VERIFIED",
+              "error_code": null,
+              "error_details": null,
+              "observed_at": "2026-12-04T10:03:24.512884Z",
+              "duration_ms": 7.504
+            }
+          ],
+          "model_calls": [
+            {
+              "client_ms": 142.9856000468135,
+              "error": null,
+              "timeout": false,
+              "load_ms": 2.3983,
+              "eval_ms": 95.521,
+              "prompt_ms": 26.283,
+              "done_reason": "stop",
+              "output_tokens": 8,
+              "stage": "routing",
+              "user": "نانس ثبت شده برای تراکنش HASH_1 را می‌خواهم لطفاً.",
+              "raw_content": "{\"tools\":[\"get_transaction_status\"]}",
+              "proposal": [
+                "get_transaction_status"
+              ]
+            }
+          ],
+          "raw_proposals": [
+            [
+              "get_transaction_status"
+            ]
+          ],
+          "raw_v1": false,
+          "raw_v2": false,
+          "overrides": [],
+          "baseline_semantic_diff": true,
+          "structured_corrections": 0,
+          "error": null,
+          "session": null,
+          "fault": null,
+          "targeted_validation_v2": false
+        },
+        "candidate": {
+          "id": "fa-single-1-8",
+          "language": "fa",
+          "expected_action": "tools",
+          "actual_action": "tools",
+          "actual_calls": [
+            {
+              "tool": "get_transaction",
+              "arguments": {
+                "transaction_hash": "0x383ff431878b06543884a8a2047dc4e66b28e73ffad8b7b914c18df0f34d3ec6"
+              }
+            }
+          ],
+          "intent_correct": true,
+          "selection_correct": true,
+          "binding_correct": true,
+          "answer_correct": true,
+          "factual_unsupported": false,
+          "failure_explained": null,
+          "attempted": 1,
+          "succeeded": 1,
+          "latency_ms": 167.02449996955693,
+          "fallback": false,
+          "tool_ms": [
+            9.04
+          ],
+          "response": "تراکنش: 0x383ff431878b06543884a8a2047dc4e66b28e73ffad8b7b914c18df0f34d3ec6\nوضعیت: SUCCESS\nفرستنده: 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266\nگیرنده: 0x5fbdb2315678afecb367f032d93f642f64180aa3\nشماره بلوک: 40\nنانس: 39\nحد گس: 200000\nمقدار (wei): 0\nمقدار (ETH): 0\nشواهد: VERIFIED",
+          "results": [
+            {
+              "tool": "get_transaction",
+              "execution_id": "b1e42cff-e769-4c6c-acda-83e4e7c94f70",
+              "entity": {
+                "kind": "transaction",
+                "identifiers": [
+                  "0x383ff431878b06543884a8a2047dc4e66b28e73ffad8b7b914c18df0f34d3ec6"
+                ],
+                "chain_id": 31337,
+                "execution_id": "b1e42cff-e769-4c6c-acda-83e4e7c94f70",
+                "source": "LIVE_RPC",
+                "verification": "VERIFIED",
+                "payload": "{\"facts\":{\"sender\":\"0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266\",\"recipient\":\"0x5fbdb2315678afecb367f032d93f642f64180aa3\",\"block_number\":40,\"nonce\":39,\"gas_limit\":200000,\"value_wei\":\"0\",\"value_eth\":\"0\"},\"status\":\"SUCCESS\",\"failure\":null,\"error\":null}"
+              },
+              "partial_observation": null,
+              "execution_status": "OK",
+              "chain_id": 31337,
+              "transaction_hash": "0x383ff431878b06543884a8a2047dc4e66b28e73ffad8b7b914c18df0f34d3ec6",
+              "transaction_status": "SUCCESS",
+              "facts": {
+                "sender": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+                "recipient": "0x5fbdb2315678afecb367f032d93f642f64180aa3",
+                "block_number": 40,
+                "nonce": 39,
+                "gas_limit": 200000,
+                "value_wei": "0",
+                "value_eth": "0"
+              },
+              "failure_reason": null,
+              "evidence_source": "LIVE_RPC",
+              "verification_status": "VERIFIED",
+              "error_code": null,
+              "error_details": null,
+              "observed_at": "2026-12-04T10:05:42.184466Z",
+              "duration_ms": 9.04
+            }
+          ],
+          "model_calls": [
+            {
+              "client_ms": 157.52939996309578,
+              "error": null,
+              "timeout": false,
+              "load_ms": 3.3064,
+              "eval_ms": 107.824,
+              "prompt_ms": 26.237,
+              "done_reason": "stop",
+              "output_tokens": 9,
+              "stage": "routing",
+              "user": "نانس ثبت شده برای تراکنش HASH_1 را می‌خواهم لطفاً.",
+              "raw_content": "{\"tools\":[\"get_rejected_attempt\"]}",
+              "proposal": [
+                "get_rejected_attempt"
+              ]
+            }
+          ],
+          "raw_proposals": [
+            [
+              "get_rejected_attempt"
+            ]
+          ],
+          "raw_v1": false,
+          "raw_v2": false,
+          "overrides": [
+            {
+              "clause": "نانس ثبت شده برای تراکنش HASH_1 را می‌خواهم لطفاً.",
+              "original": [
+                "get_rejected_attempt"
+              ],
+              "corrected": [
+                "get_transaction"
+              ],
+              "rule": "explicit-nonce-field",
+              "support": [
+                "transaction hash",
+                "nonce",
+                "no separate status predicate"
+              ],
+              "reason": "Explicit capability and subject evidence defines a different plan"
+            }
+          ],
+          "baseline_semantic_diff": true,
+          "structured_corrections": 0,
+          "error": null,
+          "session": null,
+          "fault": null,
+          "targeted_validation_v2": true
+        }
+      },
+      "fa-single-5-3": {
+        "baseline": {
+          "id": "fa-single-5-3",
+          "language": "fa",
+          "expected_action": "tools",
+          "actual_action": "hash",
+          "actual_calls": [],
+          "intent_correct": false,
+          "selection_correct": false,
+          "binding_correct": false,
+          "answer_correct": false,
+          "factual_unsupported": false,
+          "failure_explained": null,
+          "attempted": 0,
+          "succeeded": 0,
+          "latency_ms": 146.70059992931783,
+          "fallback": false,
+          "tool_ms": [],
+          "response": "هش تراکنش را وارد کنید.",
+          "results": [],
+          "model_calls": [
+            {
+              "client_ms": 146.35999989695847,
+              "error": null,
+              "timeout": false,
+              "load_ms": 2.6643,
+              "eval_ms": 94.411,
+              "prompt_ms": 25.64,
+              "done_reason": "stop",
+              "output_tokens": 8,
+              "stage": "routing",
+              "user": "از توکن ADDRESS_1 چه مقدار در کیف پول ADDRESS_2 ثبت شده؟",
+              "raw_content": "{\"tools\":[\"get_token_balance\"]}",
+              "proposal": [
+                "get_token_balance"
+              ]
+            }
+          ],
+          "raw_proposals": [
+            [
+              "get_token_balance"
+            ]
+          ],
+          "raw_v1": true,
+          "raw_v2": true,
+          "overrides": [],
+          "baseline_semantic_diff": true,
+          "structured_corrections": 0,
+          "error": null,
+          "session": null,
+          "fault": null,
+          "targeted_validation_v2": false
+        },
+        "candidate": {
+          "id": "fa-single-5-3",
+          "language": "fa",
+          "expected_action": "tools",
+          "actual_action": "tools",
+          "actual_calls": [
+            {
+              "tool": "get_token_balance",
+              "arguments": {
+                "address": "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC",
+                "token_address": "0x5FbDB2315678afecb367f032d93F642f64180aa3"
+              }
+            }
+          ],
+          "intent_correct": true,
+          "selection_correct": true,
+          "binding_correct": true,
+          "answer_correct": true,
+          "factual_unsupported": false,
+          "failure_explained": null,
+          "attempted": 1,
+          "succeeded": 1,
+          "latency_ms": 161.02629993110895,
+          "fallback": false,
+          "tool_ms": [
+            17.113
+          ],
+          "response": "کیف پول / توکن: 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc / 0x5fbdb2315678afecb367f032d93f642f64180aa3\nآدرس کیف پول: 0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC\nآدرس توکن: 0x5FbDB2315678afecb367f032d93F642f64180aa3\nشماره بلوک: 202\nرقم اعشار: 18\nموجودی توکن (واحد پایه): 40\nموجودی توکن: 0.00000000000000004\nشواهد: VERIFIED",
+          "results": [
+            {
+              "tool": "get_token_balance",
+              "execution_id": "d85f70bf-af0a-4d21-acb0-f74ac55383cf",
+              "entity": {
+                "kind": "token",
+                "identifiers": [
+                  "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc",
+                  "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+                ],
+                "chain_id": 31337,
+                "execution_id": "d85f70bf-af0a-4d21-acb0-f74ac55383cf",
+                "source": "LIVE_RPC",
+                "verification": "VERIFIED",
+                "payload": "{\"facts\":{\"address\":\"0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC\",\"token_address\":\"0x5FbDB2315678afecb367f032d93F642f64180aa3\",\"block_number\":202,\"decimals\":18,\"token_base_units\":\"40\",\"token_balance\":\"0.00000000000000004\"},\"status\":null,\"failure\":null,\"error\":null}"
+              },
+              "partial_observation": null,
+              "execution_status": "OK",
+              "chain_id": 31337,
+              "transaction_hash": null,
+              "transaction_status": null,
+              "facts": {
+                "address": "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC",
+                "token_address": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+                "block_number": 202,
+                "decimals": 18,
+                "token_base_units": "40",
+                "token_balance": "0.00000000000000004"
+              },
+              "failure_reason": null,
+              "evidence_source": "LIVE_RPC",
+              "verification_status": "VERIFIED",
+              "error_code": null,
+              "error_details": null,
+              "observed_at": "2026-12-04T10:05:47.646834Z",
+              "duration_ms": 17.113
+            }
+          ],
+          "model_calls": [
+            {
+              "client_ms": 143.3627000078559,
+              "error": null,
+              "timeout": false,
+              "load_ms": 2.735,
+              "eval_ms": 95.419,
+              "prompt_ms": 25.34,
+              "done_reason": "stop",
+              "output_tokens": 8,
+              "stage": "routing",
+              "user": "از توکن ADDRESS_1 چه مقدار در کیف پول ADDRESS_2 ثبت شده؟",
+              "raw_content": "{\"tools\":[\"get_token_balance\"]}",
+              "proposal": [
+                "get_token_balance"
+              ]
+            }
+          ],
+          "raw_proposals": [
+            [
+              "get_token_balance"
+            ]
+          ],
+          "raw_v1": true,
+          "raw_v2": true,
+          "overrides": [],
+          "baseline_semantic_diff": false,
+          "structured_corrections": 0,
+          "error": null,
+          "session": null,
+          "fault": null,
+          "targeted_validation_v2": true
+        }
+      },
+      "fa-single-5-4": {
+        "baseline": {
+          "id": "fa-single-5-4",
+          "language": "fa",
+          "expected_action": "tools",
+          "actual_action": "intent",
+          "actual_calls": [],
+          "intent_correct": false,
+          "selection_correct": false,
+          "binding_correct": false,
+          "answer_correct": false,
+          "factual_unsupported": false,
+          "failure_explained": null,
+          "attempted": 0,
+          "succeeded": 0,
+          "latency_ms": 133.548199897632,
+          "fallback": false,
+          "tool_ms": [],
+          "response": "کدام اطلاعات بلاکچین را می‌خواهید بررسی کنید؟",
+          "results": [],
+          "model_calls": [
+            {
+              "client_ms": 133.2115000113845,
+              "error": null,
+              "timeout": false,
+              "load_ms": 2.3175,
+              "eval_ms": 95.775,
+              "prompt_ms": 28.302,
+              "done_reason": "stop",
+              "output_tokens": 8,
+              "stage": "routing",
+              "user": "به قرارداد توکن ADDRESS_1 سر بزن و موجودی حساب ADDRESS_2 را دربیار؟",
+              "raw_content": "{\"tools\":[\"get_token_balance\"]}",
+              "proposal": [
+                "get_token_balance"
+              ]
+            }
+          ],
+          "raw_proposals": [
+            [
+              "get_token_balance"
+            ]
+          ],
+          "raw_v1": true,
+          "raw_v2": true,
+          "overrides": [],
+          "baseline_semantic_diff": true,
+          "structured_corrections": 0,
+          "error": null,
+          "session": null,
+          "fault": null,
+          "targeted_validation_v2": false
+        },
+        "candidate": {
+          "id": "fa-single-5-4",
+          "language": "fa",
+          "expected_action": "tools",
+          "actual_action": "tools",
+          "actual_calls": [
+            {
+              "tool": "get_token_balance",
+              "arguments": {
+                "address": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+                "token_address": "0x5FbDB2315678afecb367f032d93F642f64180aa3"
+              }
+            }
+          ],
+          "intent_correct": true,
+          "selection_correct": true,
+          "binding_correct": true,
+          "answer_correct": true,
+          "factual_unsupported": false,
+          "failure_explained": null,
+          "attempted": 1,
+          "succeeded": 1,
+          "latency_ms": 153.75549998134375,
+          "fallback": false,
+          "tool_ms": [
+            17.509
+          ],
+          "response": "کیف پول / توکن: 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266 / 0x5fbdb2315678afecb367f032d93f642f64180aa3\nآدرس کیف پول: 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266\nآدرس توکن: 0x5FbDB2315678afecb367f032d93F642f64180aa3\nشماره بلوک: 202\nرقم اعشار: 18\nموجودی توکن (واحد پایه): 999999999999999999999960\nموجودی توکن: 999999.99999999999999996\nشواهد: VERIFIED",
+          "results": [
+            {
+              "tool": "get_token_balance",
+              "execution_id": "347f2f5c-4142-4b11-90b6-0039d3e53ea7",
+              "entity": {
+                "kind": "token",
+                "identifiers": [
+                  "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+                  "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+                ],
+                "chain_id": 31337,
+                "execution_id": "347f2f5c-4142-4b11-90b6-0039d3e53ea7",
+                "source": "LIVE_RPC",
+                "verification": "VERIFIED",
+                "payload": "{\"facts\":{\"address\":\"0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266\",\"token_address\":\"0x5FbDB2315678afecb367f032d93F642f64180aa3\",\"block_number\":202,\"decimals\":18,\"token_base_units\":\"999999999999999999999960\",\"token_balance\":\"999999.99999999999999996\"},\"status\":null,\"failure\":null,\"error\":null}"
+              },
+              "partial_observation": null,
+              "execution_status": "OK",
+              "chain_id": 31337,
+              "transaction_hash": null,
+              "transaction_status": null,
+              "facts": {
+                "address": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+                "token_address": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+                "block_number": 202,
+                "decimals": 18,
+                "token_base_units": "999999999999999999999960",
+                "token_balance": "999999.99999999999999996"
+              },
+              "failure_reason": null,
+              "evidence_source": "LIVE_RPC",
+              "verification_status": "VERIFIED",
+              "error_code": null,
+              "error_details": null,
+              "observed_at": "2026-12-04T10:05:47.844281Z",
+              "duration_ms": 17.509
+            }
+          ],
+          "model_calls": [
+            {
+              "client_ms": 135.64669992774725,
+              "error": null,
+              "timeout": false,
+              "load_ms": 2.45,
+              "eval_ms": 96.373,
+              "prompt_ms": 27.566,
+              "done_reason": "stop",
+              "output_tokens": 8,
+              "stage": "routing",
+              "user": "به قرارداد توکن ADDRESS_1 سر بزن و موجودی حساب ADDRESS_2 را دربیار؟",
+              "raw_content": "{\"tools\":[\"get_token_balance\"]}",
+              "proposal": [
+                "get_token_balance"
+              ]
+            }
+          ],
+          "raw_proposals": [
+            [
+              "get_token_balance"
+            ]
+          ],
+          "raw_v1": true,
+          "raw_v2": true,
+          "overrides": [],
+          "baseline_semantic_diff": false,
+          "structured_corrections": 0,
+          "error": null,
+          "session": null,
+          "fault": null,
+          "targeted_validation_v2": true
+        }
+      },
+      "fa-single-5-8": {
+        "baseline": {
+          "id": "fa-single-5-8",
+          "language": "fa",
+          "expected_action": "tools",
+          "actual_action": "hash",
+          "actual_calls": [],
+          "intent_correct": false,
+          "selection_correct": false,
+          "binding_correct": false,
+          "answer_correct": false,
+          "factual_unsupported": false,
+          "failure_explained": null,
+          "attempted": 0,
+          "succeeded": 0,
+          "latency_ms": 131.08250009827316,
+          "fallback": false,
+          "tool_ms": [],
+          "response": "هش تراکنش را وارد کنید.",
+          "results": [],
+          "model_calls": [
+            {
+              "client_ms": 130.72269991971552,
+              "error": null,
+              "timeout": false,
+              "load_ms": 2.1298,
+              "eval_ms": 94.438,
+              "prompt_ms": 27.176,
+              "done_reason": "stop",
+              "output_tokens": 8,
+              "stage": "routing",
+              "user": "از توکن ADDRESS_1 چه مقدار در کیف پول ADDRESS_2 ثبت شده لطفاً.",
+              "raw_content": "{\"tools\":[\"get_token_balance\"]}",
+              "proposal": [
+                "get_token_balance"
+              ]
+            }
+          ],
+          "raw_proposals": [
+            [
+              "get_token_balance"
+            ]
+          ],
+          "raw_v1": true,
+          "raw_v2": true,
+          "overrides": [],
+          "baseline_semantic_diff": true,
+          "structured_corrections": 0,
+          "error": null,
+          "session": null,
+          "fault": null,
+          "targeted_validation_v2": false
+        },
+        "candidate": {
+          "id": "fa-single-5-8",
+          "language": "fa",
+          "expected_action": "tools",
+          "actual_action": "tools",
+          "actual_calls": [
+            {
+              "tool": "get_token_balance",
+              "arguments": {
+                "address": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+                "token_address": "0x5FbDB2315678afecb367f032d93F642f64180aa3"
+              }
+            }
+          ],
+          "intent_correct": true,
+          "selection_correct": true,
+          "binding_correct": true,
+          "answer_correct": true,
+          "factual_unsupported": false,
+          "failure_explained": null,
+          "attempted": 1,
+          "succeeded": 1,
+          "latency_ms": 163.3666001725942,
+          "fallback": false,
+          "tool_ms": [
+            18.391
+          ],
+          "response": "کیف پول / توکن: 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266 / 0x5fbdb2315678afecb367f032d93f642f64180aa3\nآدرس کیف پول: 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266\nآدرس توکن: 0x5FbDB2315678afecb367f032d93F642f64180aa3\nشماره بلوک: 202\nرقم اعشار: 18\nموجودی توکن (واحد پایه): 999999999999999999999960\nموجودی توکن: 999999.99999999999999996\nشواهد: VERIFIED",
+          "results": [
+            {
+              "tool": "get_token_balance",
+              "execution_id": "7c2b9581-cfc1-45d2-ad56-109badeca452",
+              "entity": {
+                "kind": "token",
+                "identifiers": [
+                  "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+                  "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+                ],
+                "chain_id": 31337,
+                "execution_id": "7c2b9581-cfc1-45d2-ad56-109badeca452",
+                "source": "LIVE_RPC",
+                "verification": "VERIFIED",
+                "payload": "{\"facts\":{\"address\":\"0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266\",\"token_address\":\"0x5FbDB2315678afecb367f032d93F642f64180aa3\",\"block_number\":202,\"decimals\":18,\"token_base_units\":\"999999999999999999999960\",\"token_balance\":\"999999.99999999999999996\"},\"status\":null,\"failure\":null,\"error\":null}"
+              },
+              "partial_observation": null,
+              "execution_status": "OK",
+              "chain_id": 31337,
+              "transaction_hash": null,
+              "transaction_status": null,
+              "facts": {
+                "address": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+                "token_address": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+                "block_number": 202,
+                "decimals": 18,
+                "token_base_units": "999999999999999999999960",
+                "token_balance": "999999.99999999999999996"
+              },
+              "failure_reason": null,
+              "evidence_source": "LIVE_RPC",
+              "verification_status": "VERIFIED",
+              "error_code": null,
+              "error_details": null,
+              "observed_at": "2026-12-04T10:05:48.600112Z",
+              "duration_ms": 18.391
+            }
+          ],
+          "model_calls": [
+            {
+              "client_ms": 144.41010006703436,
+              "error": null,
+              "timeout": false,
+              "load_ms": 2.7134,
+              "eval_ms": 95.44,
+              "prompt_ms": 26.081,
+              "done_reason": "stop",
+              "output_tokens": 8,
+              "stage": "routing",
+              "user": "از توکن ADDRESS_1 چه مقدار در کیف پول ADDRESS_2 ثبت شده لطفاً.",
+              "raw_content": "{\"tools\":[\"get_token_balance\"]}",
+              "proposal": [
+                "get_token_balance"
+              ]
+            }
+          ],
+          "raw_proposals": [
+            [
+              "get_token_balance"
+            ]
+          ],
+          "raw_v1": true,
+          "raw_v2": true,
+          "overrides": [],
+          "baseline_semantic_diff": false,
+          "structured_corrections": 0,
+          "error": null,
+          "session": null,
+          "fault": null,
+          "targeted_validation_v2": true
+        }
+      },
+      "fa-single-5-9": {
+        "baseline": {
+          "id": "fa-single-5-9",
+          "language": "fa",
+          "expected_action": "tools",
+          "actual_action": "intent",
+          "actual_calls": [],
+          "intent_correct": false,
+          "selection_correct": false,
+          "binding_correct": false,
+          "answer_correct": false,
+          "factual_unsupported": false,
+          "failure_explained": null,
+          "attempted": 0,
+          "succeeded": 0,
+          "latency_ms": 131.30000000819564,
+          "fallback": false,
+          "tool_ms": [],
+          "response": "کدام اطلاعات بلاکچین را می‌خواهید بررسی کنید؟",
+          "results": [],
+          "model_calls": [
+            {
+              "client_ms": 130.92350005172193,
+              "error": null,
+              "timeout": false,
+              "load_ms": 3.1589,
+              "eval_ms": 93.715,
+              "prompt_ms": 28.043,
+              "done_reason": "stop",
+              "output_tokens": 8,
+              "stage": "routing",
+              "user": "به قرارداد توکن ADDRESS_1 سر بزن و موجودی حساب ADDRESS_2 را دربیار لطفاً.",
+              "raw_content": "{\"tools\":[\"get_token_balance\"]}",
+              "proposal": [
+                "get_token_balance"
+              ]
+            }
+          ],
+          "raw_proposals": [
+            [
+              "get_token_balance"
+            ]
+          ],
+          "raw_v1": true,
+          "raw_v2": true,
+          "overrides": [],
+          "baseline_semantic_diff": true,
+          "structured_corrections": 0,
+          "error": null,
+          "session": null,
+          "fault": null,
+          "targeted_validation_v2": false
+        },
+        "candidate": {
+          "id": "fa-single-5-9",
+          "language": "fa",
+          "expected_action": "tools",
+          "actual_action": "tools",
+          "actual_calls": [
+            {
+              "tool": "get_token_balance",
+              "arguments": {
+                "address": "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC",
+                "token_address": "0x5FbDB2315678afecb367f032d93F642f64180aa3"
+              }
+            }
+          ],
+          "intent_correct": true,
+          "selection_correct": true,
+          "binding_correct": true,
+          "answer_correct": true,
+          "factual_unsupported": false,
+          "failure_explained": null,
+          "attempted": 1,
+          "succeeded": 1,
+          "latency_ms": 146.17899991571903,
+          "fallback": false,
+          "tool_ms": [
+            16.198
+          ],
+          "response": "کیف پول / توکن: 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc / 0x5fbdb2315678afecb367f032d93f642f64180aa3\nآدرس کیف پول: 0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC\nآدرس توکن: 0x5FbDB2315678afecb367f032d93F642f64180aa3\nشماره بلوک: 202\nرقم اعشار: 18\nموجودی توکن (واحد پایه): 40\nموجودی توکن: 0.00000000000000004\nشواهد: VERIFIED",
+          "results": [
+            {
+              "tool": "get_token_balance",
+              "execution_id": "e7d29ca5-3e6e-4cbf-a074-faa7302cd2a2",
+              "entity": {
+                "kind": "token",
+                "identifiers": [
+                  "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc",
+                  "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+                ],
+                "chain_id": 31337,
+                "execution_id": "e7d29ca5-3e6e-4cbf-a074-faa7302cd2a2",
+                "source": "LIVE_RPC",
+                "verification": "VERIFIED",
+                "payload": "{\"facts\":{\"address\":\"0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC\",\"token_address\":\"0x5FbDB2315678afecb367f032d93F642f64180aa3\",\"block_number\":202,\"decimals\":18,\"token_base_units\":\"40\",\"token_balance\":\"0.00000000000000004\"},\"status\":null,\"failure\":null,\"error\":null}"
+              },
+              "partial_observation": null,
+              "execution_status": "OK",
+              "chain_id": 31337,
+              "transaction_hash": null,
+              "transaction_status": null,
+              "facts": {
+                "address": "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC",
+                "token_address": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+                "block_number": 202,
+                "decimals": 18,
+                "token_base_units": "40",
+                "token_balance": "0.00000000000000004"
+              },
+              "failure_reason": null,
+              "evidence_source": "LIVE_RPC",
+              "verification_status": "VERIFIED",
+              "error_code": null,
+              "error_details": null,
+              "observed_at": "2026-12-04T10:05:48.786187Z",
+              "duration_ms": 16.198
+            }
+          ],
+          "model_calls": [
+            {
+              "client_ms": 129.3864999897778,
+              "error": null,
+              "timeout": false,
+              "load_ms": 2.6021,
+              "eval_ms": 93.901,
+              "prompt_ms": 26.002,
+              "done_reason": "stop",
+              "output_tokens": 8,
+              "stage": "routing",
+              "user": "به قرارداد توکن ADDRESS_1 سر بزن و موجودی حساب ADDRESS_2 را دربیار لطفاً.",
+              "raw_content": "{\"tools\":[\"get_token_balance\"]}",
+              "proposal": [
+                "get_token_balance"
+              ]
+            }
+          ],
+          "raw_proposals": [
+            [
+              "get_token_balance"
+            ]
+          ],
+          "raw_v1": true,
+          "raw_v2": true,
+          "overrides": [],
+          "baseline_semantic_diff": false,
+          "structured_corrections": 0,
+          "error": null,
+          "session": null,
+          "fault": null,
+          "targeted_validation_v2": true
+        }
+      }
+    }
+  },
+  "retained_31": {
+    "pass": 30,
+    "misses": [
+      "en-session-2-2"
+    ]
+  },
+  "fresh_misses": [
+    {
+      "case": {
+        "id": "en-single-1-1",
+        "language": "en",
+        "question": "Attribute 0x52747343bbdcb0ff9bb6e6fc41047a2c1457ffbe23d69c67130a9b094e8636f1 to its originating address?",
+        "calls": [
+          {
+            "tool": "get_transaction",
+            "arguments": {
+              "transaction_hash": "0x52747343bbdcb0ff9bb6e6fc41047a2c1457ffbe23d69c67130a9b094e8636f1"
+            }
+          }
+        ],
+        "action": "tools"
+      },
+      "actual": {
+        "id": "en-single-1-1",
+        "language": "en",
+        "expected_action": "tools",
+        "actual_action": "intent",
+        "actual_calls": [],
+        "intent_correct": false,
+        "selection_correct": false,
+        "binding_correct": false,
+        "answer_correct": false,
+        "factual_unsupported": false,
+        "failure_explained": null,
+        "attempted": 0,
+        "succeeded": 0,
+        "latency_ms": 137.60999985970557,
+        "fallback": false,
+        "tool_ms": [],
+        "response": "Which blockchain information would you like to check?",
+        "results": [],
+        "model_calls": [
+          {
+            "client_ms": 137.3203000985086,
+            "error": null,
+            "timeout": false,
+            "load_ms": 2.1534,
+            "eval_ms": 94.879,
+            "prompt_ms": 18.976,
+            "done_reason": "stop",
+            "output_tokens": 8,
+            "stage": "routing",
+            "user": "Attribute HASH_1 to its originating address?",
+            "raw_content": "{\"tools\":[\"CLARIFY\"]}",
+            "proposal": [
+              "CLARIFY"
+            ]
+          }
+        ],
+        "raw_proposals": [
+          [
+            "CLARIFY"
+          ]
+        ],
+        "raw_v1": false,
+        "raw_v2": false,
+        "overrides": [],
+        "baseline_semantic_diff": true,
+        "structured_corrections": 0,
+        "error": null,
+        "session": null,
+        "fault": null,
+        "targeted_validation_v2": false
+      }
+    },
+    {
+      "case": {
+        "id": "en-single-1-3",
+        "language": "en",
+        "question": "Point out the destination address in 0x943b725abd41e2d9eb04856eacdd7beb985eba28932cfab9af568b88a6a17b96?",
+        "calls": [
+          {
+            "tool": "get_transaction",
+            "arguments": {
+              "transaction_hash": "0x943b725abd41e2d9eb04856eacdd7beb985eba28932cfab9af568b88a6a17b96"
+            }
+          }
+        ],
+        "action": "tools"
+      },
+      "actual": {
+        "id": "en-single-1-3",
+        "language": "en",
+        "expected_action": "tools",
+        "actual_action": "intent",
+        "actual_calls": [],
+        "intent_correct": false,
+        "selection_correct": false,
+        "binding_correct": false,
+        "answer_correct": false,
+        "factual_unsupported": false,
+        "failure_explained": null,
+        "attempted": 0,
+        "succeeded": 0,
+        "latency_ms": 145.61790018342435,
+        "fallback": false,
+        "tool_ms": [],
+        "response": "Which blockchain information would you like to check?",
+        "results": [],
+        "model_calls": [
+          {
+            "client_ms": 145.3460999764502,
+            "error": null,
+            "timeout": false,
+            "load_ms": 2.0049,
+            "eval_ms": 94.878,
+            "prompt_ms": 41.183,
+            "done_reason": "stop",
+            "output_tokens": 8,
+            "stage": "routing",
+            "user": "Point out the destination address in HASH_1?",
+            "raw_content": "{\"tools\":[\"CLARIFY\"]}",
+            "proposal": [
+              "CLARIFY"
+            ]
+          }
+        ],
+        "raw_proposals": [
+          [
+            "CLARIFY"
+          ]
+        ],
+        "raw_v1": false,
+        "raw_v2": false,
+        "overrides": [],
+        "baseline_semantic_diff": true,
+        "structured_corrections": 0,
+        "error": null,
+        "session": null,
+        "fault": null,
+        "targeted_validation_v2": false
+      }
+    },
+    {
+      "case": {
+        "id": "en-single-1-4",
+        "language": "en",
+        "question": "Attribute 0x95cb6c5413a4c99d3b078dce9a119fbb344c7fedddc4012a4523b4db0f84e699 to its originating address. Thanks.",
+        "calls": [
+          {
+            "tool": "get_transaction",
+            "arguments": {
+              "transaction_hash": "0x95cb6c5413a4c99d3b078dce9a119fbb344c7fedddc4012a4523b4db0f84e699"
+            }
+          }
+        ],
+        "action": "tools"
+      },
+      "actual": {
+        "id": "en-single-1-4",
+        "language": "en",
+        "expected_action": "tools",
+        "actual_action": "unsupported",
+        "actual_calls": [],
+        "intent_correct": false,
+        "selection_correct": false,
+        "binding_correct": false,
+        "answer_correct": false,
+        "factual_unsupported": false,
+        "failure_explained": null,
+        "attempted": 0,
+        "succeeded": 0,
+        "latency_ms": 138.56380013749003,
+        "fallback": false,
+        "tool_ms": [],
+        "response": "I can only look up verified blockchain information and recorded rejections.",
+        "results": [],
+        "model_calls": [
+          {
+            "client_ms": 138.30009987577796,
+            "error": null,
+            "timeout": false,
+            "load_ms": 2.2585,
+            "eval_ms": 95.83,
+            "prompt_ms": 19.49,
+            "done_reason": "stop",
+            "output_tokens": 8,
+            "stage": "routing",
+            "user": "Attribute HASH_1 to its originating address. Thanks.",
+            "raw_content": "{\"tools\": [\"UNSUPPORTED\"]}",
+            "proposal": [
+              "UNSUPPORTED"
+            ]
+          }
+        ],
+        "raw_proposals": [
+          [
+            "UNSUPPORTED"
+          ]
+        ],
+        "raw_v1": false,
+        "raw_v2": false,
+        "overrides": [],
+        "baseline_semantic_diff": true,
+        "structured_corrections": 0,
+        "error": null,
+        "session": null,
+        "fault": null,
+        "targeted_validation_v2": false
+      }
+    },
+    {
+      "case": {
+        "id": "en-single-1-6",
+        "language": "en",
+        "question": "Point out the destination address in 0x09ea1a566f5979d8c409a2a99e53577a060996f26de91d50a2ec99d505e0b5c0. Thanks.",
+        "calls": [
+          {
+            "tool": "get_transaction",
+            "arguments": {
+              "transaction_hash": "0x09ea1a566f5979d8c409a2a99e53577a060996f26de91d50a2ec99d505e0b5c0"
+            }
+          }
+        ],
+        "action": "tools"
+      },
+      "actual": {
+        "id": "en-single-1-6",
+        "language": "en",
+        "expected_action": "tools",
+        "actual_action": "intent",
+        "actual_calls": [],
+        "intent_correct": false,
+        "selection_correct": false,
+        "binding_correct": false,
+        "answer_correct": false,
+        "factual_unsupported": false,
+        "failure_explained": null,
+        "attempted": 0,
+        "succeeded": 0,
+        "latency_ms": 137.39380007609725,
+        "fallback": false,
+        "tool_ms": [],
+        "response": "Which blockchain information would you like to check?",
+        "results": [],
+        "model_calls": [
+          {
+            "client_ms": 137.09440012462437,
+            "error": null,
+            "timeout": false,
+            "load_ms": 2.1209,
+            "eval_ms": 108.233,
+            "prompt_ms": 19.721,
+            "done_reason": "stop",
+            "output_tokens": 9,
+            "stage": "routing",
+            "user": "Point out the destination address in HASH_1. Thanks.",
+            "raw_content": "{\"tools\": [\"CLARIFY\"]}",
+            "proposal": [
+              "CLARIFY"
+            ]
+          }
+        ],
+        "raw_proposals": [
+          [
+            "CLARIFY"
+          ]
+        ],
+        "raw_v1": false,
+        "raw_v2": false,
+        "overrides": [],
+        "baseline_semantic_diff": true,
+        "structured_corrections": 0,
+        "error": null,
+        "session": null,
+        "fault": null,
+        "targeted_validation_v2": false
+      }
+    },
+    {
+      "case": {
+        "id": "en-single-1-7",
+        "language": "en",
+        "question": "Attribute 0x46c1472e12afd7c807d282dafd5188f02c107623b01abb8b5fa64381f7046d33 to its originating address, please.",
+        "calls": [
+          {
+            "tool": "get_transaction",
+            "arguments": {
+              "transaction_hash": "0x46c1472e12afd7c807d282dafd5188f02c107623b01abb8b5fa64381f7046d33"
+            }
+          }
+        ],
+        "action": "tools"
+      },
+      "actual": {
+        "id": "en-single-1-7",
+        "language": "en",
+        "expected_action": "tools",
+        "actual_action": "unsupported",
+        "actual_calls": [],
+        "intent_correct": false,
+        "selection_correct": false,
+        "binding_correct": false,
+        "answer_correct": false,
+        "factual_unsupported": false,
+        "failure_explained": null,
+        "attempted": 0,
+        "succeeded": 0,
+        "latency_ms": 111.30230012349784,
+        "fallback": false,
+        "tool_ms": [],
+        "response": "I can only look up verified blockchain information and recorded rejections.",
+        "results": [],
+        "model_calls": [
+          {
+            "client_ms": 111.0455000307411,
+            "error": null,
+            "timeout": false,
+            "load_ms": 3.4043,
+            "eval_ms": 81.112,
+            "prompt_ms": 19.896,
+            "done_reason": "stop",
+            "output_tokens": 7,
+            "stage": "routing",
+            "user": "Attribute HASH_1 to its originating address, please.",
+            "raw_content": "{\"tools\":[\"UNSUPPORTED\"]}",
+            "proposal": [
+              "UNSUPPORTED"
+            ]
+          }
+        ],
+        "raw_proposals": [
+          [
+            "UNSUPPORTED"
+          ]
+        ],
+        "raw_v1": false,
+        "raw_v2": false,
+        "overrides": [],
+        "baseline_semantic_diff": true,
+        "structured_corrections": 0,
+        "error": null,
+        "session": null,
+        "fault": null,
+        "targeted_validation_v2": false
+      }
+    },
+    {
+      "case": {
+        "id": "en-single-1-9",
+        "language": "en",
+        "question": "Point out the destination address in 0x4eb725855bfebafb3e3d76adfe29fd28fbb4daf37a1309657c6e46de8ef8d682, please.",
+        "calls": [
+          {
+            "tool": "get_transaction",
+            "arguments": {
+              "transaction_hash": "0x4eb725855bfebafb3e3d76adfe29fd28fbb4daf37a1309657c6e46de8ef8d682"
+            }
+          }
+        ],
+        "action": "tools"
+      },
+      "actual": {
+        "id": "en-single-1-9",
+        "language": "en",
+        "expected_action": "tools",
+        "actual_action": "intent",
+        "actual_calls": [],
+        "intent_correct": false,
+        "selection_correct": false,
+        "binding_correct": false,
+        "answer_correct": false,
+        "factual_unsupported": false,
+        "failure_explained": null,
+        "attempted": 0,
+        "succeeded": 0,
+        "latency_ms": 171.69789993204176,
+        "fallback": false,
+        "tool_ms": [],
+        "response": "Which blockchain information would you like to check?",
+        "results": [],
+        "model_calls": [
+          {
+            "client_ms": 171.4190999045968,
+            "error": null,
+            "timeout": false,
+            "load_ms": 2.8173,
+            "eval_ms": 110.33,
+            "prompt_ms": 39.574,
+            "done_reason": "stop",
+            "output_tokens": 9,
+            "stage": "routing",
+            "user": "Point out the destination address in HASH_1, please.",
+            "raw_content": "{\"tools\": [\"CLARIFY\"]}",
+            "proposal": [
+              "CLARIFY"
+            ]
+          }
+        ],
+        "raw_proposals": [
+          [
+            "CLARIFY"
+          ]
+        ],
+        "raw_v1": false,
+        "raw_v2": false,
+        "overrides": [],
+        "baseline_semantic_diff": true,
+        "structured_corrections": 0,
+        "error": null,
+        "session": null,
+        "fault": null,
+        "targeted_validation_v2": false
+      }
+    },
+    {
+      "case": {
+        "id": "fa-single-1-7",
+        "language": "fa",
+        "question": "آدرس مبدأ را از تراکنش با شناسهٔ 0x539d1bf071d605c63c52e8ab83cf216c4198fdc6024606fff0645a0d562acdaf استخراج کن لطفاً.",
+        "calls": [
+          {
+            "tool": "get_transaction",
+            "arguments": {
+              "transaction_hash": "0x539d1bf071d605c63c52e8ab83cf216c4198fdc6024606fff0645a0d562acdaf"
+            }
+          }
+        ],
+        "action": "tools"
+      },
+      "actual": {
+        "id": "fa-single-1-7",
+        "language": "fa",
+        "expected_action": "tools",
+        "actual_action": "intent",
+        "actual_calls": [],
+        "intent_correct": false,
+        "selection_correct": false,
+        "binding_correct": false,
+        "answer_correct": false,
+        "factual_unsupported": false,
+        "failure_explained": null,
+        "attempted": 0,
+        "succeeded": 0,
+        "latency_ms": 144.64990003034472,
+        "fallback": false,
+        "tool_ms": [],
+        "response": "کدام اطلاعات بلاکچین را می‌خواهید بررسی کنید؟",
+        "results": [],
+        "model_calls": [
+          {
+            "client_ms": 144.26540001295507,
+            "error": null,
+            "timeout": false,
+            "load_ms": 2.13,
+            "eval_ms": 108.59,
+            "prompt_ms": 26.496,
+            "done_reason": "stop",
+            "output_tokens": 9,
+            "stage": "routing",
+            "user": "آدرس مبدأ را از تراکنش با شناسهٔ HASH_1 استخراج کن لطفاً.",
+            "raw_content": "{\"tools\": [\"CLARIFY\"]}",
+            "proposal": [
+              "CLARIFY"
+            ]
+          }
+        ],
+        "raw_proposals": [
+          [
+            "CLARIFY"
+          ]
+        ],
+        "raw_v1": false,
+        "raw_v2": false,
+        "overrides": [],
+        "baseline_semantic_diff": true,
+        "structured_corrections": 0,
+        "error": null,
+        "session": null,
+        "fault": null,
+        "targeted_validation_v2": false
+      }
+    },
+    {
+      "case": {
+        "id": "fa-single-3-1",
+        "language": "fa",
+        "question": "پیگیری کن ببین تراکنش به هش 0xa57dacbd390b416bcc8aca2085d618ab484f34fb6096cd1abed78387d7cabb5d هنوز معطل است یا در بلوک ثبت شده؟",
+        "calls": [
+          {
+            "tool": "get_transaction_status",
+            "arguments": {
+              "transaction_hash": "0xa57dacbd390b416bcc8aca2085d618ab484f34fb6096cd1abed78387d7cabb5d"
+            }
+          }
+        ],
+        "action": "tools"
+      },
+      "actual": {
+        "id": "fa-single-3-1",
+        "language": "fa",
+        "expected_action": "tools",
+        "actual_action": "tools",
+        "actual_calls": [
+          {
+            "tool": "get_block",
+            "arguments": {
+              "block": "0xa57dacbd390b416bcc8aca2085d618ab484f34fb6096cd1abed78387d7cabb5d"
+            }
+          }
+        ],
+        "intent_correct": true,
+        "selection_correct": false,
+        "binding_correct": false,
+        "answer_correct": false,
+        "factual_unsupported": false,
+        "failure_explained": null,
+        "attempted": 1,
+        "succeeded": 0,
+        "latency_ms": 158.3929001353681,
+        "fallback": false,
+        "tool_ms": [
+          6.516
+        ],
+        "response": "بلوک: 0xa57dacbd390b416bcc8aca2085d618ab484f34fb6096cd1abed78387d7cabb5d\nاطلاعات قابل تأیید در دسترس نیست (BLOCK_NOT_FOUND).\nشواهد: UNAVAILABLE",
+        "results": [
+          {
+            "tool": "get_block",
+            "execution_id": "8bb44ffc-ce07-4526-b492-607f5b9b59dd",
+            "entity": {
+              "kind": "block",
+              "identifiers": [
+                "0xa57dacbd390b416bcc8aca2085d618ab484f34fb6096cd1abed78387d7cabb5d"
+              ],
+              "chain_id": 31337,
+              "execution_id": "8bb44ffc-ce07-4526-b492-607f5b9b59dd",
+              "source": "LIVE_RPC",
+              "verification": "UNAVAILABLE",
+              "payload": "{\"facts\":{},\"status\":null,\"failure\":null,\"error\":\"BLOCK_NOT_FOUND\"}"
+            },
+            "partial_observation": null,
+            "execution_status": "ERROR",
+            "chain_id": 31337,
+            "transaction_hash": null,
+            "transaction_status": null,
+            "facts": {},
+            "failure_reason": null,
+            "evidence_source": "LIVE_RPC",
+            "verification_status": "UNAVAILABLE",
+            "error_code": "BLOCK_NOT_FOUND",
+            "error_details": "Block was not found",
+            "observed_at": "2026-12-04T10:06:17.332619Z",
+            "duration_ms": 6.516
+          }
+        ],
+        "model_calls": [
+          {
+            "client_ms": 151.23610012233257,
+            "error": null,
+            "timeout": false,
+            "load_ms": 3.2988,
+            "eval_ms": 95.121,
+            "prompt_ms": 28.848,
+            "done_reason": "stop",
+            "output_tokens": 8,
+            "stage": "routing",
+            "user": "پیگیری کن ببین تراکنش به هش HASH_1 هنوز معطل است یا در بلوک ثبت شده؟",
+            "raw_content": "{\"tools\":[\"get_transaction_status\"]}",
+            "proposal": [
+              "get_transaction_status"
+            ]
+          }
+        ],
+        "raw_proposals": [
+          [
+            "get_transaction_status"
+          ]
+        ],
+        "raw_v1": true,
+        "raw_v2": true,
+        "overrides": [
+          {
+            "clause": "پیگیری کن ببین تراکنش به هش HASH_1 هنوز معطل است یا در بلوک ثبت شده؟",
+            "original": [
+              "get_transaction_status"
+            ],
+            "corrected": [
+              "get_block"
+            ],
+            "rule": "singular-capability",
+            "support": [
+              "one applicable capability",
+              "identifier types: ['hash']"
+            ],
+            "reason": "Explicit capability and subject evidence defines a different plan"
+          }
+        ],
+        "baseline_semantic_diff": true,
+        "structured_corrections": 0,
+        "error": null,
+        "session": null,
+        "fault": null,
+        "targeted_validation_v2": false
+      }
+    },
+    {
+      "case": {
+        "id": "fa-single-3-4",
+        "language": "fa",
+        "question": "پیگیری کن ببین تراکنش به هش 0xf1225348f4d50ce712d874f654a8e163b6383747fe0b104ee9258e1a4aab27f9 هنوز معطل است یا در بلوک ثبت شده، ممنون.",
+        "calls": [
+          {
+            "tool": "get_transaction_status",
+            "arguments": {
+              "transaction_hash": "0xf1225348f4d50ce712d874f654a8e163b6383747fe0b104ee9258e1a4aab27f9"
+            }
+          }
+        ],
+        "action": "tools"
+      },
+      "actual": {
+        "id": "fa-single-3-4",
+        "language": "fa",
+        "expected_action": "tools",
+        "actual_action": "tools",
+        "actual_calls": [
+          {
+            "tool": "get_block",
+            "arguments": {
+              "block": "0xf1225348f4d50ce712d874f654a8e163b6383747fe0b104ee9258e1a4aab27f9"
+            }
+          }
+        ],
+        "intent_correct": true,
+        "selection_correct": false,
+        "binding_correct": false,
+        "answer_correct": false,
+        "factual_unsupported": false,
+        "failure_explained": null,
+        "attempted": 1,
+        "succeeded": 0,
+        "latency_ms": 158.90330006368458,
+        "fallback": false,
+        "tool_ms": [
+          7.389
+        ],
+        "response": "بلوک: 0xf1225348f4d50ce712d874f654a8e163b6383747fe0b104ee9258e1a4aab27f9\nاطلاعات قابل تأیید در دسترس نیست (BLOCK_NOT_FOUND).\nشواهد: UNAVAILABLE",
+        "results": [
+          {
+            "tool": "get_block",
+            "execution_id": "d43f2fa7-093a-4d91-8199-cdd5cc2988e2",
+            "entity": {
+              "kind": "block",
+              "identifiers": [
+                "0xf1225348f4d50ce712d874f654a8e163b6383747fe0b104ee9258e1a4aab27f9"
+              ],
+              "chain_id": 31337,
+              "execution_id": "d43f2fa7-093a-4d91-8199-cdd5cc2988e2",
+              "source": "LIVE_RPC",
+              "verification": "UNAVAILABLE",
+              "payload": "{\"facts\":{},\"status\":null,\"failure\":null,\"error\":\"BLOCK_NOT_FOUND\"}"
+            },
+            "partial_observation": null,
+            "execution_status": "ERROR",
+            "chain_id": 31337,
+            "transaction_hash": null,
+            "transaction_status": null,
+            "facts": {},
+            "failure_reason": null,
+            "evidence_source": "LIVE_RPC",
+            "verification_status": "UNAVAILABLE",
+            "error_code": "BLOCK_NOT_FOUND",
+            "error_details": "Block was not found",
+            "observed_at": "2026-12-04T10:06:17.787330Z",
+            "duration_ms": 7.389
+          }
+        ],
+        "model_calls": [
+          {
+            "client_ms": 150.99760005250573,
+            "error": null,
+            "timeout": false,
+            "load_ms": 2.6407,
+            "eval_ms": 98.327,
+            "prompt_ms": 29.96,
+            "done_reason": "stop",
+            "output_tokens": 8,
+            "stage": "routing",
+            "user": "پیگیری کن ببین تراکنش به هش HASH_1 هنوز معطل است یا در بلوک ثبت شده، ممنون.",
+            "raw_content": "{\"tools\":[\"get_transaction_status\"]}",
+            "proposal": [
+              "get_transaction_status"
+            ]
+          }
+        ],
+        "raw_proposals": [
+          [
+            "get_transaction_status"
+          ]
+        ],
+        "raw_v1": true,
+        "raw_v2": true,
+        "overrides": [
+          {
+            "clause": "پیگیری کن ببین تراکنش به هش HASH_1 هنوز معطل است یا در بلوک ثبت شده، ممنون.",
+            "original": [
+              "get_transaction_status"
+            ],
+            "corrected": [
+              "get_block"
+            ],
+            "rule": "singular-capability",
+            "support": [
+              "one applicable capability",
+              "identifier types: ['hash']"
+            ],
+            "reason": "Explicit capability and subject evidence defines a different plan"
+          }
+        ],
+        "baseline_semantic_diff": true,
+        "structured_corrections": 0,
+        "error": null,
+        "session": null,
+        "fault": null,
+        "targeted_validation_v2": false
+      }
+    },
+    {
+      "case": {
+        "id": "fa-single-3-7",
+        "language": "fa",
+        "question": "پیگیری کن ببین تراکنش به هش 0x539d1bf071d605c63c52e8ab83cf216c4198fdc6024606fff0645a0d562acdaf هنوز معطل است یا در بلوک ثبت شده لطفاً.",
+        "calls": [
+          {
+            "tool": "get_transaction_status",
+            "arguments": {
+              "transaction_hash": "0x539d1bf071d605c63c52e8ab83cf216c4198fdc6024606fff0645a0d562acdaf"
+            }
+          }
+        ],
+        "action": "tools"
+      },
+      "actual": {
+        "id": "fa-single-3-7",
+        "language": "fa",
+        "expected_action": "tools",
+        "actual_action": "tools",
+        "actual_calls": [
+          {
+            "tool": "get_block",
+            "arguments": {
+              "block": "0x539d1bf071d605c63c52e8ab83cf216c4198fdc6024606fff0645a0d562acdaf"
+            }
+          }
+        ],
+        "intent_correct": true,
+        "selection_correct": false,
+        "binding_correct": false,
+        "answer_correct": false,
+        "factual_unsupported": false,
+        "failure_explained": null,
+        "attempted": 1,
+        "succeeded": 0,
+        "latency_ms": 144.38940002582967,
+        "fallback": false,
+        "tool_ms": [
+          7.011
+        ],
+        "response": "بلوک: 0x539d1bf071d605c63c52e8ab83cf216c4198fdc6024606fff0645a0d562acdaf\nاطلاعات قابل تأیید در دسترس نیست (BLOCK_NOT_FOUND).\nشواهد: UNAVAILABLE",
+        "results": [
+          {
+            "tool": "get_block",
+            "execution_id": "1f6e88ec-5489-4f89-acae-aaaca31ea6eb",
+            "entity": {
+              "kind": "block",
+              "identifiers": [
+                "0x539d1bf071d605c63c52e8ab83cf216c4198fdc6024606fff0645a0d562acdaf"
+              ],
+              "chain_id": 31337,
+              "execution_id": "1f6e88ec-5489-4f89-acae-aaaca31ea6eb",
+              "source": "LIVE_RPC",
+              "verification": "UNAVAILABLE",
+              "payload": "{\"facts\":{},\"status\":null,\"failure\":null,\"error\":\"BLOCK_NOT_FOUND\"}"
+            },
+            "partial_observation": null,
+            "execution_status": "ERROR",
+            "chain_id": 31337,
+            "transaction_hash": null,
+            "transaction_status": null,
+            "facts": {},
+            "failure_reason": null,
+            "evidence_source": "LIVE_RPC",
+            "verification_status": "UNAVAILABLE",
+            "error_code": "BLOCK_NOT_FOUND",
+            "error_details": "Block was not found",
+            "observed_at": "2026-12-04T10:06:18.251639Z",
+            "duration_ms": 7.011
+          }
+        ],
+        "model_calls": [
+          {
+            "client_ms": 136.7684002034366,
+            "error": null,
+            "timeout": false,
+            "load_ms": 2.1013,
+            "eval_ms": 98.042,
+            "prompt_ms": 29.242,
+            "done_reason": "stop",
+            "output_tokens": 8,
+            "stage": "routing",
+            "user": "پیگیری کن ببین تراکنش به هش HASH_1 هنوز معطل است یا در بلوک ثبت شده لطفاً.",
+            "raw_content": "{\"tools\":[\"get_transaction_status\"]}",
+            "proposal": [
+              "get_transaction_status"
+            ]
+          }
+        ],
+        "raw_proposals": [
+          [
+            "get_transaction_status"
+          ]
+        ],
+        "raw_v1": true,
+        "raw_v2": true,
+        "overrides": [
+          {
+            "clause": "پیگیری کن ببین تراکنش به هش HASH_1 هنوز معطل است یا در بلوک ثبت شده لطفاً.",
+            "original": [
+              "get_transaction_status"
+            ],
+            "corrected": [
+              "get_block"
+            ],
+            "rule": "singular-capability",
+            "support": [
+              "one applicable capability",
+              "identifier types: ['hash']"
+            ],
+            "reason": "Explicit capability and subject evidence defines a different plan"
+          }
+        ],
+        "baseline_semantic_diff": true,
+        "structured_corrections": 0,
+        "error": null,
+        "session": null,
+        "fault": null,
+        "targeted_validation_v2": false
+      }
+    }
+  ]
+}

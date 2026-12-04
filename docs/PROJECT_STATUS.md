@@ -1,0 +1,79 @@
+# Project status
+
+## M1 Blockchain Infrastructure
+
+**APPROVED.** Architect approval was provided in the M2 assignment following final acceptance verification. The existing M0 R&D files were preserved.
+
+### Environment
+
+| Item | Verified value |
+| --- | --- |
+| Node.js and npm | 22.14.0 and 10.9.2 |
+| Hardhat and RPC-reported EDR | 3.0.15 and 0.3.8 |
+| Installed and locked EDR packages | 0.12.0-next.14 for EDR and its Windows native package |
+| Solidity and EVM target | 0.8.30 and Cancun bytecode on a Prague network |
+| OpenZeppelin Contracts and ethers | 5.4.0 and 6.15.0 |
+| Local RPC | `http://127.0.0.1:8545`, chain ID 31337 |
+| Python | 3.13.2 |
+| Hardware | RTX 3050 Ti Laptop GPU with 4 GB VRAM and approximately 16 GB RAM |
+
+Ollama 0.40.19 was started and the existing qwen2.5:3b returned READY in a local smoke test. Python 3.13.2 reached Hardhat. Web3.py adapter execution remains a later milestone check.
+
+### Architecture review
+
+The approved written architecture governs M1. The original diagram is absent from the project workspace. State-changing tests, fixture generation, and optional rejection replay use only an owned disposable process on port 8546. Default verification reads the protected node on port 8545 through an RPC allowlist.
+
+### Deployments
+
+| Contract | Address | Deployment transaction |
+| --- | --- | --- |
+| TestToken | `0x5fbdb2315678afecb367f032d93f642f64180aa3` | `0xbda804d11caa354b0f3cb2173ce1a0a8a7554b766dfc87022001c13ba8f4ed17` |
+| TransactionScenarios | `0xe7f1725e7734ce288f8367e1bb143e90bb3f0512` | `0xa6ca0cc425130748499fece8dd5012b2339c0ba587085890dd4860e9792224ab` |
+
+### Evidence
+
+| Outcome | Count | Verification |
+| --- | ---: | --- |
+| SUCCESS | 100 | Status 1 receipts, 20 each for ETH transfer, token transfer, token approval, approved token transfer, and valid input |
+| FAILED | 100 | Status 0 receipts and traces. 15 each for insufficient allowance and token balance, plus 14 each for unauthorized access, invalid input, explicit revert, custom error, and out-of-gas |
+| PENDING | 20 | Live pending block membership and null receipts |
+| REJECTED | 20 | 10 intrinsic-gas errors and 10 insufficient-funds errors reproduced by RPC. Rejected sender nonce remained unchanged |
+| NOT_FOUND and RPC_ERROR | 1 each | Separate lookup observations for an unknown hash and a malformed hash |
+
+Dataset SHA-256 is `338cf9b832e78fc0e547fd62081581fc3b57276369435d55dec9d11b41011b10`. There are 240 scenario rows, two lookup observations, and two deployments. The live chain contained 202 mined transactions including the deployments. See [dataset](../output/m1-dataset.json).
+
+### Original acceptance evidence
+
+- [x] Hardhat starts on loopback and responds with chain ID 31337.
+- [x] Both contracts compiled with Solidity 0.8.30, deployed with status 1, and returned nonempty deployed bytecode.
+- [x] Automated tests passed twice with 16 passes and zero failures per run.
+- [x] Independent verifier reconciled all four scenario counts against the live chain and RPC, including a scan of mined blocks and the pending block.
+- [x] Dataset labels, raw RPC records, receipt status, transaction fees, and failure evidence matched live observations.
+- [x] Pending transactions and rejected submissions were independently distinguished.
+- [x] A fresh-node run after reinstalling from the lockfile reproduced all 240 scenario IDs, outcomes, transaction hashes, gas and nonce fields, failure evidence, and rejection details.
+- [x] Direct versions and the npm dependency graph are pinned.
+- [x] Windows setup and reproduction commands are in the [README](../README.md).
+
+The Hardhat chain is ephemeral. Keep the generated node running with automining off to inspect the 20 pending transactions. Timestamps and block hashes can vary across clean runs. Trace interpretation is validated on the pinned Hardhat/EDR version.
+
+### Final remediation verification
+
+All seven findings are resolved. The final isolated suite recorded 34 tests passed with zero failures. Two fresh datasets independently reconciled 100 successful, 100 failed, 20 pending, and 20 rejected records per run, plus both lookup observations. Each run verified all 100 failure reasons and correlated all 20 new rejected requests. The protected node retained the original height, all 202 mined hashes, all 20 pending hashes, and the original dataset checksum.
+
+See the [remediation report](M1_REMEDIATION_REPORT.md), [final audit and acceptance checklist](M1_FINAL_AUDIT.md), and [machine-readable evidence](../output/m1-remediation/acceptance-summary.json).
+
+## M2 AI agent core
+
+**PAUSED WITH KNOWN LIMITATIONS.** Formal architect approval is pending. M2 delivers the English/Persian CLI, the bounded qwen2.5:3b coordinator, and nine read-only Python tools through Web3.py. The intent-driven experiment retains V3 as the measured fallback and records V4 as a limited checkpoint candidate. [M2 checkpoint](M2_CHECKPOINT.md)
+
+- At initial implementation, 12 deterministic Python tests passed. All 240 M1 scenarios, 100 known failure reasons, 220 transaction/receipt pairs, 200 fees, and both lookup observations were verified. The Python lookup also recovered 40 correlated rejection records from the two M1 schema v2 runs.
+- The initial 24 held-out cases achieved 23 correct routes, with 16/16 correct argument sets for tool requests, 12/12 correct status checks, 3/3 correct failure explanations, and zero unsupported critical claims. Median response latency was 402 ms. One status question selected the receipt tool and returned the correct status.
+- The original M0 benchmark was rerun from a byte-identical copy. The protected chain and every checked M0 and M1 data file matched the baseline. Ollama and Web3.py responded locally.
+
+See the [implementation report](M2_IMPLEMENTATION_REPORT.md), [test evidence and acceptance checklist](M2_TEST_REPORT.md), and [agent architecture](M2_AGENT_ARCHITECTURE.md). Work stopped at M2.
+
+### Remediation verification
+
+The original two HIGH defects passed their controlled regressions. The remediated suite passed 24 project tests, 86 isolated checks, 240 original M1 scenarios, 200 fees, and 100 live failure explanations. The 222-request fresh evaluation measured 180/184 hybrid selection, 182/184 exact binding, and 23/24 clarification. The raw-model selection rate and exact binding remain below their gates. The protected chain, original datasets, and original audit evidence were preserved. No work began on M3.
+
+See the [remediation report](M2_REMEDIATION_REPORT.md), [final audit](M2_FINAL_AUDIT.md), and [revised architecture](M2_REVISED_ARCHITECTURE.md).

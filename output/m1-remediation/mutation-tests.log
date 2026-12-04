@@ -1,0 +1,114 @@
+TAP version 13
+# Subtest: contracts on an owned disposable Hardhat node
+    # Subtest: deployment initializes ERC-20 supply and scenario immutables
+    ok 1 - deployment initializes ERC-20 supply and scenario immutables
+      ---
+      duration_ms: 39.607
+      ...
+    # Subtest: ETH transfer debits value and actual fee and credits recipient
+    ok 2 - ETH transfer debits value and actual fee and credits recipient
+      ---
+      duration_ms: 25.6756
+      ...
+    # Subtest: ERC-20 transfer changes both balances and emits Transfer
+    ok 3 - ERC-20 transfer changes both balances and emits Transfer
+      ---
+      duration_ms: 21.918
+      ...
+    # Subtest: approval changes allowance only and emits Approval
+    ok 4 - approval changes allowance only and emits Approval
+      ---
+      duration_ms: 19.9168
+      ...
+    # Subtest: unauthorized pull cannot spend an approved funded source
+    not ok 5 - unauthorized pull cannot spend an approved funded source
+      ---
+      duration_ms: 20.1505
+      location: 'D:\\Intelligent Support\\output\\m1-remediation\\workspace\\test\\contracts.test.mjs:88:13'
+      failureType: 'testCodeFailure'
+      error: |-
+        Expected values to be strictly equal:
+        + actual - expected
+        
+        + 'SUCCESS'
+        - 'FAILED'
+        
+      code: 'ERR_ASSERTION'
+      name: 'AssertionError'
+      expected: 'FAILED'
+      actual: 'SUCCESS'
+      operator: 'strictEqual'
+      stack: |-
+        failure (file:///D:/Intelligent%20Support/output/m1-remediation/workspace/test/contracts.test.mjs:45:14)
+        TestContext.<anonymous> (file:///D:/Intelligent%20Support/output/m1-remediation/workspace/test/contracts.test.mjs:91:13)
+        process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+        async Test.run (node:internal/test_runner/test:980:9)
+        async file:///D:/Intelligent%20Support/output/m1-remediation/workspace/test/contracts.test.mjs:88:5
+        async withDisposable (file:///D:/Intelligent%20Support/output/m1-remediation/workspace/scripts/disposable.mjs:61:14)
+        async TestContext.<anonymous> (file:///D:/Intelligent%20Support/output/m1-remediation/workspace/test/contracts.test.mjs:10:3)
+        async Test.run (node:internal/test_runner/test:980:9)
+        async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+      ...
+    # Subtest: authorized pull spends allowance and emits Transfer
+    ok 6 - authorized pull spends allowance and emits Transfer
+      ---
+      duration_ms: 26.0898
+      ...
+    # Subtest: owner-only accepts the owner and rejects another caller
+    ok 7 - owner-only accepts the owner and rejects another caller
+      ---
+      duration_ms: 32.7934
+      ...
+    # Subtest: validation accepts nonzero input
+    ok 8 - validation accepts nonzero input
+      ---
+      duration_ms: 12.2441
+      ...
+    # Subtest: insufficient-allowance
+    ok 9 - insufficient-allowance
+      ---
+      duration_ms: 37.5391
+      ...
+    # Subtest: insufficient-token-balance
+    ok 10 - insufficient-token-balance
+      ---
+      duration_ms: 34.4589
+      ...
+    # Subtest: invalid-input
+    ok 11 - invalid-input
+      ---
+      duration_ms: 36.0746
+      ...
+    # Subtest: explicit-revert
+    ok 12 - explicit-revert
+      ---
+      duration_ms: 34.023
+      ...
+    # Subtest: custom-error
+    ok 13 - custom-error
+      ---
+      duration_ms: 38.0985
+      ...
+    # Subtest: out-of-gas
+    ok 14 - out-of-gas
+      ---
+      duration_ms: 41.6571
+      ...
+    1..14
+not ok 1 - contracts on an owned disposable Hardhat node
+  ---
+  duration_ms: 1459.9623
+  location: 'D:\\Intelligent Support\\output\\m1-remediation\\workspace\\test\\contracts.test.mjs:9:1'
+  failureType: 'subtestsFailed'
+  error: '1 subtest failed'
+  code: 'ERR_TEST_FAILURE'
+  ...
+1..1
+# tests 15
+# suites 0
+# pass 13
+# fail 2
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1731.8073

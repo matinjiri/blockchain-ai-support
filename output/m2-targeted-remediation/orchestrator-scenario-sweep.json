@@ -1,0 +1,18 @@
+{
+  "baseline": {
+    "counts": {
+      "scenarios": 240,
+      "fees": 200,
+      "failure_reasons": 100
+    },
+    "mismatches": []
+  },
+  "candidate": {
+    "counts": {
+      "scenarios": 240,
+      "fees": 200,
+      "failure_reasons": 100
+    },
+    "mismatches": []
+  }
+}

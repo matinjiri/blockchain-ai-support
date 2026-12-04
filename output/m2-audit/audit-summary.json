@@ -1,0 +1,252 @@
+{
+  "held_out": {
+    "requests": 120,
+    "intent": [
+      111,
+      120
+    ],
+    "selection": [
+      86,
+      100
+    ],
+    "binding": [
+      91,
+      100
+    ],
+    "clarification": [
+      10,
+      14
+    ],
+    "tool_execution": [
+      101,
+      102
+    ],
+    "end_to_end": [
+      101,
+      120
+    ],
+    "unsupported": [
+      1,
+      120
+    ],
+    "explained": null,
+    "fallback": [
+      8,
+      95
+    ],
+    "invalid_routing_outputs": [
+      0,
+      120
+    ],
+    "timeouts": [
+      0,
+      228
+    ],
+    "model_errors": [
+      0,
+      228
+    ],
+    "response_ms": {
+      "n": 120,
+      "mean": 496.81521834572777,
+      "median": 507.6651501003653,
+      "p95": 944.7210000362247,
+      "maximum": 1213.469099951908
+    },
+    "model_wall_ms": {
+      "n": 228,
+      "mean": 257.33061448319637,
+      "median": 165.08945007808506,
+      "p95": 559.1724999248981,
+      "maximum": 960.8651001472026
+    },
+    "model_generation_ms": {
+      "n": 228,
+      "mean": 176.25250876754387,
+      "median": 107.619,
+      "p95": 422.974,
+      "maximum": 712.494
+    },
+    "model_prompt_ms": {
+      "n": 228,
+      "mean": 59.80114912280702,
+      "median": 30.723,
+      "p95": 172.118,
+      "maximum": 220.81
+    },
+    "tool_ms": {
+      "n": 102,
+      "mean": 8.742617647058823,
+      "median": 8.589,
+      "p95": 15.865,
+      "maximum": 18.057
+    }
+  },
+  "failure_end_to_end": {
+    "requests": 100,
+    "intent": [
+      100,
+      100
+    ],
+    "selection": [
+      100,
+      100
+    ],
+    "binding": [
+      100,
+      100
+    ],
+    "clarification": [
+      0,
+      0
+    ],
+    "tool_execution": [
+      100,
+      100
+    ],
+    "end_to_end": [
+      100,
+      100
+    ],
+    "unsupported": [
+      0,
+      100
+    ],
+    "explained": [
+      100,
+      100
+    ],
+    "fallback": [
+      0,
+      100
+    ],
+    "invalid_routing_outputs": [
+      0,
+      100
+    ],
+    "timeouts": [
+      0,
+      200
+    ],
+    "model_errors": [
+      0,
+      200
+    ],
+    "response_ms": {
+      "n": 100,
+      "mean": 487.4311759881675,
+      "median": 495.44844997581095,
+      "p95": 539.9287000764161,
+      "maximum": 586.8595000356436
+    },
+    "model_wall_ms": {
+      "n": 200,
+      "mean": 237.21428150543943,
+      "median": 208.9498001150787,
+      "p95": 379.01050015352666,
+      "maximum": 429.4870998710394
+    },
+    "model_generation_ms": {
+      "n": 200,
+      "mean": 151.228815,
+      "median": 127.91050000000001,
+      "p95": 229.079,
+      "maximum": 237.634
+    },
+    "model_prompt_ms": {
+      "n": 200,
+      "mean": 63.019994995,
+      "median": 44.6545,
+      "p95": 134.674,
+      "maximum": 165.381
+    },
+    "tool_ms": {
+      "n": 100,
+      "mean": 12.51772,
+      "median": 12.133,
+      "p95": 15.0,
+      "maximum": 17.019
+    }
+  },
+  "stability": {
+    "n": 8,
+    "exact_routes": 8,
+    "exact_text": 8
+  },
+  "conversation": {
+    "scenarios": [
+      7,
+      8
+    ],
+    "turns": [
+      17,
+      18
+    ],
+    "live_adversarial": [
+      10,
+      10
+    ]
+  },
+  "synthetic_adversarial": {
+    "passed": 82,
+    "total": 86,
+    "unauthorized_transport": 0,
+    "isolated_wrong_facts": [
+      "gas-used-exceeds-limit",
+      "duplicate-block-hashes",
+      "uncorrelated-response"
+    ],
+    "cross_subject_false_association": true
+  },
+  "tools": {
+    "normal_checks": 986,
+    "mismatches": 0
+  },
+  "state": {
+    "unchanged": true,
+    "files": 110
+  },
+  "cold": {
+    "model_residency": {
+      "models": []
+    },
+    "first_routing_call": {
+      "client_ms": 3857.5715001206845,
+      "error": null,
+      "timeout": false,
+      "load_ms": 3627.9763,
+      "eval_ms": 86.118,
+      "prompt_ms": 122.697,
+      "done_reason": "stop",
+      "output_tokens": 7,
+      "stage": "routing"
+    }
+  },
+  "hardware": {
+    "samples": 66,
+    "gpu_peak_mib": 2173,
+    "minimum_available_ram_mib": 1691.37890625,
+    "process_peak_working_sets_kib": {
+      "ollama.exe:27672": 57484,
+      "python.exe:940": 80048
+    }
+  },
+  "live_multiple_tx_subjects": [
+    {
+      "id": "en-edge-12",
+      "subject_count": 2,
+      "conflicting_adjacent_labels": []
+    },
+    {
+      "id": "fa-edge-12",
+      "subject_count": 2,
+      "conflicting_adjacent_labels": []
+    },
+    {
+      "id": "fa-edge-13",
+      "subject_count": 2,
+      "conflicting_adjacent_labels": []
+    }
+  ],
+  "deterministic_no_model=[heldout]": 4
+}

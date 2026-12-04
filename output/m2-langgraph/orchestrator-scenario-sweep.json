@@ -1,0 +1,26 @@
+{
+  "A": {
+    "counts": {
+      "scenarios": 240,
+      "fees": 200,
+      "failure_reasons": 100
+    },
+    "mismatches": []
+  },
+  "B": {
+    "counts": {
+      "scenarios": 240,
+      "fees": 200,
+      "failure_reasons": 100
+    },
+    "mismatches": []
+  },
+  "C": {
+    "counts": {
+      "scenarios": 240,
+      "fees": 200,
+      "failure_reasons": 100
+    },
+    "mismatches": []
+  }
+}

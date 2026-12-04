@@ -1,0 +1,22 @@
+{
+  "name": "blockchain-ai-support",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.13.0" },
+  "scripts": {
+    "build": "hardhat compile",
+    "chain": "hardhat --network node node --hostname 127.0.0.1 --port 8545",
+    "test": "node --test",
+    "generate": "node scripts/reproduce.mjs",
+    "verify": "node scripts/verify.mjs"
+  },
+  "devDependencies": {
+    "@openzeppelin/contracts": "5.4.0",
+    "ethers": "6.15.0",
+    "hardhat": "3.0.15",
+    "solc": "0.8.30"
+  }
+}
+
+

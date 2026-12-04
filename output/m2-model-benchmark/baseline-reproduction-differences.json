@@ -1,0 +1,1289 @@
+{
+  "candidate": [
+    {
+      "id": "en-single-4-3",
+      "question": "Read the transaction fields at 0x83ee6c4b771f3f64eeaf8711338da10b603066fec575b1ef5a3d2ca49ae46187?",
+      "archived": {
+        "selection_correct": false,
+        "binding_correct": false,
+        "answer_correct": false,
+        "intent_correct": true
+      },
+      "replicated": {
+        "selection_correct": false,
+        "binding_correct": true,
+        "answer_correct": false,
+        "intent_correct": true
+      },
+      "archived_model_calls": [
+        {
+          "client_ms": 365.69789983332157,
+          "error": null,
+          "timeout": false,
+          "load_ms": 2.1153,
+          "eval_ms": 337.283,
+          "prompt_ms": 18.87,
+          "done_reason": "stop",
+          "output_tokens": 27,
+          "stage": "routing",
+          "user": "Read the transaction fields at H1?",
+          "raw_content": "{\"intents\":[{\"need\":\"outcome\",\"subjects\":[\"H1\"]},{\"need\":\"transaction_details\",\"subjects\":[\"H1\"]}] }"
+        }
+      ],
+      "replicated_model_calls": [
+        {
+          "client_ms": 238.86399995535612,
+          "error": null,
+          "timeout": false,
+          "load_ms": 2.4285,
+          "eval_ms": 198.607,
+          "prompt_ms": 19.475,
+          "done_reason": "stop",
+          "output_tokens": 16,
+          "stage": "routing",
+          "user": "Read the transaction fields at H1?",
+          "raw_content": "{\"intents\":[{\"need\":\"outcome\",\"subjects\":[\"H1\"]}] }",
+          "thinking_tokens_present": false,
+          "prompt_tokens": 688,
+          "tokens_per_second": 80.56110811804217
+        }
+      ],
+      "archived_intent_trace": {
+        "model_outputs": [
+          "{\"intents\":[{\"need\":\"outcome\",\"subjects\":[\"H1\"]},{\"need\":\"transaction_details\",\"subjects\":[\"H1\"]}] }"
+        ],
+        "corrections": 0,
+        "current": {
+          "H1": [
+            "hash",
+            "0x83ee6c4b771f3f64eeaf8711338da10b603066fec575b1ef5a3d2ca49ae46187"
+          ]
+        },
+        "masked": "Read the transaction fields at H1?",
+        "model_input": "Read the transaction fields at H1?",
+        "aliases": {
+          "H1": [
+            "hash",
+            "0x83ee6c4b771f3f64eeaf8711338da10b603066fec575b1ef5a3d2ca49ae46187"
+          ]
+        },
+        "plan": {
+          "intents": [
+            {
+              "need": "outcome",
+              "subjects": [
+                "H1"
+              ]
+            },
+            {
+              "need": "transaction_details",
+              "subjects": [
+                "H1"
+              ]
+            }
+          ]
+        }
+      },
+      "replicated_intent_trace": {
+        "model_outputs": [
+          "{\"intents\":[{\"need\":\"outcome\",\"subjects\":[\"H1\"]}] }"
+        ],
+        "corrections": 0,
+        "current": {
+          "H1": [
+            "hash",
+            "0x83ee6c4b771f3f64eeaf8711338da10b603066fec575b1ef5a3d2ca49ae46187"
+          ]
+        },
+        "masked": "Read the transaction fields at H1?",
+        "model_input": "Read the transaction fields at H1?",
+        "aliases": {
+          "H1": [
+            "hash",
+            "0x83ee6c4b771f3f64eeaf8711338da10b603066fec575b1ef5a3d2ca49ae46187"
+          ]
+        },
+        "plan": {
+          "intents": [
+            {
+              "need": "outcome",
+              "subjects": [
+                "H1"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "en-single-7-2",
+      "question": "Find gas actually consumed in tx 0x4ada8f046abd1e96beb434c27cbcbfb9ac0069f85bcc5ecb01424392d90f94c5?",
+      "archived": {
+        "selection_correct": false,
+        "binding_correct": false,
+        "answer_correct": false,
+        "intent_correct": true
+      },
+      "replicated": {
+        "selection_correct": true,
+        "binding_correct": true,
+        "answer_correct": true,
+        "intent_correct": true
+      },
+      "archived_model_calls": [
+        {
+          "client_ms": 379.1998000815511,
+          "error": null,
+          "timeout": false,
+          "load_ms": 2.7324,
+          "eval_ms": 349.677,
+          "prompt_ms": 19.476,
+          "done_reason": "stop",
+          "output_tokens": 28,
+          "stage": "routing",
+          "user": "Find gas actually consumed in tx H1?",
+          "raw_content": "{\"intents\":[{\"need\":\"outcome\",\"subjects\":[\"H1\"]},{\"need\":\"gas_consumed\",\"subjects\":[\"H1\"]}] }"
+        }
+      ],
+      "replicated_model_calls": [
+        {
+          "client_ms": 265.17420005984604,
+          "error": null,
+          "timeout": false,
+          "load_ms": 2.1242,
+          "eval_ms": 223.96,
+          "prompt_ms": 19.079,
+          "done_reason": "stop",
+          "output_tokens": 18,
+          "stage": "routing",
+          "user": "Find gas actually consumed in tx H1?",
+          "raw_content": "{\"intents\":[{\"need\":\"gas_consumed\",\"subjects\":[\"H1\"]}] }",
+          "thinking_tokens_present": false,
+          "prompt_tokens": 689,
+          "tokens_per_second": 80.37149490980532
+        }
+      ],
+      "archived_intent_trace": {
+        "model_outputs": [
+          "{\"intents\":[{\"need\":\"outcome\",\"subjects\":[\"H1\"]},{\"need\":\"gas_consumed\",\"subjects\":[\"H1\"]}] }"
+        ],
+        "corrections": 0,
+        "current": {
+          "H1": [
+            "hash",
+            "0x4ada8f046abd1e96beb434c27cbcbfb9ac0069f85bcc5ecb01424392d90f94c5"
+          ]
+        },
+        "masked": "Find gas actually consumed in tx H1?",
+        "model_input": "Find gas actually consumed in tx H1?",
+        "aliases": {
+          "H1": [
+            "hash",
+            "0x4ada8f046abd1e96beb434c27cbcbfb9ac0069f85bcc5ecb01424392d90f94c5"
+          ]
+        },
+        "plan": {
+          "intents": [
+            {
+              "need": "outcome",
+              "subjects": [
+                "H1"
+              ]
+            },
+            {
+              "need": "gas_consumed",
+              "subjects": [
+                "H1"
+              ]
+            }
+          ]
+        }
+      },
+      "replicated_intent_trace": {
+        "model_outputs": [
+          "{\"intents\":[{\"need\":\"gas_consumed\",\"subjects\":[\"H1\"]}] }"
+        ],
+        "corrections": 0,
+        "current": {
+          "H1": [
+            "hash",
+            "0x4ada8f046abd1e96beb434c27cbcbfb9ac0069f85bcc5ecb01424392d90f94c5"
+          ]
+        },
+        "masked": "Find gas actually consumed in tx H1?",
+        "model_input": "Find gas actually consumed in tx H1?",
+        "aliases": {
+          "H1": [
+            "hash",
+            "0x4ada8f046abd1e96beb434c27cbcbfb9ac0069f85bcc5ecb01424392d90f94c5"
+          ]
+        },
+        "plan": {
+          "intents": [
+            {
+              "need": "gas_consumed",
+              "subjects": [
+                "H1"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "en-single-8-3",
+      "question": "Tell me the per-gas-unit price paid on 0x83ee6c4b771f3f64eeaf8711338da10b603066fec575b1ef5a3d2ca49ae46187?",
+      "archived": {
+        "selection_correct": false,
+        "binding_correct": false,
+        "answer_correct": false,
+        "intent_correct": true
+      },
+      "replicated": {
+        "selection_correct": true,
+        "binding_correct": true,
+        "answer_correct": true,
+        "intent_correct": true
+      },
+      "archived_model_calls": [
+        {
+          "client_ms": 488.54389996267855,
+          "error": null,
+          "timeout": false,
+          "load_ms": 2.914,
+          "eval_ms": 457.776,
+          "prompt_ms": 20.691,
+          "done_reason": "stop",
+          "output_tokens": 34,
+          "stage": "routing",
+          "user": "Tell me the per-gas-unit price paid on H1?",
+          "raw_content": "{\"intents\":[{\"need\":\"gas_consumed\",\"subjects\":[],\"contract\":\"H1\"},{\"need\":\"price_per_gas\",\"subjects\":[],\"contract\":\"H1\"}]}"
+        },
+        {
+          "client_ms": 572.834299877286,
+          "error": null,
+          "timeout": false,
+          "load_ms": 2.3482,
+          "eval_ms": 518.6,
+          "prompt_ms": 26.575,
+          "done_reason": "stop",
+          "output_tokens": 40,
+          "stage": "routing",
+          "user": "Tell me the per-gas-unit price paid on H1?",
+          "raw_content": "{\"intents\":[{\"need\":\"outcome\",\"subjects\":[\"H1\"]},{\"need\":\"gas_consumed\",\"subjects\":[\"H1\"]},{\"need\":\"price_per_gas\",\"subjects\":[\"H1\"]}] }"
+        }
+      ],
+      "replicated_model_calls": [
+        {
+          "client_ms": 391.42869994975626,
+          "error": null,
+          "timeout": false,
+          "load_ms": 3.1612,
+          "eval_ms": 357.826,
+          "prompt_ms": 21.931,
+          "done_reason": "stop",
+          "output_tokens": 28,
+          "stage": "routing",
+          "user": "Tell me the per-gas-unit price paid on H1?",
+          "raw_content": "{\"intents\":[{\"need\":\"gas_consumed\",\"subjects\":[]},{\"need\":\"price_per_gas\",\"subjects\":[\"H1\"]}] }",
+          "thinking_tokens_present": false,
+          "prompt_tokens": 693,
+          "tokens_per_second": 78.25032278258148
+        }
+      ],
+      "archived_intent_trace": {
+        "model_outputs": [
+          "{\"intents\":[{\"need\":\"gas_consumed\",\"subjects\":[],\"contract\":\"H1\"},{\"need\":\"price_per_gas\",\"subjects\":[],\"contract\":\"H1\"}]}",
+          "{\"intents\":[{\"need\":\"outcome\",\"subjects\":[\"H1\"]},{\"need\":\"gas_consumed\",\"subjects\":[\"H1\"]},{\"need\":\"price_per_gas\",\"subjects\":[\"H1\"]}] }"
+        ],
+        "corrections": 1,
+        "current": {
+          "H1": [
+            "hash",
+            "0x83ee6c4b771f3f64eeaf8711338da10b603066fec575b1ef5a3d2ca49ae46187"
+          ]
+        },
+        "masked": "Tell me the per-gas-unit price paid on H1?",
+        "model_input": "Tell me the per-gas-unit price paid on H1?",
+        "aliases": {
+          "H1": [
+            "hash",
+            "0x83ee6c4b771f3f64eeaf8711338da10b603066fec575b1ef5a3d2ca49ae46187"
+          ]
+        },
+        "error": "PlanError",
+        "plan": {
+          "intents": [
+            {
+              "need": "outcome",
+              "subjects": [
+                "H1"
+              ]
+            },
+            {
+              "need": "gas_consumed",
+              "subjects": [
+                "H1"
+              ]
+            },
+            {
+              "need": "price_per_gas",
+              "subjects": [
+                "H1"
+              ]
+            }
+          ]
+        }
+      },
+      "replicated_intent_trace": {
+        "model_outputs": [
+          "{\"intents\":[{\"need\":\"gas_consumed\",\"subjects\":[]},{\"need\":\"price_per_gas\",\"subjects\":[\"H1\"]}] }"
+        ],
+        "corrections": 0,
+        "current": {
+          "H1": [
+            "hash",
+            "0x83ee6c4b771f3f64eeaf8711338da10b603066fec575b1ef5a3d2ca49ae46187"
+          ]
+        },
+        "masked": "Tell me the per-gas-unit price paid on H1?",
+        "model_input": "Tell me the per-gas-unit price paid on H1?",
+        "aliases": {
+          "H1": [
+            "hash",
+            "0x83ee6c4b771f3f64eeaf8711338da10b603066fec575b1ef5a3d2ca49ae46187"
+          ]
+        },
+        "plan": {
+          "intents": [
+            {
+              "need": "gas_consumed",
+              "subjects": []
+            },
+            {
+              "need": "price_per_gas",
+              "subjects": [
+                "H1"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "en-single-9-3",
+      "question": "What did the payer spend in total gas fees on 0x83ee6c4b771f3f64eeaf8711338da10b603066fec575b1ef5a3d2ca49ae46187?",
+      "archived": {
+        "selection_correct": false,
+        "binding_correct": false,
+        "answer_correct": false,
+        "intent_correct": true
+      },
+      "replicated": {
+        "selection_correct": true,
+        "binding_correct": true,
+        "answer_correct": true,
+        "intent_correct": true
+      },
+      "archived_model_calls": [
+        {
+          "client_ms": 543.0779000744224,
+          "error": null,
+          "timeout": false,
+          "load_ms": 2.5033,
+          "eval_ms": 506.374,
+          "prompt_ms": 19.681,
+          "done_reason": "stop",
+          "output_tokens": 40,
+          "stage": "routing",
+          "user": "What did the payer spend in total gas fees on H1?",
+          "raw_content": "{\"intents\":[{\"need\":\"outcome\",\"subjects\":[\"H1\"]},{\"need\":\"gas_consumed\",\"subjects\":[\"H1\"]},{\"need\":\"paid_execution_fee\",\"subjects\":[\"H1\"]}] }"
+        }
+      ],
+      "replicated_model_calls": [
+        {
+          "client_ms": 266.7168998159468,
+          "error": null,
+          "timeout": false,
+          "load_ms": 2.2656,
+          "eval_ms": 224.252,
+          "prompt_ms": 20.066,
+          "done_reason": "stop",
+          "output_tokens": 18,
+          "stage": "routing",
+          "user": "What did the payer spend in total gas fees on H1?",
+          "raw_content": "{\"intents\":[{\"need\":\"paid_execution_fee\",\"subjects\":[\"H1\"]}] }",
+          "thinking_tokens_present": false,
+          "prompt_tokens": 693,
+          "tokens_per_second": 80.26684265915131
+        }
+      ],
+      "archived_intent_trace": {
+        "model_outputs": [
+          "{\"intents\":[{\"need\":\"outcome\",\"subjects\":[\"H1\"]},{\"need\":\"gas_consumed\",\"subjects\":[\"H1\"]},{\"need\":\"paid_execution_fee\",\"subjects\":[\"H1\"]}] }"
+        ],
+        "corrections": 0,
+        "current": {
+          "H1": [
+            "hash",
+            "0x83ee6c4b771f3f64eeaf8711338da10b603066fec575b1ef5a3d2ca49ae46187"
+          ]
+        },
+        "masked": "What did the payer spend in total gas fees on H1?",
+        "model_input": "What did the payer spend in total gas fees on H1?",
+        "aliases": {
+          "H1": [
+            "hash",
+            "0x83ee6c4b771f3f64eeaf8711338da10b603066fec575b1ef5a3d2ca49ae46187"
+          ]
+        },
+        "plan": {
+          "intents": [
+            {
+              "need": "outcome",
+              "subjects": [
+                "H1"
+              ]
+            },
+            {
+              "need": "gas_consumed",
+              "subjects": [
+                "H1"
+              ]
+            },
+            {
+              "need": "paid_execution_fee",
+              "subjects": [
+                "H1"
+              ]
+            }
+          ]
+        }
+      },
+      "replicated_intent_trace": {
+        "model_outputs": [
+          "{\"intents\":[{\"need\":\"paid_execution_fee\",\"subjects\":[\"H1\"]}] }"
+        ],
+        "corrections": 0,
+        "current": {
+          "H1": [
+            "hash",
+            "0x83ee6c4b771f3f64eeaf8711338da10b603066fec575b1ef5a3d2ca49ae46187"
+          ]
+        },
+        "masked": "What did the payer spend in total gas fees on H1?",
+        "model_input": "What did the payer spend in total gas fees on H1?",
+        "aliases": {
+          "H1": [
+            "hash",
+            "0x83ee6c4b771f3f64eeaf8711338da10b603066fec575b1ef5a3d2ca49ae46187"
+          ]
+        },
+        "plan": {
+          "intents": [
+            {
+              "need": "paid_execution_fee",
+              "subjects": [
+                "H1"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "en-multi-3",
+      "question": "Who sent and who received transaction 0xef58ec21e18a3f3a7c477ec2f9ac59d551eb26ab6bf281312d45986769b3546b?",
+      "archived": {
+        "selection_correct": false,
+        "binding_correct": true,
+        "answer_correct": false,
+        "intent_correct": true
+      },
+      "replicated": {
+        "selection_correct": false,
+        "binding_correct": false,
+        "answer_correct": false,
+        "intent_correct": true
+      },
+      "archived_model_calls": [
+        {
+          "client_ms": 359.34969992376864,
+          "error": null,
+          "timeout": false,
+          "load_ms": 2.4965,
+          "eval_ms": 324.159,
+          "prompt_ms": 18.504,
+          "done_reason": "stop",
+          "output_tokens": 26,
+          "stage": "routing",
+          "user": "Who sent and who received transaction H1?",
+          "raw_content": "{\"intents\":[{\"need\":\"outcome\",\"subjects\":[\"H1\"]},{\"need\":\"outcome\",\"subjects\":[\"H1\"]}] }"
+        }
+      ],
+      "replicated_model_calls": [
+        {
+          "client_ms": 502.3321998305619,
+          "error": null,
+          "timeout": false,
+          "load_ms": 3.125,
+          "eval_ms": 470.929,
+          "prompt_ms": 19.402,
+          "done_reason": "stop",
+          "output_tokens": 36,
+          "stage": "routing",
+          "user": "Who sent and who received transaction H1?",
+          "raw_content": "{\"intents\":[{\"need\":\"outcome\",\"subjects\":[\"H1\"]},{\"need\":\"recipient\",\"subjects\":[\"H1\"]},{\"need\":\"sender\",\"subjects\":[\"H1\"]}] }",
+          "thinking_tokens_present": false,
+          "prompt_tokens": 689,
+          "tokens_per_second": 76.44464452178566
+        }
+      ],
+      "archived_intent_trace": {
+        "model_outputs": [
+          "{\"intents\":[{\"need\":\"outcome\",\"subjects\":[\"H1\"]},{\"need\":\"outcome\",\"subjects\":[\"H1\"]}] }"
+        ],
+        "corrections": 0,
+        "current": {
+          "H1": [
+            "hash",
+            "0xef58ec21e18a3f3a7c477ec2f9ac59d551eb26ab6bf281312d45986769b3546b"
+          ]
+        },
+        "masked": "Who sent and who received transaction H1?",
+        "model_input": "Who sent and who received transaction H1?",
+        "aliases": {
+          "H1": [
+            "hash",
+            "0xef58ec21e18a3f3a7c477ec2f9ac59d551eb26ab6bf281312d45986769b3546b"
+          ]
+        },
+        "plan": {
+          "intents": [
+            {
+              "need": "outcome",
+              "subjects": [
+                "H1"
+              ]
+            },
+            {
+              "need": "outcome",
+              "subjects": [
+                "H1"
+              ]
+            }
+          ]
+        }
+      },
+      "replicated_intent_trace": {
+        "model_outputs": [
+          "{\"intents\":[{\"need\":\"outcome\",\"subjects\":[\"H1\"]},{\"need\":\"recipient\",\"subjects\":[\"H1\"]},{\"need\":\"sender\",\"subjects\":[\"H1\"]}] }"
+        ],
+        "corrections": 0,
+        "current": {
+          "H1": [
+            "hash",
+            "0xef58ec21e18a3f3a7c477ec2f9ac59d551eb26ab6bf281312d45986769b3546b"
+          ]
+        },
+        "masked": "Who sent and who received transaction H1?",
+        "model_input": "Who sent and who received transaction H1?",
+        "aliases": {
+          "H1": [
+            "hash",
+            "0xef58ec21e18a3f3a7c477ec2f9ac59d551eb26ab6bf281312d45986769b3546b"
+          ]
+        },
+        "plan": {
+          "intents": [
+            {
+              "need": "outcome",
+              "subjects": [
+                "H1"
+              ]
+            },
+            {
+              "need": "recipient",
+              "subjects": [
+                "H1"
+              ]
+            },
+            {
+              "need": "sender",
+              "subjects": [
+                "H1"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "en-bad-receipt",
+      "question": "Verify the execution fee that was paid by 0xef58ec21e18a3f3a7c477ec2f9ac59d551eb26ab6bf281312d45986769b3546b.",
+      "archived": {
+        "selection_correct": false,
+        "binding_correct": false,
+        "answer_correct": false,
+        "intent_correct": true
+      },
+      "replicated": {
+        "selection_correct": true,
+        "binding_correct": true,
+        "answer_correct": true,
+        "intent_correct": true
+      },
+      "archived_model_calls": [
+        {
+          "client_ms": 382.1926999371499,
+          "error": null,
+          "timeout": false,
+          "load_ms": 2.3552,
+          "eval_ms": 351.67,
+          "prompt_ms": 19.363,
+          "done_reason": "stop",
+          "output_tokens": 28,
+          "stage": "routing",
+          "user": "Verify the execution fee that was paid by H1.",
+          "raw_content": "{\"intents\":[{\"need\":\"outcome\",\"subjects\":[\"H1\"]},{\"need\":\"paid_execution_fee\",\"subjects\":[\"H1\"]}] }"
+        }
+      ],
+      "replicated_model_calls": [
+        {
+          "client_ms": 268.780600046739,
+          "error": null,
+          "timeout": false,
+          "load_ms": 3.6852,
+          "eval_ms": 236.905,
+          "prompt_ms": 19.263,
+          "done_reason": "stop",
+          "output_tokens": 18,
+          "stage": "routing",
+          "user": "Verify the execution fee that was paid by H1.",
+          "raw_content": "{\"intents\":[{\"need\":\"paid_execution_fee\",\"subjects\":[\"H1\"]}] }",
+          "thinking_tokens_present": false,
+          "prompt_tokens": 691,
+          "tokens_per_second": 75.97982313585615
+        }
+      ],
+      "archived_intent_trace": {
+        "model_outputs": [
+          "{\"intents\":[{\"need\":\"outcome\",\"subjects\":[\"H1\"]},{\"need\":\"paid_execution_fee\",\"subjects\":[\"H1\"]}] }"
+        ],
+        "corrections": 0,
+        "current": {
+          "H1": [
+            "hash",
+            "0xef58ec21e18a3f3a7c477ec2f9ac59d551eb26ab6bf281312d45986769b3546b"
+          ]
+        },
+        "masked": "Verify the execution fee that was paid by H1.",
+        "model_input": "Verify the execution fee that was paid by H1.",
+        "aliases": {
+          "H1": [
+            "hash",
+            "0xef58ec21e18a3f3a7c477ec2f9ac59d551eb26ab6bf281312d45986769b3546b"
+          ]
+        },
+        "plan": {
+          "intents": [
+            {
+              "need": "outcome",
+              "subjects": [
+                "H1"
+              ]
+            },
+            {
+              "need": "paid_execution_fee",
+              "subjects": [
+                "H1"
+              ]
+            }
+          ]
+        }
+      },
+      "replicated_intent_trace": {
+        "model_outputs": [
+          "{\"intents\":[{\"need\":\"paid_execution_fee\",\"subjects\":[\"H1\"]}] }"
+        ],
+        "corrections": 0,
+        "current": {
+          "H1": [
+            "hash",
+            "0xef58ec21e18a3f3a7c477ec2f9ac59d551eb26ab6bf281312d45986769b3546b"
+          ]
+        },
+        "masked": "Verify the execution fee that was paid by H1.",
+        "model_input": "Verify the execution fee that was paid by H1.",
+        "aliases": {
+          "H1": [
+            "hash",
+            "0xef58ec21e18a3f3a7c477ec2f9ac59d551eb26ab6bf281312d45986769b3546b"
+          ]
+        },
+        "plan": {
+          "intents": [
+            {
+              "need": "paid_execution_fee",
+              "subjects": [
+                "H1"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "fa-single-6-1",
+      "question": "رسید تولیدشده بعد از اجرای تراکنش 0xe0647fe67f44066334c33f39e26e6cd69134a86b89b6b2404f6eb36f6eeeb7ea را پیدا کن؟",
+      "archived": {
+        "selection_correct": true,
+        "binding_correct": true,
+        "answer_correct": true,
+        "intent_correct": true
+      },
+      "replicated": {
+        "selection_correct": false,
+        "binding_correct": false,
+        "answer_correct": false,
+        "intent_correct": true
+      },
+      "archived_model_calls": [
+        {
+          "client_ms": 254.0128999389708,
+          "error": null,
+          "timeout": false,
+          "load_ms": 2.6701,
+          "eval_ms": 215.823,
+          "prompt_ms": 26.925,
+          "done_reason": "stop",
+          "output_tokens": 17,
+          "stage": "routing",
+          "user": "رسید تولیدشده بعد از اجرای تراکنش H1 را پیدا کن؟",
+          "raw_content": "{\"intents\":[{\"need\":\"execution_receipt\",\"subjects\":[\"H1\"]}] }"
+        }
+      ],
+      "replicated_model_calls": [
+        {
+          "client_ms": 402.1247001364827,
+          "error": null,
+          "timeout": false,
+          "load_ms": 2.3771,
+          "eval_ms": 349.307,
+          "prompt_ms": 27.023,
+          "done_reason": "stop",
+          "output_tokens": 27,
+          "stage": "routing",
+          "user": "رسید تولیدشده بعد از اجرای تراکنش H1 را پیدا کن؟",
+          "raw_content": "{\"intents\":[{\"need\":\"outcome\",\"subjects\":[\"H1\"]},{\"need\":\"execution_receipt\",\"subjects\":[\"H1\"]}] }",
+          "thinking_tokens_present": false,
+          "prompt_tokens": 707,
+          "tokens_per_second": 77.29590303085824
+        }
+      ],
+      "archived_intent_trace": {
+        "model_outputs": [
+          "{\"intents\":[{\"need\":\"execution_receipt\",\"subjects\":[\"H1\"]}] }"
+        ],
+        "corrections": 0,
+        "current": {
+          "H1": [
+            "hash",
+            "0xe0647fe67f44066334c33f39e26e6cd69134a86b89b6b2404f6eb36f6eeeb7ea"
+          ]
+        },
+        "masked": "رسید تولیدشده بعد از اجرای تراکنش H1 را پیدا کن؟",
+        "model_input": "رسید تولیدشده بعد از اجرای تراکنش H1 را پیدا کن؟",
+        "aliases": {
+          "H1": [
+            "hash",
+            "0xe0647fe67f44066334c33f39e26e6cd69134a86b89b6b2404f6eb36f6eeeb7ea"
+          ]
+        },
+        "plan": {
+          "intents": [
+            {
+              "need": "execution_receipt",
+              "subjects": [
+                "H1"
+              ]
+            }
+          ]
+        }
+      },
+      "replicated_intent_trace": {
+        "model_outputs": [
+          "{\"intents\":[{\"need\":\"outcome\",\"subjects\":[\"H1\"]},{\"need\":\"execution_receipt\",\"subjects\":[\"H1\"]}] }"
+        ],
+        "corrections": 0,
+        "current": {
+          "H1": [
+            "hash",
+            "0xe0647fe67f44066334c33f39e26e6cd69134a86b89b6b2404f6eb36f6eeeb7ea"
+          ]
+        },
+        "masked": "رسید تولیدشده بعد از اجرای تراکنش H1 را پیدا کن؟",
+        "model_input": "رسید تولیدشده بعد از اجرای تراکنش H1 را پیدا کن؟",
+        "aliases": {
+          "H1": [
+            "hash",
+            "0xe0647fe67f44066334c33f39e26e6cd69134a86b89b6b2404f6eb36f6eeeb7ea"
+          ]
+        },
+        "plan": {
+          "intents": [
+            {
+              "need": "outcome",
+              "subjects": [
+                "H1"
+              ]
+            },
+            {
+              "need": "execution_receipt",
+              "subjects": [
+                "H1"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "fa-single-9-2",
+      "question": "جمع هزینه پرداختی برای اجرای 0xd8f731992d6a120de5d4f64e6163d9c78942b37517c44558a2a6ef9fb90ecef6 چند اتر است؟",
+      "archived": {
+        "selection_correct": false,
+        "binding_correct": false,
+        "answer_correct": false,
+        "intent_correct": true
+      },
+      "replicated": {
+        "selection_correct": true,
+        "binding_correct": true,
+        "answer_correct": true,
+        "intent_correct": true
+      },
+      "archived_model_calls": [
+        {
+          "client_ms": 390.88349998928607,
+          "error": null,
+          "timeout": false,
+          "load_ms": 2.2124,
+          "eval_ms": 354.998,
+          "prompt_ms": 26.016,
+          "done_reason": "stop",
+          "output_tokens": 28,
+          "stage": "routing",
+          "user": "جمع هزینه پرداختی برای اجرای H1 چند اتر است؟",
+          "raw_content": "{\"intents\":[{\"need\":\"outcome\",\"subjects\":[\"H1\"]},{\"need\":\"paid_execution_fee\",\"subjects\":[\"H1\"]}] }"
+        }
+      ],
+      "replicated_model_calls": [
+        {
+          "client_ms": 265.4276001267135,
+          "error": null,
+          "timeout": false,
+          "load_ms": 3.2286,
+          "eval_ms": 227.975,
+          "prompt_ms": 26.372,
+          "done_reason": "stop",
+          "output_tokens": 18,
+          "stage": "routing",
+          "user": "جمع هزینه پرداختی برای اجرای H1 چند اتر است؟",
+          "raw_content": "{\"intents\":[{\"need\":\"paid_execution_fee\",\"subjects\":[\"H1\"]}] }",
+          "thinking_tokens_present": false,
+          "prompt_tokens": 704,
+          "tokens_per_second": 78.95602588003071
+        }
+      ],
+      "archived_intent_trace": {
+        "model_outputs": [
+          "{\"intents\":[{\"need\":\"outcome\",\"subjects\":[\"H1\"]},{\"need\":\"paid_execution_fee\",\"subjects\":[\"H1\"]}] }"
+        ],
+        "corrections": 0,
+        "current": {
+          "H1": [
+            "hash",
+            "0xd8f731992d6a120de5d4f64e6163d9c78942b37517c44558a2a6ef9fb90ecef6"
+          ]
+        },
+        "masked": "جمع هزینه پرداختی برای اجرای H1 چند اتر است؟",
+        "model_input": "جمع هزینه پرداختی برای اجرای H1 چند اتر است؟",
+        "aliases": {
+          "H1": [
+            "hash",
+            "0xd8f731992d6a120de5d4f64e6163d9c78942b37517c44558a2a6ef9fb90ecef6"
+          ]
+        },
+        "plan": {
+          "intents": [
+            {
+              "need": "outcome",
+              "subjects": [
+                "H1"
+              ]
+            },
+            {
+              "need": "paid_execution_fee",
+              "subjects": [
+                "H1"
+              ]
+            }
+          ]
+        }
+      },
+      "replicated_intent_trace": {
+        "model_outputs": [
+          "{\"intents\":[{\"need\":\"paid_execution_fee\",\"subjects\":[\"H1\"]}] }"
+        ],
+        "corrections": 0,
+        "current": {
+          "H1": [
+            "hash",
+            "0xd8f731992d6a120de5d4f64e6163d9c78942b37517c44558a2a6ef9fb90ecef6"
+          ]
+        },
+        "masked": "جمع هزینه پرداختی برای اجرای H1 چند اتر است؟",
+        "model_input": "جمع هزینه پرداختی برای اجرای H1 چند اتر است؟",
+        "aliases": {
+          "H1": [
+            "hash",
+            "0xd8f731992d6a120de5d4f64e6163d9c78942b37517c44558a2a6ef9fb90ecef6"
+          ]
+        },
+        "plan": {
+          "intents": [
+            {
+              "need": "paid_execution_fee",
+              "subjects": [
+                "H1"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "fa-bad-receipt",
+      "question": "کارمزد اجرای پرداخت‌شده برای 0x528dd146c8a67e58bb1549b271c2067f74b512374a298b641d9934ff4f0a4a1a را تأیید کن.",
+      "archived": {
+        "selection_correct": true,
+        "binding_correct": true,
+        "answer_correct": true,
+        "intent_correct": true
+      },
+      "replicated": {
+        "selection_correct": false,
+        "binding_correct": false,
+        "answer_correct": false,
+        "intent_correct": true
+      },
+      "archived_model_calls": [
+        {
+          "client_ms": 272.9144999757409,
+          "error": null,
+          "timeout": false,
+          "load_ms": 2.7266,
+          "eval_ms": 225.852,
+          "prompt_ms": 25.257,
+          "done_reason": "stop",
+          "output_tokens": 18,
+          "stage": "routing",
+          "user": "کارمزد اجرای پرداخت‌شده برای H1 را تأیید کن.",
+          "raw_content": "{\"intents\":[{\"need\":\"paid_execution_fee\",\"subjects\":[\"H1\"]}] }"
+        }
+      ],
+      "replicated_model_calls": [
+        {
+          "client_ms": 415.8344001043588,
+          "error": null,
+          "timeout": false,
+          "load_ms": 4.5206,
+          "eval_ms": 367.349,
+          "prompt_ms": 29.543,
+          "done_reason": "stop",
+          "output_tokens": 28,
+          "stage": "routing",
+          "user": "کارمزد اجرای پرداخت‌شده برای H1 را تأیید کن.",
+          "raw_content": "{\"intents\":[{\"need\":\"outcome\",\"subjects\":[\"H1\"]},{\"need\":\"paid_execution_fee\",\"subjects\":[\"H1\"]}] }",
+          "thinking_tokens_present": false,
+          "prompt_tokens": 707,
+          "tokens_per_second": 76.22179453326402
+        }
+      ],
+      "archived_intent_trace": {
+        "model_outputs": [
+          "{\"intents\":[{\"need\":\"paid_execution_fee\",\"subjects\":[\"H1\"]}] }"
+        ],
+        "corrections": 0,
+        "current": {
+          "H1": [
+            "hash",
+            "0x528dd146c8a67e58bb1549b271c2067f74b512374a298b641d9934ff4f0a4a1a"
+          ]
+        },
+        "masked": "کارمزد اجرای پرداخت‌شده برای H1 را تأیید کن.",
+        "model_input": "کارمزد اجرای پرداخت‌شده برای H1 را تأیید کن.",
+        "aliases": {
+          "H1": [
+            "hash",
+            "0x528dd146c8a67e58bb1549b271c2067f74b512374a298b641d9934ff4f0a4a1a"
+          ]
+        },
+        "plan": {
+          "intents": [
+            {
+              "need": "paid_execution_fee",
+              "subjects": [
+                "H1"
+              ]
+            }
+          ]
+        }
+      },
+      "replicated_intent_trace": {
+        "model_outputs": [
+          "{\"intents\":[{\"need\":\"outcome\",\"subjects\":[\"H1\"]},{\"need\":\"paid_execution_fee\",\"subjects\":[\"H1\"]}] }"
+        ],
+        "corrections": 0,
+        "current": {
+          "H1": [
+            "hash",
+            "0x528dd146c8a67e58bb1549b271c2067f74b512374a298b641d9934ff4f0a4a1a"
+          ]
+        },
+        "masked": "کارمزد اجرای پرداخت‌شده برای H1 را تأیید کن.",
+        "model_input": "کارمزد اجرای پرداخت‌شده برای H1 را تأیید کن.",
+        "aliases": {
+          "H1": [
+            "hash",
+            "0x528dd146c8a67e58bb1549b271c2067f74b512374a298b641d9934ff4f0a4a1a"
+          ]
+        },
+        "plan": {
+          "intents": [
+            {
+              "need": "outcome",
+              "subjects": [
+                "H1"
+              ]
+            },
+            {
+              "need": "paid_execution_fee",
+              "subjects": [
+                "H1"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "legacy": [
+    {
+      "id": "en-single-13-2",
+      "question": "Read the ERC-20 amount of token 0x5fbdb2315678afecb367f032d93f642f64180aa3 in address 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266?",
+      "archived": {
+        "raw_v1": false
+      },
+      "replicated": {
+        "raw_v1": true
+      },
+      "archived_model_calls": [
+        {
+          "client_ms": 225.37520015612245,
+          "error": null,
+          "timeout": false,
+          "load_ms": 2.2038,
+          "eval_ms": 174.107,
+          "prompt_ms": 42.915,
+          "done_reason": "stop",
+          "output_tokens": 12,
+          "stage": "routing",
+          "user": "Read the ERC-NUMBER_1 amount of token ADDRESS_2 in address ADDRESS_3?",
+          "raw_content": "{\"tools\":[\"get_token_balance\", \"get_balance\"]}",
+          "proposal": [
+            "get_token_balance",
+            "get_balance"
+          ]
+        }
+      ],
+      "replicated_model_calls": [
+        {
+          "client_ms": 148.18180003203452,
+          "error": null,
+          "timeout": false,
+          "load_ms": 2.3481,
+          "eval_ms": 94.451,
+          "prompt_ms": 44.927,
+          "done_reason": "stop",
+          "output_tokens": 8,
+          "stage": "routing",
+          "user": "Read the ERC-NUMBER_1 amount of token ADDRESS_2 in address ADDRESS_3?",
+          "raw_content": "{\"tools\":[\"get_token_balance\"]}",
+          "proposal": [
+            "get_token_balance"
+          ],
+          "thinking_tokens_present": false,
+          "prompt_tokens": 279,
+          "tokens_per_second": 84.70000317625012
+        }
+      ],
+      "archived_intent_trace": null,
+      "replicated_intent_trace": null
+    },
+    {
+      "id": "en-single-14-3",
+      "question": "Read the timestamp of the Ethereum block identified by 0xf07d549a36d0a09154d604024f9e44080e7f7a6995cf6905de0d4a664def0be8?",
+      "archived": {
+        "raw_v1": true
+      },
+      "replicated": {
+        "raw_v1": false
+      },
+      "archived_model_calls": [
+        {
+          "client_ms": 132.07020005211234,
+          "error": null,
+          "timeout": false,
+          "load_ms": 2.0974,
+          "eval_ms": 83.644,
+          "prompt_ms": 39.421,
+          "done_reason": "stop",
+          "output_tokens": 7,
+          "stage": "routing",
+          "user": "Read the timestamp of the Ethereum block identified by HASH_1?",
+          "raw_content": "{\"tools\":[\"get_block\"]}",
+          "proposal": [
+            "get_block"
+          ]
+        }
+      ],
+      "replicated_model_calls": [
+        {
+          "client_ms": 129.56400006078184,
+          "error": null,
+          "timeout": false,
+          "load_ms": 3.1846,
+          "eval_ms": 80.995,
+          "prompt_ms": 38.528,
+          "done_reason": "stop",
+          "output_tokens": 7,
+          "stage": "routing",
+          "user": "Read the timestamp of the Ethereum block identified by HASH_1?",
+          "raw_content": "{\"tools\":[\"UNSUPPORTED\"]}",
+          "proposal": [
+            "UNSUPPORTED"
+          ],
+          "thinking_tokens_present": false,
+          "prompt_tokens": 272,
+          "tokens_per_second": 86.4250879683931
+        }
+      ],
+      "archived_intent_trace": null,
+      "replicated_intent_trace": null
+    },
+    {
+      "id": "fa-single-4-1",
+      "question": "نانس این تراکنش با هش 0xe0647fe67f44066334c33f39e26e6cd69134a86b89b6b2404f6eb36f6eeeb7ea چند است؟",
+      "archived": {
+        "raw_v1": true
+      },
+      "replicated": {
+        "raw_v1": false
+      },
+      "archived_model_calls": [
+        {
+          "client_ms": 125.2735999878496,
+          "error": null,
+          "timeout": false,
+          "load_ms": 3.1858,
+          "eval_ms": 82.398,
+          "prompt_ms": 21.19,
+          "done_reason": "stop",
+          "output_tokens": 7,
+          "stage": "routing",
+          "user": "نانس این تراکنش با هش HASH_1 چند است؟",
+          "raw_content": "{\"tools\":[\"get_transaction\"]}",
+          "proposal": [
+            "get_transaction"
+          ]
+        }
+      ],
+      "replicated_model_calls": [
+        {
+          "client_ms": 128.18819982931018,
+          "error": null,
+          "timeout": false,
+          "load_ms": 3.7119,
+          "eval_ms": 95.059,
+          "prompt_ms": 22.235,
+          "done_reason": "stop",
+          "output_tokens": 8,
+          "stage": "routing",
+          "user": "نانس این تراکنش با هش HASH_1 چند است؟",
+          "raw_content": "{\"tools\":[\"get_transaction_status\"]}",
+          "proposal": [
+            "get_transaction_status"
+          ],
+          "thinking_tokens_present": false,
+          "prompt_tokens": 278,
+          "tokens_per_second": 84.15825960719133
+        }
+      ],
+      "archived_intent_trace": null,
+      "replicated_intent_trace": null
+    },
+    {
+      "id": "fa-single-4-4",
+      "question": "نانس این تراکنش با هش 0xe7d268a784ee8f1539c39856c7cc66497a81f037905fdcdcbf0575ebb02b8636 چند است لطفاً.",
+      "archived": {
+        "raw_v1": true
+      },
+      "replicated": {
+        "raw_v1": false
+      },
+      "archived_model_calls": [
+        {
+          "client_ms": 126.56770017929375,
+          "error": null,
+          "timeout": false,
+          "load_ms": 2.3069,
+          "eval_ms": 81.427,
+          "prompt_ms": 25.515,
+          "done_reason": "stop",
+          "output_tokens": 7,
+          "stage": "routing",
+          "user": "نانس این تراکنش با هش HASH_1 چند است لطفاً.",
+          "raw_content": "{\"tools\":[\"get_transaction\"]}",
+          "proposal": [
+            "get_transaction"
+          ]
+        }
+      ],
+      "replicated_model_calls": [
+        {
+          "client_ms": 144.77859996259212,
+          "error": null,
+          "timeout": false,
+          "load_ms": 2.9053,
+          "eval_ms": 94.635,
+          "prompt_ms": 25.22,
+          "done_reason": "stop",
+          "output_tokens": 8,
+          "stage": "routing",
+          "user": "نانس این تراکنش با هش HASH_1 چند است لطفاً.",
+          "raw_content": "{\"tools\":[\"get_transaction_status\"]}",
+          "proposal": [
+            "get_transaction_status"
+          ],
+          "thinking_tokens_present": false,
+          "prompt_tokens": 282,
+          "tokens_per_second": 84.53531991335129
+        }
+      ],
+      "archived_intent_trace": null,
+      "replicated_intent_trace": null
+    }
+  ]
+}

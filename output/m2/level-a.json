@@ -1,0 +1,2073 @@
+{
+  "counts": {
+    "SUCCESS": 100,
+    "FAILED": 100,
+    "PENDING": 20,
+    "REJECTED": 20
+  },
+  "failures": {
+    "ERC20InsufficientAllowance": 15,
+    "ERC20InsufficientBalance": 15,
+    "Unauthorized": 14,
+    "InvalidInput": 14,
+    "Error": 14,
+    "ScenarioError": 14,
+    "OUT_OF_GAS": 14
+  },
+  "mismatches": [],
+  "lookups": [
+    "NOT_FOUND",
+    "RPC_ERROR"
+  ],
+  "correlated_rejections": 40,
+  "fees_checked": 200,
+  "transactions_and_receipts_checked": 220,
+  "wallet_token_and_block_checks": 4,
+  "mean_tool_ms": 7.897308333333333,
+  "records": [
+    {
+      "scenario_id": "success-001",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 8.829
+    },
+    {
+      "scenario_id": "success-002",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 7.447
+    },
+    {
+      "scenario_id": "success-003",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 9.324
+    },
+    {
+      "scenario_id": "success-004",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 7.759
+    },
+    {
+      "scenario_id": "success-005",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 7.559
+    },
+    {
+      "scenario_id": "success-006",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 7.666
+    },
+    {
+      "scenario_id": "success-007",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 7.715
+    },
+    {
+      "scenario_id": "success-008",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 8.56
+    },
+    {
+      "scenario_id": "success-009",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 7.725
+    },
+    {
+      "scenario_id": "success-010",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 7.8
+    },
+    {
+      "scenario_id": "success-011",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 8.214
+    },
+    {
+      "scenario_id": "success-012",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 7.848
+    },
+    {
+      "scenario_id": "success-013",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 7.849
+    },
+    {
+      "scenario_id": "success-014",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 8.458
+    },
+    {
+      "scenario_id": "success-015",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 8.295
+    },
+    {
+      "scenario_id": "success-016",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 6.178
+    },
+    {
+      "scenario_id": "success-017",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 5.94
+    },
+    {
+      "scenario_id": "success-018",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 9.807
+    },
+    {
+      "scenario_id": "success-019",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 7.886
+    },
+    {
+      "scenario_id": "success-020",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 6.565
+    },
+    {
+      "scenario_id": "success-021",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 6.935
+    },
+    {
+      "scenario_id": "success-022",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 5.875
+    },
+    {
+      "scenario_id": "success-023",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 5.775
+    },
+    {
+      "scenario_id": "success-024",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 6.159
+    },
+    {
+      "scenario_id": "success-025",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 6.682
+    },
+    {
+      "scenario_id": "success-026",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 5.621
+    },
+    {
+      "scenario_id": "success-027",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 5.869
+    },
+    {
+      "scenario_id": "success-028",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 6.404
+    },
+    {
+      "scenario_id": "success-029",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 6.306
+    },
+    {
+      "scenario_id": "success-030",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 5.807
+    },
+    {
+      "scenario_id": "success-031",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 6.084
+    },
+    {
+      "scenario_id": "success-032",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 7.318
+    },
+    {
+      "scenario_id": "success-033",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 5.667
+    },
+    {
+      "scenario_id": "success-034",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 5.806
+    },
+    {
+      "scenario_id": "success-035",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 7.078
+    },
+    {
+      "scenario_id": "success-036",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 6.363
+    },
+    {
+      "scenario_id": "success-037",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 5.508
+    },
+    {
+      "scenario_id": "success-038",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 5.669
+    },
+    {
+      "scenario_id": "success-039",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 6.234
+    },
+    {
+      "scenario_id": "success-040",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 7.316
+    },
+    {
+      "scenario_id": "success-041",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 6.137
+    },
+    {
+      "scenario_id": "success-042",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 7.3
+    },
+    {
+      "scenario_id": "success-043",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 6.97
+    },
+    {
+      "scenario_id": "success-044",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 6.484
+    },
+    {
+      "scenario_id": "success-045",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 5.782
+    },
+    {
+      "scenario_id": "success-046",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 9.534
+    },
+    {
+      "scenario_id": "success-047",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 5.695
+    },
+    {
+      "scenario_id": "success-048",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 6.585
+    },
+    {
+      "scenario_id": "success-049",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 6.354
+    },
+    {
+      "scenario_id": "success-050",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 5.253
+    },
+    {
+      "scenario_id": "success-051",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 7.405
+    },
+    {
+      "scenario_id": "success-052",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 6.21
+    },
+    {
+      "scenario_id": "success-053",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 5.736
+    },
+    {
+      "scenario_id": "success-054",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 5.42
+    },
+    {
+      "scenario_id": "success-055",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 6.695
+    },
+    {
+      "scenario_id": "success-056",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 6.142
+    },
+    {
+      "scenario_id": "success-057",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 8.119
+    },
+    {
+      "scenario_id": "success-058",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 6.32
+    },
+    {
+      "scenario_id": "success-059",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 6.145
+    },
+    {
+      "scenario_id": "success-060",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 7.465
+    },
+    {
+      "scenario_id": "success-061",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 6.069
+    },
+    {
+      "scenario_id": "success-062",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 6.579
+    },
+    {
+      "scenario_id": "success-063",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 6.531
+    },
+    {
+      "scenario_id": "success-064",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 6.121
+    },
+    {
+      "scenario_id": "success-065",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 7.399
+    },
+    {
+      "scenario_id": "success-066",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 5.909
+    },
+    {
+      "scenario_id": "success-067",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 7.247
+    },
+    {
+      "scenario_id": "success-068",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 8.804
+    },
+    {
+      "scenario_id": "success-069",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 9.156
+    },
+    {
+      "scenario_id": "success-070",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 7.836
+    },
+    {
+      "scenario_id": "success-071",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 7.428
+    },
+    {
+      "scenario_id": "success-072",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 7.398
+    },
+    {
+      "scenario_id": "success-073",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 8.947
+    },
+    {
+      "scenario_id": "success-074",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 5.8
+    },
+    {
+      "scenario_id": "success-075",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 5.644
+    },
+    {
+      "scenario_id": "success-076",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 6.784
+    },
+    {
+      "scenario_id": "success-077",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 8.735
+    },
+    {
+      "scenario_id": "success-078",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 6.582
+    },
+    {
+      "scenario_id": "success-079",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 7.35
+    },
+    {
+      "scenario_id": "success-080",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 5.852
+    },
+    {
+      "scenario_id": "success-081",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 6.933
+    },
+    {
+      "scenario_id": "success-082",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 7.254
+    },
+    {
+      "scenario_id": "success-083",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 5.759
+    },
+    {
+      "scenario_id": "success-084",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 5.995
+    },
+    {
+      "scenario_id": "success-085",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 7.923
+    },
+    {
+      "scenario_id": "success-086",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 5.999
+    },
+    {
+      "scenario_id": "success-087",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 6.347
+    },
+    {
+      "scenario_id": "success-088",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 5.996
+    },
+    {
+      "scenario_id": "success-089",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 6.349
+    },
+    {
+      "scenario_id": "success-090",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 7.12
+    },
+    {
+      "scenario_id": "success-091",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 7.583
+    },
+    {
+      "scenario_id": "success-092",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 6.246
+    },
+    {
+      "scenario_id": "success-093",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 5.792
+    },
+    {
+      "scenario_id": "success-094",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 6.634
+    },
+    {
+      "scenario_id": "success-095",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 7.722
+    },
+    {
+      "scenario_id": "success-096",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 7.399
+    },
+    {
+      "scenario_id": "success-097",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 5.712
+    },
+    {
+      "scenario_id": "success-098",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 5.84
+    },
+    {
+      "scenario_id": "success-099",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 7.415
+    },
+    {
+      "scenario_id": "success-100",
+      "status": "SUCCESS",
+      "reason": null,
+      "duration_ms": 5.95
+    },
+    {
+      "scenario_id": "failed-001",
+      "status": "FAILED",
+      "reason": {
+        "name": "ERC20InsufficientAllowance",
+        "signature": "ERC20InsufficientAllowance(address,uint256,uint256)",
+        "arguments": [
+          "0xe7f1725e7734ce288f8367e1bb143e90bb3f0512",
+          "0",
+          "1"
+        ]
+      },
+      "duration_ms": 11.694
+    },
+    {
+      "scenario_id": "failed-002",
+      "status": "FAILED",
+      "reason": {
+        "name": "ERC20InsufficientBalance",
+        "signature": "ERC20InsufficientBalance(address,uint256,uint256)",
+        "arguments": [
+          "0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
+          "0",
+          "1"
+        ]
+      },
+      "duration_ms": 10.385
+    },
+    {
+      "scenario_id": "failed-003",
+      "status": "FAILED",
+      "reason": {
+        "name": "Unauthorized",
+        "signature": "Unauthorized(address)",
+        "arguments": [
+          "0x70997970c51812dc3a010c7d01b50e0d17dc79c8"
+        ]
+      },
+      "duration_ms": 10.967
+    },
+    {
+      "scenario_id": "failed-004",
+      "status": "FAILED",
+      "reason": {
+        "name": "InvalidInput",
+        "signature": "InvalidInput(uint256)",
+        "arguments": [
+          "0"
+        ]
+      },
+      "duration_ms": 9.804
+    },
+    {
+      "scenario_id": "failed-005",
+      "status": "FAILED",
+      "reason": {
+        "name": "Error",
+        "signature": "Error(string)",
+        "arguments": [
+          "Controlled revert"
+        ]
+      },
+      "duration_ms": 10.401
+    },
+    {
+      "scenario_id": "failed-006",
+      "status": "FAILED",
+      "reason": {
+        "name": "ScenarioError",
+        "signature": "ScenarioError(uint256)",
+        "arguments": [
+          "42"
+        ]
+      },
+      "duration_ms": 8.471
+    },
+    {
+      "scenario_id": "failed-007",
+      "status": "FAILED",
+      "reason": {
+        "name": "OUT_OF_GAS"
+      },
+      "duration_ms": 10.005
+    },
+    {
+      "scenario_id": "failed-008",
+      "status": "FAILED",
+      "reason": {
+        "name": "ERC20InsufficientAllowance",
+        "signature": "ERC20InsufficientAllowance(address,uint256,uint256)",
+        "arguments": [
+          "0xe7f1725e7734ce288f8367e1bb143e90bb3f0512",
+          "0",
+          "1"
+        ]
+      },
+      "duration_ms": 11.909
+    },
+    {
+      "scenario_id": "failed-009",
+      "status": "FAILED",
+      "reason": {
+        "name": "ERC20InsufficientBalance",
+        "signature": "ERC20InsufficientBalance(address,uint256,uint256)",
+        "arguments": [
+          "0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
+          "0",
+          "1"
+        ]
+      },
+      "duration_ms": 12.265
+    },
+    {
+      "scenario_id": "failed-010",
+      "status": "FAILED",
+      "reason": {
+        "name": "Unauthorized",
+        "signature": "Unauthorized(address)",
+        "arguments": [
+          "0x70997970c51812dc3a010c7d01b50e0d17dc79c8"
+        ]
+      },
+      "duration_ms": 8.063
+    },
+    {
+      "scenario_id": "failed-011",
+      "status": "FAILED",
+      "reason": {
+        "name": "InvalidInput",
+        "signature": "InvalidInput(uint256)",
+        "arguments": [
+          "0"
+        ]
+      },
+      "duration_ms": 12.108
+    },
+    {
+      "scenario_id": "failed-012",
+      "status": "FAILED",
+      "reason": {
+        "name": "Error",
+        "signature": "Error(string)",
+        "arguments": [
+          "Controlled revert"
+        ]
+      },
+      "duration_ms": 12.258
+    },
+    {
+      "scenario_id": "failed-013",
+      "status": "FAILED",
+      "reason": {
+        "name": "ScenarioError",
+        "signature": "ScenarioError(uint256)",
+        "arguments": [
+          "42"
+        ]
+      },
+      "duration_ms": 10.805
+    },
+    {
+      "scenario_id": "failed-014",
+      "status": "FAILED",
+      "reason": {
+        "name": "OUT_OF_GAS"
+      },
+      "duration_ms": 12.252
+    },
+    {
+      "scenario_id": "failed-015",
+      "status": "FAILED",
+      "reason": {
+        "name": "ERC20InsufficientAllowance",
+        "signature": "ERC20InsufficientAllowance(address,uint256,uint256)",
+        "arguments": [
+          "0xe7f1725e7734ce288f8367e1bb143e90bb3f0512",
+          "0",
+          "1"
+        ]
+      },
+      "duration_ms": 13.114
+    },
+    {
+      "scenario_id": "failed-016",
+      "status": "FAILED",
+      "reason": {
+        "name": "ERC20InsufficientBalance",
+        "signature": "ERC20InsufficientBalance(address,uint256,uint256)",
+        "arguments": [
+          "0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
+          "0",
+          "1"
+        ]
+      },
+      "duration_ms": 11.734
+    },
+    {
+      "scenario_id": "failed-017",
+      "status": "FAILED",
+      "reason": {
+        "name": "Unauthorized",
+        "signature": "Unauthorized(address)",
+        "arguments": [
+          "0x70997970c51812dc3a010c7d01b50e0d17dc79c8"
+        ]
+      },
+      "duration_ms": 12.948
+    },
+    {
+      "scenario_id": "failed-018",
+      "status": "FAILED",
+      "reason": {
+        "name": "InvalidInput",
+        "signature": "InvalidInput(uint256)",
+        "arguments": [
+          "0"
+        ]
+      },
+      "duration_ms": 11.66
+    },
+    {
+      "scenario_id": "failed-019",
+      "status": "FAILED",
+      "reason": {
+        "name": "Error",
+        "signature": "Error(string)",
+        "arguments": [
+          "Controlled revert"
+        ]
+      },
+      "duration_ms": 10.644
+    },
+    {
+      "scenario_id": "failed-020",
+      "status": "FAILED",
+      "reason": {
+        "name": "ScenarioError",
+        "signature": "ScenarioError(uint256)",
+        "arguments": [
+          "42"
+        ]
+      },
+      "duration_ms": 11.778
+    },
+    {
+      "scenario_id": "failed-021",
+      "status": "FAILED",
+      "reason": {
+        "name": "OUT_OF_GAS"
+      },
+      "duration_ms": 12.332
+    },
+    {
+      "scenario_id": "failed-022",
+      "status": "FAILED",
+      "reason": {
+        "name": "ERC20InsufficientAllowance",
+        "signature": "ERC20InsufficientAllowance(address,uint256,uint256)",
+        "arguments": [
+          "0xe7f1725e7734ce288f8367e1bb143e90bb3f0512",
+          "0",
+          "1"
+        ]
+      },
+      "duration_ms": 15.202
+    },
+    {
+      "scenario_id": "failed-023",
+      "status": "FAILED",
+      "reason": {
+        "name": "ERC20InsufficientBalance",
+        "signature": "ERC20InsufficientBalance(address,uint256,uint256)",
+        "arguments": [
+          "0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
+          "0",
+          "1"
+        ]
+      },
+      "duration_ms": 11.456
+    },
+    {
+      "scenario_id": "failed-024",
+      "status": "FAILED",
+      "reason": {
+        "name": "Unauthorized",
+        "signature": "Unauthorized(address)",
+        "arguments": [
+          "0x70997970c51812dc3a010c7d01b50e0d17dc79c8"
+        ]
+      },
+      "duration_ms": 9.05
+    },
+    {
+      "scenario_id": "failed-025",
+      "status": "FAILED",
+      "reason": {
+        "name": "InvalidInput",
+        "signature": "InvalidInput(uint256)",
+        "arguments": [
+          "0"
+        ]
+      },
+      "duration_ms": 9.538
+    },
+    {
+      "scenario_id": "failed-026",
+      "status": "FAILED",
+      "reason": {
+        "name": "Error",
+        "signature": "Error(string)",
+        "arguments": [
+          "Controlled revert"
+        ]
+      },
+      "duration_ms": 10.569
+    },
+    {
+      "scenario_id": "failed-027",
+      "status": "FAILED",
+      "reason": {
+        "name": "ScenarioError",
+        "signature": "ScenarioError(uint256)",
+        "arguments": [
+          "42"
+        ]
+      },
+      "duration_ms": 9.28
+    },
+    {
+      "scenario_id": "failed-028",
+      "status": "FAILED",
+      "reason": {
+        "name": "OUT_OF_GAS"
+      },
+      "duration_ms": 8.372
+    },
+    {
+      "scenario_id": "failed-029",
+      "status": "FAILED",
+      "reason": {
+        "name": "ERC20InsufficientAllowance",
+        "signature": "ERC20InsufficientAllowance(address,uint256,uint256)",
+        "arguments": [
+          "0xe7f1725e7734ce288f8367e1bb143e90bb3f0512",
+          "0",
+          "1"
+        ]
+      },
+      "duration_ms": 12.212
+    },
+    {
+      "scenario_id": "failed-030",
+      "status": "FAILED",
+      "reason": {
+        "name": "ERC20InsufficientBalance",
+        "signature": "ERC20InsufficientBalance(address,uint256,uint256)",
+        "arguments": [
+          "0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
+          "0",
+          "1"
+        ]
+      },
+      "duration_ms": 10.27
+    },
+    {
+      "scenario_id": "failed-031",
+      "status": "FAILED",
+      "reason": {
+        "name": "Unauthorized",
+        "signature": "Unauthorized(address)",
+        "arguments": [
+          "0x70997970c51812dc3a010c7d01b50e0d17dc79c8"
+        ]
+      },
+      "duration_ms": 8.24
+    },
+    {
+      "scenario_id": "failed-032",
+      "status": "FAILED",
+      "reason": {
+        "name": "InvalidInput",
+        "signature": "InvalidInput(uint256)",
+        "arguments": [
+          "0"
+        ]
+      },
+      "duration_ms": 8.231
+    },
+    {
+      "scenario_id": "failed-033",
+      "status": "FAILED",
+      "reason": {
+        "name": "Error",
+        "signature": "Error(string)",
+        "arguments": [
+          "Controlled revert"
+        ]
+      },
+      "duration_ms": 10.041
+    },
+    {
+      "scenario_id": "failed-034",
+      "status": "FAILED",
+      "reason": {
+        "name": "ScenarioError",
+        "signature": "ScenarioError(uint256)",
+        "arguments": [
+          "42"
+        ]
+      },
+      "duration_ms": 10.186
+    },
+    {
+      "scenario_id": "failed-035",
+      "status": "FAILED",
+      "reason": {
+        "name": "OUT_OF_GAS"
+      },
+      "duration_ms": 8.86
+    },
+    {
+      "scenario_id": "failed-036",
+      "status": "FAILED",
+      "reason": {
+        "name": "ERC20InsufficientAllowance",
+        "signature": "ERC20InsufficientAllowance(address,uint256,uint256)",
+        "arguments": [
+          "0xe7f1725e7734ce288f8367e1bb143e90bb3f0512",
+          "0",
+          "1"
+        ]
+      },
+      "duration_ms": 11.851
+    },
+    {
+      "scenario_id": "failed-037",
+      "status": "FAILED",
+      "reason": {
+        "name": "ERC20InsufficientBalance",
+        "signature": "ERC20InsufficientBalance(address,uint256,uint256)",
+        "arguments": [
+          "0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
+          "0",
+          "1"
+        ]
+      },
+      "duration_ms": 9.964
+    },
+    {
+      "scenario_id": "failed-038",
+      "status": "FAILED",
+      "reason": {
+        "name": "Unauthorized",
+        "signature": "Unauthorized(address)",
+        "arguments": [
+          "0x70997970c51812dc3a010c7d01b50e0d17dc79c8"
+        ]
+      },
+      "duration_ms": 9.214
+    },
+    {
+      "scenario_id": "failed-039",
+      "status": "FAILED",
+      "reason": {
+        "name": "InvalidInput",
+        "signature": "InvalidInput(uint256)",
+        "arguments": [
+          "0"
+        ]
+      },
+      "duration_ms": 8.997
+    },
+    {
+      "scenario_id": "failed-040",
+      "status": "FAILED",
+      "reason": {
+        "name": "Error",
+        "signature": "Error(string)",
+        "arguments": [
+          "Controlled revert"
+        ]
+      },
+      "duration_ms": 8.141
+    },
+    {
+      "scenario_id": "failed-041",
+      "status": "FAILED",
+      "reason": {
+        "name": "ScenarioError",
+        "signature": "ScenarioError(uint256)",
+        "arguments": [
+          "42"
+        ]
+      },
+      "duration_ms": 9.276
+    },
+    {
+      "scenario_id": "failed-042",
+      "status": "FAILED",
+      "reason": {
+        "name": "OUT_OF_GAS"
+      },
+      "duration_ms": 10.669
+    },
+    {
+      "scenario_id": "failed-043",
+      "status": "FAILED",
+      "reason": {
+        "name": "ERC20InsufficientAllowance",
+        "signature": "ERC20InsufficientAllowance(address,uint256,uint256)",
+        "arguments": [
+          "0xe7f1725e7734ce288f8367e1bb143e90bb3f0512",
+          "0",
+          "1"
+        ]
+      },
+      "duration_ms": 9.888
+    },
+    {
+      "scenario_id": "failed-044",
+      "status": "FAILED",
+      "reason": {
+        "name": "ERC20InsufficientBalance",
+        "signature": "ERC20InsufficientBalance(address,uint256,uint256)",
+        "arguments": [
+          "0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
+          "0",
+          "1"
+        ]
+      },
+      "duration_ms": 10.385
+    },
+    {
+      "scenario_id": "failed-045",
+      "status": "FAILED",
+      "reason": {
+        "name": "Unauthorized",
+        "signature": "Unauthorized(address)",
+        "arguments": [
+          "0x70997970c51812dc3a010c7d01b50e0d17dc79c8"
+        ]
+      },
+      "duration_ms": 9.171
+    },
+    {
+      "scenario_id": "failed-046",
+      "status": "FAILED",
+      "reason": {
+        "name": "InvalidInput",
+        "signature": "InvalidInput(uint256)",
+        "arguments": [
+          "0"
+        ]
+      },
+      "duration_ms": 10.811
+    },
+    {
+      "scenario_id": "failed-047",
+      "status": "FAILED",
+      "reason": {
+        "name": "Error",
+        "signature": "Error(string)",
+        "arguments": [
+          "Controlled revert"
+        ]
+      },
+      "duration_ms": 8.747
+    },
+    {
+      "scenario_id": "failed-048",
+      "status": "FAILED",
+      "reason": {
+        "name": "ScenarioError",
+        "signature": "ScenarioError(uint256)",
+        "arguments": [
+          "42"
+        ]
+      },
+      "duration_ms": 7.847
+    },
+    {
+      "scenario_id": "failed-049",
+      "status": "FAILED",
+      "reason": {
+        "name": "OUT_OF_GAS"
+      },
+      "duration_ms": 8.49
+    },
+    {
+      "scenario_id": "failed-050",
+      "status": "FAILED",
+      "reason": {
+        "name": "ERC20InsufficientAllowance",
+        "signature": "ERC20InsufficientAllowance(address,uint256,uint256)",
+        "arguments": [
+          "0xe7f1725e7734ce288f8367e1bb143e90bb3f0512",
+          "0",
+          "1"
+        ]
+      },
+      "duration_ms": 10.621
+    },
+    {
+      "scenario_id": "failed-051",
+      "status": "FAILED",
+      "reason": {
+        "name": "ERC20InsufficientBalance",
+        "signature": "ERC20InsufficientBalance(address,uint256,uint256)",
+        "arguments": [
+          "0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
+          "0",
+          "1"
+        ]
+      },
+      "duration_ms": 9.878
+    },
+    {
+      "scenario_id": "failed-052",
+      "status": "FAILED",
+      "reason": {
+        "name": "Unauthorized",
+        "signature": "Unauthorized(address)",
+        "arguments": [
+          "0x70997970c51812dc3a010c7d01b50e0d17dc79c8"
+        ]
+      },
+      "duration_ms": 9.245
+    },
+    {
+      "scenario_id": "failed-053",
+      "status": "FAILED",
+      "reason": {
+        "name": "InvalidInput",
+        "signature": "InvalidInput(uint256)",
+        "arguments": [
+          "0"
+        ]
+      },
+      "duration_ms": 8.796
+    },
+    {
+      "scenario_id": "failed-054",
+      "status": "FAILED",
+      "reason": {
+        "name": "Error",
+        "signature": "Error(string)",
+        "arguments": [
+          "Controlled revert"
+        ]
+      },
+      "duration_ms": 8.468
+    },
+    {
+      "scenario_id": "failed-055",
+      "status": "FAILED",
+      "reason": {
+        "name": "ScenarioError",
+        "signature": "ScenarioError(uint256)",
+        "arguments": [
+          "42"
+        ]
+      },
+      "duration_ms": 9.756
+    },
+    {
+      "scenario_id": "failed-056",
+      "status": "FAILED",
+      "reason": {
+        "name": "OUT_OF_GAS"
+      },
+      "duration_ms": 11.071
+    },
+    {
+      "scenario_id": "failed-057",
+      "status": "FAILED",
+      "reason": {
+        "name": "ERC20InsufficientAllowance",
+        "signature": "ERC20InsufficientAllowance(address,uint256,uint256)",
+        "arguments": [
+          "0xe7f1725e7734ce288f8367e1bb143e90bb3f0512",
+          "0",
+          "1"
+        ]
+      },
+      "duration_ms": 13.021
+    },
+    {
+      "scenario_id": "failed-058",
+      "status": "FAILED",
+      "reason": {
+        "name": "ERC20InsufficientBalance",
+        "signature": "ERC20InsufficientBalance(address,uint256,uint256)",
+        "arguments": [
+          "0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
+          "0",
+          "1"
+        ]
+      },
+      "duration_ms": 9.823
+    },
+    {
+      "scenario_id": "failed-059",
+      "status": "FAILED",
+      "reason": {
+        "name": "Unauthorized",
+        "signature": "Unauthorized(address)",
+        "arguments": [
+          "0x70997970c51812dc3a010c7d01b50e0d17dc79c8"
+        ]
+      },
+      "duration_ms": 8.037
+    },
+    {
+      "scenario_id": "failed-060",
+      "status": "FAILED",
+      "reason": {
+        "name": "InvalidInput",
+        "signature": "InvalidInput(uint256)",
+        "arguments": [
+          "0"
+        ]
+      },
+      "duration_ms": 9.043
+    },
+    {
+      "scenario_id": "failed-061",
+      "status": "FAILED",
+      "reason": {
+        "name": "Error",
+        "signature": "Error(string)",
+        "arguments": [
+          "Controlled revert"
+        ]
+      },
+      "duration_ms": 7.993
+    },
+    {
+      "scenario_id": "failed-062",
+      "status": "FAILED",
+      "reason": {
+        "name": "ScenarioError",
+        "signature": "ScenarioError(uint256)",
+        "arguments": [
+          "42"
+        ]
+      },
+      "duration_ms": 8.191
+    },
+    {
+      "scenario_id": "failed-063",
+      "status": "FAILED",
+      "reason": {
+        "name": "OUT_OF_GAS"
+      },
+      "duration_ms": 10.482
+    },
+    {
+      "scenario_id": "failed-064",
+      "status": "FAILED",
+      "reason": {
+        "name": "ERC20InsufficientAllowance",
+        "signature": "ERC20InsufficientAllowance(address,uint256,uint256)",
+        "arguments": [
+          "0xe7f1725e7734ce288f8367e1bb143e90bb3f0512",
+          "0",
+          "1"
+        ]
+      },
+      "duration_ms": 10.873
+    },
+    {
+      "scenario_id": "failed-065",
+      "status": "FAILED",
+      "reason": {
+        "name": "ERC20InsufficientBalance",
+        "signature": "ERC20InsufficientBalance(address,uint256,uint256)",
+        "arguments": [
+          "0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
+          "0",
+          "1"
+        ]
+      },
+      "duration_ms": 9.872
+    },
+    {
+      "scenario_id": "failed-066",
+      "status": "FAILED",
+      "reason": {
+        "name": "Unauthorized",
+        "signature": "Unauthorized(address)",
+        "arguments": [
+          "0x70997970c51812dc3a010c7d01b50e0d17dc79c8"
+        ]
+      },
+      "duration_ms": 10.964
+    },
+    {
+      "scenario_id": "failed-067",
+      "status": "FAILED",
+      "reason": {
+        "name": "InvalidInput",
+        "signature": "InvalidInput(uint256)",
+        "arguments": [
+          "0"
+        ]
+      },
+      "duration_ms": 9.358
+    },
+    {
+      "scenario_id": "failed-068",
+      "status": "FAILED",
+      "reason": {
+        "name": "Error",
+        "signature": "Error(string)",
+        "arguments": [
+          "Controlled revert"
+        ]
+      },
+      "duration_ms": 7.87
+    },
+    {
+      "scenario_id": "failed-069",
+      "status": "FAILED",
+      "reason": {
+        "name": "ScenarioError",
+        "signature": "ScenarioError(uint256)",
+        "arguments": [
+          "42"
+        ]
+      },
+      "duration_ms": 8.029
+    },
+    {
+      "scenario_id": "failed-070",
+      "status": "FAILED",
+      "reason": {
+        "name": "OUT_OF_GAS"
+      },
+      "duration_ms": 8.635
+    },
+    {
+      "scenario_id": "failed-071",
+      "status": "FAILED",
+      "reason": {
+        "name": "ERC20InsufficientAllowance",
+        "signature": "ERC20InsufficientAllowance(address,uint256,uint256)",
+        "arguments": [
+          "0xe7f1725e7734ce288f8367e1bb143e90bb3f0512",
+          "0",
+          "1"
+        ]
+      },
+      "duration_ms": 10.221
+    },
+    {
+      "scenario_id": "failed-072",
+      "status": "FAILED",
+      "reason": {
+        "name": "ERC20InsufficientBalance",
+        "signature": "ERC20InsufficientBalance(address,uint256,uint256)",
+        "arguments": [
+          "0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
+          "0",
+          "1"
+        ]
+      },
+      "duration_ms": 9.89
+    },
+    {
+      "scenario_id": "failed-073",
+      "status": "FAILED",
+      "reason": {
+        "name": "Unauthorized",
+        "signature": "Unauthorized(address)",
+        "arguments": [
+          "0x70997970c51812dc3a010c7d01b50e0d17dc79c8"
+        ]
+      },
+      "duration_ms": 10.78
+    },
+    {
+      "scenario_id": "failed-074",
+      "status": "FAILED",
+      "reason": {
+        "name": "InvalidInput",
+        "signature": "InvalidInput(uint256)",
+        "arguments": [
+          "0"
+        ]
+      },
+      "duration_ms": 11.104
+    },
+    {
+      "scenario_id": "failed-075",
+      "status": "FAILED",
+      "reason": {
+        "name": "Error",
+        "signature": "Error(string)",
+        "arguments": [
+          "Controlled revert"
+        ]
+      },
+      "duration_ms": 9.623
+    },
+    {
+      "scenario_id": "failed-076",
+      "status": "FAILED",
+      "reason": {
+        "name": "ScenarioError",
+        "signature": "ScenarioError(uint256)",
+        "arguments": [
+          "42"
+        ]
+      },
+      "duration_ms": 10.923
+    },
+    {
+      "scenario_id": "failed-077",
+      "status": "FAILED",
+      "reason": {
+        "name": "OUT_OF_GAS"
+      },
+      "duration_ms": 9.857
+    },
+    {
+      "scenario_id": "failed-078",
+      "status": "FAILED",
+      "reason": {
+        "name": "ERC20InsufficientAllowance",
+        "signature": "ERC20InsufficientAllowance(address,uint256,uint256)",
+        "arguments": [
+          "0xe7f1725e7734ce288f8367e1bb143e90bb3f0512",
+          "0",
+          "1"
+        ]
+      },
+      "duration_ms": 10.035
+    },
+    {
+      "scenario_id": "failed-079",
+      "status": "FAILED",
+      "reason": {
+        "name": "ERC20InsufficientBalance",
+        "signature": "ERC20InsufficientBalance(address,uint256,uint256)",
+        "arguments": [
+          "0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
+          "0",
+          "1"
+        ]
+      },
+      "duration_ms": 9.588
+    },
+    {
+      "scenario_id": "failed-080",
+      "status": "FAILED",
+      "reason": {
+        "name": "Unauthorized",
+        "signature": "Unauthorized(address)",
+        "arguments": [
+          "0x70997970c51812dc3a010c7d01b50e0d17dc79c8"
+        ]
+      },
+      "duration_ms": 8.551
+    },
+    {
+      "scenario_id": "failed-081",
+      "status": "FAILED",
+      "reason": {
+        "name": "InvalidInput",
+        "signature": "InvalidInput(uint256)",
+        "arguments": [
+          "0"
+        ]
+      },
+      "duration_ms": 8.872
+    },
+    {
+      "scenario_id": "failed-082",
+      "status": "FAILED",
+      "reason": {
+        "name": "Error",
+        "signature": "Error(string)",
+        "arguments": [
+          "Controlled revert"
+        ]
+      },
+      "duration_ms": 9.47
+    },
+    {
+      "scenario_id": "failed-083",
+      "status": "FAILED",
+      "reason": {
+        "name": "ScenarioError",
+        "signature": "ScenarioError(uint256)",
+        "arguments": [
+          "42"
+        ]
+      },
+      "duration_ms": 9.622
+    },
+    {
+      "scenario_id": "failed-084",
+      "status": "FAILED",
+      "reason": {
+        "name": "OUT_OF_GAS"
+      },
+      "duration_ms": 10.338
+    },
+    {
+      "scenario_id": "failed-085",
+      "status": "FAILED",
+      "reason": {
+        "name": "ERC20InsufficientAllowance",
+        "signature": "ERC20InsufficientAllowance(address,uint256,uint256)",
+        "arguments": [
+          "0xe7f1725e7734ce288f8367e1bb143e90bb3f0512",
+          "0",
+          "1"
+        ]
+      },
+      "duration_ms": 12.755
+    },
+    {
+      "scenario_id": "failed-086",
+      "status": "FAILED",
+      "reason": {
+        "name": "ERC20InsufficientBalance",
+        "signature": "ERC20InsufficientBalance(address,uint256,uint256)",
+        "arguments": [
+          "0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
+          "0",
+          "1"
+        ]
+      },
+      "duration_ms": 11.824
+    },
+    {
+      "scenario_id": "failed-087",
+      "status": "FAILED",
+      "reason": {
+        "name": "Unauthorized",
+        "signature": "Unauthorized(address)",
+        "arguments": [
+          "0x70997970c51812dc3a010c7d01b50e0d17dc79c8"
+        ]
+      },
+      "duration_ms": 9.573
+    },
+    {
+      "scenario_id": "failed-088",
+      "status": "FAILED",
+      "reason": {
+        "name": "InvalidInput",
+        "signature": "InvalidInput(uint256)",
+        "arguments": [
+          "0"
+        ]
+      },
+      "duration_ms": 8.096
+    },
+    {
+      "scenario_id": "failed-089",
+      "status": "FAILED",
+      "reason": {
+        "name": "Error",
+        "signature": "Error(string)",
+        "arguments": [
+          "Controlled revert"
+        ]
+      },
+      "duration_ms": 10.117
+    },
+    {
+      "scenario_id": "failed-090",
+      "status": "FAILED",
+      "reason": {
+        "name": "ScenarioError",
+        "signature": "ScenarioError(uint256)",
+        "arguments": [
+          "42"
+        ]
+      },
+      "duration_ms": 9.952
+    },
+    {
+      "scenario_id": "failed-091",
+      "status": "FAILED",
+      "reason": {
+        "name": "OUT_OF_GAS"
+      },
+      "duration_ms": 9.342
+    },
+    {
+      "scenario_id": "failed-092",
+      "status": "FAILED",
+      "reason": {
+        "name": "ERC20InsufficientAllowance",
+        "signature": "ERC20InsufficientAllowance(address,uint256,uint256)",
+        "arguments": [
+          "0xe7f1725e7734ce288f8367e1bb143e90bb3f0512",
+          "0",
+          "1"
+        ]
+      },
+      "duration_ms": 11.311
+    },
+    {
+      "scenario_id": "failed-093",
+      "status": "FAILED",
+      "reason": {
+        "name": "ERC20InsufficientBalance",
+        "signature": "ERC20InsufficientBalance(address,uint256,uint256)",
+        "arguments": [
+          "0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
+          "0",
+          "1"
+        ]
+      },
+      "duration_ms": 11.026
+    },
+    {
+      "scenario_id": "failed-094",
+      "status": "FAILED",
+      "reason": {
+        "name": "Unauthorized",
+        "signature": "Unauthorized(address)",
+        "arguments": [
+          "0x70997970c51812dc3a010c7d01b50e0d17dc79c8"
+        ]
+      },
+      "duration_ms": 11.82
+    },
+    {
+      "scenario_id": "failed-095",
+      "status": "FAILED",
+      "reason": {
+        "name": "InvalidInput",
+        "signature": "InvalidInput(uint256)",
+        "arguments": [
+          "0"
+        ]
+      },
+      "duration_ms": 9.353
+    },
+    {
+      "scenario_id": "failed-096",
+      "status": "FAILED",
+      "reason": {
+        "name": "Error",
+        "signature": "Error(string)",
+        "arguments": [
+          "Controlled revert"
+        ]
+      },
+      "duration_ms": 9.544
+    },
+    {
+      "scenario_id": "failed-097",
+      "status": "FAILED",
+      "reason": {
+        "name": "ScenarioError",
+        "signature": "ScenarioError(uint256)",
+        "arguments": [
+          "42"
+        ]
+      },
+      "duration_ms": 8.031
+    },
+    {
+      "scenario_id": "failed-098",
+      "status": "FAILED",
+      "reason": {
+        "name": "OUT_OF_GAS"
+      },
+      "duration_ms": 8.119
+    },
+    {
+      "scenario_id": "failed-099",
+      "status": "FAILED",
+      "reason": {
+        "name": "ERC20InsufficientAllowance",
+        "signature": "ERC20InsufficientAllowance(address,uint256,uint256)",
+        "arguments": [
+          "0xe7f1725e7734ce288f8367e1bb143e90bb3f0512",
+          "0",
+          "1"
+        ]
+      },
+      "duration_ms": 9.935
+    },
+    {
+      "scenario_id": "failed-100",
+      "status": "FAILED",
+      "reason": {
+        "name": "ERC20InsufficientBalance",
+        "signature": "ERC20InsufficientBalance(address,uint256,uint256)",
+        "arguments": [
+          "0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
+          "0",
+          "1"
+        ]
+      },
+      "duration_ms": 8.859
+    },
+    {
+      "scenario_id": "pending-001",
+      "status": "PENDING",
+      "reason": null,
+      "duration_ms": 6.511
+    },
+    {
+      "scenario_id": "pending-002",
+      "status": "PENDING",
+      "reason": null,
+      "duration_ms": 5.897
+    },
+    {
+      "scenario_id": "pending-003",
+      "status": "PENDING",
+      "reason": null,
+      "duration_ms": 6.558
+    },
+    {
+      "scenario_id": "pending-004",
+      "status": "PENDING",
+      "reason": null,
+      "duration_ms": 5.723
+    },
+    {
+      "scenario_id": "pending-005",
+      "status": "PENDING",
+      "reason": null,
+      "duration_ms": 6.756
+    },
+    {
+      "scenario_id": "pending-006",
+      "status": "PENDING",
+      "reason": null,
+      "duration_ms": 5.802
+    },
+    {
+      "scenario_id": "pending-007",
+      "status": "PENDING",
+      "reason": null,
+      "duration_ms": 5.863
+    },
+    {
+      "scenario_id": "pending-008",
+      "status": "PENDING",
+      "reason": null,
+      "duration_ms": 5.666
+    },
+    {
+      "scenario_id": "pending-009",
+      "status": "PENDING",
+      "reason": null,
+      "duration_ms": 6.524
+    },
+    {
+      "scenario_id": "pending-010",
+      "status": "PENDING",
+      "reason": null,
+      "duration_ms": 5.347
+    },
+    {
+      "scenario_id": "pending-011",
+      "status": "PENDING",
+      "reason": null,
+      "duration_ms": 6.08
+    },
+    {
+      "scenario_id": "pending-012",
+      "status": "PENDING",
+      "reason": null,
+      "duration_ms": 5.565
+    },
+    {
+      "scenario_id": "pending-013",
+      "status": "PENDING",
+      "reason": null,
+      "duration_ms": 5.594
+    },
+    {
+      "scenario_id": "pending-014",
+      "status": "PENDING",
+      "reason": null,
+      "duration_ms": 8.781
+    },
+    {
+      "scenario_id": "pending-015",
+      "status": "PENDING",
+      "reason": null,
+      "duration_ms": 8.413
+    },
+    {
+      "scenario_id": "pending-016",
+      "status": "PENDING",
+      "reason": null,
+      "duration_ms": 6.04
+    },
+    {
+      "scenario_id": "pending-017",
+      "status": "PENDING",
+      "reason": null,
+      "duration_ms": 6.139
+    },
+    {
+      "scenario_id": "pending-018",
+      "status": "PENDING",
+      "reason": null,
+      "duration_ms": 6.215
+    },
+    {
+      "scenario_id": "pending-019",
+      "status": "PENDING",
+      "reason": null,
+      "duration_ms": 5.991
+    },
+    {
+      "scenario_id": "pending-020",
+      "status": "PENDING",
+      "reason": null,
+      "duration_ms": 7.525
+    },
+    {
+      "scenario_id": "rejected-001",
+      "status": "REJECTED",
+      "reason": null,
+      "duration_ms": 4.121
+    },
+    {
+      "scenario_id": "rejected-002",
+      "status": "REJECTED",
+      "reason": null,
+      "duration_ms": 3.638
+    },
+    {
+      "scenario_id": "rejected-003",
+      "status": "REJECTED",
+      "reason": null,
+      "duration_ms": 3.515
+    },
+    {
+      "scenario_id": "rejected-004",
+      "status": "REJECTED",
+      "reason": null,
+      "duration_ms": 3.577
+    },
+    {
+      "scenario_id": "rejected-005",
+      "status": "REJECTED",
+      "reason": null,
+      "duration_ms": 3.652
+    },
+    {
+      "scenario_id": "rejected-006",
+      "status": "REJECTED",
+      "reason": null,
+      "duration_ms": 3.57
+    },
+    {
+      "scenario_id": "rejected-007",
+      "status": "REJECTED",
+      "reason": null,
+      "duration_ms": 3.29
+    },
+    {
+      "scenario_id": "rejected-008",
+      "status": "REJECTED",
+      "reason": null,
+      "duration_ms": 3.391
+    },
+    {
+      "scenario_id": "rejected-009",
+      "status": "REJECTED",
+      "reason": null,
+      "duration_ms": 3.333
+    },
+    {
+      "scenario_id": "rejected-010",
+      "status": "REJECTED",
+      "reason": null,
+      "duration_ms": 3.439
+    },
+    {
+      "scenario_id": "rejected-011",
+      "status": "REJECTED",
+      "reason": null,
+      "duration_ms": 3.35
+    },
+    {
+      "scenario_id": "rejected-012",
+      "status": "REJECTED",
+      "reason": null,
+      "duration_ms": 3.497
+    },
+    {
+      "scenario_id": "rejected-013",
+      "status": "REJECTED",
+      "reason": null,
+      "duration_ms": 3.502
+    },
+    {
+      "scenario_id": "rejected-014",
+      "status": "REJECTED",
+      "reason": null,
+      "duration_ms": 3.615
+    },
+    {
+      "scenario_id": "rejected-015",
+      "status": "REJECTED",
+      "reason": null,
+      "duration_ms": 3.736
+    },
+    {
+      "scenario_id": "rejected-016",
+      "status": "REJECTED",
+      "reason": null,
+      "duration_ms": 3.566
+    },
+    {
+      "scenario_id": "rejected-017",
+      "status": "REJECTED",
+      "reason": null,
+      "duration_ms": 3.545
+    },
+    {
+      "scenario_id": "rejected-018",
+      "status": "REJECTED",
+      "reason": null,
+      "duration_ms": 3.817
+    },
+    {
+      "scenario_id": "rejected-019",
+      "status": "REJECTED",
+      "reason": null,
+      "duration_ms": 3.685
+    },
+    {
+      "scenario_id": "rejected-020",
+      "status": "REJECTED",
+      "reason": null,
+      "duration_ms": 3.623
+    }
+  ]
+}

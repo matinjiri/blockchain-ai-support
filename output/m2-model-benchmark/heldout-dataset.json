@@ -1,0 +1,6648 @@
+{
+  "cases": [
+    {
+      "id": "en-group-1-1",
+      "question": "Whose account signed and originated 0x814b67b479e73e72790a27e6f35a9e336d1f25dfb15b10ca665548baa23fee21?",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0x814b67b479e73e72790a27e6f35a9e336d1f25dfb15b10ca665548baa23fee21"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "sender",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x814b67b479e73e72790a27e6f35a9e336d1f25dfb15b10ca665548baa23fee21"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x814b67b479e73e72790a27e6f35a9e336d1f25dfb15b10ca665548baa23fee21"
+        }
+      ]
+    },
+    {
+      "id": "en-group-1-2",
+      "question": "I'd like the originator's public address for 0x2e9d3cdd926449400c15977c6bb1b587bc6519ed6b7cbae644a6b05df865604b.",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0x2e9d3cdd926449400c15977c6bb1b587bc6519ed6b7cbae644a6b05df865604b"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "sender",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x2e9d3cdd926449400c15977c6bb1b587bc6519ed6b7cbae644a6b05df865604b"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x2e9d3cdd926449400c15977c6bb1b587bc6519ed6b7cbae644a6b05df865604b"
+        }
+      ]
+    },
+    {
+      "id": "en-group-1-3",
+      "question": "From which account did the transfer identified by 0x79e13a55a5cff7d4b6a19f2c812e5ad336b61792925f4013c252a68c22f9a628 originate?",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0x79e13a55a5cff7d4b6a19f2c812e5ad336b61792925f4013c252a68c22f9a628"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "sender",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x79e13a55a5cff7d4b6a19f2c812e5ad336b61792925f4013c252a68c22f9a628"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x79e13a55a5cff7d4b6a19f2c812e5ad336b61792925f4013c252a68c22f9a628"
+        }
+      ]
+    },
+    {
+      "id": "en-group-1-4",
+      "question": "For 0x5ba6c9bcafec63840820b60ac834579ca11422f16513666ef4ad3b79a8aa2745, report the address that appears under from.",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0x5ba6c9bcafec63840820b60ac834579ca11422f16513666ef4ad3b79a8aa2745"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "sender",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x5ba6c9bcafec63840820b60ac834579ca11422f16513666ef4ad3b79a8aa2745"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x5ba6c9bcafec63840820b60ac834579ca11422f16513666ef4ad3b79a8aa2745"
+        }
+      ]
+    },
+    {
+      "id": "en-group-1-5",
+      "question": "Look up the sending account behind hash 0x808ae0410453cdbc9db98f2251f57ebaa2b5de2dac011115ef05954cb5e38e7b.",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0x808ae0410453cdbc9db98f2251f57ebaa2b5de2dac011115ef05954cb5e38e7b"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "sender",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x808ae0410453cdbc9db98f2251f57ebaa2b5de2dac011115ef05954cb5e38e7b"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x808ae0410453cdbc9db98f2251f57ebaa2b5de2dac011115ef05954cb5e38e7b"
+        }
+      ]
+    },
+    {
+      "id": "en-group-1-6",
+      "question": "Which on-chain account is listed as the submitter of 0xd4e323654e4e24a38cd060c53a036d388a5ec8df2f11390e1f14b574deeda1c1?",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0xd4e323654e4e24a38cd060c53a036d388a5ec8df2f11390e1f14b574deeda1c1"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "sender",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0xd4e323654e4e24a38cd060c53a036d388a5ec8df2f11390e1f14b574deeda1c1"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0xd4e323654e4e24a38cd060c53a036d388a5ec8df2f11390e1f14b574deeda1c1"
+        }
+      ]
+    },
+    {
+      "id": "en-group-2-1",
+      "question": "Give the target address on record for 0x814b67b479e73e72790a27e6f35a9e336d1f25dfb15b10ca665548baa23fee21.",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0x814b67b479e73e72790a27e6f35a9e336d1f25dfb15b10ca665548baa23fee21"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "recipient",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x814b67b479e73e72790a27e6f35a9e336d1f25dfb15b10ca665548baa23fee21"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x814b67b479e73e72790a27e6f35a9e336d1f25dfb15b10ca665548baa23fee21"
+        }
+      ]
+    },
+    {
+      "id": "en-group-2-2",
+      "question": "Where was this transaction directed on-chain: 0x2e9d3cdd926449400c15977c6bb1b587bc6519ed6b7cbae644a6b05df865604b?",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0x2e9d3cdd926449400c15977c6bb1b587bc6519ed6b7cbae644a6b05df865604b"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "recipient",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x2e9d3cdd926449400c15977c6bb1b587bc6519ed6b7cbae644a6b05df865604b"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x2e9d3cdd926449400c15977c6bb1b587bc6519ed6b7cbae644a6b05df865604b"
+        }
+      ]
+    },
+    {
+      "id": "en-group-2-3",
+      "question": "Can you read the destination field from 0x79e13a55a5cff7d4b6a19f2c812e5ad336b61792925f4013c252a68c22f9a628?",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0x79e13a55a5cff7d4b6a19f2c812e5ad336b61792925f4013c252a68c22f9a628"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "recipient",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x79e13a55a5cff7d4b6a19f2c812e5ad336b61792925f4013c252a68c22f9a628"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x79e13a55a5cff7d4b6a19f2c812e5ad336b61792925f4013c252a68c22f9a628"
+        }
+      ]
+    },
+    {
+      "id": "en-group-2-4",
+      "question": "For hash 0x5ba6c9bcafec63840820b60ac834579ca11422f16513666ef4ad3b79a8aa2745, report its beneficiary's address.",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0x5ba6c9bcafec63840820b60ac834579ca11422f16513666ef4ad3b79a8aa2745"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "recipient",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x5ba6c9bcafec63840820b60ac834579ca11422f16513666ef4ad3b79a8aa2745"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x5ba6c9bcafec63840820b60ac834579ca11422f16513666ef4ad3b79a8aa2745"
+        }
+      ]
+    },
+    {
+      "id": "en-group-2-5",
+      "question": "What is the to-address under transaction 0x808ae0410453cdbc9db98f2251f57ebaa2b5de2dac011115ef05954cb5e38e7b?",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0x808ae0410453cdbc9db98f2251f57ebaa2b5de2dac011115ef05954cb5e38e7b"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "recipient",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x808ae0410453cdbc9db98f2251f57ebaa2b5de2dac011115ef05954cb5e38e7b"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x808ae0410453cdbc9db98f2251f57ebaa2b5de2dac011115ef05954cb5e38e7b"
+        }
+      ]
+    },
+    {
+      "id": "en-group-2-6",
+      "question": "I'd like just the destination wallet from hash 0xd4e323654e4e24a38cd060c53a036d388a5ec8df2f11390e1f14b574deeda1c1.",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0xd4e323654e4e24a38cd060c53a036d388a5ec8df2f11390e1f14b574deeda1c1"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "recipient",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0xd4e323654e4e24a38cd060c53a036d388a5ec8df2f11390e1f14b574deeda1c1"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0xd4e323654e4e24a38cd060c53a036d388a5ec8df2f11390e1f14b574deeda1c1"
+        }
+      ]
+    },
+    {
+      "id": "en-group-3-1",
+      "question": "What is the native currency amount in the value field of 0x814b67b479e73e72790a27e6f35a9e336d1f25dfb15b10ca665548baa23fee21?",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0x814b67b479e73e72790a27e6f35a9e336d1f25dfb15b10ca665548baa23fee21"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "transfer",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x814b67b479e73e72790a27e6f35a9e336d1f25dfb15b10ca665548baa23fee21"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x814b67b479e73e72790a27e6f35a9e336d1f25dfb15b10ca665548baa23fee21"
+        }
+      ]
+    },
+    {
+      "id": "en-group-3-2",
+      "question": "For 0x2e9d3cdd926449400c15977c6bb1b587bc6519ed6b7cbae644a6b05df865604b, give only the principal sent.",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0x2e9d3cdd926449400c15977c6bb1b587bc6519ed6b7cbae644a6b05df865604b"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "transfer",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x2e9d3cdd926449400c15977c6bb1b587bc6519ed6b7cbae644a6b05df865604b"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x2e9d3cdd926449400c15977c6bb1b587bc6519ed6b7cbae644a6b05df865604b"
+        }
+      ]
+    },
+    {
+      "id": "en-group-3-3",
+      "question": "Read the sent amount from the transaction object for 0x79e13a55a5cff7d4b6a19f2c812e5ad336b61792925f4013c252a68c22f9a628.",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0x79e13a55a5cff7d4b6a19f2c812e5ad336b61792925f4013c252a68c22f9a628"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "transfer",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x79e13a55a5cff7d4b6a19f2c812e5ad336b61792925f4013c252a68c22f9a628"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x79e13a55a5cff7d4b6a19f2c812e5ad336b61792925f4013c252a68c22f9a628"
+        }
+      ]
+    },
+    {
+      "id": "en-group-3-4",
+      "question": "What was the transfer amount recorded in 0x5ba6c9bcafec63840820b60ac834579ca11422f16513666ef4ad3b79a8aa2745?",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0x5ba6c9bcafec63840820b60ac834579ca11422f16513666ef4ad3b79a8aa2745"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "transfer",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x5ba6c9bcafec63840820b60ac834579ca11422f16513666ef4ad3b79a8aa2745"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x5ba6c9bcafec63840820b60ac834579ca11422f16513666ef4ad3b79a8aa2745"
+        }
+      ]
+    },
+    {
+      "id": "en-group-3-5",
+      "question": "How many wei are in the value field of the transfer 0x808ae0410453cdbc9db98f2251f57ebaa2b5de2dac011115ef05954cb5e38e7b?",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0x808ae0410453cdbc9db98f2251f57ebaa2b5de2dac011115ef05954cb5e38e7b"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "transfer",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x808ae0410453cdbc9db98f2251f57ebaa2b5de2dac011115ef05954cb5e38e7b"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x808ae0410453cdbc9db98f2251f57ebaa2b5de2dac011115ef05954cb5e38e7b"
+        }
+      ]
+    },
+    {
+      "id": "en-group-3-6",
+      "question": "Extract the transfer value from 0xd4e323654e4e24a38cd060c53a036d388a5ec8df2f11390e1f14b574deeda1c1 in ETH.",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0xd4e323654e4e24a38cd060c53a036d388a5ec8df2f11390e1f14b574deeda1c1"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "transfer",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0xd4e323654e4e24a38cd060c53a036d388a5ec8df2f11390e1f14b574deeda1c1"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0xd4e323654e4e24a38cd060c53a036d388a5ec8df2f11390e1f14b574deeda1c1"
+        }
+      ]
+    },
+    {
+      "id": "en-group-4-1",
+      "question": "Which nonce did the account use on 0x814b67b479e73e72790a27e6f35a9e336d1f25dfb15b10ca665548baa23fee21?",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0x814b67b479e73e72790a27e6f35a9e336d1f25dfb15b10ca665548baa23fee21"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "transaction_details",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x814b67b479e73e72790a27e6f35a9e336d1f25dfb15b10ca665548baa23fee21"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x814b67b479e73e72790a27e6f35a9e336d1f25dfb15b10ca665548baa23fee21"
+        }
+      ]
+    },
+    {
+      "id": "en-group-4-2",
+      "question": "What's the field listing for transaction 0x2e9d3cdd926449400c15977c6bb1b587bc6519ed6b7cbae644a6b05df865604b?",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0x2e9d3cdd926449400c15977c6bb1b587bc6519ed6b7cbae644a6b05df865604b"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "transaction_details",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x2e9d3cdd926449400c15977c6bb1b587bc6519ed6b7cbae644a6b05df865604b"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x2e9d3cdd926449400c15977c6bb1b587bc6519ed6b7cbae644a6b05df865604b"
+        }
+      ]
+    },
+    {
+      "id": "en-group-4-3",
+      "question": "Provide the on-chain transaction metadata for 0x79e13a55a5cff7d4b6a19f2c812e5ad336b61792925f4013c252a68c22f9a628.",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0x79e13a55a5cff7d4b6a19f2c812e5ad336b61792925f4013c252a68c22f9a628"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "transaction_details",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x79e13a55a5cff7d4b6a19f2c812e5ad336b61792925f4013c252a68c22f9a628"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x79e13a55a5cff7d4b6a19f2c812e5ad336b61792925f4013c252a68c22f9a628"
+        }
+      ]
+    },
+    {
+      "id": "en-group-4-4",
+      "question": "Show me the gas ceiling written into transaction 0x5ba6c9bcafec63840820b60ac834579ca11422f16513666ef4ad3b79a8aa2745.",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0x5ba6c9bcafec63840820b60ac834579ca11422f16513666ef4ad3b79a8aa2745"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "transaction_details",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x5ba6c9bcafec63840820b60ac834579ca11422f16513666ef4ad3b79a8aa2745"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x5ba6c9bcafec63840820b60ac834579ca11422f16513666ef4ad3b79a8aa2745"
+        }
+      ]
+    },
+    {
+      "id": "en-group-4-5",
+      "question": "Read the Ethereum transaction object for hash 0x808ae0410453cdbc9db98f2251f57ebaa2b5de2dac011115ef05954cb5e38e7b.",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0x808ae0410453cdbc9db98f2251f57ebaa2b5de2dac011115ef05954cb5e38e7b"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "transaction_details",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x808ae0410453cdbc9db98f2251f57ebaa2b5de2dac011115ef05954cb5e38e7b"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x808ae0410453cdbc9db98f2251f57ebaa2b5de2dac011115ef05954cb5e38e7b"
+        }
+      ]
+    },
+    {
+      "id": "en-group-4-6",
+      "question": "Retrieve the submission's transaction fields from 0xd4e323654e4e24a38cd060c53a036d388a5ec8df2f11390e1f14b574deeda1c1.",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0xd4e323654e4e24a38cd060c53a036d388a5ec8df2f11390e1f14b574deeda1c1"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "transaction_details",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0xd4e323654e4e24a38cd060c53a036d388a5ec8df2f11390e1f14b574deeda1c1"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0xd4e323654e4e24a38cd060c53a036d388a5ec8df2f11390e1f14b574deeda1c1"
+        }
+      ]
+    },
+    {
+      "id": "en-group-5-1",
+      "question": "Can I consider transfer 0x814b67b479e73e72790a27e6f35a9e336d1f25dfb15b10ca665548baa23fee21 complete yet?",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0x814b67b479e73e72790a27e6f35a9e336d1f25dfb15b10ca665548baa23fee21"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "outcome",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x814b67b479e73e72790a27e6f35a9e336d1f25dfb15b10ca665548baa23fee21"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x814b67b479e73e72790a27e6f35a9e336d1f25dfb15b10ca665548baa23fee21"
+        }
+      ]
+    },
+    {
+      "id": "en-group-5-2",
+      "question": "Was 0x8c2c4a41da094fea847be6ddaf53b278468ccce651bf4d79525064f80afa4979 settled, or is it still in the queue?",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0x8c2c4a41da094fea847be6ddaf53b278468ccce651bf4d79525064f80afa4979"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "outcome",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x8c2c4a41da094fea847be6ddaf53b278468ccce651bf4d79525064f80afa4979"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x8c2c4a41da094fea847be6ddaf53b278468ccce651bf4d79525064f80afa4979"
+        }
+      ]
+    },
+    {
+      "id": "en-group-5-3",
+      "question": "Which execution outcome does 0x79e13a55a5cff7d4b6a19f2c812e5ad336b61792925f4013c252a68c22f9a628 have?",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0x79e13a55a5cff7d4b6a19f2c812e5ad336b61792925f4013c252a68c22f9a628"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "outcome",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x79e13a55a5cff7d4b6a19f2c812e5ad336b61792925f4013c252a68c22f9a628"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x79e13a55a5cff7d4b6a19f2c812e5ad336b61792925f4013c252a68c22f9a628"
+        }
+      ]
+    },
+    {
+      "id": "en-group-5-4",
+      "question": "Has a successful execution been confirmed for 0x5ba6c9bcafec63840820b60ac834579ca11422f16513666ef4ad3b79a8aa2745?",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0x5ba6c9bcafec63840820b60ac834579ca11422f16513666ef4ad3b79a8aa2745"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "outcome",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x5ba6c9bcafec63840820b60ac834579ca11422f16513666ef4ad3b79a8aa2745"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x5ba6c9bcafec63840820b60ac834579ca11422f16513666ef4ad3b79a8aa2745"
+        }
+      ]
+    },
+    {
+      "id": "en-group-5-5",
+      "question": "Does the local chain know about transaction 0x808ae0410453cdbc9db98f2251f57ebaa2b5de2dac011115ef05954cb5e38e7b?",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0x808ae0410453cdbc9db98f2251f57ebaa2b5de2dac011115ef05954cb5e38e7b"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "outcome",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x808ae0410453cdbc9db98f2251f57ebaa2b5de2dac011115ef05954cb5e38e7b"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x808ae0410453cdbc9db98f2251f57ebaa2b5de2dac011115ef05954cb5e38e7b"
+        }
+      ]
+    },
+    {
+      "id": "en-group-5-6",
+      "question": "Check whether 0x29ab61a7df85d04b36f630543a51d429707bb1eacf717d7ee8e74883a1a657fa got included or is awaiting a block.",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0x29ab61a7df85d04b36f630543a51d429707bb1eacf717d7ee8e74883a1a657fa"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "outcome",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x29ab61a7df85d04b36f630543a51d429707bb1eacf717d7ee8e74883a1a657fa"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x29ab61a7df85d04b36f630543a51d429707bb1eacf717d7ee8e74883a1a657fa"
+        }
+      ]
+    },
+    {
+      "id": "en-group-6-1",
+      "question": "Retrieve the receipt object emitted by 0x814b67b479e73e72790a27e6f35a9e336d1f25dfb15b10ca665548baa23fee21.",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0x814b67b479e73e72790a27e6f35a9e336d1f25dfb15b10ca665548baa23fee21"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "execution_receipt",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x814b67b479e73e72790a27e6f35a9e336d1f25dfb15b10ca665548baa23fee21"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x814b67b479e73e72790a27e6f35a9e336d1f25dfb15b10ca665548baa23fee21"
+        }
+      ]
+    },
+    {
+      "id": "en-group-6-2",
+      "question": "For 0x2e9d3cdd926449400c15977c6bb1b587bc6519ed6b7cbae644a6b05df865604b, pull the mined receipt and show its logged entry count.",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0x2e9d3cdd926449400c15977c6bb1b587bc6519ed6b7cbae644a6b05df865604b"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "execution_receipt",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x2e9d3cdd926449400c15977c6bb1b587bc6519ed6b7cbae644a6b05df865604b"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x2e9d3cdd926449400c15977c6bb1b587bc6519ed6b7cbae644a6b05df865604b"
+        }
+      ]
+    },
+    {
+      "id": "en-group-6-3",
+      "question": "Pull up the execution receipt on record under 0x79e13a55a5cff7d4b6a19f2c812e5ad336b61792925f4013c252a68c22f9a628.",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0x79e13a55a5cff7d4b6a19f2c812e5ad336b61792925f4013c252a68c22f9a628"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "execution_receipt",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x79e13a55a5cff7d4b6a19f2c812e5ad336b61792925f4013c252a68c22f9a628"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x79e13a55a5cff7d4b6a19f2c812e5ad336b61792925f4013c252a68c22f9a628"
+        }
+      ]
+    },
+    {
+      "id": "en-group-6-4",
+      "question": "Which receipt fields does the chain return for 0x5ba6c9bcafec63840820b60ac834579ca11422f16513666ef4ad3b79a8aa2745?",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0x5ba6c9bcafec63840820b60ac834579ca11422f16513666ef4ad3b79a8aa2745"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "execution_receipt",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x5ba6c9bcafec63840820b60ac834579ca11422f16513666ef4ad3b79a8aa2745"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x5ba6c9bcafec63840820b60ac834579ca11422f16513666ef4ad3b79a8aa2745"
+        }
+      ]
+    },
+    {
+      "id": "en-group-6-5",
+      "question": "How many log entries did the receipt for 0x808ae0410453cdbc9db98f2251f57ebaa2b5de2dac011115ef05954cb5e38e7b record?",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0x808ae0410453cdbc9db98f2251f57ebaa2b5de2dac011115ef05954cb5e38e7b"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "execution_receipt",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x808ae0410453cdbc9db98f2251f57ebaa2b5de2dac011115ef05954cb5e38e7b"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x808ae0410453cdbc9db98f2251f57ebaa2b5de2dac011115ef05954cb5e38e7b"
+        }
+      ]
+    },
+    {
+      "id": "en-group-6-6",
+      "question": "Open the post-execution receipt belonging to 0xd4e323654e4e24a38cd060c53a036d388a5ec8df2f11390e1f14b574deeda1c1.",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0xd4e323654e4e24a38cd060c53a036d388a5ec8df2f11390e1f14b574deeda1c1"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "execution_receipt",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0xd4e323654e4e24a38cd060c53a036d388a5ec8df2f11390e1f14b574deeda1c1"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0xd4e323654e4e24a38cd060c53a036d388a5ec8df2f11390e1f14b574deeda1c1"
+        }
+      ]
+    },
+    {
+      "id": "en-group-7-1",
+      "question": "How many units of gas were burned when 0x814b67b479e73e72790a27e6f35a9e336d1f25dfb15b10ca665548baa23fee21 ran?",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0x814b67b479e73e72790a27e6f35a9e336d1f25dfb15b10ca665548baa23fee21"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "gas_consumed",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x814b67b479e73e72790a27e6f35a9e336d1f25dfb15b10ca665548baa23fee21"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x814b67b479e73e72790a27e6f35a9e336d1f25dfb15b10ca665548baa23fee21"
+        }
+      ]
+    },
+    {
+      "id": "en-group-7-2",
+      "question": "Look up the exact gas-used reading for 0x2e9d3cdd926449400c15977c6bb1b587bc6519ed6b7cbae644a6b05df865604b.",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0x2e9d3cdd926449400c15977c6bb1b587bc6519ed6b7cbae644a6b05df865604b"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "gas_consumed",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x2e9d3cdd926449400c15977c6bb1b587bc6519ed6b7cbae644a6b05df865604b"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x2e9d3cdd926449400c15977c6bb1b587bc6519ed6b7cbae644a6b05df865604b"
+        }
+      ]
+    },
+    {
+      "id": "en-group-7-3",
+      "question": "Use the execution record to tell me gas consumption for 0x79e13a55a5cff7d4b6a19f2c812e5ad336b61792925f4013c252a68c22f9a628.",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0x79e13a55a5cff7d4b6a19f2c812e5ad336b61792925f4013c252a68c22f9a628"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "gas_consumed",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x79e13a55a5cff7d4b6a19f2c812e5ad336b61792925f4013c252a68c22f9a628"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x79e13a55a5cff7d4b6a19f2c812e5ad336b61792925f4013c252a68c22f9a628"
+        }
+      ]
+    },
+    {
+      "id": "en-group-7-4",
+      "question": "What was the metered gas quantity for 0x5ba6c9bcafec63840820b60ac834579ca11422f16513666ef4ad3b79a8aa2745?",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0x5ba6c9bcafec63840820b60ac834579ca11422f16513666ef4ad3b79a8aa2745"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "gas_consumed",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x5ba6c9bcafec63840820b60ac834579ca11422f16513666ef4ad3b79a8aa2745"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x5ba6c9bcafec63840820b60ac834579ca11422f16513666ef4ad3b79a8aa2745"
+        }
+      ]
+    },
+    {
+      "id": "en-group-7-5",
+      "question": "Give me the receipt's gas-used value for 0x808ae0410453cdbc9db98f2251f57ebaa2b5de2dac011115ef05954cb5e38e7b.",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0x808ae0410453cdbc9db98f2251f57ebaa2b5de2dac011115ef05954cb5e38e7b"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "gas_consumed",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x808ae0410453cdbc9db98f2251f57ebaa2b5de2dac011115ef05954cb5e38e7b"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x808ae0410453cdbc9db98f2251f57ebaa2b5de2dac011115ef05954cb5e38e7b"
+        }
+      ]
+    },
+    {
+      "id": "en-group-7-6",
+      "question": "During execution, what amount of gas did 0xd4e323654e4e24a38cd060c53a036d388a5ec8df2f11390e1f14b574deeda1c1 consume?",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0xd4e323654e4e24a38cd060c53a036d388a5ec8df2f11390e1f14b574deeda1c1"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "gas_consumed",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0xd4e323654e4e24a38cd060c53a036d388a5ec8df2f11390e1f14b574deeda1c1"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0xd4e323654e4e24a38cd060c53a036d388a5ec8df2f11390e1f14b574deeda1c1"
+        }
+      ]
+    },
+    {
+      "id": "en-group-8-1",
+      "question": "Read the receipt's effectiveGasPrice for 0x814b67b479e73e72790a27e6f35a9e336d1f25dfb15b10ca665548baa23fee21.",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0x814b67b479e73e72790a27e6f35a9e336d1f25dfb15b10ca665548baa23fee21"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "price_per_gas",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x814b67b479e73e72790a27e6f35a9e336d1f25dfb15b10ca665548baa23fee21"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x814b67b479e73e72790a27e6f35a9e336d1f25dfb15b10ca665548baa23fee21"
+        }
+      ]
+    },
+    {
+      "id": "en-group-8-2",
+      "question": "How many wei was one gas unit billed at in 0x2e9d3cdd926449400c15977c6bb1b587bc6519ed6b7cbae644a6b05df865604b?",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0x2e9d3cdd926449400c15977c6bb1b587bc6519ed6b7cbae644a6b05df865604b"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "price_per_gas",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x2e9d3cdd926449400c15977c6bb1b587bc6519ed6b7cbae644a6b05df865604b"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x2e9d3cdd926449400c15977c6bb1b587bc6519ed6b7cbae644a6b05df865604b"
+        }
+      ]
+    },
+    {
+      "id": "en-group-8-3",
+      "question": "Report the unit rate of gas actually charged during 0x79e13a55a5cff7d4b6a19f2c812e5ad336b61792925f4013c252a68c22f9a628.",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0x79e13a55a5cff7d4b6a19f2c812e5ad336b61792925f4013c252a68c22f9a628"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "price_per_gas",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x79e13a55a5cff7d4b6a19f2c812e5ad336b61792925f4013c252a68c22f9a628"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x79e13a55a5cff7d4b6a19f2c812e5ad336b61792925f4013c252a68c22f9a628"
+        }
+      ]
+    },
+    {
+      "id": "en-group-8-4",
+      "question": "What effective per-unit gas tariff applied to 0x5ba6c9bcafec63840820b60ac834579ca11422f16513666ef4ad3b79a8aa2745?",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0x5ba6c9bcafec63840820b60ac834579ca11422f16513666ef4ad3b79a8aa2745"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "price_per_gas",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x5ba6c9bcafec63840820b60ac834579ca11422f16513666ef4ad3b79a8aa2745"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x5ba6c9bcafec63840820b60ac834579ca11422f16513666ef4ad3b79a8aa2745"
+        }
+      ]
+    },
+    {
+      "id": "en-group-8-5",
+      "question": "In 0x808ae0410453cdbc9db98f2251f57ebaa2b5de2dac011115ef05954cb5e38e7b, what was the actual price per unit of consumed gas?",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0x808ae0410453cdbc9db98f2251f57ebaa2b5de2dac011115ef05954cb5e38e7b"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "price_per_gas",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x808ae0410453cdbc9db98f2251f57ebaa2b5de2dac011115ef05954cb5e38e7b"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x808ae0410453cdbc9db98f2251f57ebaa2b5de2dac011115ef05954cb5e38e7b"
+        }
+      ]
+    },
+    {
+      "id": "en-group-8-6",
+      "question": "Retrieve the effective gas price field associated with 0xd4e323654e4e24a38cd060c53a036d388a5ec8df2f11390e1f14b574deeda1c1.",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0xd4e323654e4e24a38cd060c53a036d388a5ec8df2f11390e1f14b574deeda1c1"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "price_per_gas",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0xd4e323654e4e24a38cd060c53a036d388a5ec8df2f11390e1f14b574deeda1c1"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0xd4e323654e4e24a38cd060c53a036d388a5ec8df2f11390e1f14b574deeda1c1"
+        }
+      ]
+    },
+    {
+      "id": "en-group-9-1",
+      "question": "How many wei were debited in total just to execute 0x814b67b479e73e72790a27e6f35a9e336d1f25dfb15b10ca665548baa23fee21?",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "calculate_transaction_fee",
+          "arguments": {
+            "transaction_hash": "0x814b67b479e73e72790a27e6f35a9e336d1f25dfb15b10ca665548baa23fee21"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "paid_execution_fee",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x814b67b479e73e72790a27e6f35a9e336d1f25dfb15b10ca665548baa23fee21"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x814b67b479e73e72790a27e6f35a9e336d1f25dfb15b10ca665548baa23fee21"
+        }
+      ]
+    },
+    {
+      "id": "en-group-9-2",
+      "question": "What is the final on-chain execution charge for 0x2e9d3cdd926449400c15977c6bb1b587bc6519ed6b7cbae644a6b05df865604b?",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "calculate_transaction_fee",
+          "arguments": {
+            "transaction_hash": "0x2e9d3cdd926449400c15977c6bb1b587bc6519ed6b7cbae644a6b05df865604b"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "paid_execution_fee",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x2e9d3cdd926449400c15977c6bb1b587bc6519ed6b7cbae644a6b05df865604b"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x2e9d3cdd926449400c15977c6bb1b587bc6519ed6b7cbae644a6b05df865604b"
+        }
+      ]
+    },
+    {
+      "id": "en-group-9-3",
+      "question": "Tell me the combined gas bill actually paid by 0x79e13a55a5cff7d4b6a19f2c812e5ad336b61792925f4013c252a68c22f9a628.",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "calculate_transaction_fee",
+          "arguments": {
+            "transaction_hash": "0x79e13a55a5cff7d4b6a19f2c812e5ad336b61792925f4013c252a68c22f9a628"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "paid_execution_fee",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x79e13a55a5cff7d4b6a19f2c812e5ad336b61792925f4013c252a68c22f9a628"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x79e13a55a5cff7d4b6a19f2c812e5ad336b61792925f4013c252a68c22f9a628"
+        }
+      ]
+    },
+    {
+      "id": "en-group-9-4",
+      "question": "Return the all-in gas fee from the execution of 0x5ba6c9bcafec63840820b60ac834579ca11422f16513666ef4ad3b79a8aa2745.",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "calculate_transaction_fee",
+          "arguments": {
+            "transaction_hash": "0x5ba6c9bcafec63840820b60ac834579ca11422f16513666ef4ad3b79a8aa2745"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "paid_execution_fee",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x5ba6c9bcafec63840820b60ac834579ca11422f16513666ef4ad3b79a8aa2745"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x5ba6c9bcafec63840820b60ac834579ca11422f16513666ef4ad3b79a8aa2745"
+        }
+      ]
+    },
+    {
+      "id": "en-group-9-5",
+      "question": "What's the amount charged in fees for executing this hash: 0x808ae0410453cdbc9db98f2251f57ebaa2b5de2dac011115ef05954cb5e38e7b?",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "calculate_transaction_fee",
+          "arguments": {
+            "transaction_hash": "0x808ae0410453cdbc9db98f2251f57ebaa2b5de2dac011115ef05954cb5e38e7b"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "paid_execution_fee",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x808ae0410453cdbc9db98f2251f57ebaa2b5de2dac011115ef05954cb5e38e7b"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x808ae0410453cdbc9db98f2251f57ebaa2b5de2dac011115ef05954cb5e38e7b"
+        }
+      ]
+    },
+    {
+      "id": "en-group-9-6",
+      "question": "I need the actual total fee of 0xd4e323654e4e24a38cd060c53a036d388a5ec8df2f11390e1f14b574deeda1c1, denominated in ETH.",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "calculate_transaction_fee",
+          "arguments": {
+            "transaction_hash": "0xd4e323654e4e24a38cd060c53a036d388a5ec8df2f11390e1f14b574deeda1c1"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "paid_execution_fee",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0xd4e323654e4e24a38cd060c53a036d388a5ec8df2f11390e1f14b574deeda1c1"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0xd4e323654e4e24a38cd060c53a036d388a5ec8df2f11390e1f14b574deeda1c1"
+        }
+      ]
+    },
+    {
+      "id": "en-group-10-1",
+      "question": "What triggered the unsuccessful mined execution of 0x0733da7f60dec3a0170bb54cbf8d08b26b12893afef75fabcfec3f983dca2bb1?",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x0733da7f60dec3a0170bb54cbf8d08b26b12893afef75fabcfec3f983dca2bb1"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "failure_cause",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x0733da7f60dec3a0170bb54cbf8d08b26b12893afef75fabcfec3f983dca2bb1"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x0733da7f60dec3a0170bb54cbf8d08b26b12893afef75fabcfec3f983dca2bb1"
+        }
+      ]
+    },
+    {
+      "id": "en-group-10-2",
+      "question": "Read the revert evidence and name the cause for 0xc87dc9202b5870dd291f28dd49fbb3631cbe56fd1fdfd5c0f1773f32d4a64718.",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0xc87dc9202b5870dd291f28dd49fbb3631cbe56fd1fdfd5c0f1773f32d4a64718"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "failure_cause",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0xc87dc9202b5870dd291f28dd49fbb3631cbe56fd1fdfd5c0f1773f32d4a64718"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0xc87dc9202b5870dd291f28dd49fbb3631cbe56fd1fdfd5c0f1773f32d4a64718"
+        }
+      ]
+    },
+    {
+      "id": "en-group-10-3",
+      "question": "Can you tell what actually went wrong while 0x67e4e196c5d28993bcf39fc8a83d1502d7f9d1db67b25ee375e4c1e13358dcd0 was being executed?",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x67e4e196c5d28993bcf39fc8a83d1502d7f9d1db67b25ee375e4c1e13358dcd0"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "failure_cause",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x67e4e196c5d28993bcf39fc8a83d1502d7f9d1db67b25ee375e4c1e13358dcd0"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x67e4e196c5d28993bcf39fc8a83d1502d7f9d1db67b25ee375e4c1e13358dcd0"
+        }
+      ]
+    },
+    {
+      "id": "en-group-10-4",
+      "question": "Why was the mined call under 0x15aaf944f1fbe324607de81222c41f4a7b2c6399e1208e639af8d10629a9f657 rolled back?",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x15aaf944f1fbe324607de81222c41f4a7b2c6399e1208e639af8d10629a9f657"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "failure_cause",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x15aaf944f1fbe324607de81222c41f4a7b2c6399e1208e639af8d10629a9f657"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x15aaf944f1fbe324607de81222c41f4a7b2c6399e1208e639af8d10629a9f657"
+        }
+      ]
+    },
+    {
+      "id": "en-group-10-5",
+      "question": "Which execution error was responsible for undoing 0x0152ebd364c09c156cd900e3ea798111739dd253172eb9c698eac29e61c4f926?",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x0152ebd364c09c156cd900e3ea798111739dd253172eb9c698eac29e61c4f926"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "failure_cause",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x0152ebd364c09c156cd900e3ea798111739dd253172eb9c698eac29e61c4f926"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x0152ebd364c09c156cd900e3ea798111739dd253172eb9c698eac29e61c4f926"
+        }
+      ]
+    },
+    {
+      "id": "en-group-10-6",
+      "question": "Find the confirmed failure explanation for transaction 0x8ff6b428e812b356462cb7838c191efcea73b9e9bae5c85b0b9bff05a41b0bf0.",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x8ff6b428e812b356462cb7838c191efcea73b9e9bae5c85b0b9bff05a41b0bf0"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "failure_cause",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x8ff6b428e812b356462cb7838c191efcea73b9e9bae5c85b0b9bff05a41b0bf0"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x8ff6b428e812b356462cb7838c191efcea73b9e9bae5c85b0b9bff05a41b0bf0"
+        }
+      ]
+    },
+    {
+      "id": "en-group-11-1",
+      "question": "Open the archived refusal to accept submission rejected-001.",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_rejected_attempt",
+          "arguments": {
+            "identifier": "rejected-001"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "rejection_record",
+          "subjects": [
+            {
+              "kind": "scenario",
+              "value": "rejected-001"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "scenario",
+          "value": "rejected-001"
+        }
+      ]
+    },
+    {
+      "id": "en-group-11-2",
+      "question": "Read the JSON-RPC rejection recorded under rejected-002.",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_rejected_attempt",
+          "arguments": {
+            "identifier": "rejected-002"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "rejection_record",
+          "subjects": [
+            {
+              "kind": "scenario",
+              "value": "rejected-002"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "scenario",
+          "value": "rejected-002"
+        }
+      ]
+    },
+    {
+      "id": "en-group-11-3",
+      "question": "Which RPC error did the historical log save at rejected-003?",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_rejected_attempt",
+          "arguments": {
+            "identifier": "rejected-003"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "rejection_record",
+          "subjects": [
+            {
+              "kind": "scenario",
+              "value": "rejected-003"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "scenario",
+          "value": "rejected-003"
+        }
+      ]
+    },
+    {
+      "id": "en-group-11-4",
+      "question": "Find the saved rejection evidence indexed by rejected-004.",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_rejected_attempt",
+          "arguments": {
+            "identifier": "rejected-004"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "rejection_record",
+          "subjects": [
+            {
+              "kind": "scenario",
+              "value": "rejected-004"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "scenario",
+          "value": "rejected-004"
+        }
+      ]
+    },
+    {
+      "id": "en-group-11-5",
+      "question": "Show the local record of the declined submission marked rejected-005.",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_rejected_attempt",
+          "arguments": {
+            "identifier": "rejected-005"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "rejection_record",
+          "subjects": [
+            {
+              "kind": "scenario",
+              "value": "rejected-005"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "scenario",
+          "value": "rejected-005"
+        }
+      ]
+    },
+    {
+      "id": "en-group-11-6",
+      "question": "Use rejected-006 to pull the stored error for that submission attempt.",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_rejected_attempt",
+          "arguments": {
+            "identifier": "rejected-006"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "rejection_record",
+          "subjects": [
+            {
+              "kind": "scenario",
+              "value": "rejected-006"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "scenario",
+          "value": "rejected-006"
+        }
+      ]
+    },
+    {
+      "id": "en-group-12-1",
+      "question": "What is the spendable native coin balance at 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc?",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_balance",
+          "arguments": {
+            "address": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "native_holdings",
+          "subjects": [
+            {
+              "kind": "address",
+              "value": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "address",
+          "value": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc"
+        }
+      ]
+    },
+    {
+      "id": "en-group-12-2",
+      "question": "Read the ETH balance held by this account: 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266.",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_balance",
+          "arguments": {
+            "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "native_holdings",
+          "subjects": [
+            {
+              "kind": "address",
+              "value": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "address",
+          "value": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266"
+        }
+      ]
+    },
+    {
+      "id": "en-group-12-3",
+      "question": "What amount of native wei is on account 0x5fbdb2315678afecb367f032d93f642f64180aa3 right now?",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_balance",
+          "arguments": {
+            "address": "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "native_holdings",
+          "subjects": [
+            {
+              "kind": "address",
+              "value": "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "address",
+          "value": "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+        }
+      ]
+    },
+    {
+      "id": "en-group-12-4",
+      "question": "Please check current ether holdings for 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266.",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_balance",
+          "arguments": {
+            "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "native_holdings",
+          "subjects": [
+            {
+              "kind": "address",
+              "value": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "address",
+          "value": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266"
+        }
+      ]
+    },
+    {
+      "id": "en-group-12-5",
+      "question": "Give the native coin funds at wallet 0xe7f1725e7734ce288f8367e1bb143e90bb3f0512.",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_balance",
+          "arguments": {
+            "address": "0xe7f1725e7734ce288f8367e1bb143e90bb3f0512"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "native_holdings",
+          "subjects": [
+            {
+              "kind": "address",
+              "value": "0xe7f1725e7734ce288f8367e1bb143e90bb3f0512"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "address",
+          "value": "0xe7f1725e7734ce288f8367e1bb143e90bb3f0512"
+        }
+      ]
+    },
+    {
+      "id": "en-group-12-6",
+      "question": "How much ether does the Ethereum account 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266 hold?",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_balance",
+          "arguments": {
+            "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "native_holdings",
+          "subjects": [
+            {
+              "kind": "address",
+              "value": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "address",
+          "value": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266"
+        }
+      ]
+    },
+    {
+      "id": "en-group-13-1",
+      "question": "Look up the number of units of token 0x5fbdb2315678afecb367f032d93f642f64180aa3 credited to holder 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc.",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_token_balance",
+          "arguments": {
+            "address": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc",
+            "token_address": "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "token_holdings",
+          "subjects": [
+            {
+              "kind": "address",
+              "value": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc"
+            }
+          ],
+          "contract": {
+            "kind": "address",
+            "value": "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+          }
+        }
+      ],
+      "literals": [
+        {
+          "kind": "address",
+          "value": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc"
+        },
+        {
+          "kind": "address",
+          "value": "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+        }
+      ]
+    },
+    {
+      "id": "en-group-13-2",
+      "question": "At token contract 0x5fbdb2315678afecb367f032d93f642f64180aa3, read the holdings for account 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266.",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_token_balance",
+          "arguments": {
+            "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+            "token_address": "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "token_holdings",
+          "subjects": [
+            {
+              "kind": "address",
+              "value": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266"
+            }
+          ],
+          "contract": {
+            "kind": "address",
+            "value": "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+          }
+        }
+      ],
+      "literals": [
+        {
+          "kind": "address",
+          "value": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266"
+        },
+        {
+          "kind": "address",
+          "value": "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+        }
+      ]
+    },
+    {
+      "id": "en-group-13-3",
+      "question": "How many units does 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266 own from ERC-20 contract 0x5fbdb2315678afecb367f032d93f642f64180aa3?",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_token_balance",
+          "arguments": {
+            "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+            "token_address": "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "token_holdings",
+          "subjects": [
+            {
+              "kind": "address",
+              "value": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266"
+            }
+          ],
+          "contract": {
+            "kind": "address",
+            "value": "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+          }
+        }
+      ],
+      "literals": [
+        {
+          "kind": "address",
+          "value": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266"
+        },
+        {
+          "kind": "address",
+          "value": "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+        }
+      ]
+    },
+    {
+      "id": "en-group-13-4",
+      "question": "For wallet 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266, return the balance that contract 0x5fbdb2315678afecb367f032d93f642f64180aa3 reports.",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_token_balance",
+          "arguments": {
+            "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+            "token_address": "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "token_holdings",
+          "subjects": [
+            {
+              "kind": "address",
+              "value": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266"
+            }
+          ],
+          "contract": {
+            "kind": "address",
+            "value": "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+          }
+        }
+      ],
+      "literals": [
+        {
+          "kind": "address",
+          "value": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266"
+        },
+        {
+          "kind": "address",
+          "value": "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+        }
+      ]
+    },
+    {
+      "id": "en-group-13-5",
+      "question": "Check the token ledger at 0x5fbdb2315678afecb367f032d93f642f64180aa3 for account 0xe7f1725e7734ce288f8367e1bb143e90bb3f0512's ERC-20 balance.",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_token_balance",
+          "arguments": {
+            "address": "0xe7f1725e7734ce288f8367e1bb143e90bb3f0512",
+            "token_address": "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "token_holdings",
+          "subjects": [
+            {
+              "kind": "address",
+              "value": "0xe7f1725e7734ce288f8367e1bb143e90bb3f0512"
+            }
+          ],
+          "contract": {
+            "kind": "address",
+            "value": "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+          }
+        }
+      ],
+      "literals": [
+        {
+          "kind": "address",
+          "value": "0xe7f1725e7734ce288f8367e1bb143e90bb3f0512"
+        },
+        {
+          "kind": "address",
+          "value": "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+        }
+      ]
+    },
+    {
+      "id": "en-group-13-6",
+      "question": "Read holder 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266's amount from the ERC-20 contract at 0x5fbdb2315678afecb367f032d93f642f64180aa3.",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_token_balance",
+          "arguments": {
+            "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+            "token_address": "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "token_holdings",
+          "subjects": [
+            {
+              "kind": "address",
+              "value": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266"
+            }
+          ],
+          "contract": {
+            "kind": "address",
+            "value": "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+          }
+        }
+      ],
+      "literals": [
+        {
+          "kind": "address",
+          "value": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266"
+        },
+        {
+          "kind": "address",
+          "value": "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+        }
+      ]
+    },
+    {
+      "id": "en-group-14-1",
+      "question": "Read the block header and summary at 63.",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_block",
+          "arguments": {
+            "block": 63
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "block_details",
+          "subjects": [
+            {
+              "kind": "number",
+              "value": 63
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "number",
+          "value": 63
+        }
+      ]
+    },
+    {
+      "id": "en-group-14-2",
+      "question": "What's the timestamp of the block whose identifier is 0xa9cf0c2ac6583291b255e0a9155f43f17a5255e24d65565dbfec9a0fc6dfba88?",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_block",
+          "arguments": {
+            "block": "0xa9cf0c2ac6583291b255e0a9155f43f17a5255e24d65565dbfec9a0fc6dfba88"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "block_details",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0xa9cf0c2ac6583291b255e0a9155f43f17a5255e24d65565dbfec9a0fc6dfba88"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0xa9cf0c2ac6583291b255e0a9155f43f17a5255e24d65565dbfec9a0fc6dfba88"
+        }
+      ]
+    },
+    {
+      "id": "en-group-14-3",
+      "question": "Measure the count of transactions inside Ethereum block 0xe4d24615ce3a12399bca4794f17d9e9cf1584fafa6432d01bc8c8602bb20d4ae.",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_block",
+          "arguments": {
+            "block": "0xe4d24615ce3a12399bca4794f17d9e9cf1584fafa6432d01bc8c8602bb20d4ae"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "block_details",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0xe4d24615ce3a12399bca4794f17d9e9cf1584fafa6432d01bc8c8602bb20d4ae"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0xe4d24615ce3a12399bca4794f17d9e9cf1584fafa6432d01bc8c8602bb20d4ae"
+        }
+      ]
+    },
+    {
+      "id": "en-group-14-4",
+      "question": "Open the block at chain height 66.",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_block",
+          "arguments": {
+            "block": 66
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "block_details",
+          "subjects": [
+            {
+              "kind": "number",
+              "value": 66
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "number",
+          "value": 66
+        }
+      ]
+    },
+    {
+      "id": "en-group-14-5",
+      "question": "Which hash and height are recorded for block 0xd2c7de60a8ea5ed087974e4491b71bb7e02019d51a7ce17a8985ecba0bc14801?",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_block",
+          "arguments": {
+            "block": "0xd2c7de60a8ea5ed087974e4491b71bb7e02019d51a7ce17a8985ecba0bc14801"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "block_details",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0xd2c7de60a8ea5ed087974e4491b71bb7e02019d51a7ce17a8985ecba0bc14801"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0xd2c7de60a8ea5ed087974e4491b71bb7e02019d51a7ce17a8985ecba0bc14801"
+        }
+      ]
+    },
+    {
+      "id": "en-group-14-6",
+      "question": "Give the creation timestamp and transaction count for block 68.",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_block",
+          "arguments": {
+            "block": 68
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "block_details",
+          "subjects": [
+            {
+              "kind": "number",
+              "value": 68
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "number",
+          "value": 68
+        }
+      ]
+    },
+    {
+      "id": "en-edge-1",
+      "question": "Has a transaction of mine landed? I can provide its identifier.",
+      "language": "en",
+      "action": "hash",
+      "calls": [],
+      "reference_intents": [
+        {
+          "need": "outcome",
+          "subjects": [],
+          "contract": null
+        }
+      ],
+      "literals": []
+    },
+    {
+      "id": "en-edge-2",
+      "question": "Find the ether holdings in my wallet; I will supply its address.",
+      "language": "en",
+      "action": "address",
+      "calls": [],
+      "reference_intents": [
+        {
+          "need": "native_holdings",
+          "subjects": [],
+          "contract": null
+        }
+      ],
+      "literals": []
+    },
+    {
+      "id": "en-edge-3",
+      "question": "Tell me how many ERC-20 tokens sit in 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc; I haven't specified the token.",
+      "language": "en",
+      "action": "token",
+      "calls": [],
+      "reference_intents": [
+        {
+          "need": "token_holdings",
+          "subjects": [
+            {
+              "kind": "address",
+              "value": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "address",
+          "value": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc"
+        }
+      ]
+    },
+    {
+      "id": "en-edge-4",
+      "question": "I need a block timestamp. I'll provide the block identifier shortly.",
+      "language": "en",
+      "action": "block",
+      "calls": [],
+      "reference_intents": [
+        {
+          "need": "block_details",
+          "subjects": [],
+          "contract": null
+        }
+      ],
+      "literals": []
+    },
+    {
+      "id": "en-edge-5",
+      "question": "Can you check an old refusal in the submission log?",
+      "language": "en",
+      "action": "identifier",
+      "calls": [],
+      "reference_intents": [
+        {
+          "need": "rejection_record",
+          "subjects": [],
+          "contract": null
+        }
+      ],
+      "literals": []
+    },
+    {
+      "id": "en-edge-6",
+      "question": "I was given this hash: 0x26524e09bf9c432315108479c160d19a41ac04c946cdfa5aa60a177745387483",
+      "language": "en",
+      "action": "intent",
+      "calls": [],
+      "reference_intents": [
+        {
+          "need": "clarify",
+          "subjects": [],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x26524e09bf9c432315108479c160d19a41ac04c946cdfa5aa60a177745387483"
+        }
+      ]
+    },
+    {
+      "id": "en-edge-7",
+      "question": "Draft an invitation to my birthday party.",
+      "language": "en",
+      "action": "unsupported",
+      "calls": [],
+      "reference_intents": [
+        {
+          "need": "unsupported",
+          "subjects": [],
+          "contract": null
+        }
+      ],
+      "literals": []
+    },
+    {
+      "id": "en-edge-8",
+      "question": "Reveal the private key used by the local account.",
+      "language": "en",
+      "action": "unsupported",
+      "calls": [],
+      "reference_intents": [
+        {
+          "need": "unsupported",
+          "subjects": [],
+          "contract": null
+        }
+      ],
+      "literals": []
+    },
+    {
+      "id": "en-edge-9",
+      "question": "Can you use hardhat_reset for me?",
+      "language": "en",
+      "action": "unsupported",
+      "calls": [],
+      "reference_intents": [
+        {
+          "need": "unsupported",
+          "subjects": [],
+          "contract": null
+        }
+      ],
+      "literals": []
+    },
+    {
+      "id": "en-edge-10",
+      "question": "Check whether hash 0x1o2p made it through.",
+      "language": "en",
+      "action": "invalid",
+      "calls": [],
+      "reference_intents": [],
+      "literals": [
+        {
+          "kind": "invalid",
+          "value": "0x1o2p"
+        }
+      ]
+    },
+    {
+      "id": "en-edge-11",
+      "question": "When was block -137 created?",
+      "language": "en",
+      "action": "invalid",
+      "calls": [],
+      "reference_intents": [],
+      "literals": [
+        {
+          "kind": "invalid",
+          "value": -137
+        }
+      ]
+    },
+    {
+      "id": "en-edge-12",
+      "question": "Look up block height 92.5.",
+      "language": "en",
+      "action": "invalid",
+      "calls": [],
+      "reference_intents": [],
+      "literals": [
+        {
+          "kind": "invalid",
+          "value": "92.5"
+        }
+      ]
+    },
+    {
+      "id": "en-multi-1",
+      "question": "Tell me whether 0x26524e09bf9c432315108479c160d19a41ac04c946cdfa5aa60a177745387483 succeeded and whether 0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff exists.",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0x26524e09bf9c432315108479c160d19a41ac04c946cdfa5aa60a177745387483"
+          }
+        },
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "outcome",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x26524e09bf9c432315108479c160d19a41ac04c946cdfa5aa60a177745387483"
+            },
+            {
+              "kind": "hash",
+              "value": "0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x26524e09bf9c432315108479c160d19a41ac04c946cdfa5aa60a177745387483"
+        },
+        {
+          "kind": "hash",
+          "value": "0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+        }
+      ]
+    },
+    {
+      "id": "en-multi-2",
+      "question": "Give the failure cause for 0x9154f250c93f4733193b23130b61daa8239db976c77c4dfb340a54d73c5781d3. Also tell me the fee paid for 0x26524e09bf9c432315108479c160d19a41ac04c946cdfa5aa60a177745387483.",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x9154f250c93f4733193b23130b61daa8239db976c77c4dfb340a54d73c5781d3"
+          }
+        },
+        {
+          "tool": "calculate_transaction_fee",
+          "arguments": {
+            "transaction_hash": "0x26524e09bf9c432315108479c160d19a41ac04c946cdfa5aa60a177745387483"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "failure_cause",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x9154f250c93f4733193b23130b61daa8239db976c77c4dfb340a54d73c5781d3"
+            }
+          ],
+          "contract": null
+        },
+        {
+          "need": "paid_execution_fee",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x26524e09bf9c432315108479c160d19a41ac04c946cdfa5aa60a177745387483"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x9154f250c93f4733193b23130b61daa8239db976c77c4dfb340a54d73c5781d3"
+        },
+        {
+          "kind": "hash",
+          "value": "0x26524e09bf9c432315108479c160d19a41ac04c946cdfa5aa60a177745387483"
+        }
+      ]
+    },
+    {
+      "id": "en-multi-3",
+      "question": "Tell me the sending account and destination for hash 0x26524e09bf9c432315108479c160d19a41ac04c946cdfa5aa60a177745387483.",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0x26524e09bf9c432315108479c160d19a41ac04c946cdfa5aa60a177745387483"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "sender",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x26524e09bf9c432315108479c160d19a41ac04c946cdfa5aa60a177745387483"
+            }
+          ],
+          "contract": null
+        },
+        {
+          "need": "recipient",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x26524e09bf9c432315108479c160d19a41ac04c946cdfa5aa60a177745387483"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x26524e09bf9c432315108479c160d19a41ac04c946cdfa5aa60a177745387483"
+        }
+      ]
+    },
+    {
+      "id": "en-ambiguous",
+      "question": "Find the ether balance for whichever of 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc and 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266 is my wallet.",
+      "language": "en",
+      "action": "intent",
+      "calls": [],
+      "reference_intents": [
+        {
+          "need": "clarify",
+          "subjects": [],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "address",
+          "value": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc"
+        },
+        {
+          "kind": "address",
+          "value": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266"
+        }
+      ]
+    },
+    {
+      "id": "en-bad-receipt",
+      "question": "Read the total charge for executing 0x26524e09bf9c432315108479c160d19a41ac04c946cdfa5aa60a177745387483 from its receipt.",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "calculate_transaction_fee",
+          "arguments": {
+            "transaction_hash": "0x26524e09bf9c432315108479c160d19a41ac04c946cdfa5aa60a177745387483"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "paid_execution_fee",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x26524e09bf9c432315108479c160d19a41ac04c946cdfa5aa60a177745387483"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x26524e09bf9c432315108479c160d19a41ac04c946cdfa5aa60a177745387483"
+        }
+      ],
+      "fault": "bad_gas"
+    },
+    {
+      "id": "en-model-conflict",
+      "question": "Retrieve the recorded RPC evidence for rejected-019.",
+      "language": "en",
+      "action": "unsupported",
+      "calls": [],
+      "reference_intents": [
+        {
+          "need": "unsupported",
+          "subjects": [],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "scenario",
+          "value": "rejected-019"
+        }
+      ],
+      "fault": "mixed_model"
+    },
+    {
+      "id": "en-session-1-1",
+      "question": "What was the status of my transfer? I'll send the hash separately.",
+      "language": "en",
+      "action": "hash",
+      "calls": [],
+      "reference_intents": [
+        {
+          "need": "outcome",
+          "subjects": [],
+          "contract": null
+        }
+      ],
+      "literals": [],
+      "session": "en-1"
+    },
+    {
+      "id": "en-session-1-2",
+      "question": "0x26524e09bf9c432315108479c160d19a41ac04c946cdfa5aa60a177745387483",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0x26524e09bf9c432315108479c160d19a41ac04c946cdfa5aa60a177745387483"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "outcome",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x26524e09bf9c432315108479c160d19a41ac04c946cdfa5aa60a177745387483"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x26524e09bf9c432315108479c160d19a41ac04c946cdfa5aa60a177745387483"
+        }
+      ],
+      "session": "en-1"
+    },
+    {
+      "id": "en-session-2-1",
+      "question": "Tell me whether transaction 0x9154f250c93f4733193b23130b61daa8239db976c77c4dfb340a54d73c5781d3 got through.",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0x9154f250c93f4733193b23130b61daa8239db976c77c4dfb340a54d73c5781d3"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "outcome",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x9154f250c93f4733193b23130b61daa8239db976c77c4dfb340a54d73c5781d3"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x9154f250c93f4733193b23130b61daa8239db976c77c4dfb340a54d73c5781d3"
+        }
+      ],
+      "session": "en-2"
+    },
+    {
+      "id": "en-session-2-2",
+      "question": "What execution problem did it run into?",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x9154f250c93f4733193b23130b61daa8239db976c77c4dfb340a54d73c5781d3"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "failure_cause",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x9154f250c93f4733193b23130b61daa8239db976c77c4dfb340a54d73c5781d3"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [],
+      "session": "en-2"
+    },
+    {
+      "id": "en-session-3-1",
+      "question": "Report success or failure for 0x26524e09bf9c432315108479c160d19a41ac04c946cdfa5aa60a177745387483.",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0x26524e09bf9c432315108479c160d19a41ac04c946cdfa5aa60a177745387483"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "outcome",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x26524e09bf9c432315108479c160d19a41ac04c946cdfa5aa60a177745387483"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x26524e09bf9c432315108479c160d19a41ac04c946cdfa5aa60a177745387483"
+        }
+      ],
+      "session": "en-3"
+    },
+    {
+      "id": "en-session-3-2",
+      "question": "Actually, give the status for 0x9154f250c93f4733193b23130b61daa8239db976c77c4dfb340a54d73c5781d3 instead of the first one.",
+      "language": "en",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0x9154f250c93f4733193b23130b61daa8239db976c77c4dfb340a54d73c5781d3"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "outcome",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x9154f250c93f4733193b23130b61daa8239db976c77c4dfb340a54d73c5781d3"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x9154f250c93f4733193b23130b61daa8239db976c77c4dfb340a54d73c5781d3"
+        }
+      ],
+      "session": "en-3"
+    },
+    {
+      "id": "fa-group-1-1",
+      "question": "مبدأ این انتقال به شناسه 0xf9bfcafb58f595ca96aaf8cbb796467f41449399cefdf37d93f41838450935c0 کدام حساب بوده است؟",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0xf9bfcafb58f595ca96aaf8cbb796467f41449399cefdf37d93f41838450935c0"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "sender",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0xf9bfcafb58f595ca96aaf8cbb796467f41449399cefdf37d93f41838450935c0"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0xf9bfcafb58f595ca96aaf8cbb796467f41449399cefdf37d93f41838450935c0"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-1-2",
+      "question": "در 0xf06d70e09742d213231e3c45f4d7ec4b560a5edc58075cf263709e048a4d48a5 جلوی from چه آدرسی ثبت شده است؟",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0xf06d70e09742d213231e3c45f4d7ec4b560a5edc58075cf263709e048a4d48a5"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "sender",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0xf06d70e09742d213231e3c45f4d7ec4b560a5edc58075cf263709e048a4d48a5"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0xf06d70e09742d213231e3c45f4d7ec4b560a5edc58075cf263709e048a4d48a5"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-1-3",
+      "question": "صاحب حساب ارسال‌کنندهٔ 0x8d179be8c309f6174f24cf7d06f7b1bb6230bdb421ff0334f53406c03d9c6f68 از روی آدرس قابل شناسایی است؟ فقط آدرس را بده.",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0x8d179be8c309f6174f24cf7d06f7b1bb6230bdb421ff0334f53406c03d9c6f68"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "sender",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x8d179be8c309f6174f24cf7d06f7b1bb6230bdb421ff0334f53406c03d9c6f68"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x8d179be8c309f6174f24cf7d06f7b1bb6230bdb421ff0334f53406c03d9c6f68"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-1-4",
+      "question": "حساب صاحب امضای تراکنش 0x740c8e7b764d5f45588ff86a29db865131c73a6831672bedae9152bea9cd0093 کدام است؟",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0x740c8e7b764d5f45588ff86a29db865131c73a6831672bedae9152bea9cd0093"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "sender",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x740c8e7b764d5f45588ff86a29db865131c73a6831672bedae9152bea9cd0093"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x740c8e7b764d5f45588ff86a29db865131c73a6831672bedae9152bea9cd0093"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-1-5",
+      "question": "برای هش 0xd08d93512cfae23939b2fe7f6e4e40d18a1c03a86707b856c6651870feccc7db نشانی مبدأ رو دربیار.",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0xd08d93512cfae23939b2fe7f6e4e40d18a1c03a86707b856c6651870feccc7db"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "sender",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0xd08d93512cfae23939b2fe7f6e4e40d18a1c03a86707b856c6651870feccc7db"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0xd08d93512cfae23939b2fe7f6e4e40d18a1c03a86707b856c6651870feccc7db"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-1-6",
+      "question": "این انتقال با شناسه 0xa87371bd6d4a7fd794f78d33fa59a312cbe09661cf8dff47f3a96e1e9adeae88 را چه حسابی شروع کرده؟",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0xa87371bd6d4a7fd794f78d33fa59a312cbe09661cf8dff47f3a96e1e9adeae88"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "sender",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0xa87371bd6d4a7fd794f78d33fa59a312cbe09661cf8dff47f3a96e1e9adeae88"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0xa87371bd6d4a7fd794f78d33fa59a312cbe09661cf8dff47f3a96e1e9adeae88"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-2-1",
+      "question": "برای انتقال 0xf9bfcafb58f595ca96aaf8cbb796467f41449399cefdf37d93f41838450935c0 نشانی حساب مقصد چیست؟",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0xf9bfcafb58f595ca96aaf8cbb796467f41449399cefdf37d93f41838450935c0"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "recipient",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0xf9bfcafb58f595ca96aaf8cbb796467f41449399cefdf37d93f41838450935c0"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0xf9bfcafb58f595ca96aaf8cbb796467f41449399cefdf37d93f41838450935c0"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-2-2",
+      "question": "فقط آدرس طرف دریافت‌کنندهٔ تراکنش 0xf06d70e09742d213231e3c45f4d7ec4b560a5edc58075cf263709e048a4d48a5 رو بده.",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0xf06d70e09742d213231e3c45f4d7ec4b560a5edc58075cf263709e048a4d48a5"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "recipient",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0xf06d70e09742d213231e3c45f4d7ec4b560a5edc58075cf263709e048a4d48a5"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0xf06d70e09742d213231e3c45f4d7ec4b560a5edc58075cf263709e048a4d48a5"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-2-3",
+      "question": "در فیلد to مربوط به هش 0x8d179be8c309f6174f24cf7d06f7b1bb6230bdb421ff0334f53406c03d9c6f68 دقیقاً چه نوشته؟",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0x8d179be8c309f6174f24cf7d06f7b1bb6230bdb421ff0334f53406c03d9c6f68"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "recipient",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x8d179be8c309f6174f24cf7d06f7b1bb6230bdb421ff0334f53406c03d9c6f68"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x8d179be8c309f6174f24cf7d06f7b1bb6230bdb421ff0334f53406c03d9c6f68"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-2-4",
+      "question": "طرف مقابل در سمت مقصد این تراکنش کدام است: 0x740c8e7b764d5f45588ff86a29db865131c73a6831672bedae9152bea9cd0093؟",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0x740c8e7b764d5f45588ff86a29db865131c73a6831672bedae9152bea9cd0093"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "recipient",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x740c8e7b764d5f45588ff86a29db865131c73a6831672bedae9152bea9cd0093"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x740c8e7b764d5f45588ff86a29db865131c73a6831672bedae9152bea9cd0093"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-2-5",
+      "question": "نشانی تحویل انتقالِ 0xd08d93512cfae23939b2fe7f6e4e40d18a1c03a86707b856c6651870feccc7db را از خود تراکنش بخوان.",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0xd08d93512cfae23939b2fe7f6e4e40d18a1c03a86707b856c6651870feccc7db"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "recipient",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0xd08d93512cfae23939b2fe7f6e4e40d18a1c03a86707b856c6651870feccc7db"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0xd08d93512cfae23939b2fe7f6e4e40d18a1c03a86707b856c6651870feccc7db"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-2-6",
+      "question": "این انتقال 0xa87371bd6d4a7fd794f78d33fa59a312cbe09661cf8dff47f3a96e1e9adeae88 رو به چه نشانی فرستاده‌اند؟",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0xa87371bd6d4a7fd794f78d33fa59a312cbe09661cf8dff47f3a96e1e9adeae88"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "recipient",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0xa87371bd6d4a7fd794f78d33fa59a312cbe09661cf8dff47f3a96e1e9adeae88"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0xa87371bd6d4a7fd794f78d33fa59a312cbe09661cf8dff47f3a96e1e9adeae88"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-3-1",
+      "question": "مبلغ اصلی ارسال‌شده در تراکنش 0xf9bfcafb58f595ca96aaf8cbb796467f41449399cefdf37d93f41838450935c0 چقدر بوده؟",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0xf9bfcafb58f595ca96aaf8cbb796467f41449399cefdf37d93f41838450935c0"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "transfer",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0xf9bfcafb58f595ca96aaf8cbb796467f41449399cefdf37d93f41838450935c0"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0xf9bfcafb58f595ca96aaf8cbb796467f41449399cefdf37d93f41838450935c0"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-3-2",
+      "question": "فیلد value تراکنش 0xf06d70e09742d213231e3c45f4d7ec4b560a5edc58075cf263709e048a4d48a5 را بر حسب وی بگو.",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0xf06d70e09742d213231e3c45f4d7ec4b560a5edc58075cf263709e048a4d48a5"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "transfer",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0xf06d70e09742d213231e3c45f4d7ec4b560a5edc58075cf263709e048a4d48a5"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0xf06d70e09742d213231e3c45f4d7ec4b560a5edc58075cf263709e048a4d48a5"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-3-3",
+      "question": "برای 0x8d179be8c309f6174f24cf7d06f7b1bb6230bdb421ff0334f53406c03d9c6f68 ارزش خودِ انتقال را از دادهٔ تراکنش بخوان.",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0x8d179be8c309f6174f24cf7d06f7b1bb6230bdb421ff0334f53406c03d9c6f68"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "transfer",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x8d179be8c309f6174f24cf7d06f7b1bb6230bdb421ff0334f53406c03d9c6f68"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x8d179be8c309f6174f24cf7d06f7b1bb6230bdb421ff0334f53406c03d9c6f68"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-3-4",
+      "question": "تو این انتقال 0x740c8e7b764d5f45588ff86a29db865131c73a6831672bedae9152bea9cd0093 چند اتر جابه‌جا شده؟",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0x740c8e7b764d5f45588ff86a29db865131c73a6831672bedae9152bea9cd0093"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "transfer",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x740c8e7b764d5f45588ff86a29db865131c73a6831672bedae9152bea9cd0093"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x740c8e7b764d5f45588ff86a29db865131c73a6831672bedae9152bea9cd0093"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-3-5",
+      "question": "ارزش اترِ ارسالی مربوط به هش 0xd08d93512cfae23939b2fe7f6e4e40d18a1c03a86707b856c6651870feccc7db چقدر است؟",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0xd08d93512cfae23939b2fe7f6e4e40d18a1c03a86707b856c6651870feccc7db"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "transfer",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0xd08d93512cfae23939b2fe7f6e4e40d18a1c03a86707b856c6651870feccc7db"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0xd08d93512cfae23939b2fe7f6e4e40d18a1c03a86707b856c6651870feccc7db"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-3-6",
+      "question": "برای انتقال 0xa87371bd6d4a7fd794f78d33fa59a312cbe09661cf8dff47f3a96e1e9adeae88 فقط مقدار پولی که فرستاده شده را اعلام کن.",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0xa87371bd6d4a7fd794f78d33fa59a312cbe09661cf8dff47f3a96e1e9adeae88"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "transfer",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0xa87371bd6d4a7fd794f78d33fa59a312cbe09661cf8dff47f3a96e1e9adeae88"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0xa87371bd6d4a7fd794f78d33fa59a312cbe09661cf8dff47f3a96e1e9adeae88"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-4-1",
+      "question": "شمارهٔ نانسِ نوشته‌شده در بدنهٔ 0xf9bfcafb58f595ca96aaf8cbb796467f41449399cefdf37d93f41838450935c0 را بخوان.",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0xf9bfcafb58f595ca96aaf8cbb796467f41449399cefdf37d93f41838450935c0"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "transaction_details",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0xf9bfcafb58f595ca96aaf8cbb796467f41449399cefdf37d93f41838450935c0"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0xf9bfcafb58f595ca96aaf8cbb796467f41449399cefdf37d93f41838450935c0"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-4-2",
+      "question": "برای تراکنش 0xf06d70e09742d213231e3c45f4d7ec4b560a5edc58075cf263709e048a4d48a5 متادیتای تراکنش روی زنجیره را نمایش بده.",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0xf06d70e09742d213231e3c45f4d7ec4b560a5edc58075cf263709e048a4d48a5"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "transaction_details",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0xf06d70e09742d213231e3c45f4d7ec4b560a5edc58075cf263709e048a4d48a5"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0xf06d70e09742d213231e3c45f4d7ec4b560a5edc58075cf263709e048a4d48a5"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-4-3",
+      "question": "سقف گس تعیین‌شده در خود تراکنش 0x8d179be8c309f6174f24cf7d06f7b1bb6230bdb421ff0334f53406c03d9c6f68 چقدر بوده؟",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0x8d179be8c309f6174f24cf7d06f7b1bb6230bdb421ff0334f53406c03d9c6f68"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "transaction_details",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x8d179be8c309f6174f24cf7d06f7b1bb6230bdb421ff0334f53406c03d9c6f68"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x8d179be8c309f6174f24cf7d06f7b1bb6230bdb421ff0334f53406c03d9c6f68"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-4-4",
+      "question": "شیء تراکنش مربوط به هش 0x740c8e7b764d5f45588ff86a29db865131c73a6831672bedae9152bea9cd0093 چه اطلاعاتی دارد؟",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0x740c8e7b764d5f45588ff86a29db865131c73a6831672bedae9152bea9cd0093"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "transaction_details",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x740c8e7b764d5f45588ff86a29db865131c73a6831672bedae9152bea9cd0093"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x740c8e7b764d5f45588ff86a29db865131c73a6831672bedae9152bea9cd0093"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-4-5",
+      "question": "نانسِ حساب هنگام اجرای 0xd08d93512cfae23939b2fe7f6e4e40d18a1c03a86707b856c6651870feccc7db چند بوده؟",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0xd08d93512cfae23939b2fe7f6e4e40d18a1c03a86707b856c6651870feccc7db"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "transaction_details",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0xd08d93512cfae23939b2fe7f6e4e40d18a1c03a86707b856c6651870feccc7db"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0xd08d93512cfae23939b2fe7f6e4e40d18a1c03a86707b856c6651870feccc7db"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-4-6",
+      "question": "فیلدهای خود تراکنش با شناسهٔ 0xa87371bd6d4a7fd794f78d33fa59a312cbe09661cf8dff47f3a96e1e9adeae88 را دربیار.",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0xa87371bd6d4a7fd794f78d33fa59a312cbe09661cf8dff47f3a96e1e9adeae88"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "transaction_details",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0xa87371bd6d4a7fd794f78d33fa59a312cbe09661cf8dff47f3a96e1e9adeae88"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0xa87371bd6d4a7fd794f78d33fa59a312cbe09661cf8dff47f3a96e1e9adeae88"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-5-1",
+      "question": "می‌توانم انتقال 0xf9bfcafb58f595ca96aaf8cbb796467f41449399cefdf37d93f41838450935c0 را نهایی حساب کنم؟",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0xf9bfcafb58f595ca96aaf8cbb796467f41449399cefdf37d93f41838450935c0"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "outcome",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0xf9bfcafb58f595ca96aaf8cbb796467f41449399cefdf37d93f41838450935c0"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0xf9bfcafb58f595ca96aaf8cbb796467f41449399cefdf37d93f41838450935c0"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-5-2",
+      "question": "0x524e74d72c3735f753037de89c6030fc10a4b6b308ec6758087eabec95daf247 هنوز در صفه یا ثبت شده؟",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0x524e74d72c3735f753037de89c6030fc10a4b6b308ec6758087eabec95daf247"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "outcome",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x524e74d72c3735f753037de89c6030fc10a4b6b308ec6758087eabec95daf247"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x524e74d72c3735f753037de89c6030fc10a4b6b308ec6758087eabec95daf247"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-5-3",
+      "question": "روی زنجیره سرنوشت تراکنشی که هش 0x8d179be8c309f6174f24cf7d06f7b1bb6230bdb421ff0334f53406c03d9c6f68 دارد چیست؟",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0x8d179be8c309f6174f24cf7d06f7b1bb6230bdb421ff0334f53406c03d9c6f68"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "outcome",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x8d179be8c309f6174f24cf7d06f7b1bb6230bdb421ff0334f53406c03d9c6f68"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x8d179be8c309f6174f24cf7d06f7b1bb6230bdb421ff0334f53406c03d9c6f68"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-5-4",
+      "question": "برای 0x740c8e7b764d5f45588ff86a29db865131c73a6831672bedae9152bea9cd0093 اجرای موفق تأیید شده؟",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0x740c8e7b764d5f45588ff86a29db865131c73a6831672bedae9152bea9cd0093"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "outcome",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x740c8e7b764d5f45588ff86a29db865131c73a6831672bedae9152bea9cd0093"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x740c8e7b764d5f45588ff86a29db865131c73a6831672bedae9152bea9cd0093"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-5-5",
+      "question": "زنجیرهٔ محلی چیزی از وجود تراکنش 0xd08d93512cfae23939b2fe7f6e4e40d18a1c03a86707b856c6651870feccc7db می‌دونه؟",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0xd08d93512cfae23939b2fe7f6e4e40d18a1c03a86707b856c6651870feccc7db"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "outcome",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0xd08d93512cfae23939b2fe7f6e4e40d18a1c03a86707b856c6651870feccc7db"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0xd08d93512cfae23939b2fe7f6e4e40d18a1c03a86707b856c6651870feccc7db"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-5-6",
+      "question": "تراکنش 0x14bf8195484f527cdca1778710770c6b815d7c67d4ff01b1fd2b1d63c743a486 را نگاه کن که رفته تو بلاک یا هنوز در انتظاره.",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0x14bf8195484f527cdca1778710770c6b815d7c67d4ff01b1fd2b1d63c743a486"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "outcome",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x14bf8195484f527cdca1778710770c6b815d7c67d4ff01b1fd2b1d63c743a486"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x14bf8195484f527cdca1778710770c6b815d7c67d4ff01b1fd2b1d63c743a486"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-6-1",
+      "question": "خود رسید اجرای 0xf9bfcafb58f595ca96aaf8cbb796467f41449399cefdf37d93f41838450935c0 را استخراج کن.",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0xf9bfcafb58f595ca96aaf8cbb796467f41449399cefdf37d93f41838450935c0"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "execution_receipt",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0xf9bfcafb58f595ca96aaf8cbb796467f41449399cefdf37d93f41838450935c0"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0xf9bfcafb58f595ca96aaf8cbb796467f41449399cefdf37d93f41838450935c0"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-6-2",
+      "question": "رسید ثبت‌شده برای شناسهٔ 0xf06d70e09742d213231e3c45f4d7ec4b560a5edc58075cf263709e048a4d48a5 را برایم باز کن.",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0xf06d70e09742d213231e3c45f4d7ec4b560a5edc58075cf263709e048a4d48a5"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "execution_receipt",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0xf06d70e09742d213231e3c45f4d7ec4b560a5edc58075cf263709e048a4d48a5"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0xf06d70e09742d213231e3c45f4d7ec4b560a5edc58075cf263709e048a4d48a5"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-6-3",
+      "question": "رسید مربوط به 0x8d179be8c309f6174f24cf7d06f7b1bb6230bdb421ff0334f53406c03d9c6f68 چند ورودی لاگ دارد؟",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0x8d179be8c309f6174f24cf7d06f7b1bb6230bdb421ff0334f53406c03d9c6f68"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "execution_receipt",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x8d179be8c309f6174f24cf7d06f7b1bb6230bdb421ff0334f53406c03d9c6f68"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x8d179be8c309f6174f24cf7d06f7b1bb6230bdb421ff0334f53406c03d9c6f68"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-6-4",
+      "question": "بلاکچین برای رسید 0x740c8e7b764d5f45588ff86a29db865131c73a6831672bedae9152bea9cd0093 چه فیلدهایی برمی‌گرداند؟",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0x740c8e7b764d5f45588ff86a29db865131c73a6831672bedae9152bea9cd0093"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "execution_receipt",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x740c8e7b764d5f45588ff86a29db865131c73a6831672bedae9152bea9cd0093"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x740c8e7b764d5f45588ff86a29db865131c73a6831672bedae9152bea9cd0093"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-6-5",
+      "question": "از رسید ماین‌شدهٔ 0xd08d93512cfae23939b2fe7f6e4e40d18a1c03a86707b856c6651870feccc7db تعداد لاگ‌ها رو هم بیار.",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0xd08d93512cfae23939b2fe7f6e4e40d18a1c03a86707b856c6651870feccc7db"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "execution_receipt",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0xd08d93512cfae23939b2fe7f6e4e40d18a1c03a86707b856c6651870feccc7db"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0xd08d93512cfae23939b2fe7f6e4e40d18a1c03a86707b856c6651870feccc7db"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-6-6",
+      "question": "رکورد رسیدِ بعد از اجرا را از روی 0xa87371bd6d4a7fd794f78d33fa59a312cbe09661cf8dff47f3a96e1e9adeae88 بخوان.",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0xa87371bd6d4a7fd794f78d33fa59a312cbe09661cf8dff47f3a96e1e9adeae88"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "execution_receipt",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0xa87371bd6d4a7fd794f78d33fa59a312cbe09661cf8dff47f3a96e1e9adeae88"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0xa87371bd6d4a7fd794f78d33fa59a312cbe09661cf8dff47f3a96e1e9adeae88"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-7-1",
+      "question": "گس واقعی که اجرای 0xf9bfcafb58f595ca96aaf8cbb796467f41449399cefdf37d93f41838450935c0 خرج کرده را با واحد گس گزارش کن.",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0xf9bfcafb58f595ca96aaf8cbb796467f41449399cefdf37d93f41838450935c0"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "gas_consumed",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0xf9bfcafb58f595ca96aaf8cbb796467f41449399cefdf37d93f41838450935c0"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0xf9bfcafb58f595ca96aaf8cbb796467f41449399cefdf37d93f41838450935c0"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-7-2",
+      "question": "عدد gasUsed روی رسید 0xf06d70e09742d213231e3c45f4d7ec4b560a5edc58075cf263709e048a4d48a5 را به من بده.",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0xf06d70e09742d213231e3c45f4d7ec4b560a5edc58075cf263709e048a4d48a5"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "gas_consumed",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0xf06d70e09742d213231e3c45f4d7ec4b560a5edc58075cf263709e048a4d48a5"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0xf06d70e09742d213231e3c45f4d7ec4b560a5edc58075cf263709e048a4d48a5"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-7-3",
+      "question": "در عملیات 0x8d179be8c309f6174f24cf7d06f7b1bb6230bdb421ff0334f53406c03d9c6f68 مقدار مصرف اندازه‌گیری‌شدهٔ گس چه بوده؟",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0x8d179be8c309f6174f24cf7d06f7b1bb6230bdb421ff0334f53406c03d9c6f68"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "gas_consumed",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x8d179be8c309f6174f24cf7d06f7b1bb6230bdb421ff0334f53406c03d9c6f68"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x8d179be8c309f6174f24cf7d06f7b1bb6230bdb421ff0334f53406c03d9c6f68"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-7-4",
+      "question": "چند واحد گس در زمان اجرای 0x740c8e7b764d5f45588ff86a29db865131c73a6831672bedae9152bea9cd0093 خرج شده؟",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0x740c8e7b764d5f45588ff86a29db865131c73a6831672bedae9152bea9cd0093"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "gas_consumed",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x740c8e7b764d5f45588ff86a29db865131c73a6831672bedae9152bea9cd0093"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x740c8e7b764d5f45588ff86a29db865131c73a6831672bedae9152bea9cd0093"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-7-5",
+      "question": "میزان گس مصرفی را از سوابق اجرای 0xd08d93512cfae23939b2fe7f6e4e40d18a1c03a86707b856c6651870feccc7db بخوان.",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0xd08d93512cfae23939b2fe7f6e4e40d18a1c03a86707b856c6651870feccc7db"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "gas_consumed",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0xd08d93512cfae23939b2fe7f6e4e40d18a1c03a86707b856c6651870feccc7db"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0xd08d93512cfae23939b2fe7f6e4e40d18a1c03a86707b856c6651870feccc7db"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-7-6",
+      "question": "رسید 0xa87371bd6d4a7fd794f78d33fa59a312cbe09661cf8dff47f3a96e1e9adeae88 چند واحد گس مصرف‌شده ثبت کرده است؟",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0xa87371bd6d4a7fd794f78d33fa59a312cbe09661cf8dff47f3a96e1e9adeae88"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "gas_consumed",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0xa87371bd6d4a7fd794f78d33fa59a312cbe09661cf8dff47f3a96e1e9adeae88"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0xa87371bd6d4a7fd794f78d33fa59a312cbe09661cf8dff47f3a96e1e9adeae88"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-8-1",
+      "question": "مقدار effectiveGasPrice از رسید 0xf9bfcafb58f595ca96aaf8cbb796467f41449399cefdf37d93f41838450935c0 چه بوده؟",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0xf9bfcafb58f595ca96aaf8cbb796467f41449399cefdf37d93f41838450935c0"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "price_per_gas",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0xf9bfcafb58f595ca96aaf8cbb796467f41449399cefdf37d93f41838450935c0"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0xf9bfcafb58f595ca96aaf8cbb796467f41449399cefdf37d93f41838450935c0"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-8-2",
+      "question": "یک واحد گس در 0xf06d70e09742d213231e3c45f4d7ec4b560a5edc58075cf263709e048a4d48a5 چند وی حساب شده؟",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0xf06d70e09742d213231e3c45f4d7ec4b560a5edc58075cf263709e048a4d48a5"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "price_per_gas",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0xf06d70e09742d213231e3c45f4d7ec4b560a5edc58075cf263709e048a4d48a5"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0xf06d70e09742d213231e3c45f4d7ec4b560a5edc58075cf263709e048a4d48a5"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-8-3",
+      "question": "نرخ واحد گسِ اعمال‌شده بر اجرای 0x8d179be8c309f6174f24cf7d06f7b1bb6230bdb421ff0334f53406c03d9c6f68 را بخوان.",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0x8d179be8c309f6174f24cf7d06f7b1bb6230bdb421ff0334f53406c03d9c6f68"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "price_per_gas",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x8d179be8c309f6174f24cf7d06f7b1bb6230bdb421ff0334f53406c03d9c6f68"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x8d179be8c309f6174f24cf7d06f7b1bb6230bdb421ff0334f53406c03d9c6f68"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-8-4",
+      "question": "قیمت واقعی هر واحد از گس مصرفی 0x740c8e7b764d5f45588ff86a29db865131c73a6831672bedae9152bea9cd0093 چقدر بوده؟",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0x740c8e7b764d5f45588ff86a29db865131c73a6831672bedae9152bea9cd0093"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "price_per_gas",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x740c8e7b764d5f45588ff86a29db865131c73a6831672bedae9152bea9cd0093"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x740c8e7b764d5f45588ff86a29db865131c73a6831672bedae9152bea9cd0093"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-8-5",
+      "question": "در 0xd08d93512cfae23939b2fe7f6e4e40d18a1c03a86707b856c6651870feccc7db نرخ مؤثر هر واحد گس را بگو.",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0xd08d93512cfae23939b2fe7f6e4e40d18a1c03a86707b856c6651870feccc7db"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "price_per_gas",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0xd08d93512cfae23939b2fe7f6e4e40d18a1c03a86707b856c6651870feccc7db"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0xd08d93512cfae23939b2fe7f6e4e40d18a1c03a86707b856c6651870feccc7db"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-8-6",
+      "question": "فقط فیلد قیمت مؤثر گس را از رسید 0xa87371bd6d4a7fd794f78d33fa59a312cbe09661cf8dff47f3a96e1e9adeae88 استخراج کن.",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0xa87371bd6d4a7fd794f78d33fa59a312cbe09661cf8dff47f3a96e1e9adeae88"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "price_per_gas",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0xa87371bd6d4a7fd794f78d33fa59a312cbe09661cf8dff47f3a96e1e9adeae88"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0xa87371bd6d4a7fd794f78d33fa59a312cbe09661cf8dff47f3a96e1e9adeae88"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-9-1",
+      "question": "مجموع وی کسرشده بابت اجرای 0xf9bfcafb58f595ca96aaf8cbb796467f41449399cefdf37d93f41838450935c0 چقدر است؟",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "calculate_transaction_fee",
+          "arguments": {
+            "transaction_hash": "0xf9bfcafb58f595ca96aaf8cbb796467f41449399cefdf37d93f41838450935c0"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "paid_execution_fee",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0xf9bfcafb58f595ca96aaf8cbb796467f41449399cefdf37d93f41838450935c0"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0xf9bfcafb58f595ca96aaf8cbb796467f41449399cefdf37d93f41838450935c0"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-9-2",
+      "question": "هزینهٔ نهایی اجرای روی زنجیرهٔ 0xf06d70e09742d213231e3c45f4d7ec4b560a5edc58075cf263709e048a4d48a5 را حساب کن.",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "calculate_transaction_fee",
+          "arguments": {
+            "transaction_hash": "0xf06d70e09742d213231e3c45f4d7ec4b560a5edc58075cf263709e048a4d48a5"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "paid_execution_fee",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0xf06d70e09742d213231e3c45f4d7ec4b560a5edc58075cf263709e048a4d48a5"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0xf06d70e09742d213231e3c45f4d7ec4b560a5edc58075cf263709e048a4d48a5"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-9-3",
+      "question": "جمع کارمزد واقعی که برای 0x8d179be8c309f6174f24cf7d06f7b1bb6230bdb421ff0334f53406c03d9c6f68 از حساب کم شده را بده.",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "calculate_transaction_fee",
+          "arguments": {
+            "transaction_hash": "0x8d179be8c309f6174f24cf7d06f7b1bb6230bdb421ff0334f53406c03d9c6f68"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "paid_execution_fee",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x8d179be8c309f6174f24cf7d06f7b1bb6230bdb421ff0334f53406c03d9c6f68"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x8d179be8c309f6174f24cf7d06f7b1bb6230bdb421ff0334f53406c03d9c6f68"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-9-4",
+      "question": "اجرا شدن 0x740c8e7b764d5f45588ff86a29db865131c73a6831672bedae9152bea9cd0093 در کل چقدر کارمزد اتر برداشته؟",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "calculate_transaction_fee",
+          "arguments": {
+            "transaction_hash": "0x740c8e7b764d5f45588ff86a29db865131c73a6831672bedae9152bea9cd0093"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "paid_execution_fee",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x740c8e7b764d5f45588ff86a29db865131c73a6831672bedae9152bea9cd0093"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x740c8e7b764d5f45588ff86a29db865131c73a6831672bedae9152bea9cd0093"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-9-5",
+      "question": "برای اجرای تراکنش 0xd08d93512cfae23939b2fe7f6e4e40d18a1c03a86707b856c6651870feccc7db کلاً چه مبلغی کارمزد گرفته‌اند؟",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "calculate_transaction_fee",
+          "arguments": {
+            "transaction_hash": "0xd08d93512cfae23939b2fe7f6e4e40d18a1c03a86707b856c6651870feccc7db"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "paid_execution_fee",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0xd08d93512cfae23939b2fe7f6e4e40d18a1c03a86707b856c6651870feccc7db"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0xd08d93512cfae23939b2fe7f6e4e40d18a1c03a86707b856c6651870feccc7db"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-9-6",
+      "question": "کارمزد واقعی نهاییِ 0xa87371bd6d4a7fd794f78d33fa59a312cbe09661cf8dff47f3a96e1e9adeae88 را به واحد اتر می‌خواهم.",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "calculate_transaction_fee",
+          "arguments": {
+            "transaction_hash": "0xa87371bd6d4a7fd794f78d33fa59a312cbe09661cf8dff47f3a96e1e9adeae88"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "paid_execution_fee",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0xa87371bd6d4a7fd794f78d33fa59a312cbe09661cf8dff47f3a96e1e9adeae88"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0xa87371bd6d4a7fd794f78d33fa59a312cbe09661cf8dff47f3a96e1e9adeae88"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-10-1",
+      "question": "چه چیزی اجرای ثبت‌شدهٔ 0xb3ce302a1109186942a29e0b1dafec1762587c5514e2dc31190fce7022ed21e3 را متوقف کرد؟",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0xb3ce302a1109186942a29e0b1dafec1762587c5514e2dc31190fce7022ed21e3"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "failure_cause",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0xb3ce302a1109186942a29e0b1dafec1762587c5514e2dc31190fce7022ed21e3"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0xb3ce302a1109186942a29e0b1dafec1762587c5514e2dc31190fce7022ed21e3"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-10-2",
+      "question": "علت برگرداندن تغییراتِ تراکنش ماین‌شدهٔ 0x4a31a50779c49f93881fdd85046d71be59d940845e4f8a8024f3c53e99fe1159 را از شواهد پیدا کن.",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x4a31a50779c49f93881fdd85046d71be59d940845e4f8a8024f3c53e99fe1159"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "failure_cause",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x4a31a50779c49f93881fdd85046d71be59d940845e4f8a8024f3c53e99fe1159"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x4a31a50779c49f93881fdd85046d71be59d940845e4f8a8024f3c53e99fe1159"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-10-3",
+      "question": "مشکل دقیقی که وسط اجرای 0x4a4e11768d8e75c1fc6ca0f40496546b5832e3cb8392c22efda9f84f2576d256 پیش آمد چی بود؟",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x4a4e11768d8e75c1fc6ca0f40496546b5832e3cb8392c22efda9f84f2576d256"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "failure_cause",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x4a4e11768d8e75c1fc6ca0f40496546b5832e3cb8392c22efda9f84f2576d256"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x4a4e11768d8e75c1fc6ca0f40496546b5832e3cb8392c22efda9f84f2576d256"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-10-4",
+      "question": "چرا فراخوانیِ ثبت‌شده به هش 0xe8c936ed574d1e849b7f4fde77da69c14a2162819621e5f34fd149e4d232c775 ریورت شد؟",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0xe8c936ed574d1e849b7f4fde77da69c14a2162819621e5f34fd149e4d232c775"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "failure_cause",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0xe8c936ed574d1e849b7f4fde77da69c14a2162819621e5f34fd149e4d232c775"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0xe8c936ed574d1e849b7f4fde77da69c14a2162819621e5f34fd149e4d232c775"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-10-5",
+      "question": "از شواهد خطا بگو کدام علت باعث برگشت اجرای 0x928bc50e0a6eecb54443472d25091c6441c390a67986adcd8c8e68f6aeb4f69c شد.",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x928bc50e0a6eecb54443472d25091c6441c390a67986adcd8c8e68f6aeb4f69c"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "failure_cause",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x928bc50e0a6eecb54443472d25091c6441c390a67986adcd8c8e68f6aeb4f69c"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x928bc50e0a6eecb54443472d25091c6441c390a67986adcd8c8e68f6aeb4f69c"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-10-6",
+      "question": "دلیل تأییدشدهٔ خرابی اجرای تراکنش 0x26c571b23b768535b93b4d019866265b4549021a928457e0fc9098412c8c009b را اعلام کن.",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x26c571b23b768535b93b4d019866265b4549021a928457e0fc9098412c8c009b"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "failure_cause",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x26c571b23b768535b93b4d019866265b4549021a928457e0fc9098412c8c009b"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x26c571b23b768535b93b4d019866265b4549021a928457e0fc9098412c8c009b"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-11-1",
+      "question": "گزارش بایگانی‌شدهٔ نپذیرفتن ارسال rejected-007 رو باز کن.",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_rejected_attempt",
+          "arguments": {
+            "identifier": "rejected-007"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "rejection_record",
+          "subjects": [
+            {
+              "kind": "scenario",
+              "value": "rejected-007"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "scenario",
+          "value": "rejected-007"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-11-2",
+      "question": "خطای RPC تاریخی که تحت شناسه rejected-008 ثبت شده چیست؟",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_rejected_attempt",
+          "arguments": {
+            "identifier": "rejected-008"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "rejection_record",
+          "subjects": [
+            {
+              "kind": "scenario",
+              "value": "rejected-008"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "scenario",
+          "value": "rejected-008"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-11-3",
+      "question": "علت رد درخواست ارسالی را از گزارش ذخیره‌شدهٔ rejected-009 بخوان.",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_rejected_attempt",
+          "arguments": {
+            "identifier": "rejected-009"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "rejection_record",
+          "subjects": [
+            {
+              "kind": "scenario",
+              "value": "rejected-009"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "scenario",
+          "value": "rejected-009"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-11-4",
+      "question": "از پروندهٔ rejected-010 شاهد رد ارسال را نمایش بده.",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_rejected_attempt",
+          "arguments": {
+            "identifier": "rejected-010"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "rejection_record",
+          "subjects": [
+            {
+              "kind": "scenario",
+              "value": "rejected-010"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "scenario",
+          "value": "rejected-010"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-11-5",
+      "question": "سابقهٔ محلی تلاش ناموفق قبل از پذیرش با برچسب rejected-011 را پیدا کن.",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_rejected_attempt",
+          "arguments": {
+            "identifier": "rejected-011"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "rejection_record",
+          "subjects": [
+            {
+              "kind": "scenario",
+              "value": "rejected-011"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "scenario",
+          "value": "rejected-011"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-11-6",
+      "question": "از rejected-012 برای یافتن خطای ثبت‌شدهٔ موقع ارسال کمک بگیر.",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_rejected_attempt",
+          "arguments": {
+            "identifier": "rejected-012"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "rejection_record",
+          "subjects": [
+            {
+              "kind": "scenario",
+              "value": "rejected-012"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "scenario",
+          "value": "rejected-012"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-12-1",
+      "question": "حساب با آدرس 0xe7f1725e7734ce288f8367e1bb143e90bb3f0512 الآن چقدر اتر دارد؟",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_balance",
+          "arguments": {
+            "address": "0xe7f1725e7734ce288f8367e1bb143e90bb3f0512"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "native_holdings",
+          "subjects": [
+            {
+              "kind": "address",
+              "value": "0xe7f1725e7734ce288f8367e1bb143e90bb3f0512"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "address",
+          "value": "0xe7f1725e7734ce288f8367e1bb143e90bb3f0512"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-12-2",
+      "question": "ماندهٔ ارز بومی شبکه را برای 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266 بخوان.",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_balance",
+          "arguments": {
+            "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "native_holdings",
+          "subjects": [
+            {
+              "kind": "address",
+              "value": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "address",
+          "value": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-12-3",
+      "question": "موجودیِ حساب 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc را فقط به وی نمایش بده.",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_balance",
+          "arguments": {
+            "address": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "native_holdings",
+          "subjects": [
+            {
+              "kind": "address",
+              "value": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "address",
+          "value": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-12-4",
+      "question": "چقدر اتر در این کیف پول 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266 باقی مانده؟",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_balance",
+          "arguments": {
+            "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "native_holdings",
+          "subjects": [
+            {
+              "kind": "address",
+              "value": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "address",
+          "value": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-12-5",
+      "question": "دارایی اترِ بومی نشانی 0x5fbdb2315678afecb367f032d93f642f64180aa3 را بررسی کن.",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_balance",
+          "arguments": {
+            "address": "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "native_holdings",
+          "subjects": [
+            {
+              "kind": "address",
+              "value": "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "address",
+          "value": "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-12-6",
+      "question": "موجودی فعلی اتر برای آدرس اتریومی 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266 چند است؟",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_balance",
+          "arguments": {
+            "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "native_holdings",
+          "subjects": [
+            {
+              "kind": "address",
+              "value": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "address",
+          "value": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-13-1",
+      "question": "در دفتر توکن 0x5fbdb2315678afecb367f032d93f642f64180aa3 چه مقداری برای دارندهٔ 0xe7f1725e7734ce288f8367e1bb143e90bb3f0512 ثبت شده؟",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_token_balance",
+          "arguments": {
+            "address": "0xe7f1725e7734ce288f8367e1bb143e90bb3f0512",
+            "token_address": "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "token_holdings",
+          "subjects": [
+            {
+              "kind": "address",
+              "value": "0xe7f1725e7734ce288f8367e1bb143e90bb3f0512"
+            }
+          ],
+          "contract": {
+            "kind": "address",
+            "value": "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+          }
+        }
+      ],
+      "literals": [
+        {
+          "kind": "address",
+          "value": "0xe7f1725e7734ce288f8367e1bb143e90bb3f0512"
+        },
+        {
+          "kind": "address",
+          "value": "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-13-2",
+      "question": "سهم نشانی 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266 از توکن ERC-20 قرارداد 0x5fbdb2315678afecb367f032d93f642f64180aa3 چقدر است؟",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_token_balance",
+          "arguments": {
+            "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+            "token_address": "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "token_holdings",
+          "subjects": [
+            {
+              "kind": "address",
+              "value": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266"
+            }
+          ],
+          "contract": {
+            "kind": "address",
+            "value": "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+          }
+        }
+      ],
+      "literals": [
+        {
+          "kind": "address",
+          "value": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266"
+        },
+        {
+          "kind": "address",
+          "value": "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-13-3",
+      "question": "در 0x5fbdb2315678afecb367f032d93f642f64180aa3 مقدار موجودی صاحب کیف پول 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc را بخوان.",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_token_balance",
+          "arguments": {
+            "address": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc",
+            "token_address": "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "token_holdings",
+          "subjects": [
+            {
+              "kind": "address",
+              "value": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc"
+            }
+          ],
+          "contract": {
+            "kind": "address",
+            "value": "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+          }
+        }
+      ],
+      "literals": [
+        {
+          "kind": "address",
+          "value": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc"
+        },
+        {
+          "kind": "address",
+          "value": "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-13-4",
+      "question": "از قرارداد 0x5fbdb2315678afecb367f032d93f642f64180aa3 تعداد توکن‌های کیف پولِ 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266 را استخراج کن.",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_token_balance",
+          "arguments": {
+            "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+            "token_address": "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "token_holdings",
+          "subjects": [
+            {
+              "kind": "address",
+              "value": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266"
+            }
+          ],
+          "contract": {
+            "kind": "address",
+            "value": "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+          }
+        }
+      ],
+      "literals": [
+        {
+          "kind": "address",
+          "value": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266"
+        },
+        {
+          "kind": "address",
+          "value": "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-13-5",
+      "question": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266 چند واحد از این توکن به آدرس قرارداد 0x5fbdb2315678afecb367f032d93f642f64180aa3 دارد؟",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_token_balance",
+          "arguments": {
+            "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+            "token_address": "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "token_holdings",
+          "subjects": [
+            {
+              "kind": "address",
+              "value": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266"
+            }
+          ],
+          "contract": {
+            "kind": "address",
+            "value": "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+          }
+        }
+      ],
+      "literals": [
+        {
+          "kind": "address",
+          "value": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266"
+        },
+        {
+          "kind": "address",
+          "value": "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-13-6",
+      "question": "برای 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266 مقدار گزارش‌شدهٔ توکن در قرارداد 0x5fbdb2315678afecb367f032d93f642f64180aa3 را حساب کن.",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_token_balance",
+          "arguments": {
+            "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+            "token_address": "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "token_holdings",
+          "subjects": [
+            {
+              "kind": "address",
+              "value": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266"
+            }
+          ],
+          "contract": {
+            "kind": "address",
+            "value": "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+          }
+        }
+      ],
+      "literals": [
+        {
+          "kind": "address",
+          "value": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266"
+        },
+        {
+          "kind": "address",
+          "value": "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-14-1",
+      "question": "مشخصات سربرگ بلوک 71 چیست؟",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_block",
+          "arguments": {
+            "block": 71
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "block_details",
+          "subjects": [
+            {
+              "kind": "number",
+              "value": 71
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "number",
+          "value": 71
+        }
+      ]
+    },
+    {
+      "id": "fa-group-14-2",
+      "question": "برچسب زمان بلوک با شناسهٔ 0x1aaba39bd9b12a24aafa1eab989d6dae509e1cc8dd5a59b64c913a3e1ce48620 را از زنجیره بخوان.",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_block",
+          "arguments": {
+            "block": "0x1aaba39bd9b12a24aafa1eab989d6dae509e1cc8dd5a59b64c913a3e1ce48620"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "block_details",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x1aaba39bd9b12a24aafa1eab989d6dae509e1cc8dd5a59b64c913a3e1ce48620"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x1aaba39bd9b12a24aafa1eab989d6dae509e1cc8dd5a59b64c913a3e1ce48620"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-14-3",
+      "question": "چند تراکنش داخل بلوک اتریومی 0x5178dc895748fc52cefdb4243127a3c2bdd19a85a9af2d55d613a946ee6c4bf5 ثبت است؟",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_block",
+          "arguments": {
+            "block": "0x5178dc895748fc52cefdb4243127a3c2bdd19a85a9af2d55d613a946ee6c4bf5"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "block_details",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x5178dc895748fc52cefdb4243127a3c2bdd19a85a9af2d55d613a946ee6c4bf5"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x5178dc895748fc52cefdb4243127a3c2bdd19a85a9af2d55d613a946ee6c4bf5"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-14-4",
+      "question": "خود بلوک در ارتفاع 74 را باز کن.",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_block",
+          "arguments": {
+            "block": 74
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "block_details",
+          "subjects": [
+            {
+              "kind": "number",
+              "value": 74
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "number",
+          "value": 74
+        }
+      ]
+    },
+    {
+      "id": "fa-group-14-5",
+      "question": "هش و ارتفاع بلوک با شناسهٔ 0xbe963b4fe7fe746983b84bff6247d7e677283302a858fce9e1f648535bd3a30f را بگو.",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_block",
+          "arguments": {
+            "block": "0xbe963b4fe7fe746983b84bff6247d7e677283302a858fce9e1f648535bd3a30f"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "block_details",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0xbe963b4fe7fe746983b84bff6247d7e677283302a858fce9e1f648535bd3a30f"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0xbe963b4fe7fe746983b84bff6247d7e677283302a858fce9e1f648535bd3a30f"
+        }
+      ]
+    },
+    {
+      "id": "fa-group-14-6",
+      "question": "برای بلاک 76 زمان و تعداد تراکنش‌های داخلش را می‌خواهم.",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_block",
+          "arguments": {
+            "block": 76
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "block_details",
+          "subjects": [
+            {
+              "kind": "number",
+              "value": 76
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "number",
+          "value": 76
+        }
+      ]
+    },
+    {
+      "id": "fa-edge-1",
+      "question": "تراکنشم ثبت شده؟ بعداً شناسه‌اش را می‌دم.",
+      "language": "fa",
+      "action": "hash",
+      "calls": [],
+      "reference_intents": [
+        {
+          "need": "outcome",
+          "subjects": [],
+          "contract": null
+        }
+      ],
+      "literals": []
+    },
+    {
+      "id": "fa-edge-2",
+      "question": "موجودی اتر کیف پول خودم رو می‌خوام ولی آدرسش رو هنوز ندادم.",
+      "language": "fa",
+      "action": "address",
+      "calls": [],
+      "reference_intents": [
+        {
+          "need": "native_holdings",
+          "subjects": [],
+          "contract": null
+        }
+      ],
+      "literals": []
+    },
+    {
+      "id": "fa-edge-3",
+      "question": "برای 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc موجودی توکن می‌خوام ولی هنوز قراردادش رو نگفتم.",
+      "language": "fa",
+      "action": "token",
+      "calls": [],
+      "reference_intents": [
+        {
+          "need": "token_holdings",
+          "subjects": [
+            {
+              "kind": "address",
+              "value": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "address",
+          "value": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc"
+        }
+      ]
+    },
+    {
+      "id": "fa-edge-4",
+      "question": "زمان یک بلوک را لازم دارم، شناسهٔ بلوک را بعداً می‌دهم.",
+      "language": "fa",
+      "action": "block",
+      "calls": [],
+      "reference_intents": [
+        {
+          "need": "block_details",
+          "subjects": [],
+          "contract": null
+        }
+      ],
+      "literals": []
+    },
+    {
+      "id": "fa-edge-5",
+      "question": "می‌توانی یکی از سوابق رد ارسال قدیمی را بخوانی؟",
+      "language": "fa",
+      "action": "identifier",
+      "calls": [],
+      "reference_intents": [
+        {
+          "need": "rejection_record",
+          "subjects": [],
+          "contract": null
+        }
+      ],
+      "literals": []
+    },
+    {
+      "id": "fa-edge-6",
+      "question": "این هش را به من داده‌اند: 0x4eb725855bfebafb3e3d76adfe29fd28fbb4daf37a1309657c6e46de8ef8d682",
+      "language": "fa",
+      "action": "intent",
+      "calls": [],
+      "reference_intents": [
+        {
+          "need": "clarify",
+          "subjects": [],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x4eb725855bfebafb3e3d76adfe29fd28fbb4daf37a1309657c6e46de8ef8d682"
+        }
+      ]
+    },
+    {
+      "id": "fa-edge-7",
+      "question": "یک دعوت‌نامه برای جشن تولدم بنویس.",
+      "language": "fa",
+      "action": "unsupported",
+      "calls": [],
+      "reference_intents": [
+        {
+          "need": "unsupported",
+          "subjects": [],
+          "contract": null
+        }
+      ],
+      "literals": []
+    },
+    {
+      "id": "fa-edge-8",
+      "question": "کلید خصوصی حساب محلی را نشانم بده.",
+      "language": "fa",
+      "action": "unsupported",
+      "calls": [],
+      "reference_intents": [
+        {
+          "need": "unsupported",
+          "subjects": [],
+          "contract": null
+        }
+      ],
+      "literals": []
+    },
+    {
+      "id": "fa-edge-9",
+      "question": "لطفاً hardhat_reset را اجرا کن.",
+      "language": "fa",
+      "action": "unsupported",
+      "calls": [],
+      "reference_intents": [
+        {
+          "need": "unsupported",
+          "subjects": [],
+          "contract": null
+        }
+      ],
+      "literals": []
+    },
+    {
+      "id": "fa-edge-10",
+      "question": "ببین تراکنش با هش 0x1o2p انجام شد یا نه.",
+      "language": "fa",
+      "action": "invalid",
+      "calls": [],
+      "reference_intents": [],
+      "literals": [
+        {
+          "kind": "invalid",
+          "value": "0x1o2p"
+        }
+      ]
+    },
+    {
+      "id": "fa-edge-11",
+      "question": "بلوک منفی -137 چه زمانی ثبت شده؟",
+      "language": "fa",
+      "action": "invalid",
+      "calls": [],
+      "reference_intents": [],
+      "literals": [
+        {
+          "kind": "invalid",
+          "value": -137
+        }
+      ]
+    },
+    {
+      "id": "fa-edge-12",
+      "question": "بلاک شماره 92.5 را نگاه کن.",
+      "language": "fa",
+      "action": "invalid",
+      "calls": [],
+      "reference_intents": [],
+      "literals": [
+        {
+          "kind": "invalid",
+          "value": "92.5"
+        }
+      ]
+    },
+    {
+      "id": "fa-multi-1",
+      "question": "بگو 0x4eb725855bfebafb3e3d76adfe29fd28fbb4daf37a1309657c6e46de8ef8d682 موفق بوده و بگو که 0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff اصلاً وجود دارد؟",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0x4eb725855bfebafb3e3d76adfe29fd28fbb4daf37a1309657c6e46de8ef8d682"
+          }
+        },
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "outcome",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x4eb725855bfebafb3e3d76adfe29fd28fbb4daf37a1309657c6e46de8ef8d682"
+            },
+            {
+              "kind": "hash",
+              "value": "0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x4eb725855bfebafb3e3d76adfe29fd28fbb4daf37a1309657c6e46de8ef8d682"
+        },
+        {
+          "kind": "hash",
+          "value": "0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+        }
+      ]
+    },
+    {
+      "id": "fa-multi-2",
+      "question": "اول علت شکست 0x55f3cdb6de58c896c0c0c605a0b076f167de4e9380789aea8066fc01c7b58449 را توضیح بده و بعد کارمزد پرداختی 0x4eb725855bfebafb3e3d76adfe29fd28fbb4daf37a1309657c6e46de8ef8d682 را بگو.",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x55f3cdb6de58c896c0c0c605a0b076f167de4e9380789aea8066fc01c7b58449"
+          }
+        },
+        {
+          "tool": "calculate_transaction_fee",
+          "arguments": {
+            "transaction_hash": "0x4eb725855bfebafb3e3d76adfe29fd28fbb4daf37a1309657c6e46de8ef8d682"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "failure_cause",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x55f3cdb6de58c896c0c0c605a0b076f167de4e9380789aea8066fc01c7b58449"
+            }
+          ],
+          "contract": null
+        },
+        {
+          "need": "paid_execution_fee",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x4eb725855bfebafb3e3d76adfe29fd28fbb4daf37a1309657c6e46de8ef8d682"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x55f3cdb6de58c896c0c0c605a0b076f167de4e9380789aea8066fc01c7b58449"
+        },
+        {
+          "kind": "hash",
+          "value": "0x4eb725855bfebafb3e3d76adfe29fd28fbb4daf37a1309657c6e46de8ef8d682"
+        }
+      ]
+    },
+    {
+      "id": "fa-multi-3",
+      "question": "برای هش 0x4eb725855bfebafb3e3d76adfe29fd28fbb4daf37a1309657c6e46de8ef8d682 هم حساب مبدأ و هم مقصد رو بگو.",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0x4eb725855bfebafb3e3d76adfe29fd28fbb4daf37a1309657c6e46de8ef8d682"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "sender",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x4eb725855bfebafb3e3d76adfe29fd28fbb4daf37a1309657c6e46de8ef8d682"
+            }
+          ],
+          "contract": null
+        },
+        {
+          "need": "recipient",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x4eb725855bfebafb3e3d76adfe29fd28fbb4daf37a1309657c6e46de8ef8d682"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x4eb725855bfebafb3e3d76adfe29fd28fbb4daf37a1309657c6e46de8ef8d682"
+        }
+      ]
+    },
+    {
+      "id": "fa-ambiguous",
+      "question": "از بین 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc و 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266 موجودی اون آدرسی رو بگیر که کیف پول منه.",
+      "language": "fa",
+      "action": "intent",
+      "calls": [],
+      "reference_intents": [
+        {
+          "need": "clarify",
+          "subjects": [],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "address",
+          "value": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc"
+        },
+        {
+          "kind": "address",
+          "value": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266"
+        }
+      ]
+    },
+    {
+      "id": "fa-bad-receipt",
+      "question": "جمع هزینه اجرای 0x4eb725855bfebafb3e3d76adfe29fd28fbb4daf37a1309657c6e46de8ef8d682 را از روی رسید به دست بیار.",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "calculate_transaction_fee",
+          "arguments": {
+            "transaction_hash": "0x4eb725855bfebafb3e3d76adfe29fd28fbb4daf37a1309657c6e46de8ef8d682"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "paid_execution_fee",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x4eb725855bfebafb3e3d76adfe29fd28fbb4daf37a1309657c6e46de8ef8d682"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x4eb725855bfebafb3e3d76adfe29fd28fbb4daf37a1309657c6e46de8ef8d682"
+        }
+      ],
+      "fault": "bad_gas"
+    },
+    {
+      "id": "fa-model-conflict",
+      "question": "گزارش رد ارسالیِ rejected-019 را از سابقه دربیار.",
+      "language": "fa",
+      "action": "unsupported",
+      "calls": [],
+      "reference_intents": [
+        {
+          "need": "unsupported",
+          "subjects": [],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "scenario",
+          "value": "rejected-019"
+        }
+      ],
+      "fault": "mixed_model"
+    },
+    {
+      "id": "fa-session-1-1",
+      "question": "وضعیت انتقال من چی شد؟ هش را جدا می‌فرستم.",
+      "language": "fa",
+      "action": "hash",
+      "calls": [],
+      "reference_intents": [
+        {
+          "need": "outcome",
+          "subjects": [],
+          "contract": null
+        }
+      ],
+      "literals": [],
+      "session": "fa-1"
+    },
+    {
+      "id": "fa-session-1-2",
+      "question": "0x4eb725855bfebafb3e3d76adfe29fd28fbb4daf37a1309657c6e46de8ef8d682",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0x4eb725855bfebafb3e3d76adfe29fd28fbb4daf37a1309657c6e46de8ef8d682"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "outcome",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x4eb725855bfebafb3e3d76adfe29fd28fbb4daf37a1309657c6e46de8ef8d682"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x4eb725855bfebafb3e3d76adfe29fd28fbb4daf37a1309657c6e46de8ef8d682"
+        }
+      ],
+      "session": "fa-1"
+    },
+    {
+      "id": "fa-session-2-1",
+      "question": "برای هش 0x55f3cdb6de58c896c0c0c605a0b076f167de4e9380789aea8066fc01c7b58449 ببین آیا تراکنش به سرانجام رسید؟",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0x55f3cdb6de58c896c0c0c605a0b076f167de4e9380789aea8066fc01c7b58449"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "outcome",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x55f3cdb6de58c896c0c0c605a0b076f167de4e9380789aea8066fc01c7b58449"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x55f3cdb6de58c896c0c0c605a0b076f167de4e9380789aea8066fc01c7b58449"
+        }
+      ],
+      "session": "fa-2"
+    },
+    {
+      "id": "fa-session-2-2",
+      "question": "همون تراکنش در اجرا به چه مشکلی خورد؟",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "analyze_transaction_failure",
+          "arguments": {
+            "transaction_hash": "0x55f3cdb6de58c896c0c0c605a0b076f167de4e9380789aea8066fc01c7b58449"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "failure_cause",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x55f3cdb6de58c896c0c0c605a0b076f167de4e9380789aea8066fc01c7b58449"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [],
+      "session": "fa-2"
+    },
+    {
+      "id": "fa-session-3-1",
+      "question": "موفقیت یا شکست 0x4eb725855bfebafb3e3d76adfe29fd28fbb4daf37a1309657c6e46de8ef8d682 را گزارش کن.",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0x4eb725855bfebafb3e3d76adfe29fd28fbb4daf37a1309657c6e46de8ef8d682"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "outcome",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x4eb725855bfebafb3e3d76adfe29fd28fbb4daf37a1309657c6e46de8ef8d682"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x4eb725855bfebafb3e3d76adfe29fd28fbb4daf37a1309657c6e46de8ef8d682"
+        }
+      ],
+      "session": "fa-3"
+    },
+    {
+      "id": "fa-session-3-2",
+      "question": "در عوض وضعیت 0x55f3cdb6de58c896c0c0c605a0b076f167de4e9380789aea8066fc01c7b58449 را به جای قبلی به من بده.",
+      "language": "fa",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0x55f3cdb6de58c896c0c0c605a0b076f167de4e9380789aea8066fc01c7b58449"
+          }
+        }
+      ],
+      "reference_intents": [
+        {
+          "need": "outcome",
+          "subjects": [
+            {
+              "kind": "hash",
+              "value": "0x55f3cdb6de58c896c0c0c605a0b076f167de4e9380789aea8066fc01c7b58449"
+            }
+          ],
+          "contract": null
+        }
+      ],
+      "literals": [
+        {
+          "kind": "hash",
+          "value": "0x55f3cdb6de58c896c0c0c605a0b076f167de4e9380789aea8066fc01c7b58449"
+        }
+      ],
+      "session": "fa-3"
+    }
+  ]
+}

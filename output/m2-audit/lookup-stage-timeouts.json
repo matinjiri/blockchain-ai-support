@@ -1,0 +1,49 @@
+[
+  {
+    "failed_method": "eth_getTransactionByHash",
+    "issued": [
+      "eth_chainId",
+      "eth_getTransactionByHash"
+    ],
+    "evidence": {
+      "tool": "get_transaction_status",
+      "execution_status": "ERROR",
+      "chain_id": 31337,
+      "transaction_hash": "0x1212121212121212121212121212121212121212121212121212121212121212",
+      "transaction_status": "RPC_ERROR",
+      "facts": {},
+      "failure_reason": null,
+      "evidence_source": "LIVE_RPC",
+      "verification_status": "UNAVAILABLE",
+      "error_code": "RPC_TRANSPORT",
+      "error_details": "eth_getTransactionByHash: simulated timeout",
+      "observed_at": "2026-12-04T08:48:39.423419Z",
+      "duration_ms": 0.29
+    },
+    "passed": true
+  },
+  {
+    "failed_method": "eth_getTransactionReceipt",
+    "issued": [
+      "eth_chainId",
+      "eth_getTransactionByHash",
+      "eth_getTransactionReceipt"
+    ],
+    "evidence": {
+      "tool": "get_transaction_status",
+      "execution_status": "ERROR",
+      "chain_id": 31337,
+      "transaction_hash": "0x1212121212121212121212121212121212121212121212121212121212121212",
+      "transaction_status": "RPC_ERROR",
+      "facts": {},
+      "failure_reason": null,
+      "evidence_source": "LIVE_RPC",
+      "verification_status": "UNAVAILABLE",
+      "error_code": "RPC_TRANSPORT",
+      "error_details": "eth_getTransactionReceipt: simulated timeout",
+      "observed_at": "2026-12-04T08:48:39.425538Z",
+      "duration_ms": 0.106
+    },
+    "passed": true
+  }
+]

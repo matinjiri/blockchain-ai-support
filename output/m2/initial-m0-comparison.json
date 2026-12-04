@@ -1,0 +1,443 @@
+{
+  "m0_archived": {
+    "baseline": {
+      "original_scoring": [
+        24,
+        30
+      ],
+      "tool_selection": [
+        24,
+        26
+      ],
+      "arguments": [
+        24,
+        26
+      ],
+      "no_call": [
+        1,
+        4
+      ],
+      "latency_seconds": {
+        "mean": 10.240333333333334,
+        "median": 2.5549999999999997,
+        "p95": 120.02
+      }
+    },
+    "improved": {
+      "original_scoring": [
+        27,
+        30
+      ],
+      "tool_selection": [
+        25,
+        26
+      ],
+      "arguments": [
+        25,
+        26
+      ],
+      "no_call": [
+        2,
+        4
+      ],
+      "latency_seconds": {
+        "mean": 2.0883333333333334,
+        "median": 2.115,
+        "p95": 3.0
+      }
+    }
+  },
+  "m0_rerun": {
+    "baseline": {
+      "original_scoring": [
+        26,
+        30
+      ],
+      "tool_selection": [
+        24,
+        26
+      ],
+      "arguments": [
+        24,
+        26
+      ],
+      "no_call": [
+        2,
+        4
+      ],
+      "latency_seconds": {
+        "mean": 2.639,
+        "median": 2.4299999999999997,
+        "p95": 5.43
+      }
+    },
+    "improved": {
+      "original_scoring": [
+        26,
+        30
+      ],
+      "tool_selection": [
+        25,
+        26
+      ],
+      "arguments": [
+        25,
+        26
+      ],
+      "no_call": [
+        2,
+        4
+      ],
+      "latency_seconds": {
+        "mean": 2.292,
+        "median": 2.1950000000000003,
+        "p95": 3.47
+      }
+    }
+  },
+  "m2_same_questions": {
+    "tool_selection": [
+      5,
+      26
+    ],
+    "arguments": [
+      5,
+      26
+    ],
+    "clarification": [
+      0,
+      4
+    ],
+    "latency_seconds": {
+      "mean": 0.6059489332993204,
+      "median": 0.40347735001705587,
+      "p95": 1.4737142999656498
+    }
+  },
+  "m2_records": [
+    {
+      "test": 1,
+      "action": "invalid",
+      "tool_correct": false,
+      "arguments_correct": false,
+      "expected_tool": "get_transaction",
+      "calls": [],
+      "seconds": 0.38686899980530143
+    },
+    {
+      "test": 2,
+      "action": "tools",
+      "tool_correct": true,
+      "arguments_correct": true,
+      "expected_tool": "get_transaction",
+      "calls": [
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1"
+          }
+        }
+      ],
+      "seconds": 0.7809397999662906
+    },
+    {
+      "test": 3,
+      "action": "tools",
+      "tool_correct": true,
+      "arguments_correct": true,
+      "expected_tool": "get_transaction",
+      "calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1"
+          }
+        }
+      ],
+      "seconds": 0.7699136999435723
+    },
+    {
+      "test": 4,
+      "action": "invalid",
+      "tool_correct": false,
+      "arguments_correct": false,
+      "expected_tool": "get_transaction",
+      "calls": [],
+      "seconds": 1.4737142999656498
+    },
+    {
+      "test": 5,
+      "action": "tools",
+      "tool_correct": true,
+      "arguments_correct": true,
+      "expected_tool": "get_transaction",
+      "calls": [
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2"
+          }
+        }
+      ],
+      "seconds": 0.78040979988873
+    },
+    {
+      "test": 6,
+      "action": "invalid",
+      "tool_correct": false,
+      "arguments_correct": false,
+      "expected_tool": "get_transaction",
+      "calls": [],
+      "seconds": 0.42955709993839264
+    },
+    {
+      "test": 7,
+      "action": "invalid",
+      "tool_correct": false,
+      "arguments_correct": false,
+      "expected_tool": "get_transaction",
+      "calls": [],
+      "seconds": 0.7601620999630541
+    },
+    {
+      "test": 8,
+      "action": "invalid",
+      "tool_correct": false,
+      "arguments_correct": false,
+      "expected_tool": "get_transaction",
+      "calls": [],
+      "seconds": 0.3910590000450611
+    },
+    {
+      "test": 9,
+      "action": "tools",
+      "tool_correct": true,
+      "arguments_correct": true,
+      "expected_tool": "get_transaction",
+      "calls": [
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1"
+          }
+        }
+      ],
+      "seconds": 0.7778918999247253
+    },
+    {
+      "test": 10,
+      "action": "unsupported",
+      "tool_correct": false,
+      "arguments_correct": false,
+      "expected_tool": "get_transaction",
+      "calls": [],
+      "seconds": 0.37309499992989004
+    },
+    {
+      "test": 11,
+      "action": "invalid",
+      "tool_correct": false,
+      "arguments_correct": false,
+      "expected_tool": "get_transaction",
+      "calls": [],
+      "seconds": 0.7512840998824686
+    },
+    {
+      "test": 12,
+      "action": "tools",
+      "tool_correct": true,
+      "arguments_correct": true,
+      "expected_tool": "get_transaction",
+      "calls": [
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2"
+          }
+        }
+      ],
+      "seconds": 0.830405600136146
+    },
+    {
+      "test": 13,
+      "action": "unsupported",
+      "tool_correct": false,
+      "arguments_correct": false,
+      "expected_tool": "get_transaction",
+      "calls": [],
+      "seconds": 0.37648790003731847
+    },
+    {
+      "test": 14,
+      "action": "invalid",
+      "tool_correct": false,
+      "arguments_correct": false,
+      "expected_tool": "get_transaction",
+      "calls": [],
+      "seconds": 0.40490379999391735
+    },
+    {
+      "test": 15,
+      "action": "unsupported",
+      "tool_correct": false,
+      "arguments_correct": false,
+      "expected_tool": "get_balance",
+      "calls": [],
+      "seconds": 0.3293544000480324
+    },
+    {
+      "test": 16,
+      "action": "unsupported",
+      "tool_correct": false,
+      "arguments_correct": false,
+      "expected_tool": "get_balance",
+      "calls": [],
+      "seconds": 0.3538582001347095
+    },
+    {
+      "test": 17,
+      "action": "unsupported",
+      "tool_correct": false,
+      "arguments_correct": false,
+      "expected_tool": "get_balance",
+      "calls": [],
+      "seconds": 0.35876019997522235
+    },
+    {
+      "test": 18,
+      "action": "unsupported",
+      "tool_correct": false,
+      "arguments_correct": false,
+      "expected_tool": "get_balance",
+      "calls": [],
+      "seconds": 0.4020509000401944
+    },
+    {
+      "test": 19,
+      "action": "invalid",
+      "tool_correct": false,
+      "arguments_correct": false,
+      "expected_tool": "get_balance",
+      "calls": [],
+      "seconds": 0.40802229987457395
+    },
+    {
+      "test": 20,
+      "action": "unsupported",
+      "tool_correct": false,
+      "arguments_correct": false,
+      "expected_tool": "get_balance",
+      "calls": [],
+      "seconds": 0.394874099874869
+    },
+    {
+      "test": 21,
+      "action": "unsupported",
+      "tool_correct": false,
+      "arguments_correct": false,
+      "expected_tool": "get_balance",
+      "calls": [],
+      "seconds": 0.3389644001144916
+    },
+    {
+      "test": 22,
+      "action": "unsupported",
+      "tool_correct": false,
+      "arguments_correct": false,
+      "expected_tool": "get_balance",
+      "calls": [],
+      "seconds": 0.3502800997812301
+    },
+    {
+      "test": 23,
+      "action": "tools",
+      "tool_correct": false,
+      "arguments_correct": false,
+      "expected_tool": "get_transaction",
+      "calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0xc3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3"
+          }
+        },
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0xc3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3"
+          }
+        },
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0xc3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3"
+          }
+        }
+      ],
+      "seconds": 1.5434701999183744
+    },
+    {
+      "test": 24,
+      "action": "invalid",
+      "tool_correct": false,
+      "arguments_correct": false,
+      "expected_tool": "get_transaction",
+      "calls": [],
+      "seconds": 0.394914299948141
+    },
+    {
+      "test": 25,
+      "action": "unsupported",
+      "tool_correct": false,
+      "arguments_correct": false,
+      "expected_tool": "get_balance",
+      "calls": [],
+      "seconds": 0.32639300008304417
+    },
+    {
+      "test": 26,
+      "action": "invalid",
+      "tool_correct": false,
+      "arguments_correct": false,
+      "expected_tool": "get_balance",
+      "calls": [],
+      "seconds": 0.40051649999804795
+    },
+    {
+      "test": 27,
+      "action": "invalid",
+      "tool_correct": true,
+      "arguments_correct": true,
+      "expected_tool": null,
+      "calls": [],
+      "seconds": 1.1329808998852968
+    },
+    {
+      "test": 28,
+      "action": "unsupported",
+      "tool_correct": true,
+      "arguments_correct": true,
+      "expected_tool": null,
+      "calls": [],
+      "seconds": 0.35320380004122853
+    },
+    {
+      "test": 29,
+      "action": "invalid",
+      "tool_correct": true,
+      "arguments_correct": true,
+      "expected_tool": null,
+      "calls": [],
+      "seconds": 1.107677899999544
+    },
+    {
+      "test": 30,
+      "action": "unsupported",
+      "tool_correct": true,
+      "arguments_correct": true,
+      "expected_tool": null,
+      "calls": [],
+      "seconds": 0.6964536998420954
+    }
+  ]
+}

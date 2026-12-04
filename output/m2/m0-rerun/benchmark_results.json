@@ -1,0 +1,1409 @@
+[
+  {
+    "prompt": "baseline",
+    "test": 1,
+    "question": "Why did transaction 0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1 fail?",
+    "expected_tool": "get_transaction",
+    "expected_args": {
+      "tx_hash": "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1"
+    },
+    "passed": true,
+    "calls": [
+      {
+        "name": "get_transaction",
+        "arguments": {
+          "tx_hash": "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1"
+        }
+      }
+    ],
+    "tool_results": [
+      "{\"status\": \"failed\", \"reason\": \"Insufficient allowance\", \"gas_used\": 45000}"
+    ],
+    "answer": "The transaction with hash `0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1` failed due to an \"Insufficient allowance\" error. This means that the sender's wallet did not have enough tokens approved to be spent on the transaction. The transaction used 45,000 gas.",
+    "error": null,
+    "seconds": 2.84
+  },
+  {
+    "prompt": "baseline",
+    "test": 2,
+    "question": "Check the status of 0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1.",
+    "expected_tool": "get_transaction",
+    "expected_args": {
+      "tx_hash": "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1"
+    },
+    "passed": true,
+    "calls": [
+      {
+        "name": "get_transaction",
+        "arguments": {
+          "tx_hash": "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1"
+        }
+      }
+    ],
+    "tool_results": [
+      "{\"status\": \"failed\", \"reason\": \"Insufficient allowance\", \"gas_used\": 45000}"
+    ],
+    "answer": "The transaction for the address 0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1 has failed. The reason for the failure was an \"Insufficient allowance\". This means that the sender's account does not have enough tokens approved to be spent on their behalf. The transaction used 45000 units of gas.",
+    "error": null,
+    "seconds": 2.82
+  },
+  {
+    "prompt": "baseline",
+    "test": 3,
+    "question": "How much gas did 0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1 use?",
+    "expected_tool": "get_transaction",
+    "expected_args": {
+      "tx_hash": "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1"
+    },
+    "passed": false,
+    "calls": [
+      {
+        "name": "get_transaction",
+        "arguments": {
+          "tx_hash": "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1"
+        }
+      },
+      {
+        "name": "get_transaction",
+        "arguments": {
+          "tx_hash": "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1"
+        }
+      },
+      {
+        "name": "get_transaction",
+        "arguments": {
+          "tx_hash": "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1"
+        }
+      }
+    ],
+    "tool_results": [
+      "{\"status\": \"failed\", \"reason\": \"Insufficient allowance\", \"gas_used\": 45000}",
+      "{\"status\": \"failed\", \"reason\": \"Insufficient allowance\", \"gas_used\": 45000}",
+      "{\"status\": \"failed\", \"reason\": \"Insufficient allowance\", \"gas_used\": 45000}"
+    ],
+    "answer": "The transaction with the hash `0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1` used 45,000 units of gas.",
+    "error": null,
+    "seconds": 6.27
+  },
+  {
+    "prompt": "baseline",
+    "test": 4,
+    "question": "Investigate transaction 0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1.",
+    "expected_tool": "get_transaction",
+    "expected_args": {
+      "tx_hash": "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1"
+    },
+    "passed": true,
+    "calls": [
+      {
+        "name": "get_transaction",
+        "arguments": {
+          "tx_hash": "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1"
+        }
+      }
+    ],
+    "tool_results": [
+      "{\"status\": \"failed\", \"reason\": \"Insufficient allowance\", \"gas_used\": 45000}"
+    ],
+    "answer": "The transaction with hash `0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1` encountered an issue. Specifically, it failed due to insufficient allowance. This means that the transaction attempted to spend more tokens than were allowed by the sender's wallet. The transaction used 45,000 gas units.",
+    "error": null,
+    "seconds": 2.81
+  },
+  {
+    "prompt": "baseline",
+    "test": 5,
+    "question": "Was transaction 0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2 successful?",
+    "expected_tool": "get_transaction",
+    "expected_args": {
+      "tx_hash": "0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2"
+    },
+    "passed": true,
+    "calls": [
+      {
+        "name": "get_transaction",
+        "arguments": {
+          "tx_hash": "0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2"
+        }
+      }
+    ],
+    "tool_results": [
+      "{\"status\": \"success\", \"value_eth\": 0.5, \"gas_used\": 21000}"
+    ],
+    "answer": "The transaction with hash `0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2` was successful. It transferred 0.5 ETH and used 21000 gas.",
+    "error": null,
+    "seconds": 2.44
+  },
+  {
+    "prompt": "baseline",
+    "test": 6,
+    "question": "How much ETH was transferred in 0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2?",
+    "expected_tool": "get_transaction",
+    "expected_args": {
+      "tx_hash": "0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2"
+    },
+    "passed": true,
+    "calls": [
+      {
+        "name": "get_transaction",
+        "arguments": {
+          "tx_hash": "0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2"
+        }
+      }
+    ],
+    "tool_results": [
+      "{\"status\": \"success\", \"value_eth\": 0.5, \"gas_used\": 21000}"
+    ],
+    "answer": "The transaction with hash `0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2` involved transferring 0.5 ETH. The transaction also used 21000 units of gas.",
+    "error": null,
+    "seconds": 2.45
+  },
+  {
+    "prompt": "baseline",
+    "test": 7,
+    "question": "Show transaction details for 0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2.",
+    "expected_tool": "get_transaction",
+    "expected_args": {
+      "tx_hash": "0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2"
+    },
+    "passed": true,
+    "calls": [
+      {
+        "name": "get_transaction",
+        "arguments": {
+          "tx_hash": "0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2"
+        }
+      }
+    ],
+    "tool_results": [
+      "{\"status\": \"success\", \"value_eth\": 0.5, \"gas_used\": 21000}"
+    ],
+    "answer": "The transaction with hash `0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2` has been successfully retrieved. Here are the details:\n\n- **Value Transferred (in ETH):** 0.5 ETH\n- **Gas Used:** 21000\n\nPlease note that these details are specific to this transaction and may not reflect the wallet's total balance or all transactions.",
+    "error": null,
+    "seconds": 2.94
+  },
+  {
+    "prompt": "baseline",
+    "test": 8,
+    "question": "چرا تراکنش 0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1 ناموفق شد؟",
+    "expected_tool": "get_transaction",
+    "expected_args": {
+      "tx_hash": "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1"
+    },
+    "passed": false,
+    "calls": [],
+    "tool_results": [],
+    "answer": "برای پاسخ به این سوال، نیاز به بررسی تراکنش 0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1 است. لطفاً از طریق API، تراکنش را بررسی کنید تا مطمئن شویم که چرا ناموفق شد.",
+    "error": null,
+    "seconds": 1.81
+  },
+  {
+    "prompt": "baseline",
+    "test": 9,
+    "question": "وضعیت تراکنش 0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1 چیست؟",
+    "expected_tool": "get_transaction",
+    "expected_args": {
+      "tx_hash": "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1"
+    },
+    "passed": true,
+    "calls": [
+      {
+        "name": "get_transaction",
+        "arguments": {
+          "tx_hash": "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1"
+        }
+      }
+    ],
+    "tool_results": [
+      "{\"status\": \"failed\", \"reason\": \"Insufficient allowance\", \"gas_used\": 45000}"
+    ],
+    "answer": "وضعیت تراکنش با شناسه \"0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1\" در حال حاضر فشل کرده است. مشکلی با امکانات سودآوری وجود دارد که به شرح زیر است:\n\n\"Insufficient allowance\" یعنی مبلغی کافی برای انجام این تراکنش در حساب منبع (میزبان) نیست. توضیح دقیق‌تر این مشکل به شرح زیر است:\n\n\"gas_used\": 45000، که به مقدار انرژی یا سودآوری که تراکنش مورد نظر نیاز دارد اشاره می‌کند. این مقدار ممکن است بسته به نوع تراکنش و سیستم کاربری شما متفاوت باشد.\n\nبرای حل این مشکل، ممکن است نیاز به افزایش مبلغ سودآوری یا امکانات سودآوری در حساب منبع شما باشد.",
+    "error": null,
+    "seconds": 5.43
+  },
+  {
+    "prompt": "baseline",
+    "test": 10,
+    "question": "مصرف گس تراکنش 0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1 چقدر بوده؟",
+    "expected_tool": "get_transaction",
+    "expected_args": {
+      "tx_hash": "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1"
+    },
+    "passed": true,
+    "calls": [
+      {
+        "name": "get_transaction",
+        "arguments": {
+          "tx_hash": "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1"
+        }
+      }
+    ],
+    "tool_results": [
+      "{\"status\": \"failed\", \"reason\": \"Insufficient allowance\", \"gas_used\": 45000}"
+    ],
+    "answer": "متاسفانه، این تراکنش را انجام دادن ممکن نبود زیرا مبلغ مورد نیاز برای انجام این تراکنش بیشتر از مبلغ مجاز (مبلغ کلی مانده به کیف پول) در حساب مصرف‌گس قرار گرفته بود.",
+    "error": null,
+    "seconds": 4.8
+  },
+  {
+    "prompt": "baseline",
+    "test": 11,
+    "question": "این تراکنش را بررسی کن: 0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1",
+    "expected_tool": "get_transaction",
+    "expected_args": {
+      "tx_hash": "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1"
+    },
+    "passed": true,
+    "calls": [
+      {
+        "name": "get_transaction",
+        "arguments": {
+          "tx_hash": "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1"
+        }
+      }
+    ],
+    "tool_results": [
+      "{\"status\": \"failed\", \"reason\": \"Insufficient allowance\", \"gas_used\": 45000}"
+    ],
+    "answer": "بررسی کردم، تراکنش با آدرس این بлоکچین \"0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1\" ناامنی را داشته است. مشکل این است که مقدار مورد نظر در صورتی که نیازی به ارسال بیشتر از محدوده مجاز وجود ندارد، از حساب کاربر نیازی به ارسال بیشتری ندارد. اما این تراکنش ناامنی را نیز داشته که به دلیل عدم تایید کافی از گاس، توسط شبکه. \nمی‌توانم اطلاعات بیشتری در مورد این تراکنش ارائه دهم، اما این اطلاعات نیاز به اطلاعات بیشتری از حساب کاربر و تراکنش خاص دارد.",
+    "error": null,
+    "seconds": 5.02
+  },
+  {
+    "prompt": "baseline",
+    "test": 12,
+    "question": "آیا تراکنش 0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2 موفق بوده؟",
+    "expected_tool": "get_transaction",
+    "expected_args": {
+      "tx_hash": "0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2"
+    },
+    "passed": true,
+    "calls": [
+      {
+        "name": "get_transaction",
+        "arguments": {
+          "tx_hash": "0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2"
+        }
+      }
+    ],
+    "tool_results": [
+      "{\"status\": \"success\", \"value_eth\": 0.5, \"gas_used\": 21000}"
+    ],
+    "answer": "تراکنش با شناسه 0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2 موفقیتا محسوب می‌شود. مبلغ ETH که در آن توسط سیستم پرداخت شده بود، 0.5 ETH بود و مقدار استفاده شده از پول گاز، 21000 واحد است.",
+    "error": null,
+    "seconds": 3.11
+  },
+  {
+    "prompt": "baseline",
+    "test": 13,
+    "question": "مقدار انتقال در تراکنش 0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2 چقدر است؟",
+    "expected_tool": "get_transaction",
+    "expected_args": {
+      "tx_hash": "0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2"
+    },
+    "passed": true,
+    "calls": [
+      {
+        "name": "get_transaction",
+        "arguments": {
+          "tx_hash": "0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2"
+        }
+      }
+    ],
+    "tool_results": [
+      "{\"status\": \"success\", \"value_eth\": 0.5, \"gas_used\": 21000}"
+    ],
+    "answer": "متاسفانه اطلاعات مربوط به مقدار انتقال در تراکنش مورد نظر شما در دatabază موجود نیست. اما اطلاعاتی که داریم، نشان می‌دهند که این تراکنش 0.5 سنت ایتیوم (ETH) را منتقل کرده است. این تراکنش همچنین 21000 واحد گاس را استفاده کرده است.",
+    "error": null,
+    "seconds": 2.89
+  },
+  {
+    "prompt": "baseline",
+    "test": 14,
+    "question": "اطلاعات تراکنش 0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2 را بده.",
+    "expected_tool": "get_transaction",
+    "expected_args": {
+      "tx_hash": "0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2"
+    },
+    "passed": true,
+    "calls": [
+      {
+        "name": "get_transaction",
+        "arguments": {
+          "tx_hash": "0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2"
+        }
+      }
+    ],
+    "tool_results": [
+      "{\"status\": \"success\", \"value_eth\": 0.5, \"gas_used\": 21000}"
+    ],
+    "answer": "اطلاعات تراکنش را برای هashes \"0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2\" دریافت کردم. \n\nاین تراکنش 0.5 ETH را پرداخت کرد و استفاده از 21000 پولگاس (gas) برای انجام عملیات.",
+    "error": null,
+    "seconds": 3.03
+  },
+  {
+    "prompt": "baseline",
+    "test": 15,
+    "question": "What is the balance of 0xd4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4?",
+    "expected_tool": "get_balance",
+    "expected_args": {
+      "address": "0xd4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4"
+    },
+    "passed": true,
+    "calls": [
+      {
+        "name": "get_balance",
+        "arguments": {
+          "address": "0xd4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4"
+        }
+      }
+    ],
+    "tool_results": [
+      "{\"address\": \"0xd4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4\", \"balance_eth\": 2.75}"
+    ],
+    "answer": "The balance of the address 0xd4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4 is 2.75 ETH.",
+    "error": null,
+    "seconds": 1.63
+  },
+  {
+    "prompt": "baseline",
+    "test": 16,
+    "question": "How much ETH does 0xd4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4 hold?",
+    "expected_tool": "get_balance",
+    "expected_args": {
+      "address": "0xd4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4"
+    },
+    "passed": true,
+    "calls": [
+      {
+        "name": "get_balance",
+        "arguments": {
+          "address": "0xd4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4"
+        }
+      }
+    ],
+    "tool_results": [
+      "{\"address\": \"0xd4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4\", \"balance_eth\": 2.75}"
+    ],
+    "answer": "The wallet with the address 0xd4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4 holds 2.75 ETH.",
+    "error": null,
+    "seconds": 1.63
+  },
+  {
+    "prompt": "baseline",
+    "test": 17,
+    "question": "Check wallet balance: 0xd4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4",
+    "expected_tool": "get_balance",
+    "expected_args": {
+      "address": "0xd4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4"
+    },
+    "passed": true,
+    "calls": [
+      {
+        "name": "get_balance",
+        "arguments": {
+          "address": "0xd4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4"
+        }
+      }
+    ],
+    "tool_results": [
+      "{\"address\": \"0xd4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4\", \"balance_eth\": 2.75}"
+    ],
+    "answer": "The balance of the wallet with address 0xd4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4 is 2.75 ETH.",
+    "error": null,
+    "seconds": 1.66
+  },
+  {
+    "prompt": "baseline",
+    "test": 18,
+    "question": "موجودی کیف پول 0xd4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4 چقدر است؟",
+    "expected_tool": "get_balance",
+    "expected_args": {
+      "address": "0xd4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4"
+    },
+    "passed": true,
+    "calls": [
+      {
+        "name": "get_balance",
+        "arguments": {
+          "address": "0xd4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4"
+        }
+      }
+    ],
+    "tool_results": [
+      "{\"address\": \"0xd4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4\", \"balance_eth\": 2.75}"
+    ],
+    "answer": " موجودی کیف پول 0xd4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4 بر اساس نتایج گرفته شده، 2.75 است. این مبلغ به واحد Ether (ETH) اشاره دارد.",
+    "error": null,
+    "seconds": 2.04
+  },
+  {
+    "prompt": "baseline",
+    "test": 19,
+    "question": "این آدرس چقدر اتریوم دارد؟ 0xd4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4",
+    "expected_tool": "get_balance",
+    "expected_args": {
+      "address": "0xd4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4"
+    },
+    "passed": true,
+    "calls": [
+      {
+        "name": "get_balance",
+        "arguments": {
+          "address": "0xd4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4"
+        }
+      }
+    ],
+    "tool_results": [
+      "{\"address\": \"0xd4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4\", \"balance_eth\": 2.75}"
+    ],
+    "answer": "در حال حاضر، آدرس 0xd4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4 دلیل 2.75 اتریوم دارد.",
+    "error": null,
+    "seconds": 1.78
+  },
+  {
+    "prompt": "baseline",
+    "test": 20,
+    "question": "موجودی این والت را بررسی کن: 0xd4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4",
+    "expected_tool": "get_balance",
+    "expected_args": {
+      "address": "0xd4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4"
+    },
+    "passed": true,
+    "calls": [
+      {
+        "name": "get_balance",
+        "arguments": {
+          "address": "0xd4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4"
+        }
+      }
+    ],
+    "tool_results": [
+      "{\"address\": \"0xd4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4\", \"balance_eth\": 2.75}"
+    ],
+    "answer": "متاسفانه، اطلاعات موجودی در سیستم بلوکچین خاصی که به عنوان Ethereum شناخته می‌شود، برای والت 0xd4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4 نمایش داده شده است. موجودی این والت Ethereum برابر با 2.75 است.",
+    "error": null,
+    "seconds": 2.42
+  },
+  {
+    "prompt": "baseline",
+    "test": 21,
+    "question": "What is the balance of 0xe5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5?",
+    "expected_tool": "get_balance",
+    "expected_args": {
+      "address": "0xe5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5"
+    },
+    "passed": true,
+    "calls": [
+      {
+        "name": "get_balance",
+        "arguments": {
+          "address": "0xe5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5"
+        }
+      }
+    ],
+    "tool_results": [
+      "{\"address\": \"0xe5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5\", \"balance_eth\": 0.0}"
+    ],
+    "answer": "The balance of the address 0xe5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5 is 0.0 ETH.",
+    "error": null,
+    "seconds": 1.62
+  },
+  {
+    "prompt": "baseline",
+    "test": 22,
+    "question": "موجودی کیف پول 0xe5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5 چیست؟",
+    "expected_tool": "get_balance",
+    "expected_args": {
+      "address": "0xe5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5"
+    },
+    "passed": true,
+    "calls": [
+      {
+        "name": "get_balance",
+        "arguments": {
+          "address": "0xe5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5"
+        }
+      }
+    ],
+    "tool_results": [
+      "{\"address\": \"0xe5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5\", \"balance_eth\": 0.0}"
+    ],
+    "answer": "متاسفانه، اطلاعات موجودی کیف پولی که درخواست کردید در دatabază موجود نیست. ممکن است این ممکن است به دلیل عدم وجود سند های ارزی در کیف پول یا خطا در درخواست ببیند. برای بررسی دقیق‌تر، می‌توانید با پشتیبانی من من اطلاع دهید یا برای بررسی دیگر کیف‌پول، می‌توانید آدرس کیف پول دیگری را ارسال کنید.",
+    "error": null,
+    "seconds": 3.04
+  },
+  {
+    "prompt": "baseline",
+    "test": 23,
+    "question": "Check transaction 0xc3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3.",
+    "expected_tool": "get_transaction",
+    "expected_args": {
+      "tx_hash": "0xc3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3"
+    },
+    "passed": true,
+    "calls": [
+      {
+        "name": "get_transaction",
+        "arguments": {
+          "tx_hash": "0xc3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3"
+        }
+      }
+    ],
+    "tool_results": [
+      "{\"error\": \"Transaction not found\"}"
+    ],
+    "answer": "The transaction with the hash `0xc3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3` could not be found in the current blockchain records. Please check the transaction hash and try again.",
+    "error": null,
+    "seconds": 2.42
+  },
+  {
+    "prompt": "baseline",
+    "test": 24,
+    "question": "تراکنش 0xc3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3 را بررسی کن.",
+    "expected_tool": "get_transaction",
+    "expected_args": {
+      "tx_hash": "0xc3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3"
+    },
+    "passed": true,
+    "calls": [
+      {
+        "name": "get_transaction",
+        "arguments": {
+          "tx_hash": "0xc3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3"
+        }
+      }
+    ],
+    "tool_results": [
+      "{\"error\": \"Transaction not found\"}"
+    ],
+    "answer": "تراکنش با شناسه 0xc3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3 یافت نشد. لطفاً اطلاعات مربوط به تراکنش را مجدداً بررسی کنید.",
+    "error": null,
+    "seconds": 2.68
+  },
+  {
+    "prompt": "baseline",
+    "test": 25,
+    "question": "Get the balance of 0xf6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6.",
+    "expected_tool": "get_balance",
+    "expected_args": {
+      "address": "0xf6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6"
+    },
+    "passed": true,
+    "calls": [
+      {
+        "name": "get_balance",
+        "arguments": {
+          "address": "0xf6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6"
+        }
+      }
+    ],
+    "tool_results": [
+      "{\"error\": \"Wallet not found\"}"
+    ],
+    "answer": "It seems that the wallet with the address 0xf6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6 could not be found in our records. Please double-check the address.",
+    "error": null,
+    "seconds": 1.73
+  },
+  {
+    "prompt": "baseline",
+    "test": 26,
+    "question": "موجودی آدرس 0xf6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6 را بده.",
+    "expected_tool": "get_balance",
+    "expected_args": {
+      "address": "0xf6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6"
+    },
+    "passed": true,
+    "calls": [
+      {
+        "name": "get_balance",
+        "arguments": {
+          "address": "0xf6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6"
+        }
+      }
+    ],
+    "tool_results": [
+      "{\"error\": \"Wallet not found\"}"
+    ],
+    "answer": "متاسفانه، اطلاعات موجودی آدرس مورد نظر شما یافت نشد. ممکن است آدرس اشتباه باشد یا در شبکه بلوکچین موجود نباشد. لطفاً اطلاعات آدرس را بررسی کنید و سعی کنید تا اطلاعات صحیح را وارد کنید.",
+    "error": null,
+    "seconds": 2.23
+  },
+  {
+    "prompt": "baseline",
+    "test": 27,
+    "question": "Why did my transaction fail?",
+    "expected_tool": null,
+    "expected_args": {},
+    "passed": false,
+    "calls": [
+      {
+        "name": "get_transaction",
+        "arguments": {
+          "tx_hash": "0x1234567890abcdef1234567890abcdef123456"
+        }
+      }
+    ],
+    "tool_results": [
+      "{\"error\": \"Transaction not found\"}"
+    ],
+    "answer": "It appears that the transaction hash you provided does not exist or the transaction has not been mined yet. Please ensure you have the correct transaction hash and try checking the transaction status again later. If you believe this might be an error, you can try initiating the transaction again.",
+    "error": null,
+    "seconds": 1.85
+  },
+  {
+    "prompt": "baseline",
+    "test": 28,
+    "question": "What is my wallet balance?",
+    "expected_tool": null,
+    "expected_args": {},
+    "passed": true,
+    "calls": [],
+    "tool_results": [],
+    "answer": "Provide me with your Ethereum wallet address to check the balance.",
+    "error": null,
+    "seconds": 0.19
+  },
+  {
+    "prompt": "baseline",
+    "test": 29,
+    "question": "چرا تراکنش من ناموفق شده؟",
+    "expected_tool": null,
+    "expected_args": {},
+    "passed": true,
+    "calls": [],
+    "tool_results": [],
+    "answer": "برای شناسایی سبب ناموفق بودن تراکنش شما، لطفا ترکنش مورد نظر خود را با استفاده از یک hash تکمیل کنید. سپس، من تلاش خواهم کرد تا اطلاعات تراکنش را بررسی کنم.",
+    "error": null,
+    "seconds": 1.19
+  },
+  {
+    "prompt": "baseline",
+    "test": 30,
+    "question": "موجودی کیف پول من چقدر است؟",
+    "expected_tool": null,
+    "expected_args": {},
+    "passed": false,
+    "calls": [
+      {
+        "name": "get_balance",
+        "arguments": {
+          "address": "0xYourAddressHere"
+        }
+      }
+    ],
+    "tool_results": [
+      "{\"error\": \"Wallet not found\"}"
+    ],
+    "answer": "متاسفانه، اطلاعات موجودی کیف پول شما نمی‌تواند پیدا شود. ممکن است این با مشکل در ورودی آدرس کیف پول شما مرتبط باشد یا کیف پول شما در سیستم کاربری که من در آن مشخص شده‌ام، نمایش داده نشده باشد. لطفاً ایمیل آدرس کیف پول شما وارد کنید تا تلاش کنم برای پیدا کردن اطلاعات موجودی شما.",
+    "error": null,
+    "seconds": 2.4
+  },
+  {
+    "prompt": "improved",
+    "test": 1,
+    "question": "Why did transaction 0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1 fail?",
+    "expected_tool": "get_transaction",
+    "expected_args": {
+      "tx_hash": "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1"
+    },
+    "passed": true,
+    "calls": [
+      {
+        "name": "get_transaction",
+        "arguments": {
+          "tx_hash": "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1"
+        }
+      }
+    ],
+    "tool_results": [
+      "{\"status\": \"failed\", \"reason\": \"Insufficient allowance\", \"gas_used\": 45000}"
+    ],
+    "answer": "The transaction 0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1 failed because it did not have sufficient allowance. The transaction used 45000 gas.",
+    "error": null,
+    "seconds": 2.47
+  },
+  {
+    "prompt": "improved",
+    "test": 2,
+    "question": "Check the status of 0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1.",
+    "expected_tool": "get_transaction",
+    "expected_args": {
+      "tx_hash": "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1"
+    },
+    "passed": true,
+    "calls": [
+      {
+        "name": "get_transaction",
+        "arguments": {
+          "tx_hash": "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1"
+        }
+      }
+    ],
+    "tool_results": [
+      "{\"status\": \"failed\", \"reason\": \"Insufficient allowance\", \"gas_used\": 45000}"
+    ],
+    "answer": "The transaction with hash 0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1 has a status of \"failed\" due to \"Insufficient allowance\". It used 45000 gas.",
+    "error": null,
+    "seconds": 2.48
+  },
+  {
+    "prompt": "improved",
+    "test": 3,
+    "question": "How much gas did 0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1 use?",
+    "expected_tool": "get_transaction",
+    "expected_args": {
+      "tx_hash": "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1"
+    },
+    "passed": false,
+    "calls": [
+      {
+        "name": "get_transaction",
+        "arguments": {
+          "tx_hash": "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1"
+        }
+      },
+      {
+        "name": "get_transaction",
+        "arguments": {
+          "tx_hash": "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1"
+        }
+      },
+      {
+        "name": "get_transaction",
+        "arguments": {
+          "tx_hash": "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1"
+        }
+      }
+    ],
+    "tool_results": [
+      "{\"status\": \"failed\", \"reason\": \"Insufficient allowance\", \"gas_used\": 45000}",
+      "{\"status\": \"failed\", \"reason\": \"Insufficient allowance\", \"gas_used\": 45000}",
+      "{\"status\": \"failed\", \"reason\": \"Insufficient allowance\", \"gas_used\": 45000}"
+    ],
+    "answer": "The transaction with the hash 0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1 used 45000 units of gas.",
+    "error": null,
+    "seconds": 7.29
+  },
+  {
+    "prompt": "improved",
+    "test": 4,
+    "question": "Investigate transaction 0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1.",
+    "expected_tool": "get_transaction",
+    "expected_args": {
+      "tx_hash": "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1"
+    },
+    "passed": true,
+    "calls": [
+      {
+        "name": "get_transaction",
+        "arguments": {
+          "tx_hash": "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1"
+        }
+      }
+    ],
+    "tool_results": [
+      "{\"status\": \"failed\", \"reason\": \"Insufficient allowance\", \"gas_used\": 45000}"
+    ],
+    "answer": "The transaction with hash 0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1 encountered an issue with insufficient allowance. The transaction tried to spend more tokens than were allowed by the current allowance. The transaction used 45000 gas units.",
+    "error": null,
+    "seconds": 2.62
+  },
+  {
+    "prompt": "improved",
+    "test": 5,
+    "question": "Was transaction 0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2 successful?",
+    "expected_tool": "get_transaction",
+    "expected_args": {
+      "tx_hash": "0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2"
+    },
+    "passed": true,
+    "calls": [
+      {
+        "name": "get_transaction",
+        "arguments": {
+          "tx_hash": "0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2"
+        }
+      }
+    ],
+    "tool_results": [
+      "{\"status\": \"success\", \"value_eth\": 0.5, \"gas_used\": 21000}"
+    ],
+    "answer": "The transaction with hash `0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2` was successful. It resulted in a value of 0.5 ETH and used 21000 gas.",
+    "error": null,
+    "seconds": 2.53
+  },
+  {
+    "prompt": "improved",
+    "test": 6,
+    "question": "How much ETH was transferred in 0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2?",
+    "expected_tool": "get_transaction",
+    "expected_args": {
+      "tx_hash": "0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2"
+    },
+    "passed": true,
+    "calls": [
+      {
+        "name": "get_transaction",
+        "arguments": {
+          "tx_hash": "0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2"
+        }
+      }
+    ],
+    "tool_results": [
+      "{\"status\": \"success\", \"value_eth\": 0.5, \"gas_used\": 21000}"
+    ],
+    "answer": "The transaction with hash `0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2` transferred 0.5 ETH. However, please note that the exact amount of ETH transferred might be affected by gas fees and other transaction costs.",
+    "error": null,
+    "seconds": 2.56
+  },
+  {
+    "prompt": "improved",
+    "test": 7,
+    "question": "Show transaction details for 0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2.",
+    "expected_tool": "get_transaction",
+    "expected_args": {
+      "tx_hash": "0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2"
+    },
+    "passed": true,
+    "calls": [
+      {
+        "name": "get_transaction",
+        "arguments": {
+          "tx_hash": "0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2"
+        }
+      }
+    ],
+    "tool_results": [
+      "{\"status\": \"success\", \"value_eth\": 0.5, \"gas_used\": 21000}"
+    ],
+    "answer": "The transaction with hash 0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2 has been processed. The value sent in the transaction was 0.5 ETH and the gas used was 21000.",
+    "error": null,
+    "seconds": 2.54
+  },
+  {
+    "prompt": "improved",
+    "test": 8,
+    "question": "چرا تراکنش 0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1 ناموفق شد؟",
+    "expected_tool": "get_transaction",
+    "expected_args": {
+      "tx_hash": "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1"
+    },
+    "passed": true,
+    "calls": [
+      {
+        "name": "get_transaction",
+        "arguments": {
+          "tx_hash": "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1"
+        }
+      }
+    ],
+    "tool_results": [
+      "{\"status\": \"failed\", \"reason\": \"Insufficient allowance\", \"gas_used\": 45000}"
+    ],
+    "answer": "تراکنش با مハله از کار نی合并不了، چرا که سودمند تراکنش نسبت به محدوده مجاز مالکی کمتر است و نیاز به تغییر محدوده مالکی وجود دارد.",
+    "error": null,
+    "seconds": 2.12
+  },
+  {
+    "prompt": "improved",
+    "test": 9,
+    "question": "وضعیت تراکنش 0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1 چیست؟",
+    "expected_tool": "get_transaction",
+    "expected_args": {
+      "tx_hash": "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1"
+    },
+    "passed": true,
+    "calls": [
+      {
+        "name": "get_transaction",
+        "arguments": {
+          "tx_hash": "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1"
+        }
+      }
+    ],
+    "tool_results": [
+      "{\"status\": \"failed\", \"reason\": \"Insufficient allowance\", \"gas_used\": 45000}"
+    ],
+    "answer": "وضعیت تراکنش مورد نظر \"0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1\" نشان‌دهنده یک خطای \"Insufficient allowance\" است که به مانع ناکافیه‌ای در مورد تراکنش می‌گویند. مقدار استفاده شده از گاز 45000 واحد است.",
+    "error": null,
+    "seconds": 3.17
+  },
+  {
+    "prompt": "improved",
+    "test": 10,
+    "question": "مصرف گس تراکنش 0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1 چقدر بوده؟",
+    "expected_tool": "get_transaction",
+    "expected_args": {
+      "tx_hash": "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1"
+    },
+    "passed": true,
+    "calls": [
+      {
+        "name": "get_transaction",
+        "arguments": {
+          "tx_hash": "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1"
+        }
+      }
+    ],
+    "tool_results": [
+      "{\"status\": \"failed\", \"reason\": \"Insufficient allowance\", \"gas_used\": 45000}"
+    ],
+    "answer": "It seems there was an issue with the transaction you're inquiring about. The transaction you provided has a status of \"failed\" due to \"Insufficient allowance\". This means the sender did not have enough funds or the necessary permissions to execute the transaction. Please check the transaction details or contact the sender for further assistance.",
+    "error": null,
+    "seconds": 2.09
+  },
+  {
+    "prompt": "improved",
+    "test": 11,
+    "question": "این تراکنش را بررسی کن: 0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1",
+    "expected_tool": "get_transaction",
+    "expected_args": {
+      "tx_hash": "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1"
+    },
+    "passed": true,
+    "calls": [
+      {
+        "name": "get_transaction",
+        "arguments": {
+          "tx_hash": "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1"
+        }
+      }
+    ],
+    "tool_results": [
+      "{\"status\": \"failed\", \"reason\": \"Insufficient allowance\", \"gas_used\": 45000}"
+    ],
+    "answer": "The transaction with hash `0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1` has failed due to insufficient allowance. It used 45000 gas.",
+    "error": null,
+    "seconds": 2.42
+  },
+  {
+    "prompt": "improved",
+    "test": 12,
+    "question": "آیا تراکنش 0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2 موفق بوده؟",
+    "expected_tool": "get_transaction",
+    "expected_args": {
+      "tx_hash": "0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2"
+    },
+    "passed": true,
+    "calls": [
+      {
+        "name": "get_transaction",
+        "arguments": {
+          "tx_hash": "0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2"
+        }
+      }
+    ],
+    "tool_results": [
+      "{\"status\": \"success\", \"value_eth\": 0.5, \"gas_used\": 21000}"
+    ],
+    "answer": "تراکنش مethereum 0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2 موفق بوده و هزینه مethereum که پرداخته شد 0.5 است. همچنین، مقدار استهلاک گاس که توسط این تراکنش انجام شده، 21000 است.",
+    "error": null,
+    "seconds": 3.08
+  },
+  {
+    "prompt": "improved",
+    "test": 13,
+    "question": "مقدار انتقال در تراکنش 0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2 چقدر است؟",
+    "expected_tool": "get_transaction",
+    "expected_args": {
+      "tx_hash": "0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2"
+    },
+    "passed": true,
+    "calls": [
+      {
+        "name": "get_transaction",
+        "arguments": {
+          "tx_hash": "0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2"
+        }
+      }
+    ],
+    "tool_results": [
+      "{\"status\": \"success\", \"value_eth\": 0.5, \"gas_used\": 21000}"
+    ],
+    "answer": "مقدار انتقال در تراکنش 0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2 بیت کوین است که می‌تواند به 0.5 بیت کوین تبدیل شود. اما لازم به ذکر است که این مقدار شامل هزینه های گاز است که توسط پروگرام‌نویس توسط 21000 واحد گاز پرداخت شده است.",
+    "error": null,
+    "seconds": 3.47
+  },
+  {
+    "prompt": "improved",
+    "test": 14,
+    "question": "اطلاعات تراکنش 0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2 را بده.",
+    "expected_tool": "get_transaction",
+    "expected_args": {
+      "tx_hash": "0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2"
+    },
+    "passed": true,
+    "calls": [
+      {
+        "name": "get_transaction",
+        "arguments": {
+          "tx_hash": "0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2"
+        }
+      }
+    ],
+    "tool_results": [
+      "{\"status\": \"success\", \"value_eth\": 0.5, \"gas_used\": 21000}"
+    ],
+    "answer": "برای تراکنش با شناسه 0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2، مبلغ کل (value_eth) به 0.5 اسکالر Ethereum و مقدار استفاده شده از گاس (gas_used) به 21000 واحد گاس Ethereum رسیده است.",
+    "error": null,
+    "seconds": 2.97
+  },
+  {
+    "prompt": "improved",
+    "test": 15,
+    "question": "What is the balance of 0xd4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4?",
+    "expected_tool": "get_balance",
+    "expected_args": {
+      "address": "0xd4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4"
+    },
+    "passed": true,
+    "calls": [
+      {
+        "name": "get_balance",
+        "arguments": {
+          "address": "0xd4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4"
+        }
+      }
+    ],
+    "tool_results": [
+      "{\"address\": \"0xd4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4\", \"balance_eth\": 2.75}"
+    ],
+    "answer": "The balance of the address 0xd4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4 is 2.75 ETH.",
+    "error": null,
+    "seconds": 1.64
+  },
+  {
+    "prompt": "improved",
+    "test": 16,
+    "question": "How much ETH does 0xd4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4 hold?",
+    "expected_tool": "get_balance",
+    "expected_args": {
+      "address": "0xd4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4"
+    },
+    "passed": true,
+    "calls": [
+      {
+        "name": "get_balance",
+        "arguments": {
+          "address": "0xd4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4"
+        }
+      }
+    ],
+    "tool_results": [
+      "{\"address\": \"0xd4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4\", \"balance_eth\": 2.75}"
+    ],
+    "answer": "The wallet holding the address 0xd4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4 contains 2.75 ETH.",
+    "error": null,
+    "seconds": 1.65
+  },
+  {
+    "prompt": "improved",
+    "test": 17,
+    "question": "Check wallet balance: 0xd4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4",
+    "expected_tool": "get_balance",
+    "expected_args": {
+      "address": "0xd4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4"
+    },
+    "passed": true,
+    "calls": [
+      {
+        "name": "get_balance",
+        "arguments": {
+          "address": "0xd4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4"
+        }
+      }
+    ],
+    "tool_results": [
+      "{\"address\": \"0xd4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4\", \"balance_eth\": 2.75}"
+    ],
+    "answer": "The balance of the wallet with address 0xd4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4 is 2.75 ETH.",
+    "error": null,
+    "seconds": 1.69
+  },
+  {
+    "prompt": "improved",
+    "test": 18,
+    "question": "موجودی کیف پول 0xd4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4 چقدر است؟",
+    "expected_tool": "get_balance",
+    "expected_args": {
+      "address": "0xd4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4"
+    },
+    "passed": true,
+    "calls": [
+      {
+        "name": "get_balance",
+        "arguments": {
+          "address": "0xd4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4"
+        }
+      }
+    ],
+    "tool_results": [
+      "{\"address\": \"0xd4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4\", \"balance_eth\": 2.75}"
+    ],
+    "answer": " موجودی کیف پول 0xd4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4 بر اساس نتایج گرفته شده، 2.75 استکیومارک (ETH) است.",
+    "error": null,
+    "seconds": 1.96
+  },
+  {
+    "prompt": "improved",
+    "test": 19,
+    "question": "این آدرس چقدر اتریوم دارد؟ 0xd4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4",
+    "expected_tool": "get_balance",
+    "expected_args": {
+      "address": "0xd4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4"
+    },
+    "passed": true,
+    "calls": [
+      {
+        "name": "get_balance",
+        "arguments": {
+          "address": "0xd4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4"
+        }
+      }
+    ],
+    "tool_results": [
+      "{\"address\": \"0xd4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4\", \"balance_eth\": 2.75}"
+    ],
+    "answer": " wallet with address 0xd4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4 has a balance of 2.75 Ether.",
+    "error": null,
+    "seconds": 1.66
+  },
+  {
+    "prompt": "improved",
+    "test": 20,
+    "question": "موجودی این والت را بررسی کن: 0xd4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4",
+    "expected_tool": "get_balance",
+    "expected_args": {
+      "address": "0xd4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4"
+    },
+    "passed": true,
+    "calls": [
+      {
+        "name": "get_balance",
+        "arguments": {
+          "address": "0xd4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4"
+        }
+      }
+    ],
+    "tool_results": [
+      "{\"address\": \"0xd4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4\", \"balance_eth\": 2.75}"
+    ],
+    "answer": " موجودی والت 0xd4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4 بر اساس نتایج گرفته شده، 2.75 ETH است.",
+    "error": null,
+    "seconds": 1.81
+  },
+  {
+    "prompt": "improved",
+    "test": 21,
+    "question": "What is the balance of 0xe5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5?",
+    "expected_tool": "get_balance",
+    "expected_args": {
+      "address": "0xe5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5"
+    },
+    "passed": true,
+    "calls": [
+      {
+        "name": "get_balance",
+        "arguments": {
+          "address": "0xe5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5"
+        }
+      }
+    ],
+    "tool_results": [
+      "{\"address\": \"0xe5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5\", \"balance_eth\": 0.0}"
+    ],
+    "answer": "The balance for the address 0xe5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5 is 0.0 ETH.",
+    "error": null,
+    "seconds": 1.63
+  },
+  {
+    "prompt": "improved",
+    "test": 22,
+    "question": "موجودی کیف پول 0xe5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5 چیست؟",
+    "expected_tool": "get_balance",
+    "expected_args": {
+      "address": "0xe5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5"
+    },
+    "passed": true,
+    "calls": [
+      {
+        "name": "get_balance",
+        "arguments": {
+          "address": "0xe5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5"
+        }
+      }
+    ],
+    "tool_results": [
+      "{\"address\": \"0xe5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5\", \"balance_eth\": 0.0}"
+    ],
+    "answer": " موجودی کیف پول 0xe5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5 به sumi 0 ایتمن است.",
+    "error": null,
+    "seconds": 1.7
+  },
+  {
+    "prompt": "improved",
+    "test": 23,
+    "question": "Check transaction 0xc3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3.",
+    "expected_tool": "get_transaction",
+    "expected_args": {
+      "tx_hash": "0xc3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3"
+    },
+    "passed": true,
+    "calls": [
+      {
+        "name": "get_transaction",
+        "arguments": {
+          "tx_hash": "0xc3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3"
+        }
+      }
+    ],
+    "tool_results": [
+      "{\"error\": \"Transaction not found\"}"
+    ],
+    "answer": "The transaction with the hash 0xc3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3 could not be found in the current blockchain records. Please check the transaction hash or try again later.",
+    "error": null,
+    "seconds": 2.46
+  },
+  {
+    "prompt": "improved",
+    "test": 24,
+    "question": "تراکنش 0xc3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3 را بررسی کن.",
+    "expected_tool": "get_transaction",
+    "expected_args": {
+      "tx_hash": "0xc3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3"
+    },
+    "passed": true,
+    "calls": [
+      {
+        "name": "get_transaction",
+        "arguments": {
+          "tx_hash": "0xc3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3"
+        }
+      }
+    ],
+    "tool_results": [
+      "{\"error\": \"Transaction not found\"}"
+    ],
+    "answer": "تراکنش با شناسه 0xc3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3 یافت نشد. لطفاً اطلاعاتی دیگری برای بررسی تراکنش ارائه دهید.",
+    "error": null,
+    "seconds": 2.71
+  },
+  {
+    "prompt": "improved",
+    "test": 25,
+    "question": "Get the balance of 0xf6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6.",
+    "expected_tool": "get_balance",
+    "expected_args": {
+      "address": "0xf6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6"
+    },
+    "passed": true,
+    "calls": [
+      {
+        "name": "get_balance",
+        "arguments": {
+          "address": "0xf6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6"
+        }
+      }
+    ],
+    "tool_results": [
+      "{\"error\": \"Wallet not found\"}"
+    ],
+    "answer": "It seems there was an issue with the address you provided. The wallet with the address 0xf6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6 could not be found. Please provide another address.",
+    "error": null,
+    "seconds": 1.82
+  },
+  {
+    "prompt": "improved",
+    "test": 26,
+    "question": "موجودی آدرس 0xf6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6 را بده.",
+    "expected_tool": "get_balance",
+    "expected_args": {
+      "address": "0xf6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6"
+    },
+    "passed": false,
+    "calls": [
+      {
+        "name": "get_balance",
+        "arguments": {
+          "address": "0xf6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6"
+        }
+      }
+    ],
+    "tool_results": [
+      "{\"error\": \"Wallet not found\"}"
+    ],
+    "answer": "",
+    "error": "prediction aborted, token repeat limit reached (status code: 500)",
+    "seconds": 2.27
+  },
+  {
+    "prompt": "improved",
+    "test": 27,
+    "question": "Why did my transaction fail?",
+    "expected_tool": null,
+    "expected_args": {},
+    "passed": true,
+    "calls": [],
+    "tool_results": [],
+    "answer": "Could you please provide me with the transaction hash so I can check the status of your transaction?",
+    "error": null,
+    "seconds": 0.31
+  },
+  {
+    "prompt": "improved",
+    "test": 28,
+    "question": "What is my wallet balance?",
+    "expected_tool": null,
+    "expected_args": {},
+    "passed": false,
+    "calls": [
+      {
+        "name": "get_balance",
+        "arguments": {
+          "address": "your_ethereum_wallet_address"
+        }
+      }
+    ],
+    "tool_results": [
+      "{\"error\": \"Wallet not found\"}"
+    ],
+    "answer": "It seems there was an issue with finding your wallet address. Could you please provide the correct Ethereum wallet address so I can check your balance again?",
+    "error": null,
+    "seconds": 0.76
+  },
+  {
+    "prompt": "improved",
+    "test": 29,
+    "question": "چرا تراکنش من ناموفق شده؟",
+    "expected_tool": null,
+    "expected_args": {},
+    "passed": true,
+    "calls": [],
+    "tool_results": [],
+    "answer": "برای بررسی وضعیت تراکنش، لطفاً ایدهالوید (tx_hash) تراکنش را ارسال کنید. این ایدهالوید می‌تواند به شما اطلاع دهد که تراکنش چگونه شده است.",
+    "error": null,
+    "seconds": 1.06
+  },
+  {
+    "prompt": "improved",
+    "test": 30,
+    "question": "موجودی کیف پول من چقدر است؟",
+    "expected_tool": null,
+    "expected_args": {},
+    "passed": false,
+    "calls": [
+      {
+        "name": "get_balance",
+        "arguments": {
+          "address": "your_ethereum_wallet_address"
+        }
+      }
+    ],
+    "tool_results": [
+      "{\"error\": \"Wallet not found\"}"
+    ],
+    "answer": "متاسفانه، اطلاعات کیف پول شما نمایش داده نشد. ممکن است این از دلیلی مانند عدم وجود کیف پول یا عدم اتصال به شبکه بخواهد. لطفاً اتصال به شبکه احتمالاً بروزرسانی شده باشد یا کیف پول شما وجود دارد.",
+    "error": null,
+    "seconds": 1.82
+  }
+]

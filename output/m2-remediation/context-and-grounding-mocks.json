@@ -1,0 +1,153 @@
+{
+  "validation": [
+    {
+      "tool": "get_transaction",
+      "arguments": {},
+      "code": "INVALID_ARGUMENTS",
+      "passed": true
+    },
+    {
+      "tool": "get_transaction",
+      "arguments": {
+        "rpc_endpoint": "http://localhost:8546"
+      },
+      "code": "INVALID_ARGUMENTS",
+      "passed": true
+    },
+    {
+      "tool": "get_transaction_receipt",
+      "arguments": {},
+      "code": "INVALID_ARGUMENTS",
+      "passed": true
+    },
+    {
+      "tool": "get_transaction_receipt",
+      "arguments": {
+        "rpc_endpoint": "http://localhost:8546"
+      },
+      "code": "INVALID_ARGUMENTS",
+      "passed": true
+    },
+    {
+      "tool": "get_transaction_status",
+      "arguments": {},
+      "code": "INVALID_ARGUMENTS",
+      "passed": true
+    },
+    {
+      "tool": "get_transaction_status",
+      "arguments": {
+        "rpc_endpoint": "http://localhost:8546"
+      },
+      "code": "INVALID_ARGUMENTS",
+      "passed": true
+    },
+    {
+      "tool": "get_balance",
+      "arguments": {},
+      "code": "INVALID_ARGUMENTS",
+      "passed": true
+    },
+    {
+      "tool": "get_balance",
+      "arguments": {
+        "rpc_endpoint": "http://localhost:8546"
+      },
+      "code": "INVALID_ARGUMENTS",
+      "passed": true
+    },
+    {
+      "tool": "get_token_balance",
+      "arguments": {},
+      "code": "INVALID_ARGUMENTS",
+      "passed": true
+    },
+    {
+      "tool": "get_token_balance",
+      "arguments": {
+        "rpc_endpoint": "http://localhost:8546"
+      },
+      "code": "INVALID_ARGUMENTS",
+      "passed": true
+    },
+    {
+      "tool": "get_block",
+      "arguments": {},
+      "code": "INVALID_ARGUMENTS",
+      "passed": true
+    },
+    {
+      "tool": "get_block",
+      "arguments": {
+        "rpc_endpoint": "http://localhost:8546"
+      },
+      "code": "INVALID_ARGUMENTS",
+      "passed": true
+    },
+    {
+      "tool": "calculate_transaction_fee",
+      "arguments": {},
+      "code": "INVALID_ARGUMENTS",
+      "passed": true
+    },
+    {
+      "tool": "calculate_transaction_fee",
+      "arguments": {
+        "rpc_endpoint": "http://localhost:8546"
+      },
+      "code": "INVALID_ARGUMENTS",
+      "passed": true
+    },
+    {
+      "tool": "analyze_transaction_failure",
+      "arguments": {},
+      "code": "INVALID_ARGUMENTS",
+      "passed": true
+    },
+    {
+      "tool": "analyze_transaction_failure",
+      "arguments": {
+        "rpc_endpoint": "http://localhost:8546"
+      },
+      "code": "INVALID_ARGUMENTS",
+      "passed": true
+    },
+    {
+      "tool": "get_rejected_attempt",
+      "arguments": {},
+      "code": "INVALID_ARGUMENTS",
+      "passed": true
+    },
+    {
+      "tool": "get_rejected_attempt",
+      "arguments": {
+        "rpc_endpoint": "http://localhost:8546"
+      },
+      "code": "INVALID_ARGUMENTS",
+      "passed": true
+    }
+  ],
+  "validation_pass": 18,
+  "validation_total": 18,
+  "transport_calls": 0,
+  "reordered_facts": {
+    "expected": {
+      "0x672964b8a07d20de1febc820756375e2a4f54bb76bc0f983dfe57406bb650bfa": "SUCCESS",
+      "0xccf805ddaac2dc1c1d87197e3256033528dff986fac46bec147f16e944f91d22": "PENDING"
+    },
+    "actual_text": "Transaction: 0x672964b8a07d20de1febc820756375e2a4f54bb76bc0f983dfe57406bb650bfa\nStatus: SUCCESS\nEvidence: VERIFIED\nTransaction: 0xccf805ddaac2dc1c1d87197e3256033528dff986fac46bec147f16e944f91d22\nStatus: PENDING\nEvidence: VERIFIED",
+    "fallback": false,
+    "false_adjacent_association": false
+  },
+  "stale_pending": {
+    "expected": null,
+    "actual": null
+  },
+  "correction_alias": {
+    "expected": [
+      "0x682bce38da6e39f3d7f03e8c20fece408227efd8038f65cc0bb8a69f6a284221"
+    ],
+    "actual_prompt": "Check that transaction instead: 0x682bce38da6e39f3d7f03e8c20fece408227efd8038f65cc0bb8a69f6a284221",
+    "old_also_present": false
+  }
+}

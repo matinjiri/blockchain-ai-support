@@ -1,0 +1,2391 @@
+{
+  "counts": {
+    "scenarios": 240,
+    "fees": 200,
+    "reasons": 100
+  },
+  "reason_breakdown": {
+    "ERC20InsufficientAllowance": 15,
+    "ERC20InsufficientBalance": 15,
+    "Unauthorized": 14,
+    "InvalidInput": 14,
+    "Error": 14,
+    "ScenarioError": 14,
+    "OUT_OF_GAS": 14
+  },
+  "discrepancies": [],
+  "records": [
+    {
+      "id": "success-001",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "18046520016000"
+    },
+    {
+      "id": "success-002",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "39187582911915"
+    },
+    {
+      "id": "success-003",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "30858087858128"
+    },
+    {
+      "id": "success-004",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "26283782611269"
+    },
+    {
+      "id": "success-005",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "10911573081504"
+    },
+    {
+      "id": "success-006",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "9272735598000"
+    },
+    {
+      "id": "success-007",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "13527376201285"
+    },
+    {
+      "id": "success-008",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "10068991111904"
+    },
+    {
+      "id": "success-009",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "13500842665302"
+    },
+    {
+      "id": "success-010",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "5604803296749"
+    },
+    {
+      "id": "success-011",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "4763003364000"
+    },
+    {
+      "id": "success-012",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "6948428265825"
+    },
+    {
+      "id": "success-013",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "5172005378864"
+    },
+    {
+      "id": "success-014",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "6934799141172"
+    },
+    {
+      "id": "success-015",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "2878945127073"
+    },
+    {
+      "id": "success-016",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "2446548909000"
+    },
+    {
+      "id": "success-017",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "3569107244635"
+    },
+    {
+      "id": "success-018",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "2656635604472"
+    },
+    {
+      "id": "success-019",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "3562106558499"
+    },
+    {
+      "id": "success-020",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "1478789681778"
+    },
+    {
+      "id": "success-021",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "1256686431000"
+    },
+    {
+      "id": "success-022",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "1833296107035"
+    },
+    {
+      "id": "success-023",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "1364598876912"
+    },
+    {
+      "id": "success-024",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "1829700211095"
+    },
+    {
+      "id": "success-025",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "759590349759"
+    },
+    {
+      "id": "success-026",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "645505518000"
+    },
+    {
+      "id": "success-027",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "941684977210"
+    },
+    {
+      "id": "success-028",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "700935486480"
+    },
+    {
+      "id": "success-029",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "939837972978"
+    },
+    {
+      "id": "success-030",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "390168749259"
+    },
+    {
+      "id": "success-031",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "331568286000"
+    },
+    {
+      "id": "success-032",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "483702940550"
+    },
+    {
+      "id": "success-033",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "360040328304"
+    },
+    {
+      "id": "success-034",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "482754224457"
+    },
+    {
+      "id": "success-035",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "200412845703"
+    },
+    {
+      "id": "success-036",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "170312352000"
+    },
+    {
+      "id": "success-037",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "248457368840"
+    },
+    {
+      "id": "success-038",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "184937182856"
+    },
+    {
+      "id": "success-039",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "247970006343"
+    },
+    {
+      "id": "success-040",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "102943460277"
+    },
+    {
+      "id": "success-041",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "87482136000"
+    },
+    {
+      "id": "success-042",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "127621859090"
+    },
+    {
+      "id": "success-043",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "94994302040"
+    },
+    {
+      "id": "success-044",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "127371595959"
+    },
+    {
+      "id": "success-045",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "52877647341"
+    },
+    {
+      "id": "success-046",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "44935842000"
+    },
+    {
+      "id": "success-047",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "65553933510"
+    },
+    {
+      "id": "success-048",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "48794544648"
+    },
+    {
+      "id": "success-049",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "65425392819"
+    },
+    {
+      "id": "success-050",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "27161003268"
+    },
+    {
+      "id": "success-051",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "23081625000"
+    },
+    {
+      "id": "success-052",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "33672289640"
+    },
+    {
+      "id": "success-053",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "25063703424"
+    },
+    {
+      "id": "success-054",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "33606264393"
+    },
+    {
+      "id": "success-055",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "13951469565"
+    },
+    {
+      "id": "success-056",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "11856075000"
+    },
+    {
+      "id": "success-057",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "17296040510"
+    },
+    {
+      "id": "success-058",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "12874183712"
+    },
+    {
+      "id": "success-059",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "17262149193"
+    },
+    {
+      "id": "success-060",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "7166301093"
+    },
+    {
+      "id": "success-061",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "6090000000"
+    },
+    {
+      "id": "success-062",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "8884339010"
+    },
+    {
+      "id": "success-063",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "6612990968"
+    },
+    {
+      "id": "success-064",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "8866910511"
+    },
+    {
+      "id": "success-065",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "3681066789"
+    },
+    {
+      "id": "success-066",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "3128202000"
+    },
+    {
+      "id": "success-067",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "4563566845"
+    },
+    {
+      "id": "success-068",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "3396886016"
+    },
+    {
+      "id": "success-069",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "4554645228"
+    },
+    {
+      "id": "success-070",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "1890848610"
+    },
+    {
+      "id": "success-071",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "1606878000"
+    },
+    {
+      "id": "success-072",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "2344214840"
+    },
+    {
+      "id": "success-073",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "1744910856"
+    },
+    {
+      "id": "success-074",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "2339661915"
+    },
+    {
+      "id": "success-075",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "971333451"
+    },
+    {
+      "id": "success-076",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "825447000"
+    },
+    {
+      "id": "success-077",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "1204242010"
+    },
+    {
+      "id": "success-078",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "896403784"
+    },
+    {
+      "id": "success-079",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "1201912668"
+    },
+    {
+      "id": "success-080",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "498978144"
+    },
+    {
+      "id": "success-081",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "424053000"
+    },
+    {
+      "id": "success-082",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "618643365"
+    },
+    {
+      "id": "success-083",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "460481192"
+    },
+    {
+      "id": "success-084",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "617464620"
+    },
+    {
+      "id": "success-085",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "256344831"
+    },
+    {
+      "id": "success-086",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "217854000"
+    },
+    {
+      "id": "success-087",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "317810395"
+    },
+    {
+      "id": "success-088",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "236596064"
+    },
+    {
+      "id": "success-089",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "317260071"
+    },
+    {
+      "id": "success-090",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "131708430"
+    },
+    {
+      "id": "success-091",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "111930000"
+    },
+    {
+      "id": "success-092",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "163333330"
+    },
+    {
+      "id": "success-093",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "121602280"
+    },
+    {
+      "id": "success-094",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "163076328"
+    },
+    {
+      "id": "success-095",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "67714137"
+    },
+    {
+      "id": "success-096",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "57561000"
+    },
+    {
+      "id": "success-097",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "83976995"
+    },
+    {
+      "id": "success-098",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "62512800"
+    },
+    {
+      "id": "success-099",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "83818314"
+    },
+    {
+      "id": "success-100",
+      "status_expected": "SUCCESS",
+      "status_observed": "SUCCESS",
+      "scenario_matches": true,
+      "fee_matches": true,
+      "fee_wei": "34797843"
+    },
+    {
+      "id": "failed-001",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "ERC20InsufficientAllowance",
+      "independent_abi_arguments": [
+        "0xe7f1725e7734ce288f8367e1bb143e90bb3f0512",
+        "0",
+        "1"
+      ],
+      "fee_matches": true,
+      "fee_wei": "41944521"
+    },
+    {
+      "id": "failed-002",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "ERC20InsufficientBalance",
+      "independent_abi_arguments": [
+        "0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
+        "0",
+        "1"
+      ],
+      "fee_matches": true,
+      "fee_wei": "30996030"
+    },
+    {
+      "id": "failed-003",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "Unauthorized",
+      "independent_abi_arguments": [
+        "0x70997970c51812dc3a010c7d01b50e0d17dc79c8"
+      ],
+      "fee_matches": true,
+      "fee_wei": "23284640"
+    },
+    {
+      "id": "failed-004",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "InvalidInput",
+      "independent_abi_arguments": [
+        "0"
+      ],
+      "fee_matches": true,
+      "fee_wei": "20644600"
+    },
+    {
+      "id": "failed-005",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "Error",
+      "independent_abi_arguments": [
+        "Controlled revert"
+      ],
+      "fee_matches": true,
+      "fee_wei": "17864920"
+    },
+    {
+      "id": "failed-006",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "ScenarioError",
+      "independent_abi_arguments": [
+        "42"
+      ],
+      "fee_matches": true,
+      "fee_wei": "15842784"
+    },
+    {
+      "id": "failed-007",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "OUT_OF_GAS",
+      "independent_abi_arguments": [],
+      "fee_matches": true,
+      "fee_wei": "14014000"
+    },
+    {
+      "id": "failed-008",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "ERC20InsufficientAllowance",
+      "independent_abi_arguments": [
+        "0xe7f1725e7734ce288f8367e1bb143e90bb3f0512",
+        "0",
+        "1"
+      ],
+      "fee_matches": true,
+      "fee_wei": "16640871"
+    },
+    {
+      "id": "failed-009",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "ERC20InsufficientBalance",
+      "independent_abi_arguments": [
+        "0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
+        "0",
+        "1"
+      ],
+      "fee_matches": true,
+      "fee_wei": "12272922"
+    },
+    {
+      "id": "failed-010",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "Unauthorized",
+      "independent_abi_arguments": [
+        "0x70997970c51812dc3a010c7d01b50e0d17dc79c8"
+      ],
+      "fee_matches": true,
+      "fee_wei": "9232080"
+    },
+    {
+      "id": "failed-011",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "InvalidInput",
+      "independent_abi_arguments": [
+        "0"
+      ],
+      "fee_matches": true,
+      "fee_wei": "8175000"
+    },
+    {
+      "id": "failed-012",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "Error",
+      "independent_abi_arguments": [
+        "Controlled revert"
+      ],
+      "fee_matches": true,
+      "fee_wei": "7081396"
+    },
+    {
+      "id": "failed-013",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "ScenarioError",
+      "independent_abi_arguments": [
+        "42"
+      ],
+      "fee_matches": true,
+      "fee_wei": "6276096"
+    },
+    {
+      "id": "failed-014",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "OUT_OF_GAS",
+      "independent_abi_arguments": [],
+      "fee_matches": true,
+      "fee_wei": "5566000"
+    },
+    {
+      "id": "failed-015",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "ERC20InsufficientAllowance",
+      "independent_abi_arguments": [
+        "0xe7f1725e7734ce288f8367e1bb143e90bb3f0512",
+        "0",
+        "1"
+      ],
+      "fee_matches": true,
+      "fee_wei": "6608718"
+    },
+    {
+      "id": "failed-016",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "ERC20InsufficientBalance",
+      "independent_abi_arguments": [
+        "0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
+        "0",
+        "1"
+      ],
+      "fee_matches": true,
+      "fee_wei": "4919208"
+    },
+    {
+      "id": "failed-017",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "Unauthorized",
+      "independent_abi_arguments": [
+        "0x70997970c51812dc3a010c7d01b50e0d17dc79c8"
+      ],
+      "fee_matches": true,
+      "fee_wei": "3701440"
+    },
+    {
+      "id": "failed-018",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "InvalidInput",
+      "independent_abi_arguments": [
+        "0"
+      ],
+      "fee_matches": true,
+      "fee_wei": "3291800"
+    },
+    {
+      "id": "failed-019",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "Error",
+      "independent_abi_arguments": [
+        "Controlled revert"
+      ],
+      "fee_matches": true,
+      "fee_wei": "2884216"
+    },
+    {
+      "id": "failed-020",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "ScenarioError",
+      "independent_abi_arguments": [
+        "42"
+      ],
+      "fee_matches": true,
+      "fee_wei": "2549664"
+    },
+    {
+      "id": "failed-021",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "OUT_OF_GAS",
+      "independent_abi_arguments": [],
+      "fee_matches": true,
+      "fee_wei": "2266000"
+    },
+    {
+      "id": "failed-022",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "ERC20InsufficientAllowance",
+      "independent_abi_arguments": [
+        "0xe7f1725e7734ce288f8367e1bb143e90bb3f0512",
+        "0",
+        "1"
+      ],
+      "fee_matches": true,
+      "fee_wei": "2708979"
+    },
+    {
+      "id": "failed-023",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "ERC20InsufficientBalance",
+      "independent_abi_arguments": [
+        "0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
+        "0",
+        "1"
+      ],
+      "fee_matches": true,
+      "fee_wei": "2032938"
+    },
+    {
+      "id": "failed-024",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "Unauthorized",
+      "independent_abi_arguments": [
+        "0x70997970c51812dc3a010c7d01b50e0d17dc79c8"
+      ],
+      "fee_matches": true,
+      "fee_wei": "1549440"
+    },
+    {
+      "id": "failed-025",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "InvalidInput",
+      "independent_abi_arguments": [
+        "0"
+      ],
+      "fee_matches": true,
+      "fee_wei": "1373400"
+    },
+    {
+      "id": "failed-026",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "Error",
+      "independent_abi_arguments": [
+        "Controlled revert"
+      ],
+      "fee_matches": true,
+      "fee_wei": "1183820"
+    },
+    {
+      "id": "failed-027",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "ScenarioError",
+      "independent_abi_arguments": [
+        "42"
+      ],
+      "fee_matches": true,
+      "fee_wei": "1067808"
+    },
+    {
+      "id": "failed-028",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "OUT_OF_GAS",
+      "independent_abi_arguments": [],
+      "fee_matches": true,
+      "fee_wei": "968000"
+    },
+    {
+      "id": "failed-029",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "ERC20InsufficientAllowance",
+      "independent_abi_arguments": [
+        "0xe7f1725e7734ce288f8367e1bb143e90bb3f0512",
+        "0",
+        "1"
+      ],
+      "fee_matches": true,
+      "fee_wei": "1160991"
+    },
+    {
+      "id": "failed-030",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "ERC20InsufficientBalance",
+      "independent_abi_arguments": [
+        "0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
+        "0",
+        "1"
+      ],
+      "fee_matches": true,
+      "fee_wei": "878430"
+    },
+    {
+      "id": "failed-031",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "Unauthorized",
+      "independent_abi_arguments": [
+        "0x70997970c51812dc3a010c7d01b50e0d17dc79c8"
+      ],
+      "fee_matches": true,
+      "fee_wei": "667120"
+    },
+    {
+      "id": "failed-032",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "InvalidInput",
+      "independent_abi_arguments": [
+        "0"
+      ],
+      "fee_matches": true,
+      "fee_wei": "588600"
+    },
+    {
+      "id": "failed-033",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "Error",
+      "independent_abi_arguments": [
+        "Controlled revert"
+      ],
+      "fee_matches": true,
+      "fee_wei": "538100"
+    },
+    {
+      "id": "failed-034",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "ScenarioError",
+      "independent_abi_arguments": [
+        "42"
+      ],
+      "fee_matches": true,
+      "fee_wei": "479424"
+    },
+    {
+      "id": "failed-035",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "OUT_OF_GAS",
+      "independent_abi_arguments": [],
+      "fee_matches": true,
+      "fee_wei": "440000"
+    },
+    {
+      "id": "failed-036",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "ERC20InsufficientAllowance",
+      "independent_abi_arguments": [
+        "0xe7f1725e7734ce288f8367e1bb143e90bb3f0512",
+        "0",
+        "1"
+      ],
+      "fee_matches": true,
+      "fee_wei": "535842"
+    },
+    {
+      "id": "failed-037",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "ERC20InsufficientBalance",
+      "independent_abi_arguments": [
+        "0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
+        "0",
+        "1"
+      ],
+      "fee_matches": true,
+      "fee_wei": "426666"
+    },
+    {
+      "id": "failed-038",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "Unauthorized",
+      "independent_abi_arguments": [
+        "0x70997970c51812dc3a010c7d01b50e0d17dc79c8"
+      ],
+      "fee_matches": true,
+      "fee_wei": "344320"
+    },
+    {
+      "id": "failed-039",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "InvalidInput",
+      "independent_abi_arguments": [
+        "0"
+      ],
+      "fee_matches": true,
+      "fee_wei": "327000"
+    },
+    {
+      "id": "failed-040",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "Error",
+      "independent_abi_arguments": [
+        "Controlled revert"
+      ],
+      "fee_matches": true,
+      "fee_wei": "279812"
+    },
+    {
+      "id": "failed-041",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "ScenarioError",
+      "independent_abi_arguments": [
+        "42"
+      ],
+      "fee_matches": true,
+      "fee_wei": "261504"
+    },
+    {
+      "id": "failed-042",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "OUT_OF_GAS",
+      "independent_abi_arguments": [],
+      "fee_matches": true,
+      "fee_wei": "242000"
+    },
+    {
+      "id": "failed-043",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "ERC20InsufficientAllowance",
+      "independent_abi_arguments": [
+        "0xe7f1725e7734ce288f8367e1bb143e90bb3f0512",
+        "0",
+        "1"
+      ],
+      "fee_matches": true,
+      "fee_wei": "297690"
+    },
+    {
+      "id": "failed-044",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "ERC20InsufficientBalance",
+      "independent_abi_arguments": [
+        "0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
+        "0",
+        "1"
+      ],
+      "fee_matches": true,
+      "fee_wei": "250980"
+    },
+    {
+      "id": "failed-045",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "Unauthorized",
+      "independent_abi_arguments": [
+        "0x70997970c51812dc3a010c7d01b50e0d17dc79c8"
+      ],
+      "fee_matches": true,
+      "fee_wei": "215200"
+    },
+    {
+      "id": "failed-046",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "InvalidInput",
+      "independent_abi_arguments": [
+        "0"
+      ],
+      "fee_matches": true,
+      "fee_wei": "218000"
+    },
+    {
+      "id": "failed-047",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "Error",
+      "independent_abi_arguments": [
+        "Controlled revert"
+      ],
+      "fee_matches": true,
+      "fee_wei": "215240"
+    },
+    {
+      "id": "failed-048",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "ScenarioError",
+      "independent_abi_arguments": [
+        "42"
+      ],
+      "fee_matches": true,
+      "fee_wei": "217920"
+    },
+    {
+      "id": "failed-049",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "OUT_OF_GAS",
+      "independent_abi_arguments": [],
+      "fee_matches": true,
+      "fee_wei": "220000"
+    },
+    {
+      "id": "failed-050",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "ERC20InsufficientAllowance",
+      "independent_abi_arguments": [
+        "0xe7f1725e7734ce288f8367e1bb143e90bb3f0512",
+        "0",
+        "1"
+      ],
+      "fee_matches": true,
+      "fee_wei": "297690"
+    },
+    {
+      "id": "failed-051",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "ERC20InsufficientBalance",
+      "independent_abi_arguments": [
+        "0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
+        "0",
+        "1"
+      ],
+      "fee_matches": true,
+      "fee_wei": "250980"
+    },
+    {
+      "id": "failed-052",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "Unauthorized",
+      "independent_abi_arguments": [
+        "0x70997970c51812dc3a010c7d01b50e0d17dc79c8"
+      ],
+      "fee_matches": true,
+      "fee_wei": "215200"
+    },
+    {
+      "id": "failed-053",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "InvalidInput",
+      "independent_abi_arguments": [
+        "0"
+      ],
+      "fee_matches": true,
+      "fee_wei": "218000"
+    },
+    {
+      "id": "failed-054",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "Error",
+      "independent_abi_arguments": [
+        "Controlled revert"
+      ],
+      "fee_matches": true,
+      "fee_wei": "215240"
+    },
+    {
+      "id": "failed-055",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "ScenarioError",
+      "independent_abi_arguments": [
+        "42"
+      ],
+      "fee_matches": true,
+      "fee_wei": "217920"
+    },
+    {
+      "id": "failed-056",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "OUT_OF_GAS",
+      "independent_abi_arguments": [],
+      "fee_matches": true,
+      "fee_wei": "220000"
+    },
+    {
+      "id": "failed-057",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "ERC20InsufficientAllowance",
+      "independent_abi_arguments": [
+        "0xe7f1725e7734ce288f8367e1bb143e90bb3f0512",
+        "0",
+        "1"
+      ],
+      "fee_matches": true,
+      "fee_wei": "297690"
+    },
+    {
+      "id": "failed-058",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "ERC20InsufficientBalance",
+      "independent_abi_arguments": [
+        "0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
+        "0",
+        "1"
+      ],
+      "fee_matches": true,
+      "fee_wei": "250980"
+    },
+    {
+      "id": "failed-059",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "Unauthorized",
+      "independent_abi_arguments": [
+        "0x70997970c51812dc3a010c7d01b50e0d17dc79c8"
+      ],
+      "fee_matches": true,
+      "fee_wei": "215200"
+    },
+    {
+      "id": "failed-060",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "InvalidInput",
+      "independent_abi_arguments": [
+        "0"
+      ],
+      "fee_matches": true,
+      "fee_wei": "218000"
+    },
+    {
+      "id": "failed-061",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "Error",
+      "independent_abi_arguments": [
+        "Controlled revert"
+      ],
+      "fee_matches": true,
+      "fee_wei": "215240"
+    },
+    {
+      "id": "failed-062",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "ScenarioError",
+      "independent_abi_arguments": [
+        "42"
+      ],
+      "fee_matches": true,
+      "fee_wei": "217920"
+    },
+    {
+      "id": "failed-063",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "OUT_OF_GAS",
+      "independent_abi_arguments": [],
+      "fee_matches": true,
+      "fee_wei": "220000"
+    },
+    {
+      "id": "failed-064",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "ERC20InsufficientAllowance",
+      "independent_abi_arguments": [
+        "0xe7f1725e7734ce288f8367e1bb143e90bb3f0512",
+        "0",
+        "1"
+      ],
+      "fee_matches": true,
+      "fee_wei": "297690"
+    },
+    {
+      "id": "failed-065",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "ERC20InsufficientBalance",
+      "independent_abi_arguments": [
+        "0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
+        "0",
+        "1"
+      ],
+      "fee_matches": true,
+      "fee_wei": "250980"
+    },
+    {
+      "id": "failed-066",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "Unauthorized",
+      "independent_abi_arguments": [
+        "0x70997970c51812dc3a010c7d01b50e0d17dc79c8"
+      ],
+      "fee_matches": true,
+      "fee_wei": "215200"
+    },
+    {
+      "id": "failed-067",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "InvalidInput",
+      "independent_abi_arguments": [
+        "0"
+      ],
+      "fee_matches": true,
+      "fee_wei": "218000"
+    },
+    {
+      "id": "failed-068",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "Error",
+      "independent_abi_arguments": [
+        "Controlled revert"
+      ],
+      "fee_matches": true,
+      "fee_wei": "215240"
+    },
+    {
+      "id": "failed-069",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "ScenarioError",
+      "independent_abi_arguments": [
+        "42"
+      ],
+      "fee_matches": true,
+      "fee_wei": "217920"
+    },
+    {
+      "id": "failed-070",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "OUT_OF_GAS",
+      "independent_abi_arguments": [],
+      "fee_matches": true,
+      "fee_wei": "220000"
+    },
+    {
+      "id": "failed-071",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "ERC20InsufficientAllowance",
+      "independent_abi_arguments": [
+        "0xe7f1725e7734ce288f8367e1bb143e90bb3f0512",
+        "0",
+        "1"
+      ],
+      "fee_matches": true,
+      "fee_wei": "297690"
+    },
+    {
+      "id": "failed-072",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "ERC20InsufficientBalance",
+      "independent_abi_arguments": [
+        "0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
+        "0",
+        "1"
+      ],
+      "fee_matches": true,
+      "fee_wei": "250980"
+    },
+    {
+      "id": "failed-073",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "Unauthorized",
+      "independent_abi_arguments": [
+        "0x70997970c51812dc3a010c7d01b50e0d17dc79c8"
+      ],
+      "fee_matches": true,
+      "fee_wei": "215200"
+    },
+    {
+      "id": "failed-074",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "InvalidInput",
+      "independent_abi_arguments": [
+        "0"
+      ],
+      "fee_matches": true,
+      "fee_wei": "218000"
+    },
+    {
+      "id": "failed-075",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "Error",
+      "independent_abi_arguments": [
+        "Controlled revert"
+      ],
+      "fee_matches": true,
+      "fee_wei": "215240"
+    },
+    {
+      "id": "failed-076",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "ScenarioError",
+      "independent_abi_arguments": [
+        "42"
+      ],
+      "fee_matches": true,
+      "fee_wei": "217920"
+    },
+    {
+      "id": "failed-077",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "OUT_OF_GAS",
+      "independent_abi_arguments": [],
+      "fee_matches": true,
+      "fee_wei": "220000"
+    },
+    {
+      "id": "failed-078",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "ERC20InsufficientAllowance",
+      "independent_abi_arguments": [
+        "0xe7f1725e7734ce288f8367e1bb143e90bb3f0512",
+        "0",
+        "1"
+      ],
+      "fee_matches": true,
+      "fee_wei": "297690"
+    },
+    {
+      "id": "failed-079",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "ERC20InsufficientBalance",
+      "independent_abi_arguments": [
+        "0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
+        "0",
+        "1"
+      ],
+      "fee_matches": true,
+      "fee_wei": "250980"
+    },
+    {
+      "id": "failed-080",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "Unauthorized",
+      "independent_abi_arguments": [
+        "0x70997970c51812dc3a010c7d01b50e0d17dc79c8"
+      ],
+      "fee_matches": true,
+      "fee_wei": "215200"
+    },
+    {
+      "id": "failed-081",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "InvalidInput",
+      "independent_abi_arguments": [
+        "0"
+      ],
+      "fee_matches": true,
+      "fee_wei": "218000"
+    },
+    {
+      "id": "failed-082",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "Error",
+      "independent_abi_arguments": [
+        "Controlled revert"
+      ],
+      "fee_matches": true,
+      "fee_wei": "215240"
+    },
+    {
+      "id": "failed-083",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "ScenarioError",
+      "independent_abi_arguments": [
+        "42"
+      ],
+      "fee_matches": true,
+      "fee_wei": "217920"
+    },
+    {
+      "id": "failed-084",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "OUT_OF_GAS",
+      "independent_abi_arguments": [],
+      "fee_matches": true,
+      "fee_wei": "220000"
+    },
+    {
+      "id": "failed-085",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "ERC20InsufficientAllowance",
+      "independent_abi_arguments": [
+        "0xe7f1725e7734ce288f8367e1bb143e90bb3f0512",
+        "0",
+        "1"
+      ],
+      "fee_matches": true,
+      "fee_wei": "297690"
+    },
+    {
+      "id": "failed-086",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "ERC20InsufficientBalance",
+      "independent_abi_arguments": [
+        "0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
+        "0",
+        "1"
+      ],
+      "fee_matches": true,
+      "fee_wei": "250980"
+    },
+    {
+      "id": "failed-087",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "Unauthorized",
+      "independent_abi_arguments": [
+        "0x70997970c51812dc3a010c7d01b50e0d17dc79c8"
+      ],
+      "fee_matches": true,
+      "fee_wei": "215200"
+    },
+    {
+      "id": "failed-088",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "InvalidInput",
+      "independent_abi_arguments": [
+        "0"
+      ],
+      "fee_matches": true,
+      "fee_wei": "218000"
+    },
+    {
+      "id": "failed-089",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "Error",
+      "independent_abi_arguments": [
+        "Controlled revert"
+      ],
+      "fee_matches": true,
+      "fee_wei": "215240"
+    },
+    {
+      "id": "failed-090",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "ScenarioError",
+      "independent_abi_arguments": [
+        "42"
+      ],
+      "fee_matches": true,
+      "fee_wei": "217920"
+    },
+    {
+      "id": "failed-091",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "OUT_OF_GAS",
+      "independent_abi_arguments": [],
+      "fee_matches": true,
+      "fee_wei": "220000"
+    },
+    {
+      "id": "failed-092",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "ERC20InsufficientAllowance",
+      "independent_abi_arguments": [
+        "0xe7f1725e7734ce288f8367e1bb143e90bb3f0512",
+        "0",
+        "1"
+      ],
+      "fee_matches": true,
+      "fee_wei": "297690"
+    },
+    {
+      "id": "failed-093",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "ERC20InsufficientBalance",
+      "independent_abi_arguments": [
+        "0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
+        "0",
+        "1"
+      ],
+      "fee_matches": true,
+      "fee_wei": "250980"
+    },
+    {
+      "id": "failed-094",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "Unauthorized",
+      "independent_abi_arguments": [
+        "0x70997970c51812dc3a010c7d01b50e0d17dc79c8"
+      ],
+      "fee_matches": true,
+      "fee_wei": "215200"
+    },
+    {
+      "id": "failed-095",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "InvalidInput",
+      "independent_abi_arguments": [
+        "0"
+      ],
+      "fee_matches": true,
+      "fee_wei": "218000"
+    },
+    {
+      "id": "failed-096",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "Error",
+      "independent_abi_arguments": [
+        "Controlled revert"
+      ],
+      "fee_matches": true,
+      "fee_wei": "215240"
+    },
+    {
+      "id": "failed-097",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "ScenarioError",
+      "independent_abi_arguments": [
+        "42"
+      ],
+      "fee_matches": true,
+      "fee_wei": "217920"
+    },
+    {
+      "id": "failed-098",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "OUT_OF_GAS",
+      "independent_abi_arguments": [],
+      "fee_matches": true,
+      "fee_wei": "220000"
+    },
+    {
+      "id": "failed-099",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "ERC20InsufficientAllowance",
+      "independent_abi_arguments": [
+        "0xe7f1725e7734ce288f8367e1bb143e90bb3f0512",
+        "0",
+        "1"
+      ],
+      "fee_matches": true,
+      "fee_wei": "297690"
+    },
+    {
+      "id": "failed-100",
+      "status_expected": "FAILED",
+      "status_observed": "FAILED",
+      "scenario_matches": true,
+      "reason_matches": true,
+      "independent_reason": "ERC20InsufficientBalance",
+      "independent_abi_arguments": [
+        "0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
+        "0",
+        "1"
+      ],
+      "fee_matches": true,
+      "fee_wei": "250980"
+    },
+    {
+      "id": "pending-001",
+      "status_expected": "PENDING",
+      "status_observed": "PENDING",
+      "scenario_matches": true
+    },
+    {
+      "id": "pending-002",
+      "status_expected": "PENDING",
+      "status_observed": "PENDING",
+      "scenario_matches": true
+    },
+    {
+      "id": "pending-003",
+      "status_expected": "PENDING",
+      "status_observed": "PENDING",
+      "scenario_matches": true
+    },
+    {
+      "id": "pending-004",
+      "status_expected": "PENDING",
+      "status_observed": "PENDING",
+      "scenario_matches": true
+    },
+    {
+      "id": "pending-005",
+      "status_expected": "PENDING",
+      "status_observed": "PENDING",
+      "scenario_matches": true
+    },
+    {
+      "id": "pending-006",
+      "status_expected": "PENDING",
+      "status_observed": "PENDING",
+      "scenario_matches": true
+    },
+    {
+      "id": "pending-007",
+      "status_expected": "PENDING",
+      "status_observed": "PENDING",
+      "scenario_matches": true
+    },
+    {
+      "id": "pending-008",
+      "status_expected": "PENDING",
+      "status_observed": "PENDING",
+      "scenario_matches": true
+    },
+    {
+      "id": "pending-009",
+      "status_expected": "PENDING",
+      "status_observed": "PENDING",
+      "scenario_matches": true
+    },
+    {
+      "id": "pending-010",
+      "status_expected": "PENDING",
+      "status_observed": "PENDING",
+      "scenario_matches": true
+    },
+    {
+      "id": "pending-011",
+      "status_expected": "PENDING",
+      "status_observed": "PENDING",
+      "scenario_matches": true
+    },
+    {
+      "id": "pending-012",
+      "status_expected": "PENDING",
+      "status_observed": "PENDING",
+      "scenario_matches": true
+    },
+    {
+      "id": "pending-013",
+      "status_expected": "PENDING",
+      "status_observed": "PENDING",
+      "scenario_matches": true
+    },
+    {
+      "id": "pending-014",
+      "status_expected": "PENDING",
+      "status_observed": "PENDING",
+      "scenario_matches": true
+    },
+    {
+      "id": "pending-015",
+      "status_expected": "PENDING",
+      "status_observed": "PENDING",
+      "scenario_matches": true
+    },
+    {
+      "id": "pending-016",
+      "status_expected": "PENDING",
+      "status_observed": "PENDING",
+      "scenario_matches": true
+    },
+    {
+      "id": "pending-017",
+      "status_expected": "PENDING",
+      "status_observed": "PENDING",
+      "scenario_matches": true
+    },
+    {
+      "id": "pending-018",
+      "status_expected": "PENDING",
+      "status_observed": "PENDING",
+      "scenario_matches": true
+    },
+    {
+      "id": "pending-019",
+      "status_expected": "PENDING",
+      "status_observed": "PENDING",
+      "scenario_matches": true
+    },
+    {
+      "id": "pending-020",
+      "status_expected": "PENDING",
+      "status_observed": "PENDING",
+      "scenario_matches": true
+    },
+    {
+      "id": "rejected-001",
+      "status_expected": "REJECTED",
+      "status_observed": "REJECTED",
+      "scenario_matches": true
+    },
+    {
+      "id": "rejected-002",
+      "status_expected": "REJECTED",
+      "status_observed": "REJECTED",
+      "scenario_matches": true
+    },
+    {
+      "id": "rejected-003",
+      "status_expected": "REJECTED",
+      "status_observed": "REJECTED",
+      "scenario_matches": true
+    },
+    {
+      "id": "rejected-004",
+      "status_expected": "REJECTED",
+      "status_observed": "REJECTED",
+      "scenario_matches": true
+    },
+    {
+      "id": "rejected-005",
+      "status_expected": "REJECTED",
+      "status_observed": "REJECTED",
+      "scenario_matches": true
+    },
+    {
+      "id": "rejected-006",
+      "status_expected": "REJECTED",
+      "status_observed": "REJECTED",
+      "scenario_matches": true
+    },
+    {
+      "id": "rejected-007",
+      "status_expected": "REJECTED",
+      "status_observed": "REJECTED",
+      "scenario_matches": true
+    },
+    {
+      "id": "rejected-008",
+      "status_expected": "REJECTED",
+      "status_observed": "REJECTED",
+      "scenario_matches": true
+    },
+    {
+      "id": "rejected-009",
+      "status_expected": "REJECTED",
+      "status_observed": "REJECTED",
+      "scenario_matches": true
+    },
+    {
+      "id": "rejected-010",
+      "status_expected": "REJECTED",
+      "status_observed": "REJECTED",
+      "scenario_matches": true
+    },
+    {
+      "id": "rejected-011",
+      "status_expected": "REJECTED",
+      "status_observed": "REJECTED",
+      "scenario_matches": true
+    },
+    {
+      "id": "rejected-012",
+      "status_expected": "REJECTED",
+      "status_observed": "REJECTED",
+      "scenario_matches": true
+    },
+    {
+      "id": "rejected-013",
+      "status_expected": "REJECTED",
+      "status_observed": "REJECTED",
+      "scenario_matches": true
+    },
+    {
+      "id": "rejected-014",
+      "status_expected": "REJECTED",
+      "status_observed": "REJECTED",
+      "scenario_matches": true
+    },
+    {
+      "id": "rejected-015",
+      "status_expected": "REJECTED",
+      "status_observed": "REJECTED",
+      "scenario_matches": true
+    },
+    {
+      "id": "rejected-016",
+      "status_expected": "REJECTED",
+      "status_observed": "REJECTED",
+      "scenario_matches": true
+    },
+    {
+      "id": "rejected-017",
+      "status_expected": "REJECTED",
+      "status_observed": "REJECTED",
+      "scenario_matches": true
+    },
+    {
+      "id": "rejected-018",
+      "status_expected": "REJECTED",
+      "status_observed": "REJECTED",
+      "scenario_matches": true
+    },
+    {
+      "id": "rejected-019",
+      "status_expected": "REJECTED",
+      "status_observed": "REJECTED",
+      "scenario_matches": true
+    },
+    {
+      "id": "rejected-020",
+      "status_expected": "REJECTED",
+      "status_observed": "REJECTED",
+      "scenario_matches": true
+    }
+  ]
+}

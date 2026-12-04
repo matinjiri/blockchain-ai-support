@@ -1,0 +1,132 @@
+{
+  "tests": {
+    "lookupAndRpc": 19,
+    "failed": 0,
+    "passed": 34,
+    "contractAndParent": 15
+  },
+  "findings": {
+    "F05": "RESOLVED",
+    "F04": "RESOLVED",
+    "F03": "RESOLVED",
+    "F07": "RESOLVED",
+    "F02": "RESOLVED",
+    "F06": "RESOLVED",
+    "F01": "RESOLVED"
+  },
+  "checksums": {
+    "original": "338cf9b832e78fc0e547fd62081581fc3b57276369435d55dec9d11b41011b10",
+    "run1": "b4e46b7b4d32099e4ed7435d984c01f0551fef3d8730b1d21afd2689ccf9a50b",
+    "run2": "0e614d13713d0cc0794f132dfda69fe647f9e6141451ec2966fb10d34f1e9780"
+  },
+  "freshRuns": {
+    "results": [
+      {
+        "run": 1,
+        "node": {
+          "endpoint": "http://127.0.0.1:8546",
+          "pid": 22772,
+          "chainId": 31337,
+          "client": "HardhatNetwork/3.0.15/@nomicfoundation/edr/0.3.8"
+        },
+        "runId": "ad594503-3627-4662-b7e4-45e52237fdac",
+        "verification": {
+          "verified": {
+            "SUCCESS": 100,
+            "FAILED": 100,
+            "PENDING": 20,
+            "REJECTED": 20
+          },
+          "minedIncludingDeployments": 202,
+          "lookupChecks": [
+            "NOT_FOUND",
+            "RPC_ERROR"
+          ],
+          "failureReasons": {
+            "ERC20InsufficientAllowance": 15,
+            "ERC20InsufficientBalance": 15,
+            "Unauthorized": 14,
+            "InvalidInput": 14,
+            "Error": 14,
+            "ScenarioError": 14,
+            "OUT_OF_GAS": 14
+          },
+          "correlatedRejections": 20,
+          "historicalRejections": 0,
+          "latestBlock": 202
+        },
+        "replayed": 20,
+        "chainUnchangedByVerificationAndReplay": true,
+        "sha256": "b4e46b7b4d32099e4ed7435d984c01f0551fef3d8730b1d21afd2689ccf9a50b"
+      },
+      {
+        "run": 2,
+        "node": {
+          "endpoint": "http://127.0.0.1:8546",
+          "pid": 13428,
+          "chainId": 31337,
+          "client": "HardhatNetwork/3.0.15/@nomicfoundation/edr/0.3.8"
+        },
+        "runId": "518d8aa8-8b6f-4bd9-b068-ee96511f8106",
+        "verification": {
+          "verified": {
+            "SUCCESS": 100,
+            "FAILED": 100,
+            "PENDING": 20,
+            "REJECTED": 20
+          },
+          "minedIncludingDeployments": 202,
+          "lookupChecks": [
+            "NOT_FOUND",
+            "RPC_ERROR"
+          ],
+          "failureReasons": {
+            "ERC20InsufficientAllowance": 15,
+            "ERC20InsufficientBalance": 15,
+            "Unauthorized": 14,
+            "InvalidInput": 14,
+            "Error": 14,
+            "ScenarioError": 14,
+            "OUT_OF_GAS": 14
+          },
+          "correlatedRejections": 20,
+          "historicalRejections": 0,
+          "latestBlock": 202
+        },
+        "replayed": 20,
+        "chainUnchangedByVerificationAndReplay": true,
+        "sha256": "0e614d13713d0cc0794f132dfda69fe647f9e6141451ec2966fb10d34f1e9780"
+      }
+    ],
+    "deterministicRecordsCompared": 240,
+    "excludedFromComparison": [
+      "timestamps",
+      "block hashes",
+      "run IDs"
+    ]
+  },
+  "protected": {
+    "unchanged": true,
+    "height": 202,
+    "mined": 202,
+    "pending": 20,
+    "datasetSha256": "338cf9b832e78fc0e547fd62081581fc3b57276369435d55dec9d11b41011b10",
+    "rdBeforeAfterMatch": true,
+    "lockSha256": "aec5541eeb27cf2b2f7ab811621a5ad39a7363fb28b3d84b08cfe7d0216cb6ad",
+    "versions": {
+      "@nomicfoundation/edr": "0.12.0-next.14",
+      "@nomicfoundation/edr-win32-x64-msvc": "0.12.0-next.14"
+    },
+    "rpcClient": "HardhatNetwork/3.0.15/@nomicfoundation/edr/0.3.8"
+  },
+  "authorizationMutation": {
+    "contract": "TransactionScenarios",
+    "mutation": "remove pull caller check",
+    "test": "unauthorized pull cannot spend an approved funded source",
+    "exitCode": 1,
+    "observedOutcome": "SUCCESS",
+    "expectedOutcome": "FAILED",
+    "detected": true
+  },
+  "recommendation": "RECOMMENDED_FOR_APPROVAL"
+}

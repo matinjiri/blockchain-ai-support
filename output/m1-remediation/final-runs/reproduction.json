@@ -1,0 +1,86 @@
+{
+  "results": [
+    {
+      "run": 1,
+      "node": {
+        "endpoint": "http://127.0.0.1:8546",
+        "pid": 22772,
+        "chainId": 31337,
+        "client": "HardhatNetwork/3.0.15/@nomicfoundation/edr/0.3.8"
+      },
+      "runId": "ad594503-3627-4662-b7e4-45e52237fdac",
+      "verification": {
+        "verified": {
+          "SUCCESS": 100,
+          "FAILED": 100,
+          "PENDING": 20,
+          "REJECTED": 20
+        },
+        "minedIncludingDeployments": 202,
+        "lookupChecks": [
+          "NOT_FOUND",
+          "RPC_ERROR"
+        ],
+        "failureReasons": {
+          "ERC20InsufficientAllowance": 15,
+          "ERC20InsufficientBalance": 15,
+          "Unauthorized": 14,
+          "InvalidInput": 14,
+          "Error": 14,
+          "ScenarioError": 14,
+          "OUT_OF_GAS": 14
+        },
+        "correlatedRejections": 20,
+        "historicalRejections": 0,
+        "latestBlock": 202
+      },
+      "replayed": 20,
+      "chainUnchangedByVerificationAndReplay": true,
+      "sha256": "b4e46b7b4d32099e4ed7435d984c01f0551fef3d8730b1d21afd2689ccf9a50b"
+    },
+    {
+      "run": 2,
+      "node": {
+        "endpoint": "http://127.0.0.1:8546",
+        "pid": 13428,
+        "chainId": 31337,
+        "client": "HardhatNetwork/3.0.15/@nomicfoundation/edr/0.3.8"
+      },
+      "runId": "518d8aa8-8b6f-4bd9-b068-ee96511f8106",
+      "verification": {
+        "verified": {
+          "SUCCESS": 100,
+          "FAILED": 100,
+          "PENDING": 20,
+          "REJECTED": 20
+        },
+        "minedIncludingDeployments": 202,
+        "lookupChecks": [
+          "NOT_FOUND",
+          "RPC_ERROR"
+        ],
+        "failureReasons": {
+          "ERC20InsufficientAllowance": 15,
+          "ERC20InsufficientBalance": 15,
+          "Unauthorized": 14,
+          "InvalidInput": 14,
+          "Error": 14,
+          "ScenarioError": 14,
+          "OUT_OF_GAS": 14
+        },
+        "correlatedRejections": 20,
+        "historicalRejections": 0,
+        "latestBlock": 202
+      },
+      "replayed": 20,
+      "chainUnchangedByVerificationAndReplay": true,
+      "sha256": "0e614d13713d0cc0794f132dfda69fe647f9e6141451ec2966fb10d34f1e9780"
+    }
+  ],
+  "deterministicRecordsCompared": 240,
+  "excludedFromComparison": [
+    "timestamps",
+    "block hashes",
+    "run IDs"
+  ]
+}

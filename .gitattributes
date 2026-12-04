@@ -1,0 +1,3 @@
+# Frozen datasets and recorded evidence must survive checkout byte-for-byte.
+output/** -text
+package-lock.json -text

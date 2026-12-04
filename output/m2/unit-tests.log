@@ -1,0 +1,17 @@
+test_composition_with_unsupported_addition_uses_fallback (test_core.AgentTest.test_composition_with_unsupported_addition_uses_fallback) ... ok
+test_injection_and_invented_hash (test_core.AgentTest.test_injection_and_invented_hash) ... ok
+test_non_integer_and_negative_blocks_do_not_reach_rpc (test_core.AgentTest.test_non_integer_and_negative_blocks_do_not_reach_rpc) ... ok
+test_reference_and_missing_followup (test_core.AgentTest.test_reference_and_missing_followup) ... ok
+test_classification (test_core.ToolsTest.test_classification) ... ok
+test_exact_units (test_core.ToolsTest.test_exact_units) ... ok
+test_gas_used_alone_does_not_prove_failure_cause (test_core.ToolsTest.test_gas_used_alone_does_not_prove_failure_cause) ... ok
+test_invalid_inputs_never_execute_rpc (test_core.ToolsTest.test_invalid_inputs_never_execute_rpc) ... ok
+test_rejection_without_run_never_creates_hash (test_core.ToolsTest.test_rejection_without_run_never_creates_hash) ... ok
+test_rpc_allowlist_and_endpoint (test_core.ToolsTest.test_rpc_allowlist_and_endpoint) ... ok
+test_transport_failure_is_rpc_error (test_core.ToolsTest.test_transport_failure_is_rpc_error) ... ok
+test_wrong_chain_stops_lookup (test_core.ToolsTest.test_wrong_chain_stops_lookup) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.014s
+
+OK

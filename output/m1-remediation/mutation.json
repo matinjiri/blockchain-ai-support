@@ -1,0 +1,9 @@
+{
+  "contract": "TransactionScenarios",
+  "mutation": "remove pull caller check",
+  "test": "unauthorized pull cannot spend an approved funded source",
+  "exitCode": 1,
+  "observedOutcome": "SUCCESS",
+  "expectedOutcome": "FAILED",
+  "detected": true
+}

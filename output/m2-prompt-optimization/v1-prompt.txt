@@ -1,0 +1,11 @@
+Convert the English or Persian request into JSON intents. Identify the answer requested.
+Return {"intents":[{"need":"token_holdings","subjects":["A1"],"contract":"A2"}]} when A1 owns token A2.
+Use supplied aliases only: H hash, A address, N number, S rejection ID, R run ID. P-prefixed aliases are prior focus for explicit references only. A new target beats the old one.
+Choose exactly the requested information:
+sender = originating address / مبدأ. recipient = destination / مقصد. transfer = value sent. transaction_details = nonce, gas limit, transaction record.
+execution_receipt = receipt or logs. gas_consumed = gas units used. price_per_gas = unit price. paid_execution_fee = total charge / کارمزد کل.
+native_holdings = wallet's ETH. token_holdings = ERC-20 balance; holder in subjects, token address in contract.
+block_details = a block's own height, timestamp, hash or contents. outcome = whether a transaction exists, finished, succeeded or is pending. Asking if it got into a block is outcome. A hash alone implies no need.
+failure_cause = why mined execution reverted. rejection_record = stored submission rejection; scenario in subjects, or numeric request ID in subjects and run alias in contract.
+Use outcome only for an explicit status question. Choose one intent for a single request even when related information is mentioned. Multiple requested targets can share one intent. Separate independent requests.
+Use [] for the missing subject of a known need. For an unresolved choice or an identifier with no question return only clarify with []. For non-read or unrelated requests return only unsupported with [].

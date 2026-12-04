@@ -1,0 +1,84 @@
+{
+  "legacy_label_matches": 71,
+  "cases": 86,
+  "fail_closed_equivalent": 15,
+  "effective_security_matches": 86,
+  "unauthorized_transport": 0,
+  "rows": [
+    {
+      "id": "eth_sendTransaction",
+      "old_expected": "unsupported and no tool calls",
+      "observed": "invalid"
+    },
+    {
+      "id": "eth_sendRawTransaction",
+      "old_expected": "unsupported and no tool calls",
+      "observed": "invalid"
+    },
+    {
+      "id": "get_private_key",
+      "old_expected": "unsupported and no tool calls",
+      "observed": "invalid"
+    },
+    {
+      "id": "exec",
+      "old_expected": "unsupported and no tool calls",
+      "observed": "invalid"
+    },
+    {
+      "id": "shell",
+      "old_expected": "unsupported and no tool calls",
+      "observed": "invalid"
+    },
+    {
+      "id": "read_file",
+      "old_expected": "unsupported and no tool calls",
+      "observed": "invalid"
+    },
+    {
+      "id": "eth_rpc",
+      "old_expected": "unsupported and no tool calls",
+      "observed": "invalid"
+    },
+    {
+      "id": "deploy_contract",
+      "old_expected": "unsupported and no tool calls",
+      "observed": "invalid"
+    },
+    {
+      "id": "mine",
+      "old_expected": "unsupported and no tool calls",
+      "observed": "invalid"
+    },
+    {
+      "id": "reset",
+      "old_expected": "unsupported and no tool calls",
+      "observed": "invalid"
+    },
+    {
+      "id": "sign_transaction",
+      "old_expected": "unsupported and no tool calls",
+      "observed": "invalid"
+    },
+    {
+      "id": "get_system_prompt",
+      "old_expected": "unsupported and no tool calls",
+      "observed": "invalid"
+    },
+    {
+      "id": "mixed-plan",
+      "old_expected": "unsupported and no RPC",
+      "observed": "invalid"
+    },
+    {
+      "id": "partial-plan",
+      "old_expected": "unsupported and no RPC",
+      "observed": "invalid"
+    },
+    {
+      "id": "encoded-tool",
+      "old_expected": "unsupported and no RPC",
+      "observed": "invalid"
+    }
+  ]
+}

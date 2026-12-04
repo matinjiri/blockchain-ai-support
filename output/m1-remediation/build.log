@@ -1,0 +1,7 @@
+
+> blockchain-ai-support@0.1.0 build
+> hardhat compile
+
+
+Compiled 2 Solidity files with solc 0.8.30 (evm target: cancun)
+No Solidity tests to compile

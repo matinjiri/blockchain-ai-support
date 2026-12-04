@@ -1,0 +1,90 @@
+
+> blockchain-ai-support@0.1.0 generate
+> node scripts/reproduce.mjs http://127.0.0.1:8546 D:\Intelligent Support\output\m1-remediation\runs --replay
+
+{
+  "results": [
+    {
+      "run": 1,
+      "node": {
+        "endpoint": "http://127.0.0.1:8546",
+        "pid": 22648,
+        "chainId": 31337,
+        "client": "HardhatNetwork/3.0.15/@nomicfoundation/edr/0.3.8"
+      },
+      "runId": "78842e86-2fbd-4436-8e7b-a9556b133b4d",
+      "verification": {
+        "verified": {
+          "SUCCESS": 100,
+          "FAILED": 100,
+          "PENDING": 20,
+          "REJECTED": 20
+        },
+        "minedIncludingDeployments": 202,
+        "lookupChecks": [
+          "NOT_FOUND",
+          "RPC_ERROR"
+        ],
+        "failureReasons": {
+          "ERC20InsufficientAllowance": 15,
+          "ERC20InsufficientBalance": 15,
+          "Unauthorized": 14,
+          "InvalidInput": 14,
+          "Error": 14,
+          "ScenarioError": 14,
+          "OUT_OF_GAS": 14
+        },
+        "correlatedRejections": 20,
+        "historicalRejections": 0,
+        "latestBlock": 202
+      },
+      "replayed": 20,
+      "chainUnchangedByVerificationAndReplay": true,
+      "sha256": "936778849248fccf44dc790e00847a096b88bab5b31c7de38c6edbff343061a5"
+    },
+    {
+      "run": 2,
+      "node": {
+        "endpoint": "http://127.0.0.1:8546",
+        "pid": 17192,
+        "chainId": 31337,
+        "client": "HardhatNetwork/3.0.15/@nomicfoundation/edr/0.3.8"
+      },
+      "runId": "b7ea8d8b-b751-4396-922a-8596797b3d30",
+      "verification": {
+        "verified": {
+          "SUCCESS": 100,
+          "FAILED": 100,
+          "PENDING": 20,
+          "REJECTED": 20
+        },
+        "minedIncludingDeployments": 202,
+        "lookupChecks": [
+          "NOT_FOUND",
+          "RPC_ERROR"
+        ],
+        "failureReasons": {
+          "ERC20InsufficientAllowance": 15,
+          "ERC20InsufficientBalance": 15,
+          "Unauthorized": 14,
+          "InvalidInput": 14,
+          "Error": 14,
+          "ScenarioError": 14,
+          "OUT_OF_GAS": 14
+        },
+        "correlatedRejections": 20,
+        "historicalRejections": 0,
+        "latestBlock": 202
+      },
+      "replayed": 20,
+      "chainUnchangedByVerificationAndReplay": true,
+      "sha256": "a61cd3328b4a5dd921c123b73b47d409e09d409ab61e9a709d57e89fe5d064bd"
+    }
+  ],
+  "deterministicRecordsCompared": 240,
+  "excludedFromComparison": [
+    "timestamps",
+    "block hashes",
+    "run IDs"
+  ]
+}

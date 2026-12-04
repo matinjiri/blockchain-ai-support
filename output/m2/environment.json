@@ -1,0 +1,27 @@
+{
+  "python": "Python 3.13.2",
+  "ollama": "0.40.19",
+  "model": {
+    "name": "qwen2.5:3b",
+    "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+    "capabilities": [
+      "completion",
+      "tools"
+    ],
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "qwen2",
+      "families": [
+        "qwen2"
+      ],
+      "parameter_size": "3.1B",
+      "quantization_level": "Q4_K_M",
+      "context_length": 32768,
+      "embedding_length": 2048,
+      "runner": "ggml"
+    }
+  },
+  "gpu": "NVIDIA GeForce RTX 3050 Ti Laptop GPU, 4096 MiB",
+  "memoryBytes": 16889196544
+}

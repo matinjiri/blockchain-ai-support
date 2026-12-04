@@ -1,0 +1,180 @@
+
+> blockchain-ai-support@0.1.0 test
+> node --test
+
+TAP version 13
+# Subtest: contracts on an owned disposable Hardhat node
+    # Subtest: deployment initializes ERC-20 supply and scenario immutables
+    ok 1 - deployment initializes ERC-20 supply and scenario immutables
+      ---
+      duration_ms: 41.1691
+      ...
+    # Subtest: ETH transfer debits value and actual fee and credits recipient
+    ok 2 - ETH transfer debits value and actual fee and credits recipient
+      ---
+      duration_ms: 27.3429
+      ...
+    # Subtest: ERC-20 transfer changes both balances and emits Transfer
+    ok 3 - ERC-20 transfer changes both balances and emits Transfer
+      ---
+      duration_ms: 23.3418
+      ...
+    # Subtest: approval changes allowance only and emits Approval
+    ok 4 - approval changes allowance only and emits Approval
+      ---
+      duration_ms: 22.7491
+      ...
+    # Subtest: unauthorized pull cannot spend an approved funded source
+    ok 5 - unauthorized pull cannot spend an approved funded source
+      ---
+      duration_ms: 33.5993
+      ...
+    # Subtest: authorized pull spends allowance and emits Transfer
+    ok 6 - authorized pull spends allowance and emits Transfer
+      ---
+      duration_ms: 27.2602
+      ...
+    # Subtest: owner-only accepts the owner and rejects another caller
+    ok 7 - owner-only accepts the owner and rejects another caller
+      ---
+      duration_ms: 30.6014
+      ...
+    # Subtest: validation accepts nonzero input
+    ok 8 - validation accepts nonzero input
+      ---
+      duration_ms: 12.2781
+      ...
+    # Subtest: insufficient-allowance
+    ok 9 - insufficient-allowance
+      ---
+      duration_ms: 39.3082
+      ...
+    # Subtest: insufficient-token-balance
+    ok 10 - insufficient-token-balance
+      ---
+      duration_ms: 37.1008
+      ...
+    # Subtest: invalid-input
+    ok 11 - invalid-input
+      ---
+      duration_ms: 34.5292
+      ...
+    # Subtest: explicit-revert
+    ok 12 - explicit-revert
+      ---
+      duration_ms: 35.6796
+      ...
+    # Subtest: custom-error
+    ok 13 - custom-error
+      ---
+      duration_ms: 37.0277
+      ...
+    # Subtest: out-of-gas
+    ok 14 - out-of-gas
+      ---
+      duration_ms: 35.7007
+      ...
+    1..14
+ok 1 - contracts on an owned disposable Hardhat node
+  ---
+  duration_ms: 1444.8864
+  ...
+# Subtest: classifies status 1 consistent
+ok 2 - classifies status 1 consistent
+  ---
+  duration_ms: 1.4064
+  ...
+# Subtest: classifies status 0 consistent
+ok 3 - classifies status 0 consistent
+  ---
+  duration_ms: 0.1726
+  ...
+# Subtest: classifies missing transaction with receipt
+ok 4 - classifies missing transaction with receipt
+  ---
+  duration_ms: 0.1439
+  ...
+# Subtest: classifies mismatched transaction hash
+ok 5 - classifies mismatched transaction hash
+  ---
+  duration_ms: 0.0747
+  ...
+# Subtest: classifies mismatched block hash
+ok 6 - classifies mismatched block hash
+  ---
+  duration_ms: 0.0819
+  ...
+# Subtest: classifies mismatched block number
+ok 7 - classifies mismatched block number
+  ---
+  duration_ms: 0.0848
+  ...
+# Subtest: classifies invalid receipt status
+ok 8 - classifies invalid receipt status
+  ---
+  duration_ms: 0.1282
+  ...
+# Subtest: classifies empty transaction with receipt
+ok 9 - classifies empty transaction with receipt
+  ---
+  duration_ms: 0.0759
+  ...
+# Subtest: classifies malformed transaction without receipt
+ok 10 - classifies malformed transaction without receipt
+  ---
+  duration_ms: 0.4366
+  ...
+# Subtest: classifies pending without receipt
+ok 11 - classifies pending without receipt
+  ---
+  duration_ms: 0.3967
+  ...
+# Subtest: classifies pending with receipt
+ok 12 - classifies pending with receipt
+  ---
+  duration_ms: 0.133
+  ...
+# Subtest: classifies mined without receipt
+ok 13 - classifies mined without receipt
+  ---
+  duration_ms: 0.0805
+  ...
+# Subtest: classifies unknown with both results null
+ok 14 - classifies unknown with both results null
+  ---
+  duration_ms: 0.0409
+  ...
+# Subtest: attributes eth_getTransactionByHash failures and preserves completed lookups
+ok 15 - attributes eth_getTransactionByHash failures and preserves completed lookups
+  ---
+  duration_ms: 1.0672
+  ...
+# Subtest: attributes eth_getTransactionReceipt failures and preserves completed lookups
+ok 16 - attributes eth_getTransactionReceipt failures and preserves completed lookups
+  ---
+  duration_ms: 0.2939
+  ...
+# Subtest: rejects a consistent lookup pair for a different requested transaction
+ok 17 - rejects a consistent lookup pair for a different requested transaction
+  ---
+  duration_ms: 0.2689
+  ...
+# Subtest: default RPC blocks writes, snapshots, mining and configuration before transport
+ok 18 - default RPC blocks writes, snapshots, mining and configuration before transport
+  ---
+  duration_ms: 1.4753
+  ...
+# Subtest: explicit replay rejects protected and unowned RPC clients before transport
+ok 19 - explicit replay rejects protected and unowned RPC clients before transport
+  ---
+  duration_ms: 0.7508
+  ...
+1..19
+# tests 33
+# suites 0
+# pass 33
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1759.7042

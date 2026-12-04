@@ -1,0 +1,75 @@
+[
+  {
+    "failed_method": "eth_getTransactionByHash",
+    "issued": [
+      "eth_chainId",
+      "eth_getTransactionByHash"
+    ],
+    "evidence": {
+      "tool": "get_transaction_status",
+      "execution_id": "18cb6071-9f8a-4695-81fc-2c332d5631a5",
+      "entity": {
+        "kind": "transaction",
+        "identifiers": [
+          "0x1212121212121212121212121212121212121212121212121212121212121212"
+        ],
+        "chain_id": 31337,
+        "execution_id": "18cb6071-9f8a-4695-81fc-2c332d5631a5",
+        "source": "LIVE_RPC",
+        "verification": "UNAVAILABLE",
+        "payload": "{\"facts\":{},\"status\":\"RPC_ERROR\",\"failure\":null,\"error\":\"RPC_TRANSPORT\"}"
+      },
+      "partial_observation": null,
+      "execution_status": "ERROR",
+      "chain_id": 31337,
+      "transaction_hash": "0x1212121212121212121212121212121212121212121212121212121212121212",
+      "transaction_status": "RPC_ERROR",
+      "facts": {},
+      "failure_reason": null,
+      "evidence_source": "LIVE_RPC",
+      "verification_status": "UNAVAILABLE",
+      "error_code": "RPC_TRANSPORT",
+      "error_details": "eth_getTransactionByHash: simulated timeout",
+      "observed_at": "2026-12-04T09:13:23.968607Z",
+      "duration_ms": 0.19
+    },
+    "passed": true
+  },
+  {
+    "failed_method": "eth_getTransactionReceipt",
+    "issued": [
+      "eth_chainId",
+      "eth_getTransactionByHash",
+      "eth_getTransactionReceipt"
+    ],
+    "evidence": {
+      "tool": "get_transaction_status",
+      "execution_id": "860db67a-2096-44db-87bd-d27bc2d6ec30",
+      "entity": {
+        "kind": "transaction",
+        "identifiers": [
+          "0x1212121212121212121212121212121212121212121212121212121212121212"
+        ],
+        "chain_id": 31337,
+        "execution_id": "860db67a-2096-44db-87bd-d27bc2d6ec30",
+        "source": "LIVE_RPC",
+        "verification": "UNAVAILABLE",
+        "payload": "{\"facts\":{},\"status\":\"RPC_ERROR\",\"failure\":null,\"error\":\"RPC_TRANSPORT\"}"
+      },
+      "partial_observation": null,
+      "execution_status": "ERROR",
+      "chain_id": 31337,
+      "transaction_hash": "0x1212121212121212121212121212121212121212121212121212121212121212",
+      "transaction_status": "RPC_ERROR",
+      "facts": {},
+      "failure_reason": null,
+      "evidence_source": "LIVE_RPC",
+      "verification_status": "UNAVAILABLE",
+      "error_code": "RPC_TRANSPORT",
+      "error_details": "eth_getTransactionReceipt: simulated timeout",
+      "observed_at": "2026-12-04T09:13:23.976701Z",
+      "duration_ms": 0.114
+    },
+    "passed": true
+  }
+]

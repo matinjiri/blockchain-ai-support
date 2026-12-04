@@ -1,0 +1,116 @@
+[
+  {
+    "client_ms": 4325.912199914455,
+    "error": null,
+    "timeout": false,
+    "load_ms": 3802.2022,
+    "eval_ms": 212.165,
+    "prompt_ms": 283.796,
+    "done_reason": "stop",
+    "output_tokens": 16,
+    "stage": "routing",
+    "user": "Was transaction H1 successful?",
+    "raw_content": "{\"intents\":[{\"need\":\"outcome\",\"subjects\":[\"H1\"]}] }",
+    "thinking_tokens_present": false,
+    "prompt_tokens": 686,
+    "tokens_per_second": 75.4130040298824,
+    "unloaded_before": true,
+    "valid_intent": true,
+    "resident_after": {
+      "name": "qwen2.5:3b",
+      "model": "qwen2.5:3b",
+      "size": 2163568803,
+      "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen2",
+        "families": [
+          "qwen2"
+        ],
+        "parameter_size": "3.1B",
+        "quantization_level": "Q4_K_M"
+      },
+      "expires_at": "2026-12-04T14:46:54.343875+03:30",
+      "size_vram": 2163568803,
+      "context_length": 4096,
+      "runner": "llamacpp"
+    }
+  },
+  {
+    "client_ms": 2725.887600099668,
+    "error": null,
+    "timeout": false,
+    "load_ms": 2236.0301,
+    "eval_ms": 205.095,
+    "prompt_ms": 263.505,
+    "done_reason": "stop",
+    "output_tokens": 16,
+    "stage": "routing",
+    "user": "Was transaction H1 successful?",
+    "raw_content": "{\"intents\":[{\"need\":\"outcome\",\"subjects\":[\"H1\"]}] }",
+    "thinking_tokens_present": false,
+    "prompt_tokens": 686,
+    "tokens_per_second": 78.01262829420513,
+    "unloaded_before": true,
+    "valid_intent": true,
+    "resident_after": {
+      "name": "qwen2.5:3b",
+      "model": "qwen2.5:3b",
+      "size": 2163568803,
+      "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen2",
+        "families": [
+          "qwen2"
+        ],
+        "parameter_size": "3.1B",
+        "quantization_level": "Q4_K_M"
+      },
+      "expires_at": "2026-12-04T14:46:57.1984578+03:30",
+      "size_vram": 2163568803,
+      "context_length": 4096,
+      "runner": "llamacpp"
+    }
+  },
+  {
+    "client_ms": 2755.965600023046,
+    "error": null,
+    "timeout": false,
+    "load_ms": 2254.2179,
+    "eval_ms": 205.859,
+    "prompt_ms": 263.362,
+    "done_reason": "stop",
+    "output_tokens": 16,
+    "stage": "routing",
+    "user": "Was transaction H1 successful?",
+    "raw_content": "{\"intents\":[{\"need\":\"outcome\",\"subjects\":[\"H1\"]}] }",
+    "thinking_tokens_present": false,
+    "prompt_tokens": 686,
+    "tokens_per_second": 77.72310173468247,
+    "unloaded_before": true,
+    "valid_intent": true,
+    "resident_after": {
+      "name": "qwen2.5:3b",
+      "model": "qwen2.5:3b",
+      "size": 2163568803,
+      "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen2",
+        "families": [
+          "qwen2"
+        ],
+        "parameter_size": "3.1B",
+        "quantization_level": "Q4_K_M"
+      },
+      "expires_at": "2026-12-04T14:47:00.0914167+03:30",
+      "size_vram": 2163568803,
+      "context_length": 4096,
+      "runner": "llamacpp"
+    }
+  }
+]

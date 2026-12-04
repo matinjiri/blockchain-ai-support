@@ -1,0 +1,14 @@
+{
+  "unchanged": true,
+  "height": 202,
+  "mined": 202,
+  "pending": 20,
+  "datasetSha256": "338cf9b832e78fc0e547fd62081581fc3b57276369435d55dec9d11b41011b10",
+  "rdBeforeAfterMatch": true,
+  "lockSha256": "aec5541eeb27cf2b2f7ab811621a5ad39a7363fb28b3d84b08cfe7d0216cb6ad",
+  "versions": {
+    "@nomicfoundation/edr": "0.12.0-next.14",
+    "@nomicfoundation/edr-win32-x64-msvc": "0.12.0-next.14"
+  },
+  "rpcClient": "HardhatNetwork/3.0.15/@nomicfoundation/edr/0.3.8"
+}

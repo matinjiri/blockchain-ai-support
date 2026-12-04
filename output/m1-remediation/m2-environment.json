@@ -1,0 +1,28 @@
+{
+  "python": "Python 3.13.2",
+  "ollamaExecutable": true,
+  "gpu": "NVIDIA GeForce RTX 3050 Ti Laptop GPU, 4096 MiB, 3962 MiB",
+  "ramBytes": 16889196544,
+  "web3Installed": "not installed",
+  "model": "qwen2.5:3b",
+  "initialConnection": "No connection could be made because the target machine actively refused it. (127.0.0.1:11434)",
+  "startedPid": 27672,
+  "lastConnectionError": "The request was canceled due to the configured HttpClient.Timeout of 2 seconds elapsing.",
+  "serviceVersion": "0.40.19",
+  "availableModels": [
+    "qwen2.5:3b",
+    "qwen3:4b"
+  ],
+  "selectedModelAvailable": true,
+  "inference": {
+    "response": "READY",
+    "doneReason": "stop",
+    "done": true,
+    "evalCount": 2
+  },
+  "loadedModels": {
+    "name": "qwen2.5:3b",
+    "size": 2163568803,
+    "size_vram": 2163568803
+  }
+}

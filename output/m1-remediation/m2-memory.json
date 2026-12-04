@@ -1,0 +1,11 @@
+{
+  "totalVisibleKiB": 16493356,
+  "freePhysicalKiB": 3791436,
+  "gpu": "NVIDIA GeForce RTX 3050 Ti Laptop GPU, 4096 MiB, 1798 MiB",
+  "ollamaListener": [
+    {
+      "LocalAddress": "127.0.0.1",
+      "LocalPort": 11434
+    }
+  ]
+}

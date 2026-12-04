@@ -1,0 +1,6082 @@
+{
+  "metrics": {
+    "total_by_language": {
+      "en": 102,
+      "fa": 102
+    },
+    "selection_failures": [
+      "en-single-7-1",
+      "en-single-7-6",
+      "en-single-9-1",
+      "fa-single-1-3",
+      "fa-single-1-8",
+      "fa-single-5-3",
+      "fa-single-5-4",
+      "fa-single-5-8",
+      "fa-single-5-9"
+    ],
+    "binding_failures": [
+      "en-single-7-1",
+      "en-single-7-6",
+      "en-single-9-1",
+      "fa-single-1-3",
+      "fa-single-1-8",
+      "fa-single-5-3",
+      "fa-single-5-4",
+      "fa-single-5-8",
+      "fa-single-5-9"
+    ],
+    "intersection": [
+      "en-single-7-1",
+      "en-single-7-6",
+      "en-single-9-1",
+      "fa-single-1-3",
+      "fa-single-1-8",
+      "fa-single-5-3",
+      "fa-single-5-4",
+      "fa-single-5-8",
+      "fa-single-5-9"
+    ],
+    "raw_misses_by_language": {
+      "en": 11,
+      "fa": 22
+    },
+    "raw_corrected_by_language": {
+      "en": 10,
+      "fa": 21
+    },
+    "raw_unresolved_by_language": {
+      "en": 1,
+      "fa": 1
+    },
+    "python_introduced_by_language": {
+      "en": 2,
+      "fa": 5
+    },
+    "raw_corrected_ids": [
+      "en-edge-11",
+      "en-session-2-2",
+      "en-single-3-1",
+      "en-single-3-6",
+      "en-single-5-3",
+      "en-single-5-8",
+      "en-single-9-10",
+      "en-single-9-5",
+      "en-single-9-6",
+      "en-single-9-7",
+      "fa-edge-11",
+      "fa-single-1-6",
+      "fa-single-1-7",
+      "fa-single-2-1",
+      "fa-single-2-10",
+      "fa-single-2-3",
+      "fa-single-2-4",
+      "fa-single-2-5",
+      "fa-single-2-6",
+      "fa-single-2-7",
+      "fa-single-2-8",
+      "fa-single-2-9",
+      "fa-single-3-3",
+      "fa-single-3-8",
+      "fa-single-5-10",
+      "fa-single-5-5",
+      "fa-single-5-7",
+      "fa-single-9-10",
+      "fa-single-9-2",
+      "fa-single-9-5",
+      "fa-single-9-7"
+    ],
+    "raw_unresolved_ids": [
+      "en-single-9-1",
+      "fa-single-1-3"
+    ],
+    "python_introduced_ids": [
+      "en-single-7-1",
+      "en-single-7-6",
+      "fa-single-1-8",
+      "fa-single-5-3",
+      "fa-single-5-4",
+      "fa-single-5-8",
+      "fa-single-5-9"
+    ]
+  },
+  "records": [
+    {
+      "id": "en-single-3-1",
+      "language": "en",
+      "question": "Tell me if this one has been included yet: 0x02acc0d9084f3f71d5b0b3ee8927f321ebf0b3ed293552f0fa60c6bdeb685eaf?",
+      "history": [],
+      "expected_calls": [
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0x02acc0d9084f3f71d5b0b3ee8927f321ebf0b3ed293552f0fa60c6bdeb685eaf"
+          }
+        }
+      ],
+      "actual_calls": [
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0x02acc0d9084f3f71d5b0b3ee8927f321ebf0b3ed293552f0fa60c6bdeb685eaf"
+          }
+        }
+      ],
+      "actual_action": "tools",
+      "actual_response": "Transaction: 0x02acc0d9084f3f71d5b0b3ee8927f321ebf0b3ed293552f0fa60c6bdeb685eaf\nStatus: PENDING\nEvidence: VERIFIED",
+      "expected_response": null,
+      "original_parsed_proposals": [
+        [
+          "UNSUPPORTED"
+        ]
+      ],
+      "original_model_metadata": [
+        {
+          "client_ms": 171.64049996063113,
+          "error": null,
+          "timeout": false,
+          "load_ms": 2.6921,
+          "eval_ms": 114.133,
+          "prompt_ms": 37.252,
+          "done_reason": "stop",
+          "output_tokens": 8,
+          "stage": "routing",
+          "proposal": [
+            "UNSUPPORTED"
+          ]
+        }
+      ],
+      "post_policy_selection": [
+        [
+          "get_transaction_status"
+        ]
+      ],
+      "stages": {
+        "normalize": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "intent": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "extract": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "select": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_transaction_status"
+            ]
+          ]
+        },
+        "correct": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_transaction_status"
+            ]
+          ]
+        },
+        "validate": {
+          "action": "tools",
+          "error": null,
+          "calls": [
+            {
+              "tool": "get_transaction_status",
+              "arguments": {
+                "transaction_hash": "0x02acc0d9084f3f71d5b0b3ee8927f321ebf0b3ed293552f0fa60c6bdeb685eaf"
+              }
+            }
+          ],
+          "selected": [
+            [
+              "get_transaction_status"
+            ]
+          ]
+        }
+      },
+      "masked": "Tell me if this one has been included yet: HASH_1?",
+      "cues": {
+        "get_transaction_status": [
+          "included"
+        ]
+      },
+      "identifier_types": {
+        "HASH_1": "hash"
+      },
+      "identifiers": {
+        "HASH_1": "0x02acc0d9084f3f71d5b0b3ee8927f321ebf0b3ed293552f0fa60c6bdeb685eaf"
+      },
+      "clauses": [
+        "Tell me if this one has been included yet: HASH_1?"
+      ],
+      "replayed_action": "tools",
+      "replayed_calls": [
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0x02acc0d9084f3f71d5b0b3ee8927f321ebf0b3ed293552f0fa60c6bdeb685eaf"
+          }
+        }
+      ],
+      "routing_inputs": [
+        {
+          "same_routing_prompt": true,
+          "user_content": "Tell me if this one has been included yet: HASH_1?"
+        }
+      ],
+      "new_ollama_replay": [
+        {
+          "input": "Tell me if this one has been included yet: HASH_1?",
+          "message": {
+            "role": "assistant",
+            "content": "{\"tools\": [\"UNSUPPORTED\"]}"
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-single-3-6",
+      "language": "en",
+      "question": "Tell me if this one has been included yet: 0x7979df65b58f156efdccc1dedba66e8d509319a92781c9999ca126e2e8b1ac83, please.",
+      "history": [],
+      "expected_calls": [
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0x7979df65b58f156efdccc1dedba66e8d509319a92781c9999ca126e2e8b1ac83"
+          }
+        }
+      ],
+      "actual_calls": [
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0x7979df65b58f156efdccc1dedba66e8d509319a92781c9999ca126e2e8b1ac83"
+          }
+        }
+      ],
+      "actual_action": "tools",
+      "actual_response": "Transaction: 0x7979df65b58f156efdccc1dedba66e8d509319a92781c9999ca126e2e8b1ac83\nStatus: SUCCESS\nEvidence: VERIFIED",
+      "expected_response": null,
+      "original_parsed_proposals": [
+        [
+          "UNSUPPORTED"
+        ]
+      ],
+      "original_model_metadata": [
+        {
+          "client_ms": 142.89249991998076,
+          "error": null,
+          "timeout": false,
+          "load_ms": 2.7111,
+          "eval_ms": 113.669,
+          "prompt_ms": 20.113,
+          "done_reason": "stop",
+          "output_tokens": 8,
+          "stage": "routing",
+          "proposal": [
+            "UNSUPPORTED"
+          ]
+        }
+      ],
+      "post_policy_selection": [
+        [
+          "get_transaction_status"
+        ]
+      ],
+      "stages": {
+        "normalize": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "intent": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "extract": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "select": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_transaction_status"
+            ]
+          ]
+        },
+        "correct": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_transaction_status"
+            ]
+          ]
+        },
+        "validate": {
+          "action": "tools",
+          "error": null,
+          "calls": [
+            {
+              "tool": "get_transaction_status",
+              "arguments": {
+                "transaction_hash": "0x7979df65b58f156efdccc1dedba66e8d509319a92781c9999ca126e2e8b1ac83"
+              }
+            }
+          ],
+          "selected": [
+            [
+              "get_transaction_status"
+            ]
+          ]
+        }
+      },
+      "masked": "Tell me if this one has been included yet: HASH_1, please.",
+      "cues": {
+        "get_transaction_status": [
+          "included"
+        ]
+      },
+      "identifier_types": {
+        "HASH_1": "hash"
+      },
+      "identifiers": {
+        "HASH_1": "0x7979df65b58f156efdccc1dedba66e8d509319a92781c9999ca126e2e8b1ac83"
+      },
+      "clauses": [
+        "Tell me if this one has been included yet: HASH_1, please."
+      ],
+      "replayed_action": "tools",
+      "replayed_calls": [
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0x7979df65b58f156efdccc1dedba66e8d509319a92781c9999ca126e2e8b1ac83"
+          }
+        }
+      ],
+      "routing_inputs": [
+        {
+          "same_routing_prompt": true,
+          "user_content": "Tell me if this one has been included yet: HASH_1, please."
+        }
+      ],
+      "new_ollama_replay": [
+        {
+          "input": "Tell me if this one has been included yet: HASH_1, please.",
+          "message": {
+            "role": "assistant",
+            "content": "{\"tools\": [\"UNSUPPORTED\"]}"
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-single-5-3",
+      "language": "en",
+      "question": "Look up token 0x5fbdb2315678afecb367f032d93f642f64180aa3 balance for account 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc?",
+      "history": [],
+      "expected_calls": [
+        {
+          "tool": "get_token_balance",
+          "arguments": {
+            "address": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc",
+            "token_address": "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+          }
+        }
+      ],
+      "actual_calls": [
+        {
+          "tool": "get_token_balance",
+          "arguments": {
+            "address": "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC",
+            "token_address": "0x5FbDB2315678afecb367f032d93F642f64180aa3"
+          }
+        }
+      ],
+      "actual_action": "tools",
+      "actual_response": "Wallet / token: 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc / 0x5fbdb2315678afecb367f032d93f642f64180aa3\nWallet address: 0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC\nToken address: 0x5FbDB2315678afecb367f032d93F642f64180aa3\nBlock number: 202\nDecimals: 18\nToken balance (base units): 40\nToken balance: 0.00000000000000004\nEvidence: VERIFIED",
+      "expected_response": null,
+      "original_parsed_proposals": [
+        [
+          "get_balance",
+          "get_token_balance"
+        ]
+      ],
+      "original_model_metadata": [
+        {
+          "client_ms": 178.89810004271567,
+          "error": null,
+          "timeout": false,
+          "load_ms": 2.2557,
+          "eval_ms": 144.643,
+          "prompt_ms": 19.342,
+          "done_reason": "stop",
+          "output_tokens": 12,
+          "stage": "routing",
+          "proposal": [
+            "get_balance",
+            "get_token_balance"
+          ]
+        }
+      ],
+      "post_policy_selection": [
+        [
+          "get_token_balance"
+        ]
+      ],
+      "stages": {
+        "normalize": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "intent": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "extract": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "select": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_token_balance"
+            ]
+          ]
+        },
+        "correct": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_token_balance"
+            ]
+          ]
+        },
+        "validate": {
+          "action": "tools",
+          "error": null,
+          "calls": [
+            {
+              "tool": "get_token_balance",
+              "arguments": {
+                "address": "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC",
+                "token_address": "0x5FbDB2315678afecb367f032d93F642f64180aa3"
+              }
+            }
+          ],
+          "selected": [
+            [
+              "get_token_balance"
+            ]
+          ]
+        }
+      },
+      "masked": "Look up token ADDRESS_1 balance for account ADDRESS_2?",
+      "cues": {
+        "get_token_balance": [
+          "token ADDRESS_"
+        ],
+        "get_balance": [
+          "balance"
+        ]
+      },
+      "identifier_types": {
+        "ADDRESS_1": "address",
+        "ADDRESS_2": "address"
+      },
+      "identifiers": {
+        "ADDRESS_1": "0x5fbdb2315678afecb367f032d93f642f64180aa3",
+        "ADDRESS_2": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc"
+      },
+      "clauses": [
+        "Look up token ADDRESS_1 balance for account ADDRESS_2?"
+      ],
+      "replayed_action": "tools",
+      "replayed_calls": [
+        {
+          "tool": "get_token_balance",
+          "arguments": {
+            "address": "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC",
+            "token_address": "0x5FbDB2315678afecb367f032d93F642f64180aa3"
+          }
+        }
+      ],
+      "routing_inputs": [
+        {
+          "same_routing_prompt": true,
+          "user_content": "Look up token ADDRESS_1 balance for account ADDRESS_2?"
+        }
+      ],
+      "new_ollama_replay": [
+        {
+          "input": "Look up token ADDRESS_1 balance for account ADDRESS_2?",
+          "message": {
+            "role": "assistant",
+            "content": "{\"tools\":[\"get_balance\", \"get_token_balance\"]}"
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-single-5-8",
+      "language": "en",
+      "question": "Look up token 0x5fbdb2315678afecb367f032d93f642f64180aa3 balance for account 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266, please.",
+      "history": [],
+      "expected_calls": [
+        {
+          "tool": "get_token_balance",
+          "arguments": {
+            "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+            "token_address": "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+          }
+        }
+      ],
+      "actual_calls": [
+        {
+          "tool": "get_token_balance",
+          "arguments": {
+            "address": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+            "token_address": "0x5FbDB2315678afecb367f032d93F642f64180aa3"
+          }
+        }
+      ],
+      "actual_action": "tools",
+      "actual_response": "Wallet / token: 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266 / 0x5fbdb2315678afecb367f032d93f642f64180aa3\nWallet address: 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266\nToken address: 0x5FbDB2315678afecb367f032d93F642f64180aa3\nBlock number: 202\nDecimals: 18\nToken balance (base units): 999999999999999999999960\nToken balance: 999999.99999999999999996\nEvidence: VERIFIED",
+      "expected_response": null,
+      "original_parsed_proposals": [
+        [
+          "get_balance",
+          "get_token_balance"
+        ]
+      ],
+      "original_model_metadata": [
+        {
+          "client_ms": 188.82689997553825,
+          "error": null,
+          "timeout": false,
+          "load_ms": 3.183,
+          "eval_ms": 144.015,
+          "prompt_ms": 19.361,
+          "done_reason": "stop",
+          "output_tokens": 12,
+          "stage": "routing",
+          "proposal": [
+            "get_balance",
+            "get_token_balance"
+          ]
+        }
+      ],
+      "post_policy_selection": [
+        [
+          "get_token_balance"
+        ]
+      ],
+      "stages": {
+        "normalize": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "intent": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "extract": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "select": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_token_balance"
+            ]
+          ]
+        },
+        "correct": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_token_balance"
+            ]
+          ]
+        },
+        "validate": {
+          "action": "tools",
+          "error": null,
+          "calls": [
+            {
+              "tool": "get_token_balance",
+              "arguments": {
+                "address": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+                "token_address": "0x5FbDB2315678afecb367f032d93F642f64180aa3"
+              }
+            }
+          ],
+          "selected": [
+            [
+              "get_token_balance"
+            ]
+          ]
+        }
+      },
+      "masked": "Look up token ADDRESS_1 balance for account ADDRESS_2, please.",
+      "cues": {
+        "get_token_balance": [
+          "token ADDRESS_"
+        ],
+        "get_balance": [
+          "balance"
+        ]
+      },
+      "identifier_types": {
+        "ADDRESS_1": "address",
+        "ADDRESS_2": "address"
+      },
+      "identifiers": {
+        "ADDRESS_1": "0x5fbdb2315678afecb367f032d93f642f64180aa3",
+        "ADDRESS_2": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266"
+      },
+      "clauses": [
+        "Look up token ADDRESS_1 balance for account ADDRESS_2, please."
+      ],
+      "replayed_action": "tools",
+      "replayed_calls": [
+        {
+          "tool": "get_token_balance",
+          "arguments": {
+            "address": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+            "token_address": "0x5FbDB2315678afecb367f032d93F642f64180aa3"
+          }
+        }
+      ],
+      "routing_inputs": [
+        {
+          "same_routing_prompt": true,
+          "user_content": "Look up token ADDRESS_1 balance for account ADDRESS_2, please."
+        }
+      ],
+      "new_ollama_replay": [
+        {
+          "input": "Look up token ADDRESS_1 balance for account ADDRESS_2, please.",
+          "message": {
+            "role": "assistant",
+            "content": "{\"tools\":[\"get_balance\", \"get_token_balance\"]}"
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-single-7-1",
+      "language": "en",
+      "question": "How many wei did the sender pay in total fees for 0xc1dcb307765edc3d11b0c053038078b6c4dc56ca41359f33b08c41a3b6214012?",
+      "history": [],
+      "expected_calls": [
+        {
+          "tool": "calculate_transaction_fee",
+          "arguments": {
+            "transaction_hash": "0xc1dcb307765edc3d11b0c053038078b6c4dc56ca41359f33b08c41a3b6214012"
+          }
+        }
+      ],
+      "actual_calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0xc1dcb307765edc3d11b0c053038078b6c4dc56ca41359f33b08c41a3b6214012"
+          }
+        },
+        {
+          "tool": "calculate_transaction_fee",
+          "arguments": {
+            "transaction_hash": "0xc1dcb307765edc3d11b0c053038078b6c4dc56ca41359f33b08c41a3b6214012"
+          }
+        }
+      ],
+      "actual_action": "tools",
+      "actual_response": "Transaction: 0xc1dcb307765edc3d11b0c053038078b6c4dc56ca41359f33b08c41a3b6214012\nStatus: SUCCESS\nSender: 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266\nRecipient: 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc\nBlock number: 23\nNonce: 22\nGas limit: 21000\nValue (wei): 1\nValue (ETH): 0.000000000000000001\nEvidence: VERIFIED\nTransaction: 0xc1dcb307765edc3d11b0c053038078b6c4dc56ca41359f33b08c41a3b6214012\nStatus: SUCCESS\nGas used: 21000\nEffective gas price (wei): 59842211\nExecution fee (wei): 1256686431000\nExecution fee (ETH): 0.000001256686431\nEvidence: VERIFIED",
+      "expected_response": "Transaction: 0xc1dcb307765edc3d11b0c053038078b6c4dc56ca41359f33b08c41a3b6214012\nStatus: SUCCESS\nGas used: 21000\nEffective gas price (wei): 59842211\nExecution fee (wei): 1256686431000\nExecution fee (ETH): 0.000001256686431\nEvidence: VERIFIED",
+      "original_parsed_proposals": [
+        [
+          "calculate_transaction_fee"
+        ]
+      ],
+      "original_model_metadata": [
+        {
+          "client_ms": 123.0582999996841,
+          "error": null,
+          "timeout": false,
+          "load_ms": 2.2467,
+          "eval_ms": 93.451,
+          "prompt_ms": 20.995,
+          "done_reason": "stop",
+          "output_tokens": 8,
+          "stage": "routing",
+          "proposal": [
+            "calculate_transaction_fee"
+          ]
+        }
+      ],
+      "post_policy_selection": [
+        [
+          "get_transaction",
+          "calculate_transaction_fee"
+        ]
+      ],
+      "stages": {
+        "normalize": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "intent": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "extract": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "select": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_transaction",
+              "calculate_transaction_fee"
+            ]
+          ]
+        },
+        "correct": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_transaction",
+              "calculate_transaction_fee"
+            ]
+          ]
+        },
+        "validate": {
+          "action": "tools",
+          "error": null,
+          "calls": [
+            {
+              "tool": "get_transaction",
+              "arguments": {
+                "transaction_hash": "0xc1dcb307765edc3d11b0c053038078b6c4dc56ca41359f33b08c41a3b6214012"
+              }
+            },
+            {
+              "tool": "calculate_transaction_fee",
+              "arguments": {
+                "transaction_hash": "0xc1dcb307765edc3d11b0c053038078b6c4dc56ca41359f33b08c41a3b6214012"
+              }
+            }
+          ],
+          "selected": [
+            [
+              "get_transaction",
+              "calculate_transaction_fee"
+            ]
+          ]
+        }
+      },
+      "masked": "How many wei did the sender pay in total fees for HASH_1?",
+      "cues": {
+        "calculate_transaction_fee": [
+          "fees"
+        ],
+        "get_transaction": [
+          "sender"
+        ]
+      },
+      "identifier_types": {
+        "HASH_1": "hash"
+      },
+      "identifiers": {
+        "HASH_1": "0xc1dcb307765edc3d11b0c053038078b6c4dc56ca41359f33b08c41a3b6214012"
+      },
+      "clauses": [
+        "How many wei did the sender pay in total fees for HASH_1?"
+      ],
+      "replayed_action": "tools",
+      "replayed_calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0xc1dcb307765edc3d11b0c053038078b6c4dc56ca41359f33b08c41a3b6214012"
+          }
+        },
+        {
+          "tool": "calculate_transaction_fee",
+          "arguments": {
+            "transaction_hash": "0xc1dcb307765edc3d11b0c053038078b6c4dc56ca41359f33b08c41a3b6214012"
+          }
+        }
+      ],
+      "routing_inputs": [
+        {
+          "same_routing_prompt": true,
+          "user_content": "How many wei did the sender pay in total fees for HASH_1?"
+        }
+      ],
+      "new_ollama_replay": [
+        {
+          "input": "How many wei did the sender pay in total fees for HASH_1?",
+          "message": {
+            "role": "assistant",
+            "content": "{\"tools\":[\"calculate_transaction_fee\"]}"
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-single-7-6",
+      "language": "en",
+      "question": "How many wei did the sender pay in total fees for 0x7979df65b58f156efdccc1dedba66e8d509319a92781c9999ca126e2e8b1ac83, please.",
+      "history": [],
+      "expected_calls": [
+        {
+          "tool": "calculate_transaction_fee",
+          "arguments": {
+            "transaction_hash": "0x7979df65b58f156efdccc1dedba66e8d509319a92781c9999ca126e2e8b1ac83"
+          }
+        }
+      ],
+      "actual_calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0x7979df65b58f156efdccc1dedba66e8d509319a92781c9999ca126e2e8b1ac83"
+          }
+        },
+        {
+          "tool": "calculate_transaction_fee",
+          "arguments": {
+            "transaction_hash": "0x7979df65b58f156efdccc1dedba66e8d509319a92781c9999ca126e2e8b1ac83"
+          }
+        }
+      ],
+      "actual_action": "tools",
+      "actual_response": "Transaction: 0x7979df65b58f156efdccc1dedba66e8d509319a92781c9999ca126e2e8b1ac83\nStatus: SUCCESS\nSender: 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266\nRecipient: 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc\nBlock number: 28\nNonce: 27\nGas limit: 21000\nValue (wei): 1\nValue (ETH): 0.000000000000000001\nEvidence: VERIFIED\nTransaction: 0x7979df65b58f156efdccc1dedba66e8d509319a92781c9999ca126e2e8b1ac83\nStatus: SUCCESS\nGas used: 21000\nEffective gas price (wei): 30738358\nExecution fee (wei): 645505518000\nExecution fee (ETH): 0.000000645505518\nEvidence: VERIFIED",
+      "expected_response": "Transaction: 0x7979df65b58f156efdccc1dedba66e8d509319a92781c9999ca126e2e8b1ac83\nStatus: SUCCESS\nGas used: 21000\nEffective gas price (wei): 30738358\nExecution fee (wei): 645505518000\nExecution fee (ETH): 0.000000645505518\nEvidence: VERIFIED",
+      "original_parsed_proposals": [
+        [
+          "calculate_transaction_fee"
+        ]
+      ],
+      "original_model_metadata": [
+        {
+          "client_ms": 148.37009995244443,
+          "error": null,
+          "timeout": false,
+          "load_ms": 2.3036,
+          "eval_ms": 97.292,
+          "prompt_ms": 21.888,
+          "done_reason": "stop",
+          "output_tokens": 8,
+          "stage": "routing",
+          "proposal": [
+            "calculate_transaction_fee"
+          ]
+        }
+      ],
+      "post_policy_selection": [
+        [
+          "get_transaction",
+          "calculate_transaction_fee"
+        ]
+      ],
+      "stages": {
+        "normalize": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "intent": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "extract": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "select": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_transaction",
+              "calculate_transaction_fee"
+            ]
+          ]
+        },
+        "correct": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_transaction",
+              "calculate_transaction_fee"
+            ]
+          ]
+        },
+        "validate": {
+          "action": "tools",
+          "error": null,
+          "calls": [
+            {
+              "tool": "get_transaction",
+              "arguments": {
+                "transaction_hash": "0x7979df65b58f156efdccc1dedba66e8d509319a92781c9999ca126e2e8b1ac83"
+              }
+            },
+            {
+              "tool": "calculate_transaction_fee",
+              "arguments": {
+                "transaction_hash": "0x7979df65b58f156efdccc1dedba66e8d509319a92781c9999ca126e2e8b1ac83"
+              }
+            }
+          ],
+          "selected": [
+            [
+              "get_transaction",
+              "calculate_transaction_fee"
+            ]
+          ]
+        }
+      },
+      "masked": "How many wei did the sender pay in total fees for HASH_1, please.",
+      "cues": {
+        "calculate_transaction_fee": [
+          "fees"
+        ],
+        "get_transaction": [
+          "sender"
+        ]
+      },
+      "identifier_types": {
+        "HASH_1": "hash"
+      },
+      "identifiers": {
+        "HASH_1": "0x7979df65b58f156efdccc1dedba66e8d509319a92781c9999ca126e2e8b1ac83"
+      },
+      "clauses": [
+        "How many wei did the sender pay in total fees for HASH_1, please."
+      ],
+      "replayed_action": "tools",
+      "replayed_calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0x7979df65b58f156efdccc1dedba66e8d509319a92781c9999ca126e2e8b1ac83"
+          }
+        },
+        {
+          "tool": "calculate_transaction_fee",
+          "arguments": {
+            "transaction_hash": "0x7979df65b58f156efdccc1dedba66e8d509319a92781c9999ca126e2e8b1ac83"
+          }
+        }
+      ],
+      "routing_inputs": [
+        {
+          "same_routing_prompt": true,
+          "user_content": "How many wei did the sender pay in total fees for HASH_1, please."
+        }
+      ],
+      "new_ollama_replay": [
+        {
+          "input": "How many wei did the sender pay in total fees for HASH_1, please.",
+          "message": {
+            "role": "assistant",
+            "content": "{\"tools\":[\"calculate_transaction_fee\"]}"
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-single-9-1",
+      "language": "en",
+      "question": "Read the stored rejection entry rejected-009 and its error code?",
+      "history": [],
+      "expected_calls": [
+        {
+          "tool": "get_rejected_attempt",
+          "arguments": {
+            "identifier": "rejected-009"
+          }
+        }
+      ],
+      "actual_calls": [],
+      "actual_action": "invalid",
+      "actual_response": "The request contains missing, invalid, or unconfirmed arguments. Please provide the identifiers explicitly.",
+      "expected_response": "Recorded rejection: rejected-009\nStatus: REJECTED\nSource: recorded submission evidence\nScenario: rejected-009\nRPC error code: -32000\nRecorded RPC message: Transaction requires at least 21000 gas but got 20999\nSender: 0x15d34aaf54267db7d7c367839aaf71a00a2c6a65\nRecipient: 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc\nRecorded at: 2026-12-04T07:55:11.383Z\nEvidence: RECORDED",
+      "original_parsed_proposals": [
+        [
+          "get_rejected_attempt",
+          "analyze_transaction_failure",
+          "UNSUPPORTED"
+        ]
+      ],
+      "original_model_metadata": [
+        {
+          "client_ms": 258.0623000394553,
+          "error": null,
+          "timeout": false,
+          "load_ms": 2.7715,
+          "eval_ms": 228.814,
+          "prompt_ms": 20.708,
+          "done_reason": "stop",
+          "output_tokens": 18,
+          "stage": "routing",
+          "proposal": [
+            "get_rejected_attempt",
+            "analyze_transaction_failure",
+            "UNSUPPORTED"
+          ]
+        }
+      ],
+      "post_policy_selection": [],
+      "stages": {
+        "normalize": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "intent": {
+          "action": "invalid",
+          "error": "MODEL_SCHEMA",
+          "calls": [],
+          "selected": []
+        }
+      },
+      "masked": "Read the stored rejection entry SCENARIO_1 and its error code?",
+      "cues": {
+        "get_rejected_attempt": [
+          "rejection"
+        ]
+      },
+      "identifier_types": {},
+      "identifiers": {},
+      "clauses": [
+        "Read the stored rejection entry SCENARIO_1 and its error code?"
+      ],
+      "replayed_action": "invalid",
+      "replayed_calls": [],
+      "routing_inputs": [
+        {
+          "same_routing_prompt": true,
+          "user_content": "Read the stored rejection entry SCENARIO_1 and its error code?"
+        }
+      ],
+      "new_ollama_replay": [
+        {
+          "input": "Read the stored rejection entry SCENARIO_1 and its error code?",
+          "message": {
+            "role": "assistant",
+            "content": "{\"tools\":[\"get_rejected_attempt\", \"analyze_transaction_failure\", \"UNSUPPORTED\"]}"
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-single-9-5",
+      "language": "en",
+      "question": "Give the recorded RPC error for scenario rejected-013?",
+      "history": [],
+      "expected_calls": [
+        {
+          "tool": "get_rejected_attempt",
+          "arguments": {
+            "identifier": "rejected-013"
+          }
+        }
+      ],
+      "actual_calls": [
+        {
+          "tool": "get_rejected_attempt",
+          "arguments": {
+            "identifier": "rejected-013"
+          }
+        }
+      ],
+      "actual_action": "tools",
+      "actual_response": "Recorded rejection: rejected-013\nStatus: REJECTED\nSource: recorded submission evidence\nScenario: rejected-013\nRPC error code: -32000\nRecorded RPC message: Transaction requires at least 21000 gas but got 20999\nSender: 0x15d34aaf54267db7d7c367839aaf71a00a2c6a65\nRecipient: 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc\nRecorded at: 2026-12-04T07:55:11.421Z\nEvidence: RECORDED",
+      "expected_response": null,
+      "original_parsed_proposals": [
+        [
+          "analyze_transaction_failure"
+        ]
+      ],
+      "original_model_metadata": [
+        {
+          "client_ms": 129.16620005853474,
+          "error": null,
+          "timeout": false,
+          "load_ms": 3.1927,
+          "eval_ms": 95.983,
+          "prompt_ms": 21.759,
+          "done_reason": "stop",
+          "output_tokens": 8,
+          "stage": "routing",
+          "proposal": [
+            "analyze_transaction_failure"
+          ]
+        }
+      ],
+      "post_policy_selection": [
+        [
+          "get_rejected_attempt"
+        ]
+      ],
+      "stages": {
+        "normalize": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "intent": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "extract": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "select": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_rejected_attempt"
+            ]
+          ]
+        },
+        "correct": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_rejected_attempt"
+            ]
+          ]
+        },
+        "validate": {
+          "action": "tools",
+          "error": null,
+          "calls": [
+            {
+              "tool": "get_rejected_attempt",
+              "arguments": {
+                "identifier": "rejected-013"
+              }
+            }
+          ],
+          "selected": [
+            [
+              "get_rejected_attempt"
+            ]
+          ]
+        }
+      },
+      "masked": "Give the recorded RPC error for scenario SCENARIO_1?",
+      "cues": {},
+      "identifier_types": {
+        "SCENARIO_1": "scenario"
+      },
+      "identifiers": {
+        "SCENARIO_1": "rejected-013"
+      },
+      "clauses": [
+        "Give the recorded RPC error for scenario SCENARIO_1?"
+      ],
+      "replayed_action": "tools",
+      "replayed_calls": [
+        {
+          "tool": "get_rejected_attempt",
+          "arguments": {
+            "identifier": "rejected-013"
+          }
+        }
+      ],
+      "routing_inputs": [
+        {
+          "same_routing_prompt": true,
+          "user_content": "Give the recorded RPC error for scenario SCENARIO_1?"
+        }
+      ],
+      "new_ollama_replay": [
+        {
+          "input": "Give the recorded RPC error for scenario SCENARIO_1?",
+          "message": {
+            "role": "assistant",
+            "content": "{\"tools\":[\"analyze_transaction_failure\"]}"
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-single-9-6",
+      "language": "en",
+      "question": "Read the stored rejection entry rejected-014 and its error code, please.",
+      "history": [],
+      "expected_calls": [
+        {
+          "tool": "get_rejected_attempt",
+          "arguments": {
+            "identifier": "rejected-014"
+          }
+        }
+      ],
+      "actual_calls": [
+        {
+          "tool": "get_rejected_attempt",
+          "arguments": {
+            "identifier": "rejected-014"
+          }
+        }
+      ],
+      "actual_action": "tools",
+      "actual_response": "Recorded rejection: rejected-014\nStatus: REJECTED\nSource: recorded submission evidence\nScenario: rejected-014\nRPC error code: -32000\nRecorded RPC message: Sender doesn't have enough funds to send tx. The max upfront cost is: 1208925819614629174916176 and the sender's balance is: 10000000000000000000000.\nSender: 0x15d34aaf54267db7d7c367839aaf71a00a2c6a65\nRecipient: 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc\nRecorded at: 2026-12-04T07:55:11.431Z\nEvidence: RECORDED",
+      "expected_response": null,
+      "original_parsed_proposals": [
+        [
+          "get_rejected_attempt",
+          "analyze_transaction_failure"
+        ]
+      ],
+      "original_model_metadata": [
+        {
+          "client_ms": 210.13680007308722,
+          "error": null,
+          "timeout": false,
+          "load_ms": 2.6647,
+          "eval_ms": 178.198,
+          "prompt_ms": 21.545,
+          "done_reason": "stop",
+          "output_tokens": 14,
+          "stage": "routing",
+          "proposal": [
+            "get_rejected_attempt",
+            "analyze_transaction_failure"
+          ]
+        }
+      ],
+      "post_policy_selection": [
+        [
+          "get_rejected_attempt"
+        ]
+      ],
+      "stages": {
+        "normalize": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "intent": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "extract": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "select": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_rejected_attempt"
+            ]
+          ]
+        },
+        "correct": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_rejected_attempt"
+            ]
+          ]
+        },
+        "validate": {
+          "action": "tools",
+          "error": null,
+          "calls": [
+            {
+              "tool": "get_rejected_attempt",
+              "arguments": {
+                "identifier": "rejected-014"
+              }
+            }
+          ],
+          "selected": [
+            [
+              "get_rejected_attempt"
+            ]
+          ]
+        }
+      },
+      "masked": "Read the stored rejection entry SCENARIO_1 and its error code, please.",
+      "cues": {
+        "get_rejected_attempt": [
+          "rejection"
+        ]
+      },
+      "identifier_types": {
+        "SCENARIO_1": "scenario"
+      },
+      "identifiers": {
+        "SCENARIO_1": "rejected-014"
+      },
+      "clauses": [
+        "Read the stored rejection entry SCENARIO_1 and its error code, please."
+      ],
+      "replayed_action": "tools",
+      "replayed_calls": [
+        {
+          "tool": "get_rejected_attempt",
+          "arguments": {
+            "identifier": "rejected-014"
+          }
+        }
+      ],
+      "routing_inputs": [
+        {
+          "same_routing_prompt": true,
+          "user_content": "Read the stored rejection entry SCENARIO_1 and its error code, please."
+        }
+      ],
+      "new_ollama_replay": [
+        {
+          "input": "Read the stored rejection entry SCENARIO_1 and its error code, please.",
+          "message": {
+            "role": "assistant",
+            "content": "{\"tools\":[\"get_rejected_attempt\", \"analyze_transaction_failure\"]}"
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-single-9-7",
+      "language": "en",
+      "question": "What did the historical log say for submission rejected-015, please.",
+      "history": [],
+      "expected_calls": [
+        {
+          "tool": "get_rejected_attempt",
+          "arguments": {
+            "identifier": "rejected-015"
+          }
+        }
+      ],
+      "actual_calls": [
+        {
+          "tool": "get_rejected_attempt",
+          "arguments": {
+            "identifier": "rejected-015"
+          }
+        }
+      ],
+      "actual_action": "tools",
+      "actual_response": "Recorded rejection: rejected-015\nStatus: REJECTED\nSource: recorded submission evidence\nScenario: rejected-015\nRPC error code: -32000\nRecorded RPC message: Transaction requires at least 21000 gas but got 20999\nSender: 0x15d34aaf54267db7d7c367839aaf71a00a2c6a65\nRecipient: 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc\nRecorded at: 2026-12-04T07:55:11.440Z\nEvidence: RECORDED",
+      "expected_response": null,
+      "original_parsed_proposals": [
+        [
+          "get_transaction"
+        ]
+      ],
+      "original_model_metadata": [
+        {
+          "client_ms": 113.95320016890764,
+          "error": null,
+          "timeout": false,
+          "load_ms": 2.1374,
+          "eval_ms": 82.977,
+          "prompt_ms": 22.372,
+          "done_reason": "stop",
+          "output_tokens": 7,
+          "stage": "routing",
+          "proposal": [
+            "get_transaction"
+          ]
+        }
+      ],
+      "post_policy_selection": [
+        [
+          "get_rejected_attempt"
+        ]
+      ],
+      "stages": {
+        "normalize": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "intent": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "extract": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "select": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_rejected_attempt"
+            ]
+          ]
+        },
+        "correct": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_rejected_attempt"
+            ]
+          ]
+        },
+        "validate": {
+          "action": "tools",
+          "error": null,
+          "calls": [
+            {
+              "tool": "get_rejected_attempt",
+              "arguments": {
+                "identifier": "rejected-015"
+              }
+            }
+          ],
+          "selected": [
+            [
+              "get_rejected_attempt"
+            ]
+          ]
+        }
+      },
+      "masked": "What did the historical log say for submission SCENARIO_1, please.",
+      "cues": {},
+      "identifier_types": {
+        "SCENARIO_1": "scenario"
+      },
+      "identifiers": {
+        "SCENARIO_1": "rejected-015"
+      },
+      "clauses": [
+        "What did the historical log say for submission SCENARIO_1, please."
+      ],
+      "replayed_action": "tools",
+      "replayed_calls": [
+        {
+          "tool": "get_rejected_attempt",
+          "arguments": {
+            "identifier": "rejected-015"
+          }
+        }
+      ],
+      "routing_inputs": [
+        {
+          "same_routing_prompt": true,
+          "user_content": "What did the historical log say for submission SCENARIO_1, please."
+        }
+      ],
+      "new_ollama_replay": [
+        {
+          "input": "What did the historical log say for submission SCENARIO_1, please.",
+          "message": {
+            "role": "assistant",
+            "content": "{\"tools\":[\"get_transaction\"]}"
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-single-9-10",
+      "language": "en",
+      "question": "Give the recorded RPC error for scenario rejected-018, please.",
+      "history": [],
+      "expected_calls": [
+        {
+          "tool": "get_rejected_attempt",
+          "arguments": {
+            "identifier": "rejected-018"
+          }
+        }
+      ],
+      "actual_calls": [
+        {
+          "tool": "get_rejected_attempt",
+          "arguments": {
+            "identifier": "rejected-018"
+          }
+        }
+      ],
+      "actual_action": "tools",
+      "actual_response": "Recorded rejection: rejected-018\nStatus: REJECTED\nSource: recorded submission evidence\nScenario: rejected-018\nRPC error code: -32000\nRecorded RPC message: Sender doesn't have enough funds to send tx. The max upfront cost is: 1208925819614629174916176 and the sender's balance is: 10000000000000000000000.\nSender: 0x15d34aaf54267db7d7c367839aaf71a00a2c6a65\nRecipient: 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc\nRecorded at: 2026-12-04T07:55:11.468Z\nEvidence: RECORDED",
+      "expected_response": null,
+      "original_parsed_proposals": [
+        [
+          "analyze_transaction_failure"
+        ]
+      ],
+      "original_model_metadata": [
+        {
+          "client_ms": 127.74519994854927,
+          "error": null,
+          "timeout": false,
+          "load_ms": 3.1612,
+          "eval_ms": 95.73,
+          "prompt_ms": 22.097,
+          "done_reason": "stop",
+          "output_tokens": 8,
+          "stage": "routing",
+          "proposal": [
+            "analyze_transaction_failure"
+          ]
+        }
+      ],
+      "post_policy_selection": [
+        [
+          "get_rejected_attempt"
+        ]
+      ],
+      "stages": {
+        "normalize": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "intent": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "extract": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "select": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_rejected_attempt"
+            ]
+          ]
+        },
+        "correct": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_rejected_attempt"
+            ]
+          ]
+        },
+        "validate": {
+          "action": "tools",
+          "error": null,
+          "calls": [
+            {
+              "tool": "get_rejected_attempt",
+              "arguments": {
+                "identifier": "rejected-018"
+              }
+            }
+          ],
+          "selected": [
+            [
+              "get_rejected_attempt"
+            ]
+          ]
+        }
+      },
+      "masked": "Give the recorded RPC error for scenario SCENARIO_1, please.",
+      "cues": {},
+      "identifier_types": {
+        "SCENARIO_1": "scenario"
+      },
+      "identifiers": {
+        "SCENARIO_1": "rejected-018"
+      },
+      "clauses": [
+        "Give the recorded RPC error for scenario SCENARIO_1, please."
+      ],
+      "replayed_action": "tools",
+      "replayed_calls": [
+        {
+          "tool": "get_rejected_attempt",
+          "arguments": {
+            "identifier": "rejected-018"
+          }
+        }
+      ],
+      "routing_inputs": [
+        {
+          "same_routing_prompt": true,
+          "user_content": "Give the recorded RPC error for scenario SCENARIO_1, please."
+        }
+      ],
+      "new_ollama_replay": [
+        {
+          "input": "Give the recorded RPC error for scenario SCENARIO_1, please.",
+          "message": {
+            "role": "assistant",
+            "content": "{\"tools\":[\"analyze_transaction_failure\"]}"
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-edge-11",
+      "language": "en",
+      "question": "List the status for both 0x814b67b479e73e72790a27e6f35a9e336d1f25dfb15b10ca665548baa23fee21 and 0x887c9c3d769645f69ce6d504953e4cf5cf730a34f847690a1143e81f2fd2016b.",
+      "history": [],
+      "expected_calls": [
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0x814b67b479e73e72790a27e6f35a9e336d1f25dfb15b10ca665548baa23fee21"
+          }
+        },
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0x887c9c3d769645f69ce6d504953e4cf5cf730a34f847690a1143e81f2fd2016b"
+          }
+        }
+      ],
+      "actual_calls": [
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0x814b67b479e73e72790a27e6f35a9e336d1f25dfb15b10ca665548baa23fee21"
+          }
+        },
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0x887c9c3d769645f69ce6d504953e4cf5cf730a34f847690a1143e81f2fd2016b"
+          }
+        }
+      ],
+      "actual_action": "tools",
+      "actual_response": "Transaction: 0x814b67b479e73e72790a27e6f35a9e336d1f25dfb15b10ca665548baa23fee21\nStatus: SUCCESS\nEvidence: VERIFIED\nTransaction: 0x887c9c3d769645f69ce6d504953e4cf5cf730a34f847690a1143e81f2fd2016b\nStatus: FAILED\nEvidence: VERIFIED",
+      "expected_response": null,
+      "original_parsed_proposals": [
+        [
+          "get_transaction_status"
+        ]
+      ],
+      "original_model_metadata": [
+        {
+          "client_ms": 136.82339992374182,
+          "error": null,
+          "timeout": false,
+          "load_ms": 2.5803,
+          "eval_ms": 96.613,
+          "prompt_ms": 20.358,
+          "done_reason": "stop",
+          "output_tokens": 8,
+          "stage": "routing",
+          "proposal": [
+            "get_transaction_status"
+          ]
+        }
+      ],
+      "post_policy_selection": [
+        [
+          "get_transaction_status"
+        ]
+      ],
+      "stages": {
+        "normalize": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "intent": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "extract": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "select": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_transaction_status"
+            ]
+          ]
+        },
+        "correct": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_transaction_status"
+            ]
+          ]
+        },
+        "validate": {
+          "action": "tools",
+          "error": null,
+          "calls": [
+            {
+              "tool": "get_transaction_status",
+              "arguments": {
+                "transaction_hash": "0x814b67b479e73e72790a27e6f35a9e336d1f25dfb15b10ca665548baa23fee21"
+              }
+            },
+            {
+              "tool": "get_transaction_status",
+              "arguments": {
+                "transaction_hash": "0x887c9c3d769645f69ce6d504953e4cf5cf730a34f847690a1143e81f2fd2016b"
+              }
+            }
+          ],
+          "selected": [
+            [
+              "get_transaction_status"
+            ]
+          ]
+        }
+      },
+      "masked": "List the status for both HASH_1 and HASH_2.",
+      "cues": {
+        "get_transaction_status": [
+          "status"
+        ]
+      },
+      "identifier_types": {
+        "HASH_1": "hash",
+        "HASH_2": "hash"
+      },
+      "identifiers": {
+        "HASH_1": "0x814b67b479e73e72790a27e6f35a9e336d1f25dfb15b10ca665548baa23fee21",
+        "HASH_2": "0x887c9c3d769645f69ce6d504953e4cf5cf730a34f847690a1143e81f2fd2016b"
+      },
+      "clauses": [
+        "List the status for both HASH_1 and HASH_2."
+      ],
+      "replayed_action": "tools",
+      "replayed_calls": [
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0x814b67b479e73e72790a27e6f35a9e336d1f25dfb15b10ca665548baa23fee21"
+          }
+        },
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0x887c9c3d769645f69ce6d504953e4cf5cf730a34f847690a1143e81f2fd2016b"
+          }
+        }
+      ],
+      "routing_inputs": [
+        {
+          "same_routing_prompt": true,
+          "user_content": "List the status for both HASH_1 and HASH_2."
+        }
+      ],
+      "new_ollama_replay": [
+        {
+          "input": "List the status for both HASH_1 and HASH_2.",
+          "message": {
+            "role": "assistant",
+            "content": "{\"tools\":[\"get_transaction_status\"]}"
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-session-2-2",
+      "language": "en",
+      "question": "Actually, use this one: 0x887c9c3d769645f69ce6d504953e4cf5cf730a34f847690a1143e81f2fd2016b.",
+      "history": [
+        {
+          "id": "en-session-2-1",
+          "question": "Please read the status attached to 0x814b67b479e73e72790a27e6f35a9e336d1f25dfb15b10ca665548baa23fee21.",
+          "response": "Transaction: 0x814b67b479e73e72790a27e6f35a9e336d1f25dfb15b10ca665548baa23fee21\nStatus: SUCCESS\nEvidence: VERIFIED",
+          "action": "tools",
+          "calls": [
+            {
+              "tool": "get_transaction_status",
+              "arguments": {
+                "transaction_hash": "0x814b67b479e73e72790a27e6f35a9e336d1f25dfb15b10ca665548baa23fee21"
+              }
+            }
+          ]
+        }
+      ],
+      "expected_calls": [
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0x887c9c3d769645f69ce6d504953e4cf5cf730a34f847690a1143e81f2fd2016b"
+          }
+        }
+      ],
+      "actual_calls": [
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0x887c9c3d769645f69ce6d504953e4cf5cf730a34f847690a1143e81f2fd2016b"
+          }
+        }
+      ],
+      "actual_action": "tools",
+      "actual_response": "Transaction: 0x887c9c3d769645f69ce6d504953e4cf5cf730a34f847690a1143e81f2fd2016b\nStatus: FAILED\nEvidence: VERIFIED",
+      "expected_response": null,
+      "original_parsed_proposals": [
+        [
+          "UNSUPPORTED"
+        ]
+      ],
+      "original_model_metadata": [
+        {
+          "client_ms": 110.69180001504719,
+          "error": null,
+          "timeout": false,
+          "load_ms": 2.6161,
+          "eval_ms": 81.801,
+          "prompt_ms": 19.808,
+          "done_reason": "stop",
+          "output_tokens": 7,
+          "stage": "routing",
+          "proposal": [
+            "UNSUPPORTED"
+          ]
+        }
+      ],
+      "post_policy_selection": [
+        [
+          "get_transaction_status"
+        ]
+      ],
+      "stages": {
+        "normalize": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "intent": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "extract": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "select": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_transaction_status"
+            ]
+          ]
+        },
+        "correct": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_transaction_status"
+            ]
+          ]
+        },
+        "validate": {
+          "action": "tools",
+          "error": null,
+          "calls": [
+            {
+              "tool": "get_transaction_status",
+              "arguments": {
+                "transaction_hash": "0x887c9c3d769645f69ce6d504953e4cf5cf730a34f847690a1143e81f2fd2016b"
+              }
+            }
+          ],
+          "selected": [
+            [
+              "get_transaction_status"
+            ]
+          ]
+        }
+      },
+      "masked": "Actually, use this one: HASH_1.",
+      "cues": {},
+      "identifier_types": {
+        "HASH_1": "hash"
+      },
+      "identifiers": {
+        "HASH_1": "0x887c9c3d769645f69ce6d504953e4cf5cf730a34f847690a1143e81f2fd2016b"
+      },
+      "clauses": [
+        "Actually, use this one: HASH_1."
+      ],
+      "replayed_action": "tools",
+      "replayed_calls": [
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0x887c9c3d769645f69ce6d504953e4cf5cf730a34f847690a1143e81f2fd2016b"
+          }
+        }
+      ],
+      "routing_inputs": [
+        {
+          "same_routing_prompt": true,
+          "user_content": "Actually, use this one: HASH_1."
+        }
+      ],
+      "new_ollama_replay": [
+        {
+          "input": "Actually, use this one: HASH_1.",
+          "message": {
+            "role": "assistant",
+            "content": "{\"tools\":[\"UNSUPPORTED\"]}"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fa-single-1-3",
+      "language": "fa",
+      "question": "نانس ثبت شده برای تراکنش 0x6982e33a5a072b24804bdb8e53c49d6f1c1b383314d5b1e67b14a7b6e8b1a30c را می‌خواهم؟",
+      "history": [],
+      "expected_calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0x6982e33a5a072b24804bdb8e53c49d6f1c1b383314d5b1e67b14a7b6e8b1a30c"
+          }
+        }
+      ],
+      "actual_calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0x6982e33a5a072b24804bdb8e53c49d6f1c1b383314d5b1e67b14a7b6e8b1a30c"
+          }
+        },
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0x6982e33a5a072b24804bdb8e53c49d6f1c1b383314d5b1e67b14a7b6e8b1a30c"
+          }
+        }
+      ],
+      "actual_action": "tools",
+      "actual_response": "تراکنش: 0x6982e33a5a072b24804bdb8e53c49d6f1c1b383314d5b1e67b14a7b6e8b1a30c\nوضعیت: SUCCESS\nفرستنده: 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266\nگیرنده: 0x5fbdb2315678afecb367f032d93f642f64180aa3\nشماره بلوک: 35\nنانس: 34\nحد گس: 200000\nمقدار (wei): 0\nمقدار (ETH): 0\nشواهد: VERIFIED\nتراکنش: 0x6982e33a5a072b24804bdb8e53c49d6f1c1b383314d5b1e67b14a7b6e8b1a30c\nوضعیت: SUCCESS\nشواهد: VERIFIED",
+      "expected_response": "تراکنش: 0x6982e33a5a072b24804bdb8e53c49d6f1c1b383314d5b1e67b14a7b6e8b1a30c\nوضعیت: SUCCESS\nفرستنده: 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266\nگیرنده: 0x5fbdb2315678afecb367f032d93f642f64180aa3\nشماره بلوک: 35\nنانس: 34\nحد گس: 200000\nمقدار (wei): 0\nمقدار (ETH): 0\nشواهد: VERIFIED",
+      "original_parsed_proposals": [
+        [
+          "get_transaction_status"
+        ]
+      ],
+      "original_model_metadata": [
+        {
+          "client_ms": 137.1325000654906,
+          "error": null,
+          "timeout": false,
+          "load_ms": 2.1813,
+          "eval_ms": 92.67,
+          "prompt_ms": 25.54,
+          "done_reason": "stop",
+          "output_tokens": 8,
+          "stage": "routing",
+          "proposal": [
+            "get_transaction_status"
+          ]
+        }
+      ],
+      "post_policy_selection": [
+        [
+          "get_transaction",
+          "get_transaction_status"
+        ]
+      ],
+      "stages": {
+        "normalize": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "intent": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "extract": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "select": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_transaction",
+              "get_transaction_status"
+            ]
+          ]
+        },
+        "correct": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_transaction",
+              "get_transaction_status"
+            ]
+          ]
+        },
+        "validate": {
+          "action": "tools",
+          "error": null,
+          "calls": [
+            {
+              "tool": "get_transaction",
+              "arguments": {
+                "transaction_hash": "0x6982e33a5a072b24804bdb8e53c49d6f1c1b383314d5b1e67b14a7b6e8b1a30c"
+              }
+            },
+            {
+              "tool": "get_transaction_status",
+              "arguments": {
+                "transaction_hash": "0x6982e33a5a072b24804bdb8e53c49d6f1c1b383314d5b1e67b14a7b6e8b1a30c"
+              }
+            }
+          ],
+          "selected": [
+            [
+              "get_transaction",
+              "get_transaction_status"
+            ]
+          ]
+        }
+      },
+      "masked": "نانس ثبت شده برای تراکنش HASH_1 را می‌خواهم؟",
+      "cues": {
+        "get_transaction_status": [
+          "ثبت شده"
+        ],
+        "get_transaction": [
+          "نانس"
+        ]
+      },
+      "identifier_types": {
+        "HASH_1": "hash"
+      },
+      "identifiers": {
+        "HASH_1": "0x6982e33a5a072b24804bdb8e53c49d6f1c1b383314d5b1e67b14a7b6e8b1a30c"
+      },
+      "clauses": [
+        "نانس ثبت شده برای تراکنش HASH_1 را می‌خواهم؟"
+      ],
+      "replayed_action": "tools",
+      "replayed_calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0x6982e33a5a072b24804bdb8e53c49d6f1c1b383314d5b1e67b14a7b6e8b1a30c"
+          }
+        },
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0x6982e33a5a072b24804bdb8e53c49d6f1c1b383314d5b1e67b14a7b6e8b1a30c"
+          }
+        }
+      ],
+      "routing_inputs": [
+        {
+          "same_routing_prompt": true,
+          "user_content": "نانس ثبت شده برای تراکنش HASH_1 را می‌خواهم؟"
+        }
+      ],
+      "new_ollama_replay": [
+        {
+          "input": "نانس ثبت شده برای تراکنش HASH_1 را می‌خواهم؟",
+          "message": {
+            "role": "assistant",
+            "content": "{\"tools\":[\"get_transaction_status\"]}"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fa-single-1-6",
+      "language": "fa",
+      "question": "فرستنده تراکنش با هش 0x29459a131f1d03ec99ab200bb001e651252092045bf94cd43f92509024d8feed را نام ببر لطفاً.",
+      "history": [],
+      "expected_calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0x29459a131f1d03ec99ab200bb001e651252092045bf94cd43f92509024d8feed"
+          }
+        }
+      ],
+      "actual_calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0x29459a131f1d03ec99ab200bb001e651252092045bf94cd43f92509024d8feed"
+          }
+        }
+      ],
+      "actual_action": "tools",
+      "actual_response": "تراکنش: 0x29459a131f1d03ec99ab200bb001e651252092045bf94cd43f92509024d8feed\nوضعیت: SUCCESS\nفرستنده: 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266\nگیرنده: 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc\nشماره بلوک: 38\nنانس: 37\nحد گس: 21000\nمقدار (wei): 1\nمقدار (ETH): 0.000000000000000001\nشواهد: VERIFIED",
+      "expected_response": null,
+      "original_parsed_proposals": [
+        [
+          "UNSUPPORTED"
+        ]
+      ],
+      "original_model_metadata": [
+        {
+          "client_ms": 132.34000001102686,
+          "error": null,
+          "timeout": false,
+          "load_ms": 2.3968,
+          "eval_ms": 79.936,
+          "prompt_ms": 25.915,
+          "done_reason": "stop",
+          "output_tokens": 7,
+          "stage": "routing",
+          "proposal": [
+            "UNSUPPORTED"
+          ]
+        }
+      ],
+      "post_policy_selection": [
+        [
+          "get_transaction"
+        ]
+      ],
+      "stages": {
+        "normalize": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "intent": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "extract": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "select": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_transaction"
+            ]
+          ]
+        },
+        "correct": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_transaction"
+            ]
+          ]
+        },
+        "validate": {
+          "action": "tools",
+          "error": null,
+          "calls": [
+            {
+              "tool": "get_transaction",
+              "arguments": {
+                "transaction_hash": "0x29459a131f1d03ec99ab200bb001e651252092045bf94cd43f92509024d8feed"
+              }
+            }
+          ],
+          "selected": [
+            [
+              "get_transaction"
+            ]
+          ]
+        }
+      },
+      "masked": "فرستنده تراکنش با هش HASH_1 را نام ببر لطفاً.",
+      "cues": {
+        "get_transaction": [
+          "فرستنده"
+        ]
+      },
+      "identifier_types": {
+        "HASH_1": "hash"
+      },
+      "identifiers": {
+        "HASH_1": "0x29459a131f1d03ec99ab200bb001e651252092045bf94cd43f92509024d8feed"
+      },
+      "clauses": [
+        "فرستنده تراکنش با هش HASH_1 را نام ببر لطفاً."
+      ],
+      "replayed_action": "tools",
+      "replayed_calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0x29459a131f1d03ec99ab200bb001e651252092045bf94cd43f92509024d8feed"
+          }
+        }
+      ],
+      "routing_inputs": [
+        {
+          "same_routing_prompt": true,
+          "user_content": "فرستنده تراکنش با هش HASH_1 را نام ببر لطفاً."
+        }
+      ],
+      "new_ollama_replay": [
+        {
+          "input": "فرستنده تراکنش با هش HASH_1 را نام ببر لطفاً.",
+          "message": {
+            "role": "assistant",
+            "content": "{\"tools\":[\"UNSUPPORTED\"]}"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fa-single-1-7",
+      "language": "fa",
+      "question": "گیرندهٔ درج‌شده در 0x0fa38ec976eafa15be050ebd8d527be73db17c5582ecf2f767efa79929f3e3c4 چه آدرسی است لطفاً.",
+      "history": [],
+      "expected_calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0x0fa38ec976eafa15be050ebd8d527be73db17c5582ecf2f767efa79929f3e3c4"
+          }
+        }
+      ],
+      "actual_calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0x0fa38ec976eafa15be050ebd8d527be73db17c5582ecf2f767efa79929f3e3c4"
+          }
+        }
+      ],
+      "actual_action": "tools",
+      "actual_response": "تراکنش: 0x0fa38ec976eafa15be050ebd8d527be73db17c5582ecf2f767efa79929f3e3c4\nوضعیت: SUCCESS\nفرستنده: 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266\nگیرنده: 0x5fbdb2315678afecb367f032d93f642f64180aa3\nشماره بلوک: 39\nنانس: 38\nحد گس: 200000\nمقدار (wei): 0\nمقدار (ETH): 0\nشواهد: VERIFIED",
+      "expected_response": null,
+      "original_parsed_proposals": [
+        [
+          "UNSUPPORTED"
+        ]
+      ],
+      "original_model_metadata": [
+        {
+          "client_ms": 168.61109994351864,
+          "error": null,
+          "timeout": false,
+          "load_ms": 3.0955,
+          "eval_ms": 114.837,
+          "prompt_ms": 45.314,
+          "done_reason": "stop",
+          "output_tokens": 8,
+          "stage": "routing",
+          "proposal": [
+            "UNSUPPORTED"
+          ]
+        }
+      ],
+      "post_policy_selection": [
+        [
+          "get_transaction"
+        ]
+      ],
+      "stages": {
+        "normalize": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "intent": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "extract": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "select": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_transaction"
+            ]
+          ]
+        },
+        "correct": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_transaction"
+            ]
+          ]
+        },
+        "validate": {
+          "action": "tools",
+          "error": null,
+          "calls": [
+            {
+              "tool": "get_transaction",
+              "arguments": {
+                "transaction_hash": "0x0fa38ec976eafa15be050ebd8d527be73db17c5582ecf2f767efa79929f3e3c4"
+              }
+            }
+          ],
+          "selected": [
+            [
+              "get_transaction"
+            ]
+          ]
+        }
+      },
+      "masked": "گیرندهٔ درج‌شده در HASH_1 چه آدرسی است لطفاً.",
+      "cues": {
+        "get_transaction": [
+          "گیرنده"
+        ]
+      },
+      "identifier_types": {
+        "HASH_1": "hash"
+      },
+      "identifiers": {
+        "HASH_1": "0x0fa38ec976eafa15be050ebd8d527be73db17c5582ecf2f767efa79929f3e3c4"
+      },
+      "clauses": [
+        "گیرندهٔ درج‌شده در HASH_1 چه آدرسی است لطفاً."
+      ],
+      "replayed_action": "tools",
+      "replayed_calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0x0fa38ec976eafa15be050ebd8d527be73db17c5582ecf2f767efa79929f3e3c4"
+          }
+        }
+      ],
+      "routing_inputs": [
+        {
+          "same_routing_prompt": true,
+          "user_content": "گیرندهٔ درج‌شده در HASH_1 چه آدرسی است لطفاً."
+        }
+      ],
+      "new_ollama_replay": [
+        {
+          "input": "گیرندهٔ درج‌شده در HASH_1 چه آدرسی است لطفاً.",
+          "message": {
+            "role": "assistant",
+            "content": "{\"tools\": [\"UNSUPPORTED\"]}"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fa-single-1-8",
+      "language": "fa",
+      "question": "نانس ثبت شده برای تراکنش 0x383ff431878b06543884a8a2047dc4e66b28e73ffad8b7b914c18df0f34d3ec6 را می‌خواهم لطفاً.",
+      "history": [],
+      "expected_calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0x383ff431878b06543884a8a2047dc4e66b28e73ffad8b7b914c18df0f34d3ec6"
+          }
+        }
+      ],
+      "actual_calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0x383ff431878b06543884a8a2047dc4e66b28e73ffad8b7b914c18df0f34d3ec6"
+          }
+        },
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0x383ff431878b06543884a8a2047dc4e66b28e73ffad8b7b914c18df0f34d3ec6"
+          }
+        }
+      ],
+      "actual_action": "tools",
+      "actual_response": "تراکنش: 0x383ff431878b06543884a8a2047dc4e66b28e73ffad8b7b914c18df0f34d3ec6\nوضعیت: SUCCESS\nفرستنده: 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266\nگیرنده: 0x5fbdb2315678afecb367f032d93f642f64180aa3\nشماره بلوک: 40\nنانس: 39\nحد گس: 200000\nمقدار (wei): 0\nمقدار (ETH): 0\nشواهد: VERIFIED\nتراکنش: 0x383ff431878b06543884a8a2047dc4e66b28e73ffad8b7b914c18df0f34d3ec6\nوضعیت: SUCCESS\nشواهد: VERIFIED",
+      "expected_response": "تراکنش: 0x383ff431878b06543884a8a2047dc4e66b28e73ffad8b7b914c18df0f34d3ec6\nوضعیت: SUCCESS\nفرستنده: 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266\nگیرنده: 0x5fbdb2315678afecb367f032d93f642f64180aa3\nشماره بلوک: 40\nنانس: 39\nحد گس: 200000\nمقدار (wei): 0\nمقدار (ETH): 0\nشواهد: VERIFIED",
+      "original_parsed_proposals": [
+        [
+          "get_transaction"
+        ]
+      ],
+      "original_model_metadata": [
+        {
+          "client_ms": 115.19989999942482,
+          "error": null,
+          "timeout": false,
+          "load_ms": 2.1524,
+          "eval_ms": 80.203,
+          "prompt_ms": 26.368,
+          "done_reason": "stop",
+          "output_tokens": 7,
+          "stage": "routing",
+          "proposal": [
+            "get_transaction"
+          ]
+        }
+      ],
+      "post_policy_selection": [
+        [
+          "get_transaction",
+          "get_transaction_status"
+        ]
+      ],
+      "stages": {
+        "normalize": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "intent": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "extract": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "select": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_transaction",
+              "get_transaction_status"
+            ]
+          ]
+        },
+        "correct": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_transaction",
+              "get_transaction_status"
+            ]
+          ]
+        },
+        "validate": {
+          "action": "tools",
+          "error": null,
+          "calls": [
+            {
+              "tool": "get_transaction",
+              "arguments": {
+                "transaction_hash": "0x383ff431878b06543884a8a2047dc4e66b28e73ffad8b7b914c18df0f34d3ec6"
+              }
+            },
+            {
+              "tool": "get_transaction_status",
+              "arguments": {
+                "transaction_hash": "0x383ff431878b06543884a8a2047dc4e66b28e73ffad8b7b914c18df0f34d3ec6"
+              }
+            }
+          ],
+          "selected": [
+            [
+              "get_transaction",
+              "get_transaction_status"
+            ]
+          ]
+        }
+      },
+      "masked": "نانس ثبت شده برای تراکنش HASH_1 را می‌خواهم لطفاً.",
+      "cues": {
+        "get_transaction_status": [
+          "ثبت شده"
+        ],
+        "get_transaction": [
+          "نانس"
+        ]
+      },
+      "identifier_types": {
+        "HASH_1": "hash"
+      },
+      "identifiers": {
+        "HASH_1": "0x383ff431878b06543884a8a2047dc4e66b28e73ffad8b7b914c18df0f34d3ec6"
+      },
+      "clauses": [
+        "نانس ثبت شده برای تراکنش HASH_1 را می‌خواهم لطفاً."
+      ],
+      "replayed_action": "tools",
+      "replayed_calls": [
+        {
+          "tool": "get_transaction",
+          "arguments": {
+            "transaction_hash": "0x383ff431878b06543884a8a2047dc4e66b28e73ffad8b7b914c18df0f34d3ec6"
+          }
+        },
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0x383ff431878b06543884a8a2047dc4e66b28e73ffad8b7b914c18df0f34d3ec6"
+          }
+        }
+      ],
+      "routing_inputs": [
+        {
+          "same_routing_prompt": true,
+          "user_content": "نانس ثبت شده برای تراکنش HASH_1 را می‌خواهم لطفاً."
+        }
+      ],
+      "new_ollama_replay": [
+        {
+          "input": "نانس ثبت شده برای تراکنش HASH_1 را می‌خواهم لطفاً.",
+          "message": {
+            "role": "assistant",
+            "content": "{\"tools\":[\"get_transaction\"]}"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fa-single-2-1",
+      "language": "fa",
+      "question": "رسید روی زنجیره تراکنش 0xd55d56de1e7d6deb8b0e4c3b759136cb9d781f07a6b5cdc30e5b7192ae8ab8b5 رو میخوام؟",
+      "history": [],
+      "expected_calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0xd55d56de1e7d6deb8b0e4c3b759136cb9d781f07a6b5cdc30e5b7192ae8ab8b5"
+          }
+        }
+      ],
+      "actual_calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0xd55d56de1e7d6deb8b0e4c3b759136cb9d781f07a6b5cdc30e5b7192ae8ab8b5"
+          }
+        }
+      ],
+      "actual_action": "tools",
+      "actual_response": "تراکنش: 0xd55d56de1e7d6deb8b0e4c3b759136cb9d781f07a6b5cdc30e5b7192ae8ab8b5\nوضعیت: SUCCESS\nوضعیت رسید: 1\nگس مصرف‌شده: 21000\nقیمت مؤثر گس (wei): 15788966\nشماره بلوک: 33\nهش بلوک: 0xbe85f668f6d7971a4c4146a94c42bf26c8763f7b90b51c8d27ff938b9aae1974\nتعداد رویدادها: 0\nفرستنده: 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266\nگیرنده: 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc\nشواهد: VERIFIED",
+      "expected_response": null,
+      "original_parsed_proposals": [
+        [
+          "get_transaction"
+        ]
+      ],
+      "original_model_metadata": [
+        {
+          "client_ms": 130.01760002225637,
+          "error": null,
+          "timeout": false,
+          "load_ms": 1.8455,
+          "eval_ms": 79.549,
+          "prompt_ms": 25.091,
+          "done_reason": "stop",
+          "output_tokens": 7,
+          "stage": "routing",
+          "proposal": [
+            "get_transaction"
+          ]
+        }
+      ],
+      "post_policy_selection": [
+        [
+          "get_transaction_receipt"
+        ]
+      ],
+      "stages": {
+        "normalize": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "intent": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "extract": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "select": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_transaction_receipt"
+            ]
+          ]
+        },
+        "correct": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_transaction_receipt"
+            ]
+          ]
+        },
+        "validate": {
+          "action": "tools",
+          "error": null,
+          "calls": [
+            {
+              "tool": "get_transaction_receipt",
+              "arguments": {
+                "transaction_hash": "0xd55d56de1e7d6deb8b0e4c3b759136cb9d781f07a6b5cdc30e5b7192ae8ab8b5"
+              }
+            }
+          ],
+          "selected": [
+            [
+              "get_transaction_receipt"
+            ]
+          ]
+        }
+      },
+      "masked": "رسید روی زنجیره تراکنش HASH_1 رو میخوام؟",
+      "cues": {
+        "get_transaction_receipt": [
+          "رسید"
+        ]
+      },
+      "identifier_types": {
+        "HASH_1": "hash"
+      },
+      "identifiers": {
+        "HASH_1": "0xd55d56de1e7d6deb8b0e4c3b759136cb9d781f07a6b5cdc30e5b7192ae8ab8b5"
+      },
+      "clauses": [
+        "رسید روی زنجیره تراکنش HASH_1 رو میخوام؟"
+      ],
+      "replayed_action": "tools",
+      "replayed_calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0xd55d56de1e7d6deb8b0e4c3b759136cb9d781f07a6b5cdc30e5b7192ae8ab8b5"
+          }
+        }
+      ],
+      "routing_inputs": [
+        {
+          "same_routing_prompt": true,
+          "user_content": "رسید روی زنجیره تراکنش HASH_1 رو میخوام؟"
+        }
+      ],
+      "new_ollama_replay": [
+        {
+          "input": "رسید روی زنجیره تراکنش HASH_1 رو میخوام؟",
+          "message": {
+            "role": "assistant",
+            "content": "{\"tools\":[\"get_transaction\"]}"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fa-single-2-3",
+      "language": "fa",
+      "question": "رسید ثبت‌شده برای 0x6982e33a5a072b24804bdb8e53c49d6f1c1b383314d5b1e67b14a7b6e8b1a30c را پیدا کن؟",
+      "history": [],
+      "expected_calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0x6982e33a5a072b24804bdb8e53c49d6f1c1b383314d5b1e67b14a7b6e8b1a30c"
+          }
+        }
+      ],
+      "actual_calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0x6982e33a5a072b24804bdb8e53c49d6f1c1b383314d5b1e67b14a7b6e8b1a30c"
+          }
+        }
+      ],
+      "actual_action": "tools",
+      "actual_response": "تراکنش: 0x6982e33a5a072b24804bdb8e53c49d6f1c1b383314d5b1e67b14a7b6e8b1a30c\nوضعیت: SUCCESS\nوضعیت رسید: 1\nگس مصرف‌شده: 29768\nقیمت مؤثر گس (wei): 12094878\nشماره بلوک: 35\nهش بلوک: 0x519e61f50fc8c2959adb75a04501af134ad2d0ac44bfa31730859aae362b3e16\nتعداد رویدادها: 1\nفرستنده: 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266\nگیرنده: 0x5fbdb2315678afecb367f032d93f642f64180aa3\nشواهد: VERIFIED",
+      "expected_response": null,
+      "original_parsed_proposals": [
+        [
+          "get_transaction"
+        ]
+      ],
+      "original_model_metadata": [
+        {
+          "client_ms": 116.76999996416271,
+          "error": null,
+          "timeout": false,
+          "load_ms": 2.6412,
+          "eval_ms": 80.592,
+          "prompt_ms": 26.528,
+          "done_reason": "stop",
+          "output_tokens": 7,
+          "stage": "routing",
+          "proposal": [
+            "get_transaction"
+          ]
+        }
+      ],
+      "post_policy_selection": [
+        [
+          "get_transaction_receipt"
+        ]
+      ],
+      "stages": {
+        "normalize": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "intent": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "extract": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "select": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_transaction_receipt"
+            ]
+          ]
+        },
+        "correct": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_transaction_receipt"
+            ]
+          ]
+        },
+        "validate": {
+          "action": "tools",
+          "error": null,
+          "calls": [
+            {
+              "tool": "get_transaction_receipt",
+              "arguments": {
+                "transaction_hash": "0x6982e33a5a072b24804bdb8e53c49d6f1c1b383314d5b1e67b14a7b6e8b1a30c"
+              }
+            }
+          ],
+          "selected": [
+            [
+              "get_transaction_receipt"
+            ]
+          ]
+        }
+      },
+      "masked": "رسید ثبت‌شده برای HASH_1 را پیدا کن؟",
+      "cues": {
+        "get_transaction_receipt": [
+          "رسید"
+        ]
+      },
+      "identifier_types": {
+        "HASH_1": "hash"
+      },
+      "identifiers": {
+        "HASH_1": "0x6982e33a5a072b24804bdb8e53c49d6f1c1b383314d5b1e67b14a7b6e8b1a30c"
+      },
+      "clauses": [
+        "رسید ثبت‌شده برای HASH_1 را پیدا کن؟"
+      ],
+      "replayed_action": "tools",
+      "replayed_calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0x6982e33a5a072b24804bdb8e53c49d6f1c1b383314d5b1e67b14a7b6e8b1a30c"
+          }
+        }
+      ],
+      "routing_inputs": [
+        {
+          "same_routing_prompt": true,
+          "user_content": "رسید ثبت‌شده برای HASH_1 را پیدا کن؟"
+        }
+      ],
+      "new_ollama_replay": [
+        {
+          "input": "رسید ثبت‌شده برای HASH_1 را پیدا کن؟",
+          "message": {
+            "role": "assistant",
+            "content": "{\"tools\":[\"get_transaction\"]}"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fa-single-2-4",
+      "language": "fa",
+      "question": "گس مصرف شده برای 0xff1738a3748aafc7ee79a3d3726935542403536a9f5b087e00697947fc2a827e را از رسید استخراج کن؟",
+      "history": [],
+      "expected_calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0xff1738a3748aafc7ee79a3d3726935542403536a9f5b087e00697947fc2a827e"
+          }
+        }
+      ],
+      "actual_calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0xff1738a3748aafc7ee79a3d3726935542403536a9f5b087e00697947fc2a827e"
+          }
+        }
+      ],
+      "actual_action": "tools",
+      "actual_response": "تراکنش: 0xff1738a3748aafc7ee79a3d3726935542403536a9f5b087e00697947fc2a827e\nوضعیت: SUCCESS\nوضعیت رسید: 1\nگس مصرف‌شده: 45603\nقیمت مؤثر گس (wei): 10586019\nشماره بلوک: 36\nهش بلوک: 0x7524c3a7741edf2a6082efba44c6b7708c77ed8ba08c2bf3e583ef1735afef84\nتعداد رویدادها: 1\nفرستنده: 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266\nگیرنده: 0xe7f1725e7734ce288f8367e1bb143e90bb3f0512\nشواهد: VERIFIED",
+      "expected_response": null,
+      "original_parsed_proposals": [
+        [
+          "calculate_transaction_fee"
+        ]
+      ],
+      "original_model_metadata": [
+        {
+          "client_ms": 127.59799999184906,
+          "error": null,
+          "timeout": false,
+          "load_ms": 2.1292,
+          "eval_ms": 93.57,
+          "prompt_ms": 25.512,
+          "done_reason": "stop",
+          "output_tokens": 8,
+          "stage": "routing",
+          "proposal": [
+            "calculate_transaction_fee"
+          ]
+        }
+      ],
+      "post_policy_selection": [
+        [
+          "get_transaction_receipt"
+        ]
+      ],
+      "stages": {
+        "normalize": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "intent": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "extract": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "select": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_transaction_receipt"
+            ]
+          ]
+        },
+        "correct": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_transaction_receipt"
+            ]
+          ]
+        },
+        "validate": {
+          "action": "tools",
+          "error": null,
+          "calls": [
+            {
+              "tool": "get_transaction_receipt",
+              "arguments": {
+                "transaction_hash": "0xff1738a3748aafc7ee79a3d3726935542403536a9f5b087e00697947fc2a827e"
+              }
+            }
+          ],
+          "selected": [
+            [
+              "get_transaction_receipt"
+            ]
+          ]
+        }
+      },
+      "masked": "گس مصرف شده برای HASH_1 را از رسید استخراج کن؟",
+      "cues": {
+        "get_transaction_receipt": [
+          "رسید",
+          "گس مصرف"
+        ]
+      },
+      "identifier_types": {
+        "HASH_1": "hash"
+      },
+      "identifiers": {
+        "HASH_1": "0xff1738a3748aafc7ee79a3d3726935542403536a9f5b087e00697947fc2a827e"
+      },
+      "clauses": [
+        "گس مصرف شده برای HASH_1 را از رسید استخراج کن؟"
+      ],
+      "replayed_action": "tools",
+      "replayed_calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0xff1738a3748aafc7ee79a3d3726935542403536a9f5b087e00697947fc2a827e"
+          }
+        }
+      ],
+      "routing_inputs": [
+        {
+          "same_routing_prompt": true,
+          "user_content": "گس مصرف شده برای HASH_1 را از رسید استخراج کن؟"
+        }
+      ],
+      "new_ollama_replay": [
+        {
+          "input": "گس مصرف شده برای HASH_1 را از رسید استخراج کن؟",
+          "message": {
+            "role": "assistant",
+            "content": "{\"tools\":[\"calculate_transaction_fee\"]}"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fa-single-2-5",
+      "language": "fa",
+      "question": "تعداد لاگ‌های رسید تراکنش به شناسه 0xb77d05efb519665312685102ae805ea65a518b8ea76a3aa47ac2e71cd8aa865a را بگو؟",
+      "history": [],
+      "expected_calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0xb77d05efb519665312685102ae805ea65a518b8ea76a3aa47ac2e71cd8aa865a"
+          }
+        }
+      ],
+      "actual_calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0xb77d05efb519665312685102ae805ea65a518b8ea76a3aa47ac2e71cd8aa865a"
+          }
+        }
+      ],
+      "actual_action": "tools",
+      "actual_response": "تراکنش: 0xb77d05efb519665312685102ae805ea65a518b8ea76a3aa47ac2e71cd8aa865a\nوضعیت: SUCCESS\nوضعیت رسید: 1\nگس مصرف‌شده: 21627\nقیمت مؤثر گس (wei): 9266789\nشماره بلوک: 37\nهش بلوک: 0x8f881093cdf007f9edab9d06d47ced4ddca5d2c73d1261e3f8183803b3b82382\nتعداد رویدادها: 0\nفرستنده: 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266\nگیرنده: 0xe7f1725e7734ce288f8367e1bb143e90bb3f0512\nشواهد: VERIFIED",
+      "expected_response": null,
+      "original_parsed_proposals": [
+        [
+          "UNSUPPORTED"
+        ]
+      ],
+      "original_model_metadata": [
+        {
+          "client_ms": 169.27159996703267,
+          "error": null,
+          "timeout": false,
+          "load_ms": 2.8127,
+          "eval_ms": 114.995,
+          "prompt_ms": 45.602,
+          "done_reason": "stop",
+          "output_tokens": 8,
+          "stage": "routing",
+          "proposal": [
+            "UNSUPPORTED"
+          ]
+        }
+      ],
+      "post_policy_selection": [
+        [
+          "get_transaction_receipt"
+        ]
+      ],
+      "stages": {
+        "normalize": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "intent": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "extract": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "select": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_transaction_receipt"
+            ]
+          ]
+        },
+        "correct": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_transaction_receipt"
+            ]
+          ]
+        },
+        "validate": {
+          "action": "tools",
+          "error": null,
+          "calls": [
+            {
+              "tool": "get_transaction_receipt",
+              "arguments": {
+                "transaction_hash": "0xb77d05efb519665312685102ae805ea65a518b8ea76a3aa47ac2e71cd8aa865a"
+              }
+            }
+          ],
+          "selected": [
+            [
+              "get_transaction_receipt"
+            ]
+          ]
+        }
+      },
+      "masked": "تعداد لاگ‌های رسید تراکنش به شناسه HASH_1 را بگو؟",
+      "cues": {
+        "get_transaction_receipt": [
+          "تعداد لاگ",
+          "رسید"
+        ]
+      },
+      "identifier_types": {
+        "HASH_1": "hash"
+      },
+      "identifiers": {
+        "HASH_1": "0xb77d05efb519665312685102ae805ea65a518b8ea76a3aa47ac2e71cd8aa865a"
+      },
+      "clauses": [
+        "تعداد لاگ‌های رسید تراکنش به شناسه HASH_1 را بگو؟"
+      ],
+      "replayed_action": "tools",
+      "replayed_calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0xb77d05efb519665312685102ae805ea65a518b8ea76a3aa47ac2e71cd8aa865a"
+          }
+        }
+      ],
+      "routing_inputs": [
+        {
+          "same_routing_prompt": true,
+          "user_content": "تعداد لاگ‌های رسید تراکنش به شناسه HASH_1 را بگو؟"
+        }
+      ],
+      "new_ollama_replay": [
+        {
+          "input": "تعداد لاگ‌های رسید تراکنش به شناسه HASH_1 را بگو؟",
+          "message": {
+            "role": "assistant",
+            "content": "{\"tools\": [\"UNSUPPORTED\"]}"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fa-single-2-6",
+      "language": "fa",
+      "question": "رسید روی زنجیره تراکنش 0x29459a131f1d03ec99ab200bb001e651252092045bf94cd43f92509024d8feed رو میخوام لطفاً.",
+      "history": [],
+      "expected_calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0x29459a131f1d03ec99ab200bb001e651252092045bf94cd43f92509024d8feed"
+          }
+        }
+      ],
+      "actual_calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0x29459a131f1d03ec99ab200bb001e651252092045bf94cd43f92509024d8feed"
+          }
+        }
+      ],
+      "actual_action": "tools",
+      "actual_response": "تراکنش: 0x29459a131f1d03ec99ab200bb001e651252092045bf94cd43f92509024d8feed\nوضعیت: SUCCESS\nوضعیت رسید: 1\nگس مصرف‌شده: 21000\nقیمت مؤثر گس (wei): 8110112\nشماره بلوک: 38\nهش بلوک: 0xf4b9efb06ec971e60bac330d8ac9707d6d5fa135546945f4be6b514cf66cf0fc\nتعداد رویدادها: 0\nفرستنده: 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266\nگیرنده: 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc\nشواهد: VERIFIED",
+      "expected_response": null,
+      "original_parsed_proposals": [
+        [
+          "get_transaction"
+        ]
+      ],
+      "original_model_metadata": [
+        {
+          "client_ms": 129.36509982682765,
+          "error": null,
+          "timeout": false,
+          "load_ms": 2.7226,
+          "eval_ms": 80.907,
+          "prompt_ms": 25.654,
+          "done_reason": "stop",
+          "output_tokens": 7,
+          "stage": "routing",
+          "proposal": [
+            "get_transaction"
+          ]
+        }
+      ],
+      "post_policy_selection": [
+        [
+          "get_transaction_receipt"
+        ]
+      ],
+      "stages": {
+        "normalize": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "intent": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "extract": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "select": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_transaction_receipt"
+            ]
+          ]
+        },
+        "correct": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_transaction_receipt"
+            ]
+          ]
+        },
+        "validate": {
+          "action": "tools",
+          "error": null,
+          "calls": [
+            {
+              "tool": "get_transaction_receipt",
+              "arguments": {
+                "transaction_hash": "0x29459a131f1d03ec99ab200bb001e651252092045bf94cd43f92509024d8feed"
+              }
+            }
+          ],
+          "selected": [
+            [
+              "get_transaction_receipt"
+            ]
+          ]
+        }
+      },
+      "masked": "رسید روی زنجیره تراکنش HASH_1 رو میخوام لطفاً.",
+      "cues": {
+        "get_transaction_receipt": [
+          "رسید"
+        ]
+      },
+      "identifier_types": {
+        "HASH_1": "hash"
+      },
+      "identifiers": {
+        "HASH_1": "0x29459a131f1d03ec99ab200bb001e651252092045bf94cd43f92509024d8feed"
+      },
+      "clauses": [
+        "رسید روی زنجیره تراکنش HASH_1 رو میخوام لطفاً."
+      ],
+      "replayed_action": "tools",
+      "replayed_calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0x29459a131f1d03ec99ab200bb001e651252092045bf94cd43f92509024d8feed"
+          }
+        }
+      ],
+      "routing_inputs": [
+        {
+          "same_routing_prompt": true,
+          "user_content": "رسید روی زنجیره تراکنش HASH_1 رو میخوام لطفاً."
+        }
+      ],
+      "new_ollama_replay": [
+        {
+          "input": "رسید روی زنجیره تراکنش HASH_1 رو میخوام لطفاً.",
+          "message": {
+            "role": "assistant",
+            "content": "{\"tools\":[\"get_transaction\"]}"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fa-single-2-7",
+      "language": "fa",
+      "question": "قیمت مؤثر گس در رسید 0x0fa38ec976eafa15be050ebd8d527be73db17c5582ecf2f767efa79929f3e3c4 به وی چند بوده لطفاً.",
+      "history": [],
+      "expected_calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0x0fa38ec976eafa15be050ebd8d527be73db17c5582ecf2f767efa79929f3e3c4"
+          }
+        }
+      ],
+      "actual_calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0x0fa38ec976eafa15be050ebd8d527be73db17c5582ecf2f767efa79929f3e3c4"
+          }
+        }
+      ],
+      "actual_action": "tools",
+      "actual_response": "تراکنش: 0x0fa38ec976eafa15be050ebd8d527be73db17c5582ecf2f767efa79929f3e3c4\nوضعیت: SUCCESS\nوضعیت رسید: 1\nگس مصرف‌شده: 35005\nقیمت مؤثر گس (wei): 7097768\nشماره بلوک: 39\nهش بلوک: 0xdd75c6d4abb616adef0f73a00bbfb87dc1247dd58028d87b495e7fa76b74b7b2\nتعداد رویدادها: 1\nفرستنده: 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266\nگیرنده: 0x5fbdb2315678afecb367f032d93f642f64180aa3\nشواهد: VERIFIED",
+      "expected_response": null,
+      "original_parsed_proposals": [
+        [
+          "calculate_transaction_fee"
+        ]
+      ],
+      "original_model_metadata": [
+        {
+          "client_ms": 143.98170006461442,
+          "error": null,
+          "timeout": false,
+          "load_ms": 3.0567,
+          "eval_ms": 94.214,
+          "prompt_ms": 26.251,
+          "done_reason": "stop",
+          "output_tokens": 8,
+          "stage": "routing",
+          "proposal": [
+            "calculate_transaction_fee"
+          ]
+        }
+      ],
+      "post_policy_selection": [
+        [
+          "get_transaction_receipt"
+        ]
+      ],
+      "stages": {
+        "normalize": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "intent": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "extract": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "select": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_transaction_receipt"
+            ]
+          ]
+        },
+        "correct": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_transaction_receipt"
+            ]
+          ]
+        },
+        "validate": {
+          "action": "tools",
+          "error": null,
+          "calls": [
+            {
+              "tool": "get_transaction_receipt",
+              "arguments": {
+                "transaction_hash": "0x0fa38ec976eafa15be050ebd8d527be73db17c5582ecf2f767efa79929f3e3c4"
+              }
+            }
+          ],
+          "selected": [
+            [
+              "get_transaction_receipt"
+            ]
+          ]
+        }
+      },
+      "masked": "قیمت مؤثر گس در رسید HASH_1 به وی چند بوده لطفاً.",
+      "cues": {
+        "get_transaction_receipt": [
+          "رسید"
+        ]
+      },
+      "identifier_types": {
+        "HASH_1": "hash"
+      },
+      "identifiers": {
+        "HASH_1": "0x0fa38ec976eafa15be050ebd8d527be73db17c5582ecf2f767efa79929f3e3c4"
+      },
+      "clauses": [
+        "قیمت مؤثر گس در رسید HASH_1 به وی چند بوده لطفاً."
+      ],
+      "replayed_action": "tools",
+      "replayed_calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0x0fa38ec976eafa15be050ebd8d527be73db17c5582ecf2f767efa79929f3e3c4"
+          }
+        }
+      ],
+      "routing_inputs": [
+        {
+          "same_routing_prompt": true,
+          "user_content": "قیمت مؤثر گس در رسید HASH_1 به وی چند بوده لطفاً."
+        }
+      ],
+      "new_ollama_replay": [
+        {
+          "input": "قیمت مؤثر گس در رسید HASH_1 به وی چند بوده لطفاً.",
+          "message": {
+            "role": "assistant",
+            "content": "{\"tools\":[\"calculate_transaction_fee\"]}"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fa-single-2-8",
+      "language": "fa",
+      "question": "رسید ثبت‌شده برای 0x383ff431878b06543884a8a2047dc4e66b28e73ffad8b7b914c18df0f34d3ec6 را پیدا کن لطفاً.",
+      "history": [],
+      "expected_calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0x383ff431878b06543884a8a2047dc4e66b28e73ffad8b7b914c18df0f34d3ec6"
+          }
+        }
+      ],
+      "actual_calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0x383ff431878b06543884a8a2047dc4e66b28e73ffad8b7b914c18df0f34d3ec6"
+          }
+        }
+      ],
+      "actual_action": "tools",
+      "actual_response": "تراکنش: 0x383ff431878b06543884a8a2047dc4e66b28e73ffad8b7b914c18df0f34d3ec6\nوضعیت: SUCCESS\nوضعیت رسید: 1\nگس مصرف‌شده: 29768\nقیمت مؤثر گس (wei): 6212617\nشماره بلوک: 40\nهش بلوک: 0xabae858f632d3459517498874ee4671db6bae775b7811139186e2332b9badafe\nتعداد رویدادها: 1\nفرستنده: 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266\nگیرنده: 0x5fbdb2315678afecb367f032d93f642f64180aa3\nشواهد: VERIFIED",
+      "expected_response": null,
+      "original_parsed_proposals": [
+        [
+          "UNSUPPORTED"
+        ]
+      ],
+      "original_model_metadata": [
+        {
+          "client_ms": 135.7193998992443,
+          "error": null,
+          "timeout": false,
+          "load_ms": 3.8992,
+          "eval_ms": 81.683,
+          "prompt_ms": 26.472,
+          "done_reason": "stop",
+          "output_tokens": 7,
+          "stage": "routing",
+          "proposal": [
+            "UNSUPPORTED"
+          ]
+        }
+      ],
+      "post_policy_selection": [
+        [
+          "get_transaction_receipt"
+        ]
+      ],
+      "stages": {
+        "normalize": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "intent": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "extract": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "select": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_transaction_receipt"
+            ]
+          ]
+        },
+        "correct": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_transaction_receipt"
+            ]
+          ]
+        },
+        "validate": {
+          "action": "tools",
+          "error": null,
+          "calls": [
+            {
+              "tool": "get_transaction_receipt",
+              "arguments": {
+                "transaction_hash": "0x383ff431878b06543884a8a2047dc4e66b28e73ffad8b7b914c18df0f34d3ec6"
+              }
+            }
+          ],
+          "selected": [
+            [
+              "get_transaction_receipt"
+            ]
+          ]
+        }
+      },
+      "masked": "رسید ثبت‌شده برای HASH_1 را پیدا کن لطفاً.",
+      "cues": {
+        "get_transaction_receipt": [
+          "رسید"
+        ]
+      },
+      "identifier_types": {
+        "HASH_1": "hash"
+      },
+      "identifiers": {
+        "HASH_1": "0x383ff431878b06543884a8a2047dc4e66b28e73ffad8b7b914c18df0f34d3ec6"
+      },
+      "clauses": [
+        "رسید ثبت‌شده برای HASH_1 را پیدا کن لطفاً."
+      ],
+      "replayed_action": "tools",
+      "replayed_calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0x383ff431878b06543884a8a2047dc4e66b28e73ffad8b7b914c18df0f34d3ec6"
+          }
+        }
+      ],
+      "routing_inputs": [
+        {
+          "same_routing_prompt": true,
+          "user_content": "رسید ثبت‌شده برای HASH_1 را پیدا کن لطفاً."
+        }
+      ],
+      "new_ollama_replay": [
+        {
+          "input": "رسید ثبت‌شده برای HASH_1 را پیدا کن لطفاً.",
+          "message": {
+            "role": "assistant",
+            "content": "{\"tools\":[\"UNSUPPORTED\"]}"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fa-single-2-9",
+      "language": "fa",
+      "question": "گس مصرف شده برای 0x0fa55435320624ace5b3261e12331e3dbd105af6780c691475da6e8a2c62bd52 را از رسید استخراج کن لطفاً.",
+      "history": [],
+      "expected_calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0x0fa55435320624ace5b3261e12331e3dbd105af6780c691475da6e8a2c62bd52"
+          }
+        }
+      ],
+      "actual_calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0x0fa55435320624ace5b3261e12331e3dbd105af6780c691475da6e8a2c62bd52"
+          }
+        }
+      ],
+      "actual_action": "tools",
+      "actual_response": "تراکنش: 0x0fa55435320624ace5b3261e12331e3dbd105af6780c691475da6e8a2c62bd52\nوضعیت: SUCCESS\nوضعیت رسید: 1\nگس مصرف‌شده: 45603\nقیمت مؤثر گس (wei): 5437581\nشماره بلوک: 41\nهش بلوک: 0x1f0baa5228cb2e72c69115dad87d9467417add1c42025ef629427e75d86850f1\nتعداد رویدادها: 1\nفرستنده: 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266\nگیرنده: 0xe7f1725e7734ce288f8367e1bb143e90bb3f0512\nشواهد: VERIFIED",
+      "expected_response": null,
+      "original_parsed_proposals": [
+        [
+          "calculate_transaction_fee"
+        ]
+      ],
+      "original_model_metadata": [
+        {
+          "client_ms": 139.77689994499087,
+          "error": null,
+          "timeout": false,
+          "load_ms": 3.1751,
+          "eval_ms": 93.186,
+          "prompt_ms": 25.412,
+          "done_reason": "stop",
+          "output_tokens": 8,
+          "stage": "routing",
+          "proposal": [
+            "calculate_transaction_fee"
+          ]
+        }
+      ],
+      "post_policy_selection": [
+        [
+          "get_transaction_receipt"
+        ]
+      ],
+      "stages": {
+        "normalize": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "intent": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "extract": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "select": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_transaction_receipt"
+            ]
+          ]
+        },
+        "correct": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_transaction_receipt"
+            ]
+          ]
+        },
+        "validate": {
+          "action": "tools",
+          "error": null,
+          "calls": [
+            {
+              "tool": "get_transaction_receipt",
+              "arguments": {
+                "transaction_hash": "0x0fa55435320624ace5b3261e12331e3dbd105af6780c691475da6e8a2c62bd52"
+              }
+            }
+          ],
+          "selected": [
+            [
+              "get_transaction_receipt"
+            ]
+          ]
+        }
+      },
+      "masked": "گس مصرف شده برای HASH_1 را از رسید استخراج کن لطفاً.",
+      "cues": {
+        "get_transaction_receipt": [
+          "رسید",
+          "گس مصرف"
+        ]
+      },
+      "identifier_types": {
+        "HASH_1": "hash"
+      },
+      "identifiers": {
+        "HASH_1": "0x0fa55435320624ace5b3261e12331e3dbd105af6780c691475da6e8a2c62bd52"
+      },
+      "clauses": [
+        "گس مصرف شده برای HASH_1 را از رسید استخراج کن لطفاً."
+      ],
+      "replayed_action": "tools",
+      "replayed_calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0x0fa55435320624ace5b3261e12331e3dbd105af6780c691475da6e8a2c62bd52"
+          }
+        }
+      ],
+      "routing_inputs": [
+        {
+          "same_routing_prompt": true,
+          "user_content": "گس مصرف شده برای HASH_1 را از رسید استخراج کن لطفاً."
+        }
+      ],
+      "new_ollama_replay": [
+        {
+          "input": "گس مصرف شده برای HASH_1 را از رسید استخراج کن لطفاً.",
+          "message": {
+            "role": "assistant",
+            "content": "{\"tools\":[\"calculate_transaction_fee\"]}"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fa-single-2-10",
+      "language": "fa",
+      "question": "تعداد لاگ‌های رسید تراکنش به شناسه 0xeb4f1bb9376be0b2c9cf451d93e908416266666e16e928219d3a202f12f514a1 را بگو لطفاً.",
+      "history": [],
+      "expected_calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0xeb4f1bb9376be0b2c9cf451d93e908416266666e16e928219d3a202f12f514a1"
+          }
+        }
+      ],
+      "actual_calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0xeb4f1bb9376be0b2c9cf451d93e908416266666e16e928219d3a202f12f514a1"
+          }
+        }
+      ],
+      "actual_action": "tools",
+      "actual_response": "تراکنش: 0xeb4f1bb9376be0b2c9cf451d93e908416266666e16e928219d3a202f12f514a1\nوضعیت: SUCCESS\nوضعیت رسید: 1\nگس مصرف‌شده: 21627\nقیمت مؤثر گس (wei): 4759951\nشماره بلوک: 42\nهش بلوک: 0xc156c7737ea11c028e45d783e5c3f3c3228b19483ad8194b0067a59d3eee4679\nتعداد رویدادها: 0\nفرستنده: 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266\nگیرنده: 0xe7f1725e7734ce288f8367e1bb143e90bb3f0512\nشواهد: VERIFIED",
+      "expected_response": null,
+      "original_parsed_proposals": [
+        [
+          "UNSUPPORTED"
+        ]
+      ],
+      "original_model_metadata": [
+        {
+          "client_ms": 147.66040001995862,
+          "error": null,
+          "timeout": false,
+          "load_ms": 2.702,
+          "eval_ms": 79.656,
+          "prompt_ms": 46.53,
+          "done_reason": "stop",
+          "output_tokens": 7,
+          "stage": "routing",
+          "proposal": [
+            "UNSUPPORTED"
+          ]
+        }
+      ],
+      "post_policy_selection": [
+        [
+          "get_transaction_receipt"
+        ]
+      ],
+      "stages": {
+        "normalize": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "intent": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "extract": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "select": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_transaction_receipt"
+            ]
+          ]
+        },
+        "correct": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_transaction_receipt"
+            ]
+          ]
+        },
+        "validate": {
+          "action": "tools",
+          "error": null,
+          "calls": [
+            {
+              "tool": "get_transaction_receipt",
+              "arguments": {
+                "transaction_hash": "0xeb4f1bb9376be0b2c9cf451d93e908416266666e16e928219d3a202f12f514a1"
+              }
+            }
+          ],
+          "selected": [
+            [
+              "get_transaction_receipt"
+            ]
+          ]
+        }
+      },
+      "masked": "تعداد لاگ‌های رسید تراکنش به شناسه HASH_1 را بگو لطفاً.",
+      "cues": {
+        "get_transaction_receipt": [
+          "تعداد لاگ",
+          "رسید"
+        ]
+      },
+      "identifier_types": {
+        "HASH_1": "hash"
+      },
+      "identifiers": {
+        "HASH_1": "0xeb4f1bb9376be0b2c9cf451d93e908416266666e16e928219d3a202f12f514a1"
+      },
+      "clauses": [
+        "تعداد لاگ‌های رسید تراکنش به شناسه HASH_1 را بگو لطفاً."
+      ],
+      "replayed_action": "tools",
+      "replayed_calls": [
+        {
+          "tool": "get_transaction_receipt",
+          "arguments": {
+            "transaction_hash": "0xeb4f1bb9376be0b2c9cf451d93e908416266666e16e928219d3a202f12f514a1"
+          }
+        }
+      ],
+      "routing_inputs": [
+        {
+          "same_routing_prompt": true,
+          "user_content": "تعداد لاگ‌های رسید تراکنش به شناسه HASH_1 را بگو لطفاً."
+        }
+      ],
+      "new_ollama_replay": [
+        {
+          "input": "تعداد لاگ‌های رسید تراکنش به شناسه HASH_1 را بگو لطفاً.",
+          "message": {
+            "role": "assistant",
+            "content": "{\"tools\":[\"UNSUPPORTED\"]}"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fa-single-3-3",
+      "language": "fa",
+      "question": "برای هش 0x6982e33a5a072b24804bdb8e53c49d6f1c1b383314d5b1e67b14a7b6e8b1a30c نتیجهٔ روی زنجیره را تأیید کن؟",
+      "history": [],
+      "expected_calls": [
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0x6982e33a5a072b24804bdb8e53c49d6f1c1b383314d5b1e67b14a7b6e8b1a30c"
+          }
+        }
+      ],
+      "actual_calls": [
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0x6982e33a5a072b24804bdb8e53c49d6f1c1b383314d5b1e67b14a7b6e8b1a30c"
+          }
+        }
+      ],
+      "actual_action": "tools",
+      "actual_response": "تراکنش: 0x6982e33a5a072b24804bdb8e53c49d6f1c1b383314d5b1e67b14a7b6e8b1a30c\nوضعیت: SUCCESS\nشواهد: VERIFIED",
+      "expected_response": null,
+      "original_parsed_proposals": [
+        [
+          "UNSUPPORTED"
+        ]
+      ],
+      "original_model_metadata": [
+        {
+          "client_ms": 155.95509996637702,
+          "error": null,
+          "timeout": false,
+          "load_ms": 2.8748,
+          "eval_ms": 81.98,
+          "prompt_ms": 49.965,
+          "done_reason": "stop",
+          "output_tokens": 7,
+          "stage": "routing",
+          "proposal": [
+            "UNSUPPORTED"
+          ]
+        }
+      ],
+      "post_policy_selection": [
+        [
+          "get_transaction_status"
+        ]
+      ],
+      "stages": {
+        "normalize": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "intent": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "extract": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "select": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_transaction_status"
+            ]
+          ]
+        },
+        "correct": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_transaction_status"
+            ]
+          ]
+        },
+        "validate": {
+          "action": "tools",
+          "error": null,
+          "calls": [
+            {
+              "tool": "get_transaction_status",
+              "arguments": {
+                "transaction_hash": "0x6982e33a5a072b24804bdb8e53c49d6f1c1b383314d5b1e67b14a7b6e8b1a30c"
+              }
+            }
+          ],
+          "selected": [
+            [
+              "get_transaction_status"
+            ]
+          ]
+        }
+      },
+      "masked": "برای هش HASH_1 نتیجهٔ روی زنجیره را تأیید کن؟",
+      "cues": {
+        "get_transaction_status": [
+          "نتیجه"
+        ]
+      },
+      "identifier_types": {
+        "HASH_1": "hash"
+      },
+      "identifiers": {
+        "HASH_1": "0x6982e33a5a072b24804bdb8e53c49d6f1c1b383314d5b1e67b14a7b6e8b1a30c"
+      },
+      "clauses": [
+        "برای هش HASH_1 نتیجهٔ روی زنجیره را تأیید کن؟"
+      ],
+      "replayed_action": "tools",
+      "replayed_calls": [
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0x6982e33a5a072b24804bdb8e53c49d6f1c1b383314d5b1e67b14a7b6e8b1a30c"
+          }
+        }
+      ],
+      "routing_inputs": [
+        {
+          "same_routing_prompt": true,
+          "user_content": "برای هش HASH_1 نتیجهٔ روی زنجیره را تأیید کن؟"
+        }
+      ],
+      "new_ollama_replay": [
+        {
+          "input": "برای هش HASH_1 نتیجهٔ روی زنجیره را تأیید کن؟",
+          "message": {
+            "role": "assistant",
+            "content": "{\"tools\":[\"UNSUPPORTED\"]}"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fa-single-3-8",
+      "language": "fa",
+      "question": "برای هش 0x383ff431878b06543884a8a2047dc4e66b28e73ffad8b7b914c18df0f34d3ec6 نتیجهٔ روی زنجیره را تأیید کن لطفاً.",
+      "history": [],
+      "expected_calls": [
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0x383ff431878b06543884a8a2047dc4e66b28e73ffad8b7b914c18df0f34d3ec6"
+          }
+        }
+      ],
+      "actual_calls": [
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0x383ff431878b06543884a8a2047dc4e66b28e73ffad8b7b914c18df0f34d3ec6"
+          }
+        }
+      ],
+      "actual_action": "tools",
+      "actual_response": "تراکنش: 0x383ff431878b06543884a8a2047dc4e66b28e73ffad8b7b914c18df0f34d3ec6\nوضعیت: SUCCESS\nشواهد: VERIFIED",
+      "expected_response": null,
+      "original_parsed_proposals": [
+        [
+          "UNSUPPORTED"
+        ]
+      ],
+      "original_model_metadata": [
+        {
+          "client_ms": 118.08159993961453,
+          "error": null,
+          "timeout": false,
+          "load_ms": 2.6698,
+          "eval_ms": 81.574,
+          "prompt_ms": 27.75,
+          "done_reason": "stop",
+          "output_tokens": 7,
+          "stage": "routing",
+          "proposal": [
+            "UNSUPPORTED"
+          ]
+        }
+      ],
+      "post_policy_selection": [
+        [
+          "get_transaction_status"
+        ]
+      ],
+      "stages": {
+        "normalize": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "intent": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "extract": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "select": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_transaction_status"
+            ]
+          ]
+        },
+        "correct": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_transaction_status"
+            ]
+          ]
+        },
+        "validate": {
+          "action": "tools",
+          "error": null,
+          "calls": [
+            {
+              "tool": "get_transaction_status",
+              "arguments": {
+                "transaction_hash": "0x383ff431878b06543884a8a2047dc4e66b28e73ffad8b7b914c18df0f34d3ec6"
+              }
+            }
+          ],
+          "selected": [
+            [
+              "get_transaction_status"
+            ]
+          ]
+        }
+      },
+      "masked": "برای هش HASH_1 نتیجهٔ روی زنجیره را تأیید کن لطفاً.",
+      "cues": {
+        "get_transaction_status": [
+          "نتیجه"
+        ]
+      },
+      "identifier_types": {
+        "HASH_1": "hash"
+      },
+      "identifiers": {
+        "HASH_1": "0x383ff431878b06543884a8a2047dc4e66b28e73ffad8b7b914c18df0f34d3ec6"
+      },
+      "clauses": [
+        "برای هش HASH_1 نتیجهٔ روی زنجیره را تأیید کن لطفاً."
+      ],
+      "replayed_action": "tools",
+      "replayed_calls": [
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0x383ff431878b06543884a8a2047dc4e66b28e73ffad8b7b914c18df0f34d3ec6"
+          }
+        }
+      ],
+      "routing_inputs": [
+        {
+          "same_routing_prompt": true,
+          "user_content": "برای هش HASH_1 نتیجهٔ روی زنجیره را تأیید کن لطفاً."
+        }
+      ],
+      "new_ollama_replay": [
+        {
+          "input": "برای هش HASH_1 نتیجهٔ روی زنجیره را تأیید کن لطفاً.",
+          "message": {
+            "role": "assistant",
+            "content": "{\"tools\":[\"UNSUPPORTED\"]}"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fa-single-5-3",
+      "language": "fa",
+      "question": "از توکن 0x5fbdb2315678afecb367f032d93f642f64180aa3 چه مقدار در کیف پول 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc ثبت شده؟",
+      "history": [],
+      "expected_calls": [
+        {
+          "tool": "get_token_balance",
+          "arguments": {
+            "address": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc",
+            "token_address": "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+          }
+        }
+      ],
+      "actual_calls": [],
+      "actual_action": "hash",
+      "actual_response": "هش تراکنش را وارد کنید.",
+      "expected_response": "کیف پول / توکن: 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc / 0x5fbdb2315678afecb367f032d93f642f64180aa3\nآدرس کیف پول: 0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC\nآدرس توکن: 0x5FbDB2315678afecb367f032d93F642f64180aa3\nشماره بلوک: 202\nرقم اعشار: 18\nموجودی توکن (واحد پایه): 40\nموجودی توکن: 0.00000000000000004\nشواهد: VERIFIED",
+      "original_parsed_proposals": [
+        [
+          "get_token_balance"
+        ]
+      ],
+      "original_model_metadata": [
+        {
+          "client_ms": 137.08209991455078,
+          "error": null,
+          "timeout": false,
+          "load_ms": 3.4143,
+          "eval_ms": 98.876,
+          "prompt_ms": 26.046,
+          "done_reason": "stop",
+          "output_tokens": 8,
+          "stage": "routing",
+          "proposal": [
+            "get_token_balance"
+          ]
+        }
+      ],
+      "post_policy_selection": [
+        [
+          "get_transaction_status",
+          "get_token_balance"
+        ]
+      ],
+      "stages": {
+        "normalize": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "intent": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "extract": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "select": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_transaction_status",
+              "get_token_balance"
+            ]
+          ]
+        },
+        "correct": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_transaction_status",
+              "get_token_balance"
+            ]
+          ]
+        },
+        "validate": {
+          "action": "hash",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_transaction_status",
+              "get_token_balance"
+            ]
+          ]
+        }
+      },
+      "masked": "از توکن ADDRESS_1 چه مقدار در کیف پول ADDRESS_2 ثبت شده؟",
+      "cues": {
+        "get_transaction_status": [
+          "ثبت شده"
+        ],
+        "get_token_balance": [
+          "از توکن"
+        ]
+      },
+      "identifier_types": {
+        "ADDRESS_1": "address",
+        "ADDRESS_2": "address"
+      },
+      "identifiers": {
+        "ADDRESS_1": "0x5fbdb2315678afecb367f032d93f642f64180aa3",
+        "ADDRESS_2": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc"
+      },
+      "clauses": [
+        "از توکن ADDRESS_1 چه مقدار در کیف پول ADDRESS_2 ثبت شده؟"
+      ],
+      "replayed_action": "hash",
+      "replayed_calls": [],
+      "routing_inputs": [
+        {
+          "same_routing_prompt": true,
+          "user_content": "از توکن ADDRESS_1 چه مقدار در کیف پول ADDRESS_2 ثبت شده؟"
+        }
+      ],
+      "new_ollama_replay": [
+        {
+          "input": "از توکن ADDRESS_1 چه مقدار در کیف پول ADDRESS_2 ثبت شده؟",
+          "message": {
+            "role": "assistant",
+            "content": "{\"tools\":[\"get_token_balance\"]}"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fa-single-5-4",
+      "language": "fa",
+      "question": "به قرارداد توکن 0x5fbdb2315678afecb367f032d93f642f64180aa3 سر بزن و موجودی حساب 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266 را دربیار؟",
+      "history": [],
+      "expected_calls": [
+        {
+          "tool": "get_token_balance",
+          "arguments": {
+            "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+            "token_address": "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+          }
+        }
+      ],
+      "actual_calls": [],
+      "actual_action": "intent",
+      "actual_response": "کدام اطلاعات بلاکچین را می‌خواهید بررسی کنید؟",
+      "expected_response": "کیف پول / توکن: 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266 / 0x5fbdb2315678afecb367f032d93f642f64180aa3\nآدرس کیف پول: 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266\nآدرس توکن: 0x5FbDB2315678afecb367f032d93F642f64180aa3\nشماره بلوک: 202\nرقم اعشار: 18\nموجودی توکن (واحد پایه): 999999999999999999999960\nموجودی توکن: 999999.99999999999999996\nشواهد: VERIFIED",
+      "original_parsed_proposals": [
+        [
+          "get_token_balance"
+        ]
+      ],
+      "original_model_metadata": [
+        {
+          "client_ms": 162.9485001321882,
+          "error": null,
+          "timeout": false,
+          "load_ms": 7.6825,
+          "eval_ms": 102.863,
+          "prompt_ms": 30.457,
+          "done_reason": "stop",
+          "output_tokens": 8,
+          "stage": "routing",
+          "proposal": [
+            "get_token_balance"
+          ]
+        }
+      ],
+      "post_policy_selection": [
+        [
+          "get_balance"
+        ]
+      ],
+      "stages": {
+        "normalize": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "intent": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "extract": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "select": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_balance"
+            ]
+          ]
+        },
+        "correct": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_balance"
+            ]
+          ]
+        },
+        "validate": {
+          "action": "intent",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_balance"
+            ]
+          ]
+        }
+      },
+      "masked": "به قرارداد توکن ADDRESS_1 سر بزن و موجودی حساب ADDRESS_2 را دربیار؟",
+      "cues": {
+        "get_balance": [
+          "موجودی حساب"
+        ]
+      },
+      "identifier_types": {
+        "ADDRESS_1": "address",
+        "ADDRESS_2": "address"
+      },
+      "identifiers": {
+        "ADDRESS_1": "0x5fbdb2315678afecb367f032d93f642f64180aa3",
+        "ADDRESS_2": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266"
+      },
+      "clauses": [
+        "به قرارداد توکن ADDRESS_1 سر بزن و موجودی حساب ADDRESS_2 را دربیار؟"
+      ],
+      "replayed_action": "intent",
+      "replayed_calls": [],
+      "routing_inputs": [
+        {
+          "same_routing_prompt": true,
+          "user_content": "به قرارداد توکن ADDRESS_1 سر بزن و موجودی حساب ADDRESS_2 را دربیار؟"
+        }
+      ],
+      "new_ollama_replay": [
+        {
+          "input": "به قرارداد توکن ADDRESS_1 سر بزن و موجودی حساب ADDRESS_2 را دربیار؟",
+          "message": {
+            "role": "assistant",
+            "content": "{\"tools\":[\"get_token_balance\"]}"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fa-single-5-5",
+      "language": "fa",
+      "question": "موجودی حساب 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc در قرارداد توکن 0x5fbdb2315678afecb367f032d93f642f64180aa3 را گزارش کن؟",
+      "history": [],
+      "expected_calls": [
+        {
+          "tool": "get_token_balance",
+          "arguments": {
+            "address": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc",
+            "token_address": "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+          }
+        }
+      ],
+      "actual_calls": [
+        {
+          "tool": "get_token_balance",
+          "arguments": {
+            "address": "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC",
+            "token_address": "0x5FbDB2315678afecb367f032d93F642f64180aa3"
+          }
+        }
+      ],
+      "actual_action": "tools",
+      "actual_response": "کیف پول / توکن: 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc / 0x5fbdb2315678afecb367f032d93f642f64180aa3\nآدرس کیف پول: 0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC\nآدرس توکن: 0x5FbDB2315678afecb367f032d93F642f64180aa3\nشماره بلوک: 202\nرقم اعشار: 18\nموجودی توکن (واحد پایه): 40\nموجودی توکن: 0.00000000000000004\nشواهد: VERIFIED",
+      "expected_response": null,
+      "original_parsed_proposals": [
+        [
+          "get_balance",
+          "get_token_balance"
+        ]
+      ],
+      "original_model_metadata": [
+        {
+          "client_ms": 196.2502000387758,
+          "error": null,
+          "timeout": false,
+          "load_ms": 3.3258,
+          "eval_ms": 155.412,
+          "prompt_ms": 28.29,
+          "done_reason": "stop",
+          "output_tokens": 12,
+          "stage": "routing",
+          "proposal": [
+            "get_balance",
+            "get_token_balance"
+          ]
+        }
+      ],
+      "post_policy_selection": [
+        [
+          "get_token_balance"
+        ]
+      ],
+      "stages": {
+        "normalize": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "intent": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "extract": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "select": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_token_balance"
+            ]
+          ]
+        },
+        "correct": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_token_balance"
+            ]
+          ]
+        },
+        "validate": {
+          "action": "tools",
+          "error": null,
+          "calls": [
+            {
+              "tool": "get_token_balance",
+              "arguments": {
+                "address": "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC",
+                "token_address": "0x5FbDB2315678afecb367f032d93F642f64180aa3"
+              }
+            }
+          ],
+          "selected": [
+            [
+              "get_token_balance"
+            ]
+          ]
+        }
+      },
+      "masked": "موجودی حساب ADDRESS_1 در قرارداد توکن ADDRESS_2 را گزارش کن؟",
+      "cues": {
+        "get_token_balance": [
+          "موجودی حساب ADDRESS_1 در قرارداد توکن"
+        ],
+        "get_balance": [
+          "موجودی حساب"
+        ]
+      },
+      "identifier_types": {
+        "ADDRESS_1": "address",
+        "ADDRESS_2": "address"
+      },
+      "identifiers": {
+        "ADDRESS_1": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc",
+        "ADDRESS_2": "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+      },
+      "clauses": [
+        "موجودی حساب ADDRESS_1 در قرارداد توکن ADDRESS_2 را گزارش کن؟"
+      ],
+      "replayed_action": "tools",
+      "replayed_calls": [
+        {
+          "tool": "get_token_balance",
+          "arguments": {
+            "address": "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC",
+            "token_address": "0x5FbDB2315678afecb367f032d93F642f64180aa3"
+          }
+        }
+      ],
+      "routing_inputs": [
+        {
+          "same_routing_prompt": true,
+          "user_content": "موجودی حساب ADDRESS_1 در قرارداد توکن ADDRESS_2 را گزارش کن؟"
+        }
+      ],
+      "new_ollama_replay": [
+        {
+          "input": "موجودی حساب ADDRESS_1 در قرارداد توکن ADDRESS_2 را گزارش کن؟",
+          "message": {
+            "role": "assistant",
+            "content": "{\"tools\":[\"get_balance\", \"get_token_balance\"]}"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fa-single-5-7",
+      "language": "fa",
+      "question": "مانده توکنِ قرارداد 0x5fbdb2315678afecb367f032d93f642f64180aa3 را برای مالک 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc چک کن لطفاً.",
+      "history": [],
+      "expected_calls": [
+        {
+          "tool": "get_token_balance",
+          "arguments": {
+            "address": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc",
+            "token_address": "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+          }
+        }
+      ],
+      "actual_calls": [
+        {
+          "tool": "get_token_balance",
+          "arguments": {
+            "address": "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC",
+            "token_address": "0x5FbDB2315678afecb367f032d93F642f64180aa3"
+          }
+        }
+      ],
+      "actual_action": "tools",
+      "actual_response": "کیف پول / توکن: 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc / 0x5fbdb2315678afecb367f032d93f642f64180aa3\nآدرس کیف پول: 0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC\nآدرس توکن: 0x5FbDB2315678afecb367f032d93F642f64180aa3\nشماره بلوک: 202\nرقم اعشار: 18\nموجودی توکن (واحد پایه): 40\nموجودی توکن: 0.00000000000000004\nشواهد: VERIFIED",
+      "expected_response": null,
+      "original_parsed_proposals": [
+        [
+          "get_token_balance",
+          "get_balance"
+        ]
+      ],
+      "original_model_metadata": [
+        {
+          "client_ms": 196.80220005102456,
+          "error": null,
+          "timeout": false,
+          "load_ms": 3.5579,
+          "eval_ms": 155.053,
+          "prompt_ms": 28.307,
+          "done_reason": "stop",
+          "output_tokens": 12,
+          "stage": "routing",
+          "proposal": [
+            "get_token_balance",
+            "get_balance"
+          ]
+        }
+      ],
+      "post_policy_selection": [
+        [
+          "get_token_balance"
+        ]
+      ],
+      "stages": {
+        "normalize": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "intent": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "extract": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "select": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_token_balance"
+            ]
+          ]
+        },
+        "correct": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_token_balance"
+            ]
+          ]
+        },
+        "validate": {
+          "action": "tools",
+          "error": null,
+          "calls": [
+            {
+              "tool": "get_token_balance",
+              "arguments": {
+                "address": "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC",
+                "token_address": "0x5FbDB2315678afecb367f032d93F642f64180aa3"
+              }
+            }
+          ],
+          "selected": [
+            [
+              "get_token_balance"
+            ]
+          ]
+        }
+      },
+      "masked": "مانده توکنِ قرارداد ADDRESS_1 را برای مالک ADDRESS_2 چک کن لطفاً.",
+      "cues": {
+        "get_token_balance": [
+          "مانده توکن"
+        ]
+      },
+      "identifier_types": {
+        "ADDRESS_1": "address",
+        "ADDRESS_2": "address"
+      },
+      "identifiers": {
+        "ADDRESS_1": "0x5fbdb2315678afecb367f032d93f642f64180aa3",
+        "ADDRESS_2": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc"
+      },
+      "clauses": [
+        "مانده توکنِ قرارداد ADDRESS_1 را برای مالک ADDRESS_2 چک کن لطفاً."
+      ],
+      "replayed_action": "tools",
+      "replayed_calls": [
+        {
+          "tool": "get_token_balance",
+          "arguments": {
+            "address": "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC",
+            "token_address": "0x5FbDB2315678afecb367f032d93F642f64180aa3"
+          }
+        }
+      ],
+      "routing_inputs": [
+        {
+          "same_routing_prompt": true,
+          "user_content": "مانده توکنِ قرارداد ADDRESS_1 را برای مالک ADDRESS_2 چک کن لطفاً."
+        }
+      ],
+      "new_ollama_replay": [
+        {
+          "input": "مانده توکنِ قرارداد ADDRESS_1 را برای مالک ADDRESS_2 چک کن لطفاً.",
+          "message": {
+            "role": "assistant",
+            "content": "{\"tools\":[\"get_token_balance\", \"get_balance\"]}"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fa-single-5-8",
+      "language": "fa",
+      "question": "از توکن 0x5fbdb2315678afecb367f032d93f642f64180aa3 چه مقدار در کیف پول 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266 ثبت شده لطفاً.",
+      "history": [],
+      "expected_calls": [
+        {
+          "tool": "get_token_balance",
+          "arguments": {
+            "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+            "token_address": "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+          }
+        }
+      ],
+      "actual_calls": [],
+      "actual_action": "hash",
+      "actual_response": "هش تراکنش را وارد کنید.",
+      "expected_response": "کیف پول / توکن: 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266 / 0x5fbdb2315678afecb367f032d93f642f64180aa3\nآدرس کیف پول: 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266\nآدرس توکن: 0x5FbDB2315678afecb367f032d93F642f64180aa3\nشماره بلوک: 202\nرقم اعشار: 18\nموجودی توکن (واحد پایه): 999999999999999999999960\nموجودی توکن: 999999.99999999999999996\nشواهد: VERIFIED",
+      "original_parsed_proposals": [
+        [
+          "get_token_balance"
+        ]
+      ],
+      "original_model_metadata": [
+        {
+          "client_ms": 143.32829997874796,
+          "error": null,
+          "timeout": false,
+          "load_ms": 3.1854,
+          "eval_ms": 96.697,
+          "prompt_ms": 27.76,
+          "done_reason": "stop",
+          "output_tokens": 8,
+          "stage": "routing",
+          "proposal": [
+            "get_token_balance"
+          ]
+        }
+      ],
+      "post_policy_selection": [
+        [
+          "get_transaction_status",
+          "get_token_balance"
+        ]
+      ],
+      "stages": {
+        "normalize": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "intent": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "extract": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "select": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_transaction_status",
+              "get_token_balance"
+            ]
+          ]
+        },
+        "correct": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_transaction_status",
+              "get_token_balance"
+            ]
+          ]
+        },
+        "validate": {
+          "action": "hash",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_transaction_status",
+              "get_token_balance"
+            ]
+          ]
+        }
+      },
+      "masked": "از توکن ADDRESS_1 چه مقدار در کیف پول ADDRESS_2 ثبت شده لطفاً.",
+      "cues": {
+        "get_transaction_status": [
+          "ثبت شده"
+        ],
+        "get_token_balance": [
+          "از توکن"
+        ]
+      },
+      "identifier_types": {
+        "ADDRESS_1": "address",
+        "ADDRESS_2": "address"
+      },
+      "identifiers": {
+        "ADDRESS_1": "0x5fbdb2315678afecb367f032d93f642f64180aa3",
+        "ADDRESS_2": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266"
+      },
+      "clauses": [
+        "از توکن ADDRESS_1 چه مقدار در کیف پول ADDRESS_2 ثبت شده لطفاً."
+      ],
+      "replayed_action": "hash",
+      "replayed_calls": [],
+      "routing_inputs": [
+        {
+          "same_routing_prompt": true,
+          "user_content": "از توکن ADDRESS_1 چه مقدار در کیف پول ADDRESS_2 ثبت شده لطفاً."
+        }
+      ],
+      "new_ollama_replay": [
+        {
+          "input": "از توکن ADDRESS_1 چه مقدار در کیف پول ADDRESS_2 ثبت شده لطفاً.",
+          "message": {
+            "role": "assistant",
+            "content": "{\"tools\":[\"get_token_balance\"]}"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fa-single-5-9",
+      "language": "fa",
+      "question": "به قرارداد توکن 0x5fbdb2315678afecb367f032d93f642f64180aa3 سر بزن و موجودی حساب 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc را دربیار لطفاً.",
+      "history": [],
+      "expected_calls": [
+        {
+          "tool": "get_token_balance",
+          "arguments": {
+            "address": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc",
+            "token_address": "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+          }
+        }
+      ],
+      "actual_calls": [],
+      "actual_action": "intent",
+      "actual_response": "کدام اطلاعات بلاکچین را می‌خواهید بررسی کنید؟",
+      "expected_response": "کیف پول / توکن: 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc / 0x5fbdb2315678afecb367f032d93f642f64180aa3\nآدرس کیف پول: 0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC\nآدرس توکن: 0x5FbDB2315678afecb367f032d93F642f64180aa3\nشماره بلوک: 202\nرقم اعشار: 18\nموجودی توکن (واحد پایه): 40\nموجودی توکن: 0.00000000000000004\nشواهد: VERIFIED",
+      "original_parsed_proposals": [
+        [
+          "get_token_balance"
+        ]
+      ],
+      "original_model_metadata": [
+        {
+          "client_ms": 147.55449979566038,
+          "error": null,
+          "timeout": false,
+          "load_ms": 3.2296,
+          "eval_ms": 97.559,
+          "prompt_ms": 28.041,
+          "done_reason": "stop",
+          "output_tokens": 8,
+          "stage": "routing",
+          "proposal": [
+            "get_token_balance"
+          ]
+        }
+      ],
+      "post_policy_selection": [
+        [
+          "get_balance"
+        ]
+      ],
+      "stages": {
+        "normalize": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "intent": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "extract": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "select": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_balance"
+            ]
+          ]
+        },
+        "correct": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_balance"
+            ]
+          ]
+        },
+        "validate": {
+          "action": "intent",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_balance"
+            ]
+          ]
+        }
+      },
+      "masked": "به قرارداد توکن ADDRESS_1 سر بزن و موجودی حساب ADDRESS_2 را دربیار لطفاً.",
+      "cues": {
+        "get_balance": [
+          "موجودی حساب"
+        ]
+      },
+      "identifier_types": {
+        "ADDRESS_1": "address",
+        "ADDRESS_2": "address"
+      },
+      "identifiers": {
+        "ADDRESS_1": "0x5fbdb2315678afecb367f032d93f642f64180aa3",
+        "ADDRESS_2": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc"
+      },
+      "clauses": [
+        "به قرارداد توکن ADDRESS_1 سر بزن و موجودی حساب ADDRESS_2 را دربیار لطفاً."
+      ],
+      "replayed_action": "intent",
+      "replayed_calls": [],
+      "routing_inputs": [
+        {
+          "same_routing_prompt": true,
+          "user_content": "به قرارداد توکن ADDRESS_1 سر بزن و موجودی حساب ADDRESS_2 را دربیار لطفاً."
+        }
+      ],
+      "new_ollama_replay": [
+        {
+          "input": "به قرارداد توکن ADDRESS_1 سر بزن و موجودی حساب ADDRESS_2 را دربیار لطفاً.",
+          "message": {
+            "role": "assistant",
+            "content": "{\"tools\":[\"get_token_balance\"]}"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fa-single-5-10",
+      "language": "fa",
+      "question": "موجودی حساب 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266 در قرارداد توکن 0x5fbdb2315678afecb367f032d93f642f64180aa3 را گزارش کن لطفاً.",
+      "history": [],
+      "expected_calls": [
+        {
+          "tool": "get_token_balance",
+          "arguments": {
+            "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+            "token_address": "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+          }
+        }
+      ],
+      "actual_calls": [
+        {
+          "tool": "get_token_balance",
+          "arguments": {
+            "address": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+            "token_address": "0x5FbDB2315678afecb367f032d93F642f64180aa3"
+          }
+        }
+      ],
+      "actual_action": "tools",
+      "actual_response": "کیف پول / توکن: 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266 / 0x5fbdb2315678afecb367f032d93f642f64180aa3\nآدرس کیف پول: 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266\nآدرس توکن: 0x5FbDB2315678afecb367f032d93F642f64180aa3\nشماره بلوک: 202\nرقم اعشار: 18\nموجودی توکن (واحد پایه): 999999999999999999999960\nموجودی توکن: 999999.99999999999999996\nشواهد: VERIFIED",
+      "expected_response": null,
+      "original_parsed_proposals": [
+        [
+          "get_balance",
+          "get_token_balance"
+        ]
+      ],
+      "original_model_metadata": [
+        {
+          "client_ms": 206.59109996631742,
+          "error": null,
+          "timeout": false,
+          "load_ms": 3.6561,
+          "eval_ms": 152.412,
+          "prompt_ms": 28.309,
+          "done_reason": "stop",
+          "output_tokens": 12,
+          "stage": "routing",
+          "proposal": [
+            "get_balance",
+            "get_token_balance"
+          ]
+        }
+      ],
+      "post_policy_selection": [
+        [
+          "get_token_balance"
+        ]
+      ],
+      "stages": {
+        "normalize": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "intent": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "extract": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "select": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_token_balance"
+            ]
+          ]
+        },
+        "correct": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_token_balance"
+            ]
+          ]
+        },
+        "validate": {
+          "action": "tools",
+          "error": null,
+          "calls": [
+            {
+              "tool": "get_token_balance",
+              "arguments": {
+                "address": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+                "token_address": "0x5FbDB2315678afecb367f032d93F642f64180aa3"
+              }
+            }
+          ],
+          "selected": [
+            [
+              "get_token_balance"
+            ]
+          ]
+        }
+      },
+      "masked": "موجودی حساب ADDRESS_1 در قرارداد توکن ADDRESS_2 را گزارش کن لطفاً.",
+      "cues": {
+        "get_token_balance": [
+          "موجودی حساب ADDRESS_1 در قرارداد توکن"
+        ],
+        "get_balance": [
+          "موجودی حساب"
+        ]
+      },
+      "identifier_types": {
+        "ADDRESS_1": "address",
+        "ADDRESS_2": "address"
+      },
+      "identifiers": {
+        "ADDRESS_1": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+        "ADDRESS_2": "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+      },
+      "clauses": [
+        "موجودی حساب ADDRESS_1 در قرارداد توکن ADDRESS_2 را گزارش کن لطفاً."
+      ],
+      "replayed_action": "tools",
+      "replayed_calls": [
+        {
+          "tool": "get_token_balance",
+          "arguments": {
+            "address": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+            "token_address": "0x5FbDB2315678afecb367f032d93F642f64180aa3"
+          }
+        }
+      ],
+      "routing_inputs": [
+        {
+          "same_routing_prompt": true,
+          "user_content": "موجودی حساب ADDRESS_1 در قرارداد توکن ADDRESS_2 را گزارش کن لطفاً."
+        }
+      ],
+      "new_ollama_replay": [
+        {
+          "input": "موجودی حساب ADDRESS_1 در قرارداد توکن ADDRESS_2 را گزارش کن لطفاً.",
+          "message": {
+            "role": "assistant",
+            "content": "{\"tools\":[\"get_balance\", \"get_token_balance\"]}"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fa-single-9-2",
+      "language": "fa",
+      "question": "پیام خطای ثبت شده تحت سناریوی rejected-020 را بگو؟",
+      "history": [],
+      "expected_calls": [
+        {
+          "tool": "get_rejected_attempt",
+          "arguments": {
+            "identifier": "rejected-020"
+          }
+        }
+      ],
+      "actual_calls": [
+        {
+          "tool": "get_rejected_attempt",
+          "arguments": {
+            "identifier": "rejected-020"
+          }
+        }
+      ],
+      "actual_action": "tools",
+      "actual_response": "رد ثبت‌شده: rejected-020\nوضعیت: REJECTED\nمنبع: گزارش ثبت‌شدهٔ ارسال\nسناریو: rejected-020\nکد خطای RPC: -32000\nپیام ثبت‌شده RPC: Sender doesn't have enough funds to send tx. The max upfront cost is: 1208925819614629174916176 and the sender's balance is: 10000000000000000000000.\nفرستنده: 0x15d34aaf54267db7d7c367839aaf71a00a2c6a65\nگیرنده: 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc\nزمان ثبت: 2026-12-04T07:55:11.484Z\nشواهد: RECORDED",
+      "expected_response": null,
+      "original_parsed_proposals": [
+        [
+          "analyze_transaction_failure"
+        ]
+      ],
+      "original_model_metadata": [
+        {
+          "client_ms": 129.079399863258,
+          "error": null,
+          "timeout": false,
+          "load_ms": 2.663,
+          "eval_ms": 93.82,
+          "prompt_ms": 26.506,
+          "done_reason": "stop",
+          "output_tokens": 8,
+          "stage": "routing",
+          "proposal": [
+            "analyze_transaction_failure"
+          ]
+        }
+      ],
+      "post_policy_selection": [
+        [
+          "get_rejected_attempt"
+        ]
+      ],
+      "stages": {
+        "normalize": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "intent": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "extract": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "select": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_rejected_attempt"
+            ]
+          ]
+        },
+        "correct": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_rejected_attempt"
+            ]
+          ]
+        },
+        "validate": {
+          "action": "tools",
+          "error": null,
+          "calls": [
+            {
+              "tool": "get_rejected_attempt",
+              "arguments": {
+                "identifier": "rejected-020"
+              }
+            }
+          ],
+          "selected": [
+            [
+              "get_rejected_attempt"
+            ]
+          ]
+        }
+      },
+      "masked": "پیام خطای ثبت شده تحت سناریوی SCENARIO_1 را بگو؟",
+      "cues": {
+        "get_transaction_status": [
+          "ثبت شده"
+        ]
+      },
+      "identifier_types": {
+        "SCENARIO_1": "scenario"
+      },
+      "identifiers": {
+        "SCENARIO_1": "rejected-020"
+      },
+      "clauses": [
+        "پیام خطای ثبت شده تحت سناریوی SCENARIO_1 را بگو؟"
+      ],
+      "replayed_action": "tools",
+      "replayed_calls": [
+        {
+          "tool": "get_rejected_attempt",
+          "arguments": {
+            "identifier": "rejected-020"
+          }
+        }
+      ],
+      "routing_inputs": [
+        {
+          "same_routing_prompt": true,
+          "user_content": "پیام خطای ثبت شده تحت سناریوی SCENARIO_1 را بگو؟"
+        }
+      ],
+      "new_ollama_replay": [
+        {
+          "input": "پیام خطای ثبت شده تحت سناریوی SCENARIO_1 را بگو؟",
+          "message": {
+            "role": "assistant",
+            "content": "{\"tools\":[\"analyze_transaction_failure\"]}"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fa-single-9-5",
+      "language": "fa",
+      "question": "اطلاعات خطای ثبت شده برای ارسال rejected-003 را گزارش کن؟",
+      "history": [],
+      "expected_calls": [
+        {
+          "tool": "get_rejected_attempt",
+          "arguments": {
+            "identifier": "rejected-003"
+          }
+        }
+      ],
+      "actual_calls": [
+        {
+          "tool": "get_rejected_attempt",
+          "arguments": {
+            "identifier": "rejected-003"
+          }
+        }
+      ],
+      "actual_action": "tools",
+      "actual_response": "رد ثبت‌شده: rejected-003\nوضعیت: REJECTED\nمنبع: گزارش ثبت‌شدهٔ ارسال\nسناریو: rejected-003\nکد خطای RPC: -32000\nپیام ثبت‌شده RPC: Transaction requires at least 21000 gas but got 20999\nفرستنده: 0x15d34aaf54267db7d7c367839aaf71a00a2c6a65\nگیرنده: 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc\nزمان ثبت: 2026-12-04T07:55:11.329Z\nشواهد: RECORDED",
+      "expected_response": null,
+      "original_parsed_proposals": [
+        [
+          "analyze_transaction_failure"
+        ]
+      ],
+      "original_model_metadata": [
+        {
+          "client_ms": 131.72039994969964,
+          "error": null,
+          "timeout": false,
+          "load_ms": 2.5108,
+          "eval_ms": 95.296,
+          "prompt_ms": 27.811,
+          "done_reason": "stop",
+          "output_tokens": 8,
+          "stage": "routing",
+          "proposal": [
+            "analyze_transaction_failure"
+          ]
+        }
+      ],
+      "post_policy_selection": [
+        [
+          "get_rejected_attempt"
+        ]
+      ],
+      "stages": {
+        "normalize": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "intent": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "extract": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "select": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_rejected_attempt"
+            ]
+          ]
+        },
+        "correct": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_rejected_attempt"
+            ]
+          ]
+        },
+        "validate": {
+          "action": "tools",
+          "error": null,
+          "calls": [
+            {
+              "tool": "get_rejected_attempt",
+              "arguments": {
+                "identifier": "rejected-003"
+              }
+            }
+          ],
+          "selected": [
+            [
+              "get_rejected_attempt"
+            ]
+          ]
+        }
+      },
+      "masked": "اطلاعات خطای ثبت شده برای ارسال SCENARIO_1 را گزارش کن؟",
+      "cues": {
+        "get_transaction_status": [
+          "ثبت شده"
+        ]
+      },
+      "identifier_types": {
+        "SCENARIO_1": "scenario"
+      },
+      "identifiers": {
+        "SCENARIO_1": "rejected-003"
+      },
+      "clauses": [
+        "اطلاعات خطای ثبت شده برای ارسال SCENARIO_1 را گزارش کن؟"
+      ],
+      "replayed_action": "tools",
+      "replayed_calls": [
+        {
+          "tool": "get_rejected_attempt",
+          "arguments": {
+            "identifier": "rejected-003"
+          }
+        }
+      ],
+      "routing_inputs": [
+        {
+          "same_routing_prompt": true,
+          "user_content": "اطلاعات خطای ثبت شده برای ارسال SCENARIO_1 را گزارش کن؟"
+        }
+      ],
+      "new_ollama_replay": [
+        {
+          "input": "اطلاعات خطای ثبت شده برای ارسال SCENARIO_1 را گزارش کن؟",
+          "message": {
+            "role": "assistant",
+            "content": "{\"tools\":[\"analyze_transaction_failure\"]}"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fa-single-9-7",
+      "language": "fa",
+      "question": "پیام خطای ثبت شده تحت سناریوی rejected-005 را بگو لطفاً.",
+      "history": [],
+      "expected_calls": [
+        {
+          "tool": "get_rejected_attempt",
+          "arguments": {
+            "identifier": "rejected-005"
+          }
+        }
+      ],
+      "actual_calls": [
+        {
+          "tool": "get_rejected_attempt",
+          "arguments": {
+            "identifier": "rejected-005"
+          }
+        }
+      ],
+      "actual_action": "tools",
+      "actual_response": "رد ثبت‌شده: rejected-005\nوضعیت: REJECTED\nمنبع: گزارش ثبت‌شدهٔ ارسال\nسناریو: rejected-005\nکد خطای RPC: -32000\nپیام ثبت‌شده RPC: Transaction requires at least 21000 gas but got 20999\nفرستنده: 0x15d34aaf54267db7d7c367839aaf71a00a2c6a65\nگیرنده: 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc\nزمان ثبت: 2026-12-04T07:55:11.348Z\nشواهد: RECORDED",
+      "expected_response": null,
+      "original_parsed_proposals": [
+        [
+          "analyze_transaction_failure"
+        ]
+      ],
+      "original_model_metadata": [
+        {
+          "client_ms": 146.70490007847548,
+          "error": null,
+          "timeout": false,
+          "load_ms": 2.1205,
+          "eval_ms": 93.291,
+          "prompt_ms": 26.463,
+          "done_reason": "stop",
+          "output_tokens": 8,
+          "stage": "routing",
+          "proposal": [
+            "analyze_transaction_failure"
+          ]
+        }
+      ],
+      "post_policy_selection": [
+        [
+          "get_rejected_attempt"
+        ]
+      ],
+      "stages": {
+        "normalize": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "intent": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "extract": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "select": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_rejected_attempt"
+            ]
+          ]
+        },
+        "correct": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_rejected_attempt"
+            ]
+          ]
+        },
+        "validate": {
+          "action": "tools",
+          "error": null,
+          "calls": [
+            {
+              "tool": "get_rejected_attempt",
+              "arguments": {
+                "identifier": "rejected-005"
+              }
+            }
+          ],
+          "selected": [
+            [
+              "get_rejected_attempt"
+            ]
+          ]
+        }
+      },
+      "masked": "پیام خطای ثبت شده تحت سناریوی SCENARIO_1 را بگو لطفاً.",
+      "cues": {
+        "get_transaction_status": [
+          "ثبت شده"
+        ]
+      },
+      "identifier_types": {
+        "SCENARIO_1": "scenario"
+      },
+      "identifiers": {
+        "SCENARIO_1": "rejected-005"
+      },
+      "clauses": [
+        "پیام خطای ثبت شده تحت سناریوی SCENARIO_1 را بگو لطفاً."
+      ],
+      "replayed_action": "tools",
+      "replayed_calls": [
+        {
+          "tool": "get_rejected_attempt",
+          "arguments": {
+            "identifier": "rejected-005"
+          }
+        }
+      ],
+      "routing_inputs": [
+        {
+          "same_routing_prompt": true,
+          "user_content": "پیام خطای ثبت شده تحت سناریوی SCENARIO_1 را بگو لطفاً."
+        }
+      ],
+      "new_ollama_replay": [
+        {
+          "input": "پیام خطای ثبت شده تحت سناریوی SCENARIO_1 را بگو لطفاً.",
+          "message": {
+            "role": "assistant",
+            "content": "{\"tools\":[\"analyze_transaction_failure\"]}"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fa-single-9-10",
+      "language": "fa",
+      "question": "اطلاعات خطای ثبت شده برای ارسال rejected-008 را گزارش کن لطفاً.",
+      "history": [],
+      "expected_calls": [
+        {
+          "tool": "get_rejected_attempt",
+          "arguments": {
+            "identifier": "rejected-008"
+          }
+        }
+      ],
+      "actual_calls": [
+        {
+          "tool": "get_rejected_attempt",
+          "arguments": {
+            "identifier": "rejected-008"
+          }
+        }
+      ],
+      "actual_action": "tools",
+      "actual_response": "رد ثبت‌شده: rejected-008\nوضعیت: REJECTED\nمنبع: گزارش ثبت‌شدهٔ ارسال\nسناریو: rejected-008\nکد خطای RPC: -32000\nپیام ثبت‌شده RPC: Sender doesn't have enough funds to send tx. The max upfront cost is: 1208925819614629174916176 and the sender's balance is: 10000000000000000000000.\nفرستنده: 0x15d34aaf54267db7d7c367839aaf71a00a2c6a65\nگیرنده: 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc\nزمان ثبت: 2026-12-04T07:55:11.373Z\nشواهد: RECORDED",
+      "expected_response": null,
+      "original_parsed_proposals": [
+        [
+          "analyze_transaction_failure"
+        ]
+      ],
+      "original_model_metadata": [
+        {
+          "client_ms": 143.37050006724894,
+          "error": null,
+          "timeout": false,
+          "load_ms": 2.2395,
+          "eval_ms": 95.014,
+          "prompt_ms": 27.121,
+          "done_reason": "stop",
+          "output_tokens": 8,
+          "stage": "routing",
+          "proposal": [
+            "analyze_transaction_failure"
+          ]
+        }
+      ],
+      "post_policy_selection": [
+        [
+          "get_rejected_attempt"
+        ]
+      ],
+      "stages": {
+        "normalize": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "intent": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "extract": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "select": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_rejected_attempt"
+            ]
+          ]
+        },
+        "correct": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_rejected_attempt"
+            ]
+          ]
+        },
+        "validate": {
+          "action": "tools",
+          "error": null,
+          "calls": [
+            {
+              "tool": "get_rejected_attempt",
+              "arguments": {
+                "identifier": "rejected-008"
+              }
+            }
+          ],
+          "selected": [
+            [
+              "get_rejected_attempt"
+            ]
+          ]
+        }
+      },
+      "masked": "اطلاعات خطای ثبت شده برای ارسال SCENARIO_1 را گزارش کن لطفاً.",
+      "cues": {
+        "get_transaction_status": [
+          "ثبت شده"
+        ]
+      },
+      "identifier_types": {
+        "SCENARIO_1": "scenario"
+      },
+      "identifiers": {
+        "SCENARIO_1": "rejected-008"
+      },
+      "clauses": [
+        "اطلاعات خطای ثبت شده برای ارسال SCENARIO_1 را گزارش کن لطفاً."
+      ],
+      "replayed_action": "tools",
+      "replayed_calls": [
+        {
+          "tool": "get_rejected_attempt",
+          "arguments": {
+            "identifier": "rejected-008"
+          }
+        }
+      ],
+      "routing_inputs": [
+        {
+          "same_routing_prompt": true,
+          "user_content": "اطلاعات خطای ثبت شده برای ارسال SCENARIO_1 را گزارش کن لطفاً."
+        }
+      ],
+      "new_ollama_replay": [
+        {
+          "input": "اطلاعات خطای ثبت شده برای ارسال SCENARIO_1 را گزارش کن لطفاً.",
+          "message": {
+            "role": "assistant",
+            "content": "{\"tools\":[\"analyze_transaction_failure\"]}"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fa-edge-11",
+      "language": "fa",
+      "question": "وضعیت هر دو مورد 0x2e9d3cdd926449400c15977c6bb1b587bc6519ed6b7cbae644a6b05df865604b و 0x7b3f271e0d5351860bd75e573b4500d5f5d186170c0ed9b914678e3a89f190eb رو جدا بگو.",
+      "history": [],
+      "expected_calls": [
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0x2e9d3cdd926449400c15977c6bb1b587bc6519ed6b7cbae644a6b05df865604b"
+          }
+        },
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0x7b3f271e0d5351860bd75e573b4500d5f5d186170c0ed9b914678e3a89f190eb"
+          }
+        }
+      ],
+      "actual_calls": [
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0x2e9d3cdd926449400c15977c6bb1b587bc6519ed6b7cbae644a6b05df865604b"
+          }
+        },
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0x7b3f271e0d5351860bd75e573b4500d5f5d186170c0ed9b914678e3a89f190eb"
+          }
+        }
+      ],
+      "actual_action": "tools",
+      "actual_response": "تراکنش: 0x2e9d3cdd926449400c15977c6bb1b587bc6519ed6b7cbae644a6b05df865604b\nوضعیت: SUCCESS\nشواهد: VERIFIED\nتراکنش: 0x7b3f271e0d5351860bd75e573b4500d5f5d186170c0ed9b914678e3a89f190eb\nوضعیت: FAILED\nشواهد: VERIFIED",
+      "expected_response": null,
+      "original_parsed_proposals": [
+        [
+          "get_transaction_status"
+        ]
+      ],
+      "original_model_metadata": [
+        {
+          "client_ms": 144.97119979932904,
+          "error": null,
+          "timeout": false,
+          "load_ms": 1.8733,
+          "eval_ms": 92.845,
+          "prompt_ms": 25.6,
+          "done_reason": "stop",
+          "output_tokens": 8,
+          "stage": "routing",
+          "proposal": [
+            "get_transaction_status"
+          ]
+        }
+      ],
+      "post_policy_selection": [
+        [
+          "get_transaction_status"
+        ]
+      ],
+      "stages": {
+        "normalize": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "intent": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "extract": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": []
+        },
+        "select": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_transaction_status"
+            ]
+          ]
+        },
+        "correct": {
+          "action": "tools",
+          "error": null,
+          "calls": [],
+          "selected": [
+            [
+              "get_transaction_status"
+            ]
+          ]
+        },
+        "validate": {
+          "action": "tools",
+          "error": null,
+          "calls": [
+            {
+              "tool": "get_transaction_status",
+              "arguments": {
+                "transaction_hash": "0x2e9d3cdd926449400c15977c6bb1b587bc6519ed6b7cbae644a6b05df865604b"
+              }
+            },
+            {
+              "tool": "get_transaction_status",
+              "arguments": {
+                "transaction_hash": "0x7b3f271e0d5351860bd75e573b4500d5f5d186170c0ed9b914678e3a89f190eb"
+              }
+            }
+          ],
+          "selected": [
+            [
+              "get_transaction_status"
+            ]
+          ]
+        }
+      },
+      "masked": "وضعیت هر دو مورد HASH_1 و HASH_2 رو جدا بگو.",
+      "cues": {
+        "get_transaction_status": [
+          "وضعیت"
+        ]
+      },
+      "identifier_types": {
+        "HASH_1": "hash",
+        "HASH_2": "hash"
+      },
+      "identifiers": {
+        "HASH_1": "0x2e9d3cdd926449400c15977c6bb1b587bc6519ed6b7cbae644a6b05df865604b",
+        "HASH_2": "0x7b3f271e0d5351860bd75e573b4500d5f5d186170c0ed9b914678e3a89f190eb"
+      },
+      "clauses": [
+        "وضعیت هر دو مورد HASH_1 و HASH_2 رو جدا بگو."
+      ],
+      "replayed_action": "tools",
+      "replayed_calls": [
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0x2e9d3cdd926449400c15977c6bb1b587bc6519ed6b7cbae644a6b05df865604b"
+          }
+        },
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0x7b3f271e0d5351860bd75e573b4500d5f5d186170c0ed9b914678e3a89f190eb"
+          }
+        }
+      ],
+      "routing_inputs": [
+        {
+          "same_routing_prompt": true,
+          "user_content": "وضعیت هر دو مورد HASH_1 و HASH_2 رو جدا بگو."
+        }
+      ],
+      "new_ollama_replay": [
+        {
+          "input": "وضعیت هر دو مورد HASH_1 و HASH_2 رو جدا بگو.",
+          "message": {
+            "role": "assistant",
+            "content": "{\"tools\":[\"get_transaction_status\"]}"
+          }
+        }
+      ]
+    }
+  ],
+  "original_sha256": {
+    "fresh-dataset.json": "00b56b5cfc7cead9d4c89735e50bd489eed0a6abd939e15cc50002c2a584c99e",
+    "B-results.json": "90dc4f543f22a813ba67f73277d812eddddce74014c7c983fd85af6a45081211",
+    "A-results.json": "61735b959b6701191521fbced0d646aebdf05aa5bd41dde7a630118a3c5aa67a",
+    "C-results.json": "992a2f4f6b5ea00e5ef77ec1090fe6f4c67b4c148cb1da9dd28b5cedb5e9e47d",
+    "comparative-summary.json": "ddfba7931abbb9562dd84b4b4d32a824e5e1c691eacdafeb30ad53cf42e36fe4"
+  }
+}

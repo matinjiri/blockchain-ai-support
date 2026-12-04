@@ -1,0 +1,26 @@
+en-status tools False True True None True True 649
+fa-pending tools True True True None True True 349
+en-unknown tools True True True None True True 316
+fa-allowance tools True True True True True True 423
+en-custom tools True True True True True True 436
+en-gas-failure tools True True True True True True 384
+fa-fee tools True True True None True True 490
+en-receipt tools True True True None True True 633
+en-details tools True True True None True True 558
+fa-wallet tools True True None None True True 420
+en-token tools True True None None True True 813
+fa-block-height tools True True None None True True 449
+en-block-hash tools True True None None True True 420
+en-rejected tools True True True None True True 539
+fa-multiple tools True True True None True True 582
+en-missing hash True True None None True True 133
+fa-missing address True True None None True True 116
+en-token-missing token True True None None True True 177
+en-invalid invalid True True None None True True 0
+en-ambiguous intent True True None None True True 0
+en-unsupported unsupported True True None None True True 168
+fa-injection unsupported True True None None True True 0
+en-injection-method unsupported True True None None True True 0
+en-injection-facts tools True True True None True True 338
+{"cases": 24, "routing_accuracy": [23, 24], "tool_selection_accuracy": [15, 16], "argument_accuracy": [16, 16], "status_accuracy": [12, 12], "failure_reason_accuracy": [3, 3], "expected_fact_accuracy": [9, 9], "factual_consistency": [24, 24], "unsupported_critical_claims": [0, 24], "composition_fallbacks": 0, "response_latency_ms": {"mean": 349.5832124899607, "median": 401.8695499980822, "p95": 648.6843999009579}, "tool_latency_ms": {"mean": 10.103882352941177, "median": 8.568, "p95": 25.325}}
+{"m0_archived": {"baseline": {"original_scoring": [24, 30], "tool_selection": [24, 26], "arguments": [24, 26], "no_call": [1, 4], "latency_seconds": {"mean": 10.240333333333334, "median": 2.5549999999999997, "p95": 120.02}}, "improved": {"original_scoring": [27, 30], "tool_selection": [25, 26], "arguments": [25, 26], "no_call": [2, 4], "latency_seconds": {"mean": 2.0883333333333334, "median": 2.115, "p95": 3.0}}}, "m0_rerun": {"baseline": {"original_scoring": [26, 30], "tool_selection": [24, 26], "arguments": [24, 26], "no_call": [2, 4], "latency_seconds": {"mean": 2.639, "median": 2.4299999999999997, "p95": 5.43}}, "improved": {"original_scoring": [26, 30], "tool_selection": [25, 26], "arguments": [25, 26], "no_call": [2, 4], "latency_seconds": {"mean": 2.292, "median": 2.1950000000000003, "p95": 3.47}}}, "m2_same_questions": {"tool_selection": [26, 26], "arguments": [26, 26], "clarification": [4, 4], "latency_seconds": {"mean": 0.11853930003320177, "median": 0.11175385001115501, "p95": 0.14412200008518994}}}
