@@ -1,0 +1,1224 @@
+{
+  "environment": {
+    "os": "Windows-11-10.0.26200-SP0",
+    "architecture": "AMD64",
+    "python": "3.13.2",
+    "chromadb": "1.5.9",
+    "psutil": "7.2.2",
+    "logical_cpus": 28,
+    "physical_cpus": 20,
+    "ram_total_bytes": 25463480320,
+    "ram_available_bytes": 13297942528,
+    "gpu": [
+      {
+        "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+        "used_mib": 278,
+        "total_mib": 8151,
+        "driver": "610.74"
+      }
+    ],
+    "ollama": "0.40.13",
+    "model": {
+      "name": "bge-m3:567m-fp16",
+      "digest": "7907646426070047a77226ac3e684fbbe8410524f7b4a74d02837e43f2146bab",
+      "size": 1157672605,
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "bert",
+        "families": [
+          "bert"
+        ],
+        "parameter_size": "566.70M",
+        "quantization_level": "F16",
+        "context_length": 8192,
+        "embedding_length": 1024,
+        "runner": "ggml"
+      }
+    }
+  },
+  "resident_before": [],
+  "resident_after": [
+    {
+      "name": "bge-m3:567m-fp16",
+      "digest": "7907646426070047a77226ac3e684fbbe8410524f7b4a74d02837e43f2146bab",
+      "size": 689187061,
+      "size_vram": 689187061,
+      "context_length": 4096
+    }
+  ],
+  "resources": {
+    "seconds": 22.69692619983107,
+    "python_cpu_seconds": 0.671875,
+    "ollama_listener_pid": 30140,
+    "nominal_sample_interval_seconds": 0.25,
+    "python_peak_rss_bytes": 84512768,
+    "ollama_tree_peak_rss_bytes": 1403064320,
+    "host_min_available_bytes": 11904618496,
+    "gpu_device_peak_used_mib": 1087,
+    "samples": [
+      {
+        "elapsed_seconds": 2.1399930119514465e-05,
+        "python_rss_bytes": 82984960,
+        "ollama_tree_rss_bytes": 66646016,
+        "host_available_bytes": 13273333760,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 278,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 0.3067181999795139,
+        "python_rss_bytes": 83038208,
+        "ollama_tree_rss_bytes": 70033408,
+        "host_available_bytes": 13255188480,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 278,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 0.6148242000490427,
+        "python_rss_bytes": 83050496,
+        "ollama_tree_rss_bytes": 70033408,
+        "host_available_bytes": 13233455104,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 278,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 0.910642699804157,
+        "python_rss_bytes": 83050496,
+        "ollama_tree_rss_bytes": 70303744,
+        "host_available_bytes": 13227520000,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 278,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 1.2090524998493493,
+        "python_rss_bytes": 83054592,
+        "ollama_tree_rss_bytes": 70340608,
+        "host_available_bytes": 13187129344,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 278,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 1.522552500013262,
+        "python_rss_bytes": 83054592,
+        "ollama_tree_rss_bytes": 70410240,
+        "host_available_bytes": 13193478144,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 278,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 1.8282785001210868,
+        "python_rss_bytes": 83054592,
+        "ollama_tree_rss_bytes": 78188544,
+        "host_available_bytes": 13194174464,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 278,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 2.1232699998654425,
+        "python_rss_bytes": 83054592,
+        "ollama_tree_rss_bytes": 78213120,
+        "host_available_bytes": 13202583552,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 278,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 2.42170919990167,
+        "python_rss_bytes": 83054592,
+        "ollama_tree_rss_bytes": 78213120,
+        "host_available_bytes": 13234753536,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 278,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 2.72010360006243,
+        "python_rss_bytes": 83054592,
+        "ollama_tree_rss_bytes": 78213120,
+        "host_available_bytes": 13231595520,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 278,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 3.01847490016371,
+        "python_rss_bytes": 83054592,
+        "ollama_tree_rss_bytes": 78282752,
+        "host_available_bytes": 13228593152,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 278,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 3.3244551001116633,
+        "python_rss_bytes": 83054592,
+        "ollama_tree_rss_bytes": 87781376,
+        "host_available_bytes": 13226926080,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 278,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 3.615963399875909,
+        "python_rss_bytes": 83054592,
+        "ollama_tree_rss_bytes": 87875584,
+        "host_available_bytes": 13226135552,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 278,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 3.920169999822974,
+        "python_rss_bytes": 83054592,
+        "ollama_tree_rss_bytes": 87875584,
+        "host_available_bytes": 13212426240,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 278,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 4.2261230000294745,
+        "python_rss_bytes": 83054592,
+        "ollama_tree_rss_bytes": 323006464,
+        "host_available_bytes": 12981673984,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 369,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 4.55182689987123,
+        "python_rss_bytes": 83054592,
+        "ollama_tree_rss_bytes": 464658432,
+        "host_available_bytes": 12856365056,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 369,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 4.866021600086242,
+        "python_rss_bytes": 83054592,
+        "ollama_tree_rss_bytes": 458612736,
+        "host_available_bytes": 12855504896,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 369,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 5.173630299977958,
+        "python_rss_bytes": 83054592,
+        "ollama_tree_rss_bytes": 1023930368,
+        "host_available_bytes": 12257775616,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 947,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 5.482840199954808,
+        "python_rss_bytes": 83058688,
+        "ollama_tree_rss_bytes": 1126625280,
+        "host_available_bytes": 12159750144,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1031,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 5.7895464999601245,
+        "python_rss_bytes": 83058688,
+        "ollama_tree_rss_bytes": 1156603904,
+        "host_available_bytes": 12134174720,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1031,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 6.095129000023007,
+        "python_rss_bytes": 83058688,
+        "ollama_tree_rss_bytes": 1158483968,
+        "host_available_bytes": 12127899648,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1031,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 6.410870600026101,
+        "python_rss_bytes": 83058688,
+        "ollama_tree_rss_bytes": 1160028160,
+        "host_available_bytes": 12157235200,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1031,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 6.721293999813497,
+        "python_rss_bytes": 83058688,
+        "ollama_tree_rss_bytes": 1160982528,
+        "host_available_bytes": 12155211776,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1031,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 7.026304299943149,
+        "python_rss_bytes": 83058688,
+        "ollama_tree_rss_bytes": 1163309056,
+        "host_available_bytes": 12131672064,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1031,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 7.330661000218242,
+        "python_rss_bytes": 83058688,
+        "ollama_tree_rss_bytes": 1173336064,
+        "host_available_bytes": 12123103232,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1031,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 7.649374600034207,
+        "python_rss_bytes": 83058688,
+        "ollama_tree_rss_bytes": 1143504896,
+        "host_available_bytes": 12142788608,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1041,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 7.943776700180024,
+        "python_rss_bytes": 83058688,
+        "ollama_tree_rss_bytes": 1143443456,
+        "host_available_bytes": 12147130368,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1041,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 8.240250600036234,
+        "python_rss_bytes": 83058688,
+        "ollama_tree_rss_bytes": 1132306432,
+        "host_available_bytes": 12104486912,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1041,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 8.548158099874854,
+        "python_rss_bytes": 83058688,
+        "ollama_tree_rss_bytes": 1213329408,
+        "host_available_bytes": 12057903104,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1041,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 8.859671600162983,
+        "python_rss_bytes": 83058688,
+        "ollama_tree_rss_bytes": 1228804096,
+        "host_available_bytes": 12056768512,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1041,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 9.163917500060052,
+        "python_rss_bytes": 83058688,
+        "ollama_tree_rss_bytes": 1218535424,
+        "host_available_bytes": 12070293504,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1041,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 9.455504400189966,
+        "python_rss_bytes": 83058688,
+        "ollama_tree_rss_bytes": 1238618112,
+        "host_available_bytes": 12055527424,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1041,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 9.75323100015521,
+        "python_rss_bytes": 83058688,
+        "ollama_tree_rss_bytes": 1219883008,
+        "host_available_bytes": 12077285376,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1041,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 10.060197100043297,
+        "python_rss_bytes": 83058688,
+        "ollama_tree_rss_bytes": 1217449984,
+        "host_available_bytes": 12087996416,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1041,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 10.365068899933249,
+        "python_rss_bytes": 83058688,
+        "ollama_tree_rss_bytes": 1240383488,
+        "host_available_bytes": 12072366080,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1041,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 10.673532499931753,
+        "python_rss_bytes": 83058688,
+        "ollama_tree_rss_bytes": 1220194304,
+        "host_available_bytes": 12083441664,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1041,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 10.982409699819982,
+        "python_rss_bytes": 83058688,
+        "ollama_tree_rss_bytes": 1217527808,
+        "host_available_bytes": 12087930880,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1041,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 11.295458400156349,
+        "python_rss_bytes": 83058688,
+        "ollama_tree_rss_bytes": 1214017536,
+        "host_available_bytes": 12100149248,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1041,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 11.604737299960107,
+        "python_rss_bytes": 83058688,
+        "ollama_tree_rss_bytes": 1211510784,
+        "host_available_bytes": 12102291456,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1041,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 11.909105100203305,
+        "python_rss_bytes": 83058688,
+        "ollama_tree_rss_bytes": 1218650112,
+        "host_available_bytes": 12096671744,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1041,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 12.22595060011372,
+        "python_rss_bytes": 83058688,
+        "ollama_tree_rss_bytes": 1167097856,
+        "host_available_bytes": 12140277760,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1043,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 12.531683600042015,
+        "python_rss_bytes": 83058688,
+        "ollama_tree_rss_bytes": 1202626560,
+        "host_available_bytes": 12107821056,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1043,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 12.832163100130856,
+        "python_rss_bytes": 83058688,
+        "ollama_tree_rss_bytes": 1210064896,
+        "host_available_bytes": 12090019840,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1043,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 13.128412500023842,
+        "python_rss_bytes": 83058688,
+        "ollama_tree_rss_bytes": 1197723648,
+        "host_available_bytes": 12098756608,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1043,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 13.443786700256169,
+        "python_rss_bytes": 83058688,
+        "ollama_tree_rss_bytes": 1199325184,
+        "host_available_bytes": 12099997696,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1043,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 13.752175599802285,
+        "python_rss_bytes": 83058688,
+        "ollama_tree_rss_bytes": 1205125120,
+        "host_available_bytes": 12101398528,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1043,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 14.058894200250506,
+        "python_rss_bytes": 83058688,
+        "ollama_tree_rss_bytes": 1208655872,
+        "host_available_bytes": 12106309632,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1043,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 14.358233599923551,
+        "python_rss_bytes": 83058688,
+        "ollama_tree_rss_bytes": 1138536448,
+        "host_available_bytes": 12171239424,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1043,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 14.672389400191605,
+        "python_rss_bytes": 83058688,
+        "ollama_tree_rss_bytes": 1175715840,
+        "host_available_bytes": 12135759872,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1085,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 14.978424100205302,
+        "python_rss_bytes": 83058688,
+        "ollama_tree_rss_bytes": 1177538560,
+        "host_available_bytes": 12139900928,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1085,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 15.276665899902582,
+        "python_rss_bytes": 83058688,
+        "ollama_tree_rss_bytes": 1231552512,
+        "host_available_bytes": 12085833728,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1085,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 15.585505600087345,
+        "python_rss_bytes": 83058688,
+        "ollama_tree_rss_bytes": 1308131328,
+        "host_available_bytes": 12010332160,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1085,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 15.899249400012195,
+        "python_rss_bytes": 83058688,
+        "ollama_tree_rss_bytes": 1359867904,
+        "host_available_bytes": 11962261504,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1085,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 16.205726200249046,
+        "python_rss_bytes": 83058688,
+        "ollama_tree_rss_bytes": 1403035648,
+        "host_available_bytes": 11922952192,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1085,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 16.510192700196058,
+        "python_rss_bytes": 83058688,
+        "ollama_tree_rss_bytes": 1356554240,
+        "host_available_bytes": 11958575104,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1085,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 16.815527100116014,
+        "python_rss_bytes": 83058688,
+        "ollama_tree_rss_bytes": 1364422656,
+        "host_available_bytes": 11949490176,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1085,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 17.122537199873477,
+        "python_rss_bytes": 83058688,
+        "ollama_tree_rss_bytes": 1403064320,
+        "host_available_bytes": 11920211968,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1085,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 17.42671399982646,
+        "python_rss_bytes": 83058688,
+        "ollama_tree_rss_bytes": 1365336064,
+        "host_available_bytes": 11942322176,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1085,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 17.725113399792463,
+        "python_rss_bytes": 83058688,
+        "ollama_tree_rss_bytes": 1394757632,
+        "host_available_bytes": 11917332480,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1085,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 18.023716500028968,
+        "python_rss_bytes": 83058688,
+        "ollama_tree_rss_bytes": 1361879040,
+        "host_available_bytes": 11950751744,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1085,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 18.33858529990539,
+        "python_rss_bytes": 83058688,
+        "ollama_tree_rss_bytes": 1369300992,
+        "host_available_bytes": 11943378944,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1085,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 18.64429959980771,
+        "python_rss_bytes": 83058688,
+        "ollama_tree_rss_bytes": 1327570944,
+        "host_available_bytes": 11986771968,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1085,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 18.943065600004047,
+        "python_rss_bytes": 83058688,
+        "ollama_tree_rss_bytes": 1362370560,
+        "host_available_bytes": 11950014464,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1085,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 19.251817299984396,
+        "python_rss_bytes": 83058688,
+        "ollama_tree_rss_bytes": 1328758784,
+        "host_available_bytes": 11939028992,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1085,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 19.551064500119537,
+        "python_rss_bytes": 83058688,
+        "ollama_tree_rss_bytes": 1360662528,
+        "host_available_bytes": 11904978944,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1085,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 19.86413920018822,
+        "python_rss_bytes": 83058688,
+        "ollama_tree_rss_bytes": 1329324032,
+        "host_available_bytes": 11941797888,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1085,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 20.176063899882138,
+        "python_rss_bytes": 83066880,
+        "ollama_tree_rss_bytes": 1362223104,
+        "host_available_bytes": 11904618496,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1085,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 20.488463600166142,
+        "python_rss_bytes": 83066880,
+        "ollama_tree_rss_bytes": 1354768384,
+        "host_available_bytes": 11919085568,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1085,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 20.79406820004806,
+        "python_rss_bytes": 83066880,
+        "ollama_tree_rss_bytes": 1377869824,
+        "host_available_bytes": 11910709248,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1085,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 21.09950069990009,
+        "python_rss_bytes": 83066880,
+        "ollama_tree_rss_bytes": 1220554752,
+        "host_available_bytes": 12069351424,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1087,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 21.405351900029927,
+        "python_rss_bytes": 83116032,
+        "ollama_tree_rss_bytes": 1237401600,
+        "host_available_bytes": 12046553088,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1087,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 21.716696199961007,
+        "python_rss_bytes": 83603456,
+        "ollama_tree_rss_bytes": 1244602368,
+        "host_available_bytes": 12034629632,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1087,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 22.029872700106353,
+        "python_rss_bytes": 83689472,
+        "ollama_tree_rss_bytes": 1245392896,
+        "host_available_bytes": 12035608576,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1087,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 22.338943799957633,
+        "python_rss_bytes": 84230144,
+        "ollama_tree_rss_bytes": 1246916608,
+        "host_available_bytes": 12018966528,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1087,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 22.645339800044894,
+        "python_rss_bytes": 84512768,
+        "ollama_tree_rss_bytes": 1245966336,
+        "host_available_bytes": 12017319936,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1087,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      }
+    ]
+  },
+  "trials": [
+    {
+      "phase": "first_request",
+      "batch": 1,
+      "wall_ms": 21138.29500041902,
+      "passages_per_second": 0.0473075051691812,
+      "backend": {
+        "total_duration": 21122041700,
+        "load_duration": 14332481600,
+        "prompt_eval_count": 231
+      }
+    },
+    {
+      "phase": "warm",
+      "batch": 1,
+      "wall_ms": 103.2870002090931,
+      "passages_per_second": 9.681760511735366,
+      "backend": {
+        "total_duration": 87521000,
+        "load_duration": 2622700,
+        "prompt_eval_count": 231
+      }
+    },
+    {
+      "phase": "warm",
+      "batch": 1,
+      "wall_ms": 32.59180020540953,
+      "passages_per_second": 30.682564132619525,
+      "backend": {
+        "total_duration": 15780100,
+        "load_duration": 2493900,
+        "prompt_eval_count": 231
+      }
+    },
+    {
+      "phase": "warm",
+      "batch": 1,
+      "wall_ms": 31.147500034421682,
+      "passages_per_second": 32.10530536623746,
+      "backend": {
+        "total_duration": 17210500,
+        "load_duration": 2376200,
+        "prompt_eval_count": 231
+      }
+    },
+    {
+      "phase": "warm",
+      "batch": 8,
+      "wall_ms": 171.71999998390675,
+      "passages_per_second": 46.58746797548186,
+      "backend": {
+        "total_duration": 151247700,
+        "load_duration": 4140700,
+        "prompt_eval_count": 1418
+      }
+    },
+    {
+      "phase": "warm",
+      "batch": 8,
+      "wall_ms": 137.67019985243678,
+      "passages_per_second": 58.10988876732134,
+      "backend": {
+        "total_duration": 122925900,
+        "load_duration": 2404600,
+        "prompt_eval_count": 1418
+      }
+    },
+    {
+      "phase": "warm",
+      "batch": 8,
+      "wall_ms": 152.40959962829947,
+      "passages_per_second": 52.49013198322553,
+      "backend": {
+        "total_duration": 132651900,
+        "load_duration": 2810100,
+        "prompt_eval_count": 1418
+      }
+    },
+    {
+      "phase": "warm",
+      "batch": 16,
+      "wall_ms": 252.38090008497238,
+      "passages_per_second": 63.39623955146,
+      "backend": {
+        "total_duration": 247652500,
+        "load_duration": 2861300,
+        "prompt_eval_count": 2987
+      }
+    },
+    {
+      "phase": "warm",
+      "batch": 16,
+      "wall_ms": 295.8138999529183,
+      "passages_per_second": 54.08806010314782,
+      "backend": {
+        "total_duration": 276538500,
+        "load_duration": 2647200,
+        "prompt_eval_count": 2987
+      }
+    },
+    {
+      "phase": "warm",
+      "batch": 16,
+      "wall_ms": 279.28500017151237,
+      "passages_per_second": 57.28914904192564,
+      "backend": {
+        "total_duration": 273624000,
+        "load_duration": 2589200,
+        "prompt_eval_count": 2987
+      }
+    }
+  ]
+}

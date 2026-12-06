@@ -77,3 +77,7 @@ See the [implementation report](M2_IMPLEMENTATION_REPORT.md), [test evidence and
 The original two HIGH defects passed their controlled regressions. The remediated suite passed 24 project tests, 86 isolated checks, 240 original M1 scenarios, 200 fees, and 100 live failure explanations. The 222-request fresh evaluation measured 180/184 hybrid selection, 182/184 exact binding, and 23/24 clarification. The raw-model selection rate and exact binding remain below their gates. The protected chain, original datasets, and original audit evidence were preserved. No work began on M3.
 
 See the [remediation report](M2_REMEDIATION_REPORT.md), [final audit](M2_FINAL_AUDIT.md), and [revised architecture](M2_REVISED_ARCHITECTURE.md).
+
+## M3 RAG knowledge base
+
+**M3.1–M3.3 complete and awaiting review.** The standalone local BGE-M3 and ChromaDB index covers 54 sections from 16 official documents. The frozen bilingual evaluation measured 86.4% Recall@5 and 0.927 MRR@10, with 40.4 ms median and 74.3 ms p95 retrieval latency on 44 answerable queries. The [architecture, runbook, and results](M3_RAG.md) include model resource measurements, per-query evidence, incorrect retrievals, and limitations. M3.4 and agent integration remain pending review.

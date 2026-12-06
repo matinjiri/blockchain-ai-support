@@ -39,3 +39,4 @@ output/m1-remediation/workspace/
 !output/m2-checkpoint/*.log
 hardhat.log
 hardhat-error.log
+/.m3/

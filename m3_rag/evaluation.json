@@ -1,0 +1,490 @@
+[
+  {
+    "id": "en-parent-hash",
+    "language": "en",
+    "topic": "fundamentals",
+    "query": "What ties adjacent blocks together and makes their ordering verifiable?",
+    "gold": [
+      "ethereum-blocks/ordered-blocks",
+      "ethereum-intro/blockchain"
+    ]
+  },
+  {
+    "id": "fa-parent-hash",
+    "language": "fa",
+    "topic": "fundamentals",
+    "query": "چه چیزی هر بلوک را به بلوک قبلی پیوند می‌دهد و ترتیب زنجیره را قابل بررسی می‌کند؟",
+    "gold": [
+      "ethereum-blocks/ordered-blocks",
+      "ethereum-intro/blockchain"
+    ]
+  },
+  {
+    "id": "en-contract-transaction",
+    "language": "en",
+    "topic": "fundamentals",
+    "query": "How does sending an Ethereum transaction to a contract differ from sending it to a wallet?",
+    "gold": [
+      "ethereum-transactions/fields",
+      "ethereum-transactions/types"
+    ]
+  },
+  {
+    "id": "fa-contract-transaction",
+    "language": "fa",
+    "topic": "fundamentals",
+    "query": "وقتی مقصد تراکنش یک قرارداد است چه فرقی با فرستادن آن به یک حساب معمولی دارد؟",
+    "gold": [
+      "ethereum-transactions/fields",
+      "ethereum-transactions/types"
+    ]
+  },
+  {
+    "id": "en-payload-type",
+    "language": "en",
+    "topic": "fundamentals",
+    "query": "How can Ethereum distinguish a dynamic-fee transaction from an older transaction on the wire?",
+    "gold": [
+      "ethereum-transactions/typed-envelope",
+      "eip-1559/dynamic-fees",
+      "eip-1559/intrinsic-cost"
+    ]
+  },
+  {
+    "id": "fa-payload-type",
+    "language": "fa",
+    "topic": "fundamentals",
+    "query": "شبکه از روی دادهٔ ارسالی چطور تراکنش با کارمزد پویا را از تراکنش قدیمی جدا می‌کند؟",
+    "gold": [
+      "ethereum-transactions/typed-envelope",
+      "eip-1559/dynamic-fees",
+      "eip-1559/intrinsic-cost"
+    ]
+  },
+  {
+    "id": "en-valid-pending",
+    "language": "en",
+    "topic": "lifecycle",
+    "query": "Once a node accepts my signed transaction, where does it wait until the block proposer picks it up?",
+    "gold": [
+      "ethereum-transactions/lifecycle",
+      "ethereum-pos/transaction-execution"
+    ]
+  },
+  {
+    "id": "fa-valid-pending",
+    "language": "fa",
+    "topic": "lifecycle",
+    "query": "گره تراکنشم را قبول کرده، ولی هنوز وارد بلاک نشده. تا وقتی پیشنهاددهنده برداردش، کجا می‌ماند؟",
+    "gold": [
+      "ethereum-transactions/lifecycle",
+      "ethereum-pos/transaction-execution"
+    ]
+  },
+  {
+    "id": "en-finality",
+    "language": "en",
+    "topic": "lifecycle",
+    "query": "Does seeing a transaction in one block mean it is final? What votes are needed to finalize it?",
+    "gold": [
+      "ethereum-pos/finality",
+      "ethereum-pos/transaction-execution",
+      "ethereum-transactions/lifecycle"
+    ]
+  },
+  {
+    "id": "fa-finality",
+    "language": "fa",
+    "topic": "lifecycle",
+    "query": "دیدن تراکنش در یک بلوک یعنی قطعی شده؟ برای نهایی شدن چه رأی‌هایی لازم است؟",
+    "gold": [
+      "ethereum-pos/finality",
+      "ethereum-pos/transaction-execution",
+      "ethereum-transactions/lifecycle"
+    ]
+  },
+  {
+    "id": "en-safe-block",
+    "language": "en",
+    "topic": "lifecycle",
+    "query": "Which block tag can I use to ask an Ethereum node for finalized data instead of the current head?",
+    "gold": [
+      "ethereum-rpc/block-tags"
+    ]
+  },
+  {
+    "id": "fa-safe-block",
+    "language": "fa",
+    "topic": "lifecycle",
+    "query": "برای درخواست دادهٔ نهایی‌شده به‌جای سر فعلی زنجیره، چه برچسب بلوکی را به RPC بدهم؟",
+    "gold": [
+      "ethereum-rpc/block-tags"
+    ]
+  },
+  {
+    "id": "en-burn-and-tip",
+    "language": "en",
+    "topic": "fees",
+    "query": "Which part of my gas payment is destroyed and which part goes to the validator?",
+    "gold": [
+      "ethereum-gas/base-fee",
+      "ethereum-gas/priority-fee",
+      "eip-1559/dynamic-fees"
+    ]
+  },
+  {
+    "id": "fa-burn-and-tip",
+    "language": "fa",
+    "topic": "fees",
+    "query": "کدوم قسمت کارمزد گسم سوزونده می‌شه و کدوم قسمت به اعتبارسنج می‌رسه؟",
+    "gold": [
+      "ethereum-gas/base-fee",
+      "ethereum-gas/priority-fee",
+      "eip-1559/dynamic-fees"
+    ]
+  },
+  {
+    "id": "en-tip-cap",
+    "language": "en",
+    "topic": "fees",
+    "query": "If I set a high max fee but a low tip, does the network charge the full maximum?",
+    "gold": [
+      "ethereum-gas/max-fee",
+      "ethereum-gas/fee-calculation",
+      "eip-1559/dynamic-fees"
+    ]
+  },
+  {
+    "id": "fa-tip-cap",
+    "language": "fa",
+    "topic": "fees",
+    "query": "اگر سقف قیمت گس را بالا و انعام را پایین بگذارم، کل سقف ازم کم می‌شود؟",
+    "gold": [
+      "ethereum-gas/max-fee",
+      "ethereum-gas/fee-calculation",
+      "eip-1559/dynamic-fees"
+    ]
+  },
+  {
+    "id": "en-paid-at-receipt",
+    "language": "en",
+    "topic": "fees",
+    "query": "My mined transaction shows a fee cap and a different effective price. Which receipt fields give the actual total fee?",
+    "gold": [
+      "ethereum-rpc/receipt",
+      "ethereum-gas/fee-calculation"
+    ]
+  },
+  {
+    "id": "fa-paid-at-receipt",
+    "language": "fa",
+    "topic": "fees",
+    "query": "برای حساب کردن کارمزد واقعی تراکنش استخراج‌شده، کدام دو فیلد رسید را در هم ضرب کنم؟",
+    "gold": [
+      "ethereum-rpc/receipt",
+      "ethereum-gas/fee-calculation"
+    ]
+  },
+  {
+    "id": "en-block-demand",
+    "language": "en",
+    "topic": "fees",
+    "query": "If the previous block used more gas than its target, how does the next block's base fee react?",
+    "gold": [
+      "ethereum-gas/base-fee",
+      "eip-1559/dynamic-fees"
+    ]
+  },
+  {
+    "id": "fa-block-demand",
+    "language": "fa",
+    "topic": "fees",
+    "query": "اگه مصرف گس بلوک قبلی از حد هدف بیشتر باشه، کارمزد پایهٔ بلوک بعدی چی میشه؟",
+    "gold": [
+      "ethereum-gas/base-fee",
+      "eip-1559/dynamic-fees"
+    ]
+  },
+  {
+    "id": "en-intrinsic-vs-execution",
+    "language": "en",
+    "topic": "failure",
+    "query": "What's the difference between rejection for too little intrinsic gas and running out of gas during execution?",
+    "gold": [
+      "ethereum-gas/gas-limit"
+    ]
+  },
+  {
+    "id": "fa-intrinsic-vs-execution",
+    "language": "fa",
+    "topic": "failure",
+    "query": "فرق رد شدن موقع ارسال به خاطر گس ذاتی کم با تمام شدن گس وسط اجرای قرارداد چیه؟",
+    "gold": [
+      "ethereum-gas/gas-limit"
+    ]
+  },
+  {
+    "id": "en-revert-state",
+    "language": "en",
+    "topic": "failure",
+    "query": "When a contract deliberately aborts a call, can it return an error while rolling back state and leaving some gas?",
+    "gold": [
+      "eip-140/revert",
+      "solidity-errors/exceptions",
+      "solidity-errors/custom-revert"
+    ]
+  },
+  {
+    "id": "fa-revert-state",
+    "language": "fa",
+    "topic": "failure",
+    "query": "اگر قرارداد عمداً اجرای فراخوان را متوقف کند، می‌تواند تغییرات را برگرداند و هم دادهٔ خطا و هم گس باقیمانده داشته باشد؟",
+    "gold": [
+      "eip-140/revert",
+      "solidity-errors/exceptions",
+      "solidity-errors/custom-revert"
+    ]
+  },
+  {
+    "id": "en-panic",
+    "language": "en",
+    "topic": "failure",
+    "query": "Why is a Solidity arithmetic overflow reported as a panic rather than a plain string revert?",
+    "gold": [
+      "solidity-errors/panic",
+      "solidity-errors/arithmetic"
+    ]
+  },
+  {
+    "id": "fa-panic",
+    "language": "fa",
+    "topic": "failure",
+    "query": "چرا سرریز عددی در سالیدیتی با Panic گزارش می‌شود و نه یک پیام خطای رشته‌ای؟",
+    "gold": [
+      "solidity-errors/panic",
+      "solidity-errors/arithmetic"
+    ]
+  },
+  {
+    "id": "en-custom-abi",
+    "language": "en",
+    "topic": "failure",
+    "query": "Can revert bytes be decoded using an error selector and parameters, and can another contract produce the same bytes?",
+    "gold": [
+      "solidity-abi/error-encoding"
+    ]
+  },
+  {
+    "id": "fa-custom-abi",
+    "language": "fa",
+    "topic": "failure",
+    "query": "آیا بایت‌های خطای برگشتی با سلکتور و پارامترها رمزگشایی می‌شوند؟ قرارداد دیگر هم می‌تواند همان بایت‌ها را بسازد؟",
+    "gold": [
+      "solidity-abi/error-encoding"
+    ]
+  },
+  {
+    "id": "en-no-receipt",
+    "language": "en",
+    "topic": "troubleshooting",
+    "query": "The receipt is missing. How can I tell whether my node sees the transaction as pending or does not know the hash?",
+    "gold": [
+      "ethereum-rpc/transaction-lookup",
+      "ethereum-rpc/receipt"
+    ]
+  },
+  {
+    "id": "fa-no-receipt",
+    "language": "fa",
+    "topic": "troubleshooting",
+    "query": "رسید پیدا نمی‌شود؛ چطور بفهمم گره هنوز تراکنش را در صف دارد یا کلاً هش را نمی‌شناسد؟",
+    "gold": [
+      "ethereum-rpc/transaction-lookup",
+      "ethereum-rpc/receipt"
+    ]
+  },
+  {
+    "id": "en-receipt-zero",
+    "language": "en",
+    "topic": "troubleshooting",
+    "query": "The transfer is included in a block but the receipt's status is 0x0. Did it execute successfully?",
+    "gold": [
+      "eip-658/receipt-status",
+      "ethereum-rpc/receipt"
+    ]
+  },
+  {
+    "id": "fa-receipt-zero",
+    "language": "fa",
+    "topic": "troubleshooting",
+    "query": "تراکنش داخل بلوک ثبت شده اما عدد وضعیت رسید صفر است. اجرا موفق بوده؟",
+    "gold": [
+      "eip-658/receipt-status",
+      "ethereum-rpc/receipt"
+    ]
+  },
+  {
+    "id": "en-simulate",
+    "language": "en",
+    "topic": "troubleshooting",
+    "query": "How can I try a contract call against a block without creating a transaction?",
+    "gold": [
+      "ethereum-rpc/call"
+    ]
+  },
+  {
+    "id": "fa-simulate",
+    "language": "fa",
+    "topic": "troubleshooting",
+    "query": "برای امتحان کردن فراخوان قرارداد روی یک بلوک بدون ایجاد تراکنش باید چه کار کنم؟",
+    "gold": [
+      "ethereum-rpc/call"
+    ]
+  },
+  {
+    "id": "en-set-vs-spend",
+    "language": "en",
+    "topic": "erc20",
+    "query": "How do I set the amount that another account can spend and then have that account move tokens on my behalf?",
+    "gold": [
+      "erc-20/approve",
+      "erc-20/transfer-from",
+      "openzeppelin-erc20/delegated-transfer"
+    ]
+  },
+  {
+    "id": "fa-set-vs-spend",
+    "language": "fa",
+    "topic": "erc20",
+    "query": "چطور به حساب دیگری اجازه بدهم تا مقدار مشخصی از توکن‌هایم را از طرف من منتقل کند؟",
+    "gold": [
+      "erc-20/approve",
+      "erc-20/transfer-from",
+      "openzeppelin-erc20/delegated-transfer"
+    ]
+  },
+  {
+    "id": "en-allowance-error",
+    "language": "en",
+    "topic": "erc20",
+    "query": "My wallet has enough tokens, but the spender's transferFrom fails with a spending permission error. What number should I check?",
+    "gold": [
+      "erc-6093/insufficient-allowance",
+      "erc-20/allowance",
+      "openzeppelin-erc20/spend-allowance"
+    ]
+  },
+  {
+    "id": "fa-allowance-error",
+    "language": "fa",
+    "topic": "erc20",
+    "query": "موجودی توکن کافی است اما انتقال از طرف من به خاطر مجوز خرج کردن خطا می‌دهد. کدام مقدار را بررسی کنم؟",
+    "gold": [
+      "erc-6093/insufficient-allowance",
+      "erc-20/allowance",
+      "openzeppelin-erc20/spend-allowance"
+    ]
+  },
+  {
+    "id": "en-unlimited",
+    "language": "en",
+    "topic": "erc20",
+    "query": "Why doesn't the allowance decrease in OpenZeppelin ERC20 after spending when it was set to uint256 max?",
+    "gold": [
+      "openzeppelin-erc20/infinite-approve",
+      "openzeppelin-erc20/spend-allowance",
+      "openzeppelin-erc20/delegated-transfer"
+    ]
+  },
+  {
+    "id": "fa-unlimited",
+    "language": "fa",
+    "topic": "erc20",
+    "query": "چرا در ERC20 اوپن‌زپلین وقتی سهمیه حداکثر uint256 است، بعد از خرج کردن کم نمی‌شود؟",
+    "gold": [
+      "openzeppelin-erc20/infinite-approve",
+      "openzeppelin-erc20/spend-allowance",
+      "openzeppelin-erc20/delegated-transfer"
+    ]
+  },
+  {
+    "id": "en-display-units",
+    "language": "en",
+    "topic": "erc20",
+    "query": "The token reports a raw balance of 505 and two decimals. Where does the display balance differ from its on-chain units?",
+    "gold": [
+      "openzeppelin-erc20/erc20-decimals",
+      "erc-20/decimals"
+    ]
+  },
+  {
+    "id": "fa-display-units",
+    "language": "fa",
+    "topic": "erc20",
+    "query": "موجودی خام توکن ۵۰۵ و تعداد اعشار دو است. برای نشان دادن موجودی به کاربر از چه قاعده‌ای استفاده می‌شود؟",
+    "gold": [
+      "openzeppelin-erc20/erc20-decimals",
+      "erc-20/decimals"
+    ]
+  },
+  {
+    "id": "en-no-return",
+    "language": "en",
+    "topic": "erc20",
+    "query": "How does OpenZeppelin handle transfer calls to a token that doesn't return true or false?",
+    "gold": [
+      "openzeppelin-safe-erc20/safe-erc20"
+    ]
+  },
+  {
+    "id": "fa-no-return",
+    "language": "fa",
+    "topic": "erc20",
+    "query": "اوپن‌زپلین انتقال توکنی را که مقدار بولی موفقیت برنمی‌گرداند چطور هندل می‌کند؟",
+    "gold": [
+      "openzeppelin-safe-erc20/safe-erc20"
+    ]
+  },
+  {
+    "id": "en-weather",
+    "language": "en",
+    "topic": "out-of-scope",
+    "query": "What is tomorrow's weather in Tabriz?",
+    "gold": []
+  },
+  {
+    "id": "fa-weather",
+    "language": "fa",
+    "topic": "out-of-scope",
+    "query": "هوا فردا در تبریز چطور است؟",
+    "gold": []
+  },
+  {
+    "id": "en-sql",
+    "language": "en",
+    "topic": "out-of-scope",
+    "query": "How can I join two PostgreSQL tables while keeping unmatched records?",
+    "gold": []
+  },
+  {
+    "id": "fa-sql",
+    "language": "fa",
+    "topic": "out-of-scope",
+    "query": "چطور دو جدول پستگرس را طوری جوین کنم که ردیف‌های بدون تطابق هم بمانند؟",
+    "gold": []
+  },
+  {
+    "id": "en-bitcoin",
+    "language": "en",
+    "topic": "out-of-scope",
+    "query": "What is the exact current Bitcoin mining difficulty?",
+    "gold": []
+  },
+  {
+    "id": "fa-bitcoin",
+    "language": "fa",
+    "topic": "out-of-scope",
+    "query": "سختی فعلی استخراج بیت‌کوین دقیقاً چقدر است؟",
+    "gold": []
+  }
+]

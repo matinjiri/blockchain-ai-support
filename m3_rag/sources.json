@@ -1,0 +1,741 @@
+[
+  {
+    "id": "ethereum-intro",
+    "title": "Technical introduction to Ethereum",
+    "version": "ad0a5c84035070c5c150af9ecf4f3d250ccb9cb4",
+    "language": "en",
+    "repository": "ethereum/ethereum-org-website",
+    "revision": "ad0a5c84035070c5c150af9ecf4f3d250ccb9cb4",
+    "path": "public/content/developers/docs/intro-to-ethereum/index.md",
+    "url": "https://ethereum.org/developers/docs/intro-to-ethereum/",
+    "sha256": "9b1c05fb1817ee74419f70fc186e7f38c8e4810fae5bebed7ecac73074e28a8b",
+    "sections": [
+      {
+        "id": "blockchain",
+        "title": "What is a blockchain?",
+        "topic": "fundamentals",
+        "lines": [
+          8,
+          24
+        ],
+        "anchor": "what-is-a-blockchain"
+      },
+      {
+        "id": "ethereum",
+        "title": "What is Ethereum?",
+        "topic": "fundamentals",
+        "lines": [
+          26,
+          34
+        ],
+        "anchor": "what-is-ethereum"
+      },
+      {
+        "id": "smart-contracts",
+        "title": "What are smart contracts?",
+        "topic": "fundamentals",
+        "lines": [
+          46,
+          54
+        ],
+        "anchor": "what-are-smart-contracts"
+      }
+    ]
+  },
+  {
+    "id": "ethereum-blocks",
+    "title": "Ethereum blocks",
+    "version": "ad0a5c84035070c5c150af9ecf4f3d250ccb9cb4",
+    "language": "en",
+    "repository": "ethereum/ethereum-org-website",
+    "revision": "ad0a5c84035070c5c150af9ecf4f3d250ccb9cb4",
+    "path": "public/content/developers/docs/blocks/index.md",
+    "url": "https://ethereum.org/developers/docs/blocks/",
+    "sha256": "9fa6a2aa14e83efb448634f0b398d8797033c4bd00da18b1a9256d694cc5d208",
+    "sections": [
+      {
+        "id": "ordered-blocks",
+        "title": "Why blocks? How blocks work",
+        "topic": "fundamentals",
+        "lines": [
+          14,
+          26
+        ],
+        "anchor": "why-blocks"
+      },
+      {
+        "id": "pos-blocks",
+        "title": "Proof-of-stake protocol",
+        "topic": "lifecycle",
+        "lines": [
+          28,
+          37
+        ],
+        "anchor": "proof-of-stake-protocol"
+      },
+      {
+        "id": "block-time",
+        "title": "Block time",
+        "topic": "lifecycle",
+        "lines": [
+          135,
+          139
+        ],
+        "anchor": "block-time"
+      }
+    ]
+  },
+  {
+    "id": "ethereum-transactions",
+    "title": "Ethereum transactions",
+    "version": "ad0a5c84035070c5c150af9ecf4f3d250ccb9cb4",
+    "language": "en",
+    "repository": "ethereum/ethereum-org-website",
+    "revision": "ad0a5c84035070c5c150af9ecf4f3d250ccb9cb4",
+    "path": "public/content/developers/docs/transactions/index.md",
+    "url": "https://ethereum.org/developers/docs/transactions/",
+    "sha256": "6f94f8a58aab567f2466786a26a8ec53ce8a7f745d20d7861b46cd3757f24be1",
+    "sections": [
+      {
+        "id": "fields",
+        "title": "What is a transaction? Transaction fields",
+        "topic": "fundamentals",
+        "lines": [
+          14,
+          34
+        ],
+        "anchor": "whats-a-transaction"
+      },
+      {
+        "id": "types",
+        "title": "Types of transactions",
+        "topic": "fundamentals",
+        "lines": [
+          143,
+          149
+        ],
+        "anchor": "types-of-transactions"
+      },
+      {
+        "id": "lifecycle",
+        "title": "Transaction lifecycle",
+        "topic": "lifecycle",
+        "lines": [
+          184,
+          194
+        ],
+        "anchor": "transaction-lifecycle"
+      },
+      {
+        "id": "typed-envelope",
+        "title": "Typed transaction envelope",
+        "topic": "fundamentals",
+        "lines": [
+          202,
+          229
+        ],
+        "anchor": "typed-transaction-envelope"
+      }
+    ]
+  },
+  {
+    "id": "ethereum-gas",
+    "title": "Ethereum gas and fees",
+    "version": "ad0a5c84035070c5c150af9ecf4f3d250ccb9cb4",
+    "language": "en",
+    "repository": "ethereum/ethereum-org-website",
+    "revision": "ad0a5c84035070c5c150af9ecf4f3d250ccb9cb4",
+    "path": "public/content/developers/docs/gas/index.md",
+    "url": "https://ethereum.org/developers/docs/gas/",
+    "sha256": "33e670c4354e51c5d9261d79c3f17c4e6d5c74bc991d514c40dcc2322926aea0",
+    "sections": [
+      {
+        "id": "what-is-gas",
+        "title": "What is gas?",
+        "topic": "fees",
+        "lines": [
+          15,
+          29
+        ],
+        "anchor": "what-is-gas"
+      },
+      {
+        "id": "fee-calculation",
+        "title": "How are gas fees calculated?",
+        "topic": "fees",
+        "lines": [
+          31,
+          51
+        ],
+        "anchor": "how-are-gas-fees-calculated"
+      },
+      {
+        "id": "base-fee",
+        "title": "Base fee per gas",
+        "topic": "fees",
+        "lines": [
+          53,
+          82
+        ],
+        "anchor": "base-fee"
+      },
+      {
+        "id": "priority-fee",
+        "title": "Priority fee (tips)",
+        "topic": "fees",
+        "lines": [
+          84,
+          86
+        ],
+        "anchor": "priority-fee"
+      },
+      {
+        "id": "max-fee",
+        "title": "Max fee per gas",
+        "topic": "fees",
+        "lines": [
+          88,
+          90
+        ],
+        "anchor": "maxfee"
+      },
+      {
+        "id": "gas-limit",
+        "title": "Gas limit, intrinsic rejection and out-of-gas failure",
+        "topic": "failure",
+        "lines": [
+          112,
+          116
+        ],
+        "anchor": "what-is-gas-limit"
+      }
+    ]
+  },
+  {
+    "id": "ethereum-pos",
+    "title": "Ethereum proof of stake",
+    "version": "ad0a5c84035070c5c150af9ecf4f3d250ccb9cb4",
+    "language": "en",
+    "repository": "ethereum/ethereum-org-website",
+    "revision": "ad0a5c84035070c5c150af9ecf4f3d250ccb9cb4",
+    "path": "public/content/developers/docs/consensus-mechanisms/pos/index.md",
+    "url": "https://ethereum.org/developers/docs/consensus-mechanisms/pos/",
+    "sha256": "842d47499d41ca5f174824cbbe1bf00821dfd40f43322000036c10c5f3a209a5",
+    "sections": [
+      {
+        "id": "transaction-execution",
+        "title": "How transactions are validated, queued and included",
+        "topic": "lifecycle",
+        "lines": [
+          24,
+          35
+        ],
+        "anchor": "transaction-execution-ethereum-pos"
+      },
+      {
+        "id": "finality",
+        "title": "Finality and checkpoint votes",
+        "topic": "lifecycle",
+        "lines": [
+          37,
+          41
+        ],
+        "anchor": "finality"
+      }
+    ]
+  },
+  {
+    "id": "ethereum-rpc",
+    "title": "Ethereum JSON-RPC API",
+    "version": "ad0a5c84035070c5c150af9ecf4f3d250ccb9cb4",
+    "language": "en",
+    "repository": "ethereum/ethereum-org-website",
+    "revision": "ad0a5c84035070c5c150af9ecf4f3d250ccb9cb4",
+    "path": "public/content/developers/docs/apis/json-rpc/index.md",
+    "url": "https://ethereum.org/developers/docs/apis/json-rpc/",
+    "sha256": "849abb0a4240a2f8ee9c249ceecfd120a908b08aaa0f5f7fc63055e704fc6cbd",
+    "sections": [
+      {
+        "id": "block-tags",
+        "title": "Block parameter tags including safe and finalized",
+        "topic": "lifecycle",
+        "lines": [
+          62,
+          81
+        ],
+        "anchor": "block-parameter"
+      },
+      {
+        "id": "nonce",
+        "title": "eth_getTransactionCount",
+        "topic": "troubleshooting",
+        "lines": [
+          702,
+          724
+        ],
+        "anchor": "eth-gettransactioncount"
+      },
+      {
+        "id": "call",
+        "title": "eth_call and read-only simulation",
+        "topic": "troubleshooting",
+        "lines": [
+          1058,
+          1081
+        ],
+        "anchor": "eth-call"
+      },
+      {
+        "id": "estimate-gas",
+        "title": "eth_estimateGas",
+        "topic": "troubleshooting",
+        "lines": [
+          1096,
+          1110
+        ],
+        "anchor": "eth-estimategas"
+      },
+      {
+        "id": "transaction-lookup",
+        "title": "eth_getTransactionByHash and pending transactions",
+        "topic": "troubleshooting",
+        "lines": [
+          1237,
+          1269
+        ],
+        "anchor": "eth-gettransactionbyhash"
+      },
+      {
+        "id": "receipt",
+        "title": "eth_getTransactionReceipt, status and effective gas price",
+        "topic": "troubleshooting",
+        "lines": [
+          1364,
+          1397
+        ],
+        "anchor": "eth-gettransactionreceipt"
+      }
+    ]
+  },
+  {
+    "id": "ethereum-explorers",
+    "title": "Ethereum block explorers",
+    "version": "ad0a5c84035070c5c150af9ecf4f3d250ccb9cb4",
+    "language": "en",
+    "repository": "ethereum/ethereum-org-website",
+    "revision": "ad0a5c84035070c5c150af9ecf4f3d250ccb9cb4",
+    "path": "public/content/developers/docs/data-and-analytics/block-explorers/index.md",
+    "url": "https://ethereum.org/developers/docs/data-and-analytics/block-explorers/",
+    "sha256": "538917eac5bd163fc70995a13194833d0e032f80d0618678b842fb054f5e0a61",
+    "sections": [
+      {
+        "id": "transaction-data",
+        "title": "Transactions",
+        "topic": "troubleshooting",
+        "lines": [
+          77,
+          99
+        ],
+        "anchor": "transactions"
+      },
+      {
+        "id": "token-data",
+        "title": "Tokens",
+        "topic": "erc20",
+        "lines": [
+          124,
+          136
+        ],
+        "anchor": "tokens"
+      }
+    ]
+  },
+  {
+    "id": "eip-1559",
+    "title": "EIP-1559: Fee market change",
+    "version": "2349232722d54d6f82db4ac339e05afa93b9aaff",
+    "language": "en",
+    "repository": "ethereum/EIPs",
+    "revision": "2349232722d54d6f82db4ac339e05afa93b9aaff",
+    "path": "EIPS/eip-1559.md",
+    "url": "https://eips.ethereum.org/EIPS/eip-1559",
+    "sha256": "4460ad966a22d8501e12d75165c2c784c61748d8128229f115ebac1bfccac59f",
+    "sections": [
+      {
+        "id": "dynamic-fees",
+        "title": "Type 2 transactions and dynamic fees",
+        "topic": "fees",
+        "lines": [
+          17,
+          24
+        ],
+        "anchor": "abstract"
+      },
+      {
+        "id": "intrinsic-cost",
+        "title": "Specification: type 2 intrinsic cost and receipt",
+        "topic": "fees",
+        "lines": [
+          39,
+          50
+        ],
+        "anchor": "specification"
+      },
+      {
+        "id": "gasprice",
+        "title": "GASPRICE and effective gas price",
+        "topic": "fees",
+        "lines": [
+          311,
+          311
+        ],
+        "anchor": "gasprice"
+      }
+    ]
+  },
+  {
+    "id": "eip-140",
+    "title": "EIP-140: REVERT instruction",
+    "version": "2349232722d54d6f82db4ac339e05afa93b9aaff",
+    "language": "en",
+    "repository": "ethereum/EIPs",
+    "revision": "2349232722d54d6f82db4ac339e05afa93b9aaff",
+    "path": "EIPS/eip-140.md",
+    "url": "https://eips.ethereum.org/EIPS/eip-140",
+    "sha256": "8d8259af8d26b91ae9aca1e5156f30b3d3f09a6f215c758ee23f883a1203cc87",
+    "sections": [
+      {
+        "id": "revert",
+        "title": "REVERT opcode, rollback and error data",
+        "topic": "failure",
+        "lines": [
+          24,
+          40
+        ],
+        "anchor": "specification"
+      }
+    ]
+  },
+  {
+    "id": "eip-658",
+    "title": "EIP-658: Transaction receipt status",
+    "version": "2349232722d54d6f82db4ac339e05afa93b9aaff",
+    "language": "en",
+    "repository": "ethereum/EIPs",
+    "revision": "2349232722d54d6f82db4ac339e05afa93b9aaff",
+    "path": "EIPS/eip-658.md",
+    "url": "https://eips.ethereum.org/EIPS/eip-658",
+    "sha256": "dc2ae297aa9f49680d76e2589b173a7af6caf9c422dce1d198d6381c4561fe3f",
+    "sections": [
+      {
+        "id": "receipt-status",
+        "title": "Motivation and specification",
+        "topic": "failure",
+        "lines": [
+          16,
+          24
+        ],
+        "anchor": "specification"
+      }
+    ]
+  },
+  {
+    "id": "erc-20",
+    "title": "ERC-20 token standard",
+    "version": "f18931ab2bd4b8c2927b7454a9db20d4f0b4ea90",
+    "language": "en",
+    "repository": "ethereum/ERCs",
+    "revision": "f18931ab2bd4b8c2927b7454a9db20d4f0b4ea90",
+    "path": "ERCS/erc-20.md",
+    "url": "https://eips.ethereum.org/EIPS/eip-20",
+    "sha256": "50d0bdc535ed8987ac5c124cb5f9c39606806c97e909aae66ef4b747dd9c93dd",
+    "sections": [
+      {
+        "id": "standard",
+        "title": "Token standard and interface",
+        "topic": "erc20",
+        "lines": [
+          17,
+          26
+        ],
+        "anchor": "abstract"
+      },
+      {
+        "id": "decimals",
+        "title": "decimals",
+        "topic": "erc20",
+        "lines": [
+          65,
+          74
+        ],
+        "anchor": "decimals"
+      },
+      {
+        "id": "balance",
+        "title": "balanceOf",
+        "topic": "erc20",
+        "lines": [
+          87,
+          94
+        ],
+        "anchor": "balanceof"
+      },
+      {
+        "id": "transfer",
+        "title": "transfer",
+        "topic": "erc20",
+        "lines": [
+          97,
+          107
+        ],
+        "anchor": "transfer"
+      },
+      {
+        "id": "transfer-from",
+        "title": "transferFrom",
+        "topic": "erc20",
+        "lines": [
+          110,
+          123
+        ],
+        "anchor": "transferfrom"
+      },
+      {
+        "id": "approve",
+        "title": "approve",
+        "topic": "erc20",
+        "lines": [
+          126,
+          136
+        ],
+        "anchor": "approve"
+      },
+      {
+        "id": "allowance",
+        "title": "allowance",
+        "topic": "erc20",
+        "lines": [
+          139,
+          146
+        ],
+        "anchor": "allowance"
+      },
+      {
+        "id": "transfer-event",
+        "title": "Transfer event",
+        "topic": "erc20",
+        "lines": [
+          152,
+          161
+        ],
+        "anchor": "transfer-1"
+      },
+      {
+        "id": "approval-event",
+        "title": "Approval event",
+        "topic": "erc20",
+        "lines": [
+          164,
+          171
+        ],
+        "anchor": "approval"
+      }
+    ]
+  },
+  {
+    "id": "erc-6093",
+    "title": "ERC-6093: Token custom errors",
+    "version": "f18931ab2bd4b8c2927b7454a9db20d4f0b4ea90",
+    "language": "en",
+    "repository": "ethereum/ERCs",
+    "revision": "f18931ab2bd4b8c2927b7454a9db20d4f0b4ea90",
+    "path": "ERCS/erc-6093.md",
+    "url": "https://eips.ethereum.org/EIPS/eip-6093",
+    "sha256": "e8da1b0a5571d074d96823fb656890ebe58a889d83169438852f38f6046226fa",
+    "sections": [
+      {
+        "id": "insufficient-balance",
+        "title": "ERC20InsufficientBalance",
+        "topic": "failure",
+        "lines": [
+          40,
+          48
+        ]
+      },
+      {
+        "id": "insufficient-allowance",
+        "title": "ERC20InsufficientAllowance",
+        "topic": "failure",
+        "lines": [
+          72,
+          80
+        ]
+      },
+      {
+        "id": "invalid-receiver",
+        "title": "ERC20InvalidReceiver",
+        "topic": "failure",
+        "lines": [
+          61,
+          71
+        ]
+      }
+    ]
+  },
+  {
+    "id": "solidity-errors",
+    "title": "Solidity control structures and error handling",
+    "version": "v0.8.30",
+    "language": "en",
+    "repository": "ethereum/solidity",
+    "revision": "73712a01b2de56d9ad91e3b6936f85c90cb7de36",
+    "path": "docs/control-structures.rst",
+    "url": "https://docs.soliditylang.org/en/v0.8.30/control-structures.html",
+    "sha256": "b959d662b413025b610fb0837825714c86b1cc8e682f07e398c264b96625e809",
+    "sections": [
+      {
+        "id": "exceptions",
+        "title": "State-reverting exceptions and error propagation",
+        "topic": "failure",
+        "lines": [
+          587,
+          610
+        ],
+        "anchor": "assert-and-require"
+      },
+      {
+        "id": "panic",
+        "title": "Panic via assert and Error via require",
+        "topic": "failure",
+        "lines": [
+          617,
+          681
+        ],
+        "anchor": "assert-and-require-statements"
+      },
+      {
+        "id": "arithmetic",
+        "title": "Checked or unchecked arithmetic",
+        "topic": "failure",
+        "lines": [
+          517,
+          528
+        ],
+        "anchor": "checked-or-unchecked-arithmetic"
+      },
+      {
+        "id": "custom-revert",
+        "title": "The revert statement and custom errors",
+        "topic": "failure",
+        "lines": [
+          731,
+          759
+        ],
+        "anchor": "revert-statement"
+      }
+    ]
+  },
+  {
+    "id": "solidity-abi",
+    "title": "Solidity ABI specification",
+    "version": "v0.8.30",
+    "language": "en",
+    "repository": "ethereum/solidity",
+    "revision": "73712a01b2de56d9ad91e3b6936f85c90cb7de36",
+    "path": "docs/abi-spec.rst",
+    "url": "https://docs.soliditylang.org/en/v0.8.30/abi-spec.html",
+    "sha256": "bda1c34bf57f3c63e426486e688bf24feda1c8fe439209df1cb4dec8c884eb79",
+    "sections": [
+      {
+        "id": "error-encoding",
+        "title": "Custom error encoding and provenance",
+        "topic": "failure",
+        "lines": [
+          512,
+          545
+        ],
+        "anchor": "errors"
+      }
+    ]
+  },
+  {
+    "id": "openzeppelin-erc20",
+    "title": "OpenZeppelin Contracts ERC20",
+    "version": "v5.4.0",
+    "language": "en",
+    "repository": "OpenZeppelin/openzeppelin-contracts",
+    "revision": "c64a1edb67b6e3f4a15cca8909c9482ad33a02b0",
+    "path": "contracts/token/ERC20/ERC20.sol",
+    "url": "https://docs.openzeppelin.com/contracts/5.x/api/token/erc20#ERC20",
+    "sha256": "9f906af4cba6e7e091dc12d45e6687e1239cf82d17678198424250fd64ab96bd",
+    "sections": [
+      {
+        "id": "erc20-decimals",
+        "title": "decimals and display units",
+        "topic": "erc20",
+        "lines": [
+          65,
+          75
+        ]
+      },
+      {
+        "id": "infinite-approve",
+        "title": "approve and infinite allowances",
+        "topic": "erc20",
+        "lines": [
+          111,
+          118
+        ]
+      },
+      {
+        "id": "delegated-transfer",
+        "title": "transferFrom requirements and allowance event",
+        "topic": "erc20",
+        "lines": [
+          127,
+          140
+        ]
+      },
+      {
+        "id": "spend-allowance",
+        "title": "_spendAllowance and ERC20InsufficientAllowance",
+        "topic": "failure",
+        "lines": [
+          287,
+          304
+        ]
+      }
+    ]
+  },
+  {
+    "id": "openzeppelin-safe-erc20",
+    "title": "OpenZeppelin Contracts SafeERC20",
+    "version": "v5.4.0",
+    "language": "en",
+    "repository": "OpenZeppelin/openzeppelin-contracts",
+    "revision": "c64a1edb67b6e3f4a15cca8909c9482ad33a02b0",
+    "path": "contracts/token/ERC20/utils/SafeERC20.sol",
+    "url": "https://docs.openzeppelin.com/contracts/5.x/api/token/erc20#SafeERC20",
+    "sha256": "ac1fd9fa99b194a8db8dfa9ae8e3ff44feaa8f16668241fd2b66ae8b47d7c082",
+    "sections": [
+      {
+        "id": "safe-erc20",
+        "title": "SafeERC20 optional return values",
+        "topic": "erc20",
+        "lines": [
+          11,
+          16
+        ]
+      },
+      {
+        "id": "force-approve",
+        "title": "forceApprove for tokens that require zeroing approval",
+        "topic": "erc20",
+        "lines": [
+          93,
+          99
+        ]
+      }
+    ]
+  }
+]

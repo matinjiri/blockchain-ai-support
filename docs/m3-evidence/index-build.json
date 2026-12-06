@@ -1,0 +1,16 @@
+{
+  "initial": {
+    "collection": "m3-d57890f9a895c12dbcc34ae1",
+    "chunks": 86,
+    "embedded": 86
+  },
+  "source_documents": 16,
+  "repeat": {
+    "collection": "m3-d57890f9a895c12dbcc34ae1",
+    "chunks": 86,
+    "embedded": 0
+  },
+  "first_build_wall_seconds": 4.3177045,
+  "chroma_disk_bytes": 1837220.0,
+  "source_sections": 54
+}
