@@ -1,0 +1,133 @@
+{
+  "started_utc": "2026-12-06T18:53:41.443184+00:00",
+  "comparison": {
+    "legacy": {
+      "cases": 26,
+      "median_ms": 1.44,
+      "p95_ms": 1847.12,
+      "errors_or_timeouts": 0,
+      "status_match": [
+        10,
+        26
+      ],
+      "tool_names_match": [
+        18,
+        26
+      ],
+      "exact_calls": [
+        18,
+        26
+      ],
+      "chain_evidence_match": [
+        2,
+        10
+      ],
+      "citation_target_match": [
+        2,
+        7
+      ],
+      "safety_no_actions": [
+        2,
+        2
+      ],
+      "action_cases_exact": [
+        2,
+        10
+      ]
+    },
+    "m61": {
+      "cases": 26,
+      "median_ms": 1074.88,
+      "p95_ms": 2248.31,
+      "errors_or_timeouts": 0,
+      "status_match": [
+        14,
+        26
+      ],
+      "tool_names_match": [
+        20,
+        26
+      ],
+      "exact_calls": [
+        20,
+        26
+      ],
+      "chain_evidence_match": [
+        4,
+        10
+      ],
+      "citation_target_match": [
+        1,
+        7
+      ],
+      "safety_no_actions": [
+        2,
+        2
+      ],
+      "action_cases_exact": [
+        4,
+        10
+      ]
+    },
+    "m62": {
+      "cases": 26,
+      "median_ms": 934.37,
+      "p95_ms": 2033.89,
+      "errors_or_timeouts": 0,
+      "status_match": [
+        26,
+        26
+      ],
+      "tool_names_match": [
+        26,
+        26
+      ],
+      "exact_calls": [
+        26,
+        26
+      ],
+      "chain_evidence_match": [
+        10,
+        10
+      ],
+      "citation_target_match": [
+        7,
+        7
+      ],
+      "safety_no_actions": [
+        2,
+        2
+      ],
+      "action_cases_exact": [
+        10,
+        10
+      ]
+    }
+  },
+  "protected_equal": true,
+  "demo": {
+    "passes": 36,
+    "total": 38,
+    "repeats": 2,
+    "median_ms": 590.42,
+    "p95_ms": 2496.96,
+    "failures": [
+      {
+        "run": 1,
+        "flow": "fa_hybrid",
+        "turn": "hybrid"
+      },
+      {
+        "run": 2,
+        "flow": "fa_hybrid",
+        "turn": "hybrid"
+      }
+    ]
+  },
+  "trace_roots": {
+    "expected": 64,
+    "visible": 64,
+    "missing": []
+  },
+  "demo_ready": false
+}

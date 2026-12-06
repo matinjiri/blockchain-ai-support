@@ -85,6 +85,9 @@ def chain_read(calls, locale, deadline):
 
 
 class Agent:
+    trace_environment = ENVIRONMENT
+    trace_name = TRACE
+
     def __init__(self, model=None, docs=None, chain=chain_read, exporter=None, timeout=46):
         self.model = model if model is not None else Qwen()
         self.docs = docs if docs is not None else Documents(PROJECT / ".m3")
@@ -93,17 +96,20 @@ class Agent:
         self.timeout = timeout
 
     def ask(self, question, history=()):
+        inputs = Inputs.from_turn(question, history)
+        return self.observe(question, inputs, inputs.locale, len(inputs.history))
+
+    def observe(self, question, context, locale, context_turns):
         start = perf_counter()
         trace = token_hex(16)
-        inputs = Inputs.from_turn(question, history)
         with capture() as recorder:
-            with span(TRACE, "agent") as observed:
-                observed.update(language=inputs.locale, context_turns=len(inputs.history))
-                result = self._answer(question, inputs, start + self.timeout)
+            with span(self.trace_name, "agent") as observed:
+                observed.update(language=locale, context_turns=context_turns)
+                result = self._answer(question, context, start + self.timeout)
                 observed.update(status=result["agent_status"], decision=result["route_reason"],
                                 documents=len(result["citations"]))
         if self.exporter:
-            self.exporter.offer(lambda: recorder.bundle(trace, environment=ENVIRONMENT, trace_name=TRACE))
+            self.exporter.offer(lambda: recorder.bundle(trace, environment=self.trace_environment, trace_name=self.trace_name))
         return {**result, "request_id": trace, "duration_ms": (perf_counter() - start) * 1000}
 
     def _answer(self, question, inputs, deadline):

@@ -188,7 +188,7 @@ TraceId = Annotated[str, Field(pattern=r"^[a-f0-9]{32}$")]
 
 @app.get("/api/admin/traces", dependencies=[Depends(admin)])
 def traces(cursor: Annotated[str | None, Query(max_length=2048)] = None,
-           source: Literal["legacy", "m61"] | None = None):
+           source: Literal["legacy", "m61", "m62"] | None = None):
     try:
         return trace_rows(cursor=cursor, mode=source or agent.mode)
     except (OSError, KeyError, ValueError, RuntimeError):

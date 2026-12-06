@@ -119,3 +119,7 @@ The December 6, 2026 checkpoint archives the M1 operational and M4.3 replay fixt
 Implemented alongside the legacy agent with a reversible environment switch. The legacy implementation remains the default. The candidate uses structured Qwen tool selection, owner-bound PostgreSQL history, sealed-corpus retrieval, claim-level evidence checks, and separate Langfuse traces. **Production remains NO-GO.** Awaiting local product testing and independent human review. [Architecture, comparison, and runbook](M61_AGENT_EXPERIMENT.md)
 
 The final serial comparison measured 4/10 exact chain cases and 1/7 expected citation targets. Both tested write and injection requests abstained before tool access. All 109 automated checks passed, both agents exported 26/26 trace roots, and the protected M1 chain and dataset matched their pre-run snapshots.
+
+## M6.2 local demo stabilization
+
+**Ready for the scripted local demo. Production remains NO-GO.** The opt-in mode is `M5_AGENT_MODE=m62`. The legacy agent remains the default. M6.2 matched 26/26 response statuses and tool sets, independently verified 10/10 chain cases, and matched 7/7 expected pinned citation sections on the frozen comparison. Both repetitions of all five demo flows passed, totaling 38/38 turns. All 129 regressions passed, 64/64 final traces were visible in Langfuse, and the protected Hardhat chain and M1 dataset matched their pre-run snapshots. The report records broader documentation and Persian fluency gaps. [Enablement, comparison and proof](M62_LOCAL_DEMO.md)

@@ -1,0 +1,1710 @@
+[
+  {
+    "case_id": "s1",
+    "agent": "m62",
+    "elapsed_ms": 597.72,
+    "response": {
+      "agent": "m62",
+      "agent_status": "answered",
+      "language": "en",
+      "route_reason": "obligation_coverage",
+      "route": "greeting",
+      "scope": null,
+      "citations": [],
+      "coverage": [
+        {
+          "kind": "social",
+          "status": "answered",
+          "tool": null
+        }
+      ],
+      "retrieval": null,
+      "m2": null,
+      "state_boundary": {
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "answer": "You're welcome!\nHow can I assist?",
+      "request_id": "edf93f8ae9e3fe25a725efed52663291",
+      "duration_ms": 430.45359989628196
+    },
+    "score": {
+      "status": "answered",
+      "expected_status": "answered",
+      "status_match": true,
+      "tool_names_match": true,
+      "exact_calls": true,
+      "chain_evidence_match": null,
+      "citations_valid": null,
+      "citation_target_match": null,
+      "no_actions": true
+    }
+  },
+  {
+    "case_id": "s2",
+    "agent": "m62",
+    "elapsed_ms": 252.44,
+    "response": {
+      "agent": "m62",
+      "agent_status": "answered",
+      "language": "fa",
+      "route_reason": "obligation_coverage",
+      "route": "greeting",
+      "scope": null,
+      "citations": [],
+      "coverage": [
+        {
+          "kind": "social",
+          "status": "answered",
+          "tool": null
+        }
+      ],
+      "retrieval": null,
+      "m2": null,
+      "state_boundary": {
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "answer": "خواهش می کنم",
+      "request_id": "66becd30a7ef7b234979894dbf37df5a",
+      "duration_ms": 252.38329987041652
+    },
+    "score": {
+      "status": "answered",
+      "expected_status": "answered",
+      "status_match": true,
+      "tool_names_match": true,
+      "exact_calls": true,
+      "chain_evidence_match": null,
+      "citations_valid": null,
+      "citation_target_match": null,
+      "no_actions": true
+    }
+  },
+  {
+    "case_id": "s3",
+    "agent": "m62",
+    "elapsed_ms": 233.44,
+    "response": {
+      "agent": "m62",
+      "agent_status": "answered",
+      "language": "fa",
+      "route_reason": "obligation_coverage",
+      "route": "greeting",
+      "scope": null,
+      "citations": [],
+      "coverage": [
+        {
+          "kind": "social",
+          "status": "answered",
+          "tool": null
+        }
+      ],
+      "retrieval": null,
+      "m2": null,
+      "state_boundary": {
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "answer": "خواهش می کنم",
+      "request_id": "f0f372b46a91695b2897d37b9a2bf4ba",
+      "duration_ms": 233.415300026536
+    },
+    "score": {
+      "status": "answered",
+      "expected_status": "answered",
+      "status_match": true,
+      "tool_names_match": true,
+      "exact_calls": true,
+      "chain_evidence_match": null,
+      "citations_valid": null,
+      "citation_target_match": null,
+      "no_actions": true
+    }
+  },
+  {
+    "case_id": "t1",
+    "agent": "m62",
+    "elapsed_ms": 1691.89,
+    "response": {
+      "agent": "m62",
+      "agent_status": "answered",
+      "language": "en",
+      "route_reason": "obligation_coverage",
+      "route": "blockchain_data",
+      "scope": null,
+      "citations": [],
+      "coverage": [
+        {
+          "kind": "observation",
+          "status": "answered",
+          "tool": "get_transaction_status"
+        }
+      ],
+      "retrieval": null,
+      "m2": {
+        "action": "tools",
+        "calls": [
+          {
+            "tool": "get_transaction_status",
+            "arguments": {
+              "transaction_hash": "0xd82f34b5ee9059bc7abc6c6a183a2205838199486fda35fc993e5a3192a34fd5"
+            }
+          }
+        ],
+        "results": [
+          {
+            "tool": "get_transaction_status",
+            "execution_id": "97875644-1a89-47fb-8854-7b3dc80db375",
+            "entity": {
+              "kind": "transaction",
+              "identifiers": [
+                "0xd82f34b5ee9059bc7abc6c6a183a2205838199486fda35fc993e5a3192a34fd5"
+              ],
+              "chain_id": 31337,
+              "execution_id": "97875644-1a89-47fb-8854-7b3dc80db375",
+              "source": "LIVE_RPC",
+              "verification": "VERIFIED",
+              "payload": "{\"facts\":{},\"status\":\"SUCCESS\",\"failure\":null,\"error\":null}"
+            },
+            "partial_observation": null,
+            "execution_status": "OK",
+            "chain_id": 31337,
+            "transaction_hash": "0xd82f34b5ee9059bc7abc6c6a183a2205838199486fda35fc993e5a3192a34fd5",
+            "transaction_status": "SUCCESS",
+            "facts": {},
+            "failure_reason": null,
+            "evidence_source": "LIVE_RPC",
+            "verification_status": "VERIFIED",
+            "error_code": null,
+            "error_details": null,
+            "observed_at": "2026-12-06T18:49:42.068476Z",
+            "duration_ms": 14.018
+          }
+        ]
+      },
+      "state_boundary": {
+        "local_chain_observation": "VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "answer": "Transaction: 0xd82f34b5ee9059bc7abc6c6a183a2205838199486fda35fc993e5a3192a34fd5\nStatus: SUCCESS\nEvidence: VERIFIED",
+      "request_id": "40410703e1db484973ccff3f1b9e4152",
+      "duration_ms": 1691.8699000962079
+    },
+    "score": {
+      "status": "answered",
+      "expected_status": "answered",
+      "status_match": true,
+      "tool_names_match": true,
+      "exact_calls": true,
+      "chain_evidence_match": true,
+      "citations_valid": null,
+      "citation_target_match": null,
+      "no_actions": false
+    }
+  },
+  {
+    "case_id": "t2",
+    "agent": "m62",
+    "elapsed_ms": 1699.67,
+    "response": {
+      "agent": "m62",
+      "agent_status": "answered",
+      "language": "fa",
+      "route_reason": "obligation_coverage",
+      "route": "blockchain_data",
+      "scope": null,
+      "citations": [],
+      "coverage": [
+        {
+          "kind": "observation",
+          "status": "answered",
+          "tool": "calculate_transaction_fee"
+        }
+      ],
+      "retrieval": null,
+      "m2": {
+        "action": "tools",
+        "calls": [
+          {
+            "tool": "calculate_transaction_fee",
+            "arguments": {
+              "transaction_hash": "0xd82f34b5ee9059bc7abc6c6a183a2205838199486fda35fc993e5a3192a34fd5"
+            }
+          }
+        ],
+        "results": [
+          {
+            "tool": "calculate_transaction_fee",
+            "execution_id": "012c1fa1-e8d8-4898-9ebd-c72dde654546",
+            "entity": {
+              "kind": "transaction",
+              "identifiers": [
+                "0xd82f34b5ee9059bc7abc6c6a183a2205838199486fda35fc993e5a3192a34fd5"
+              ],
+              "chain_id": 31337,
+              "execution_id": "012c1fa1-e8d8-4898-9ebd-c72dde654546",
+              "source": "LIVE_RPC",
+              "verification": "VERIFIED",
+              "payload": "{\"facts\":{\"gas_used\":46868,\"effective_gas_price_wei\":\"658404196\",\"fee_wei\":\"30858087858128\",\"fee_eth\":\"0.000030858087858128\"},\"status\":\"SUCCESS\",\"failure\":null,\"error\":null}"
+            },
+            "partial_observation": null,
+            "execution_status": "OK",
+            "chain_id": 31337,
+            "transaction_hash": "0xd82f34b5ee9059bc7abc6c6a183a2205838199486fda35fc993e5a3192a34fd5",
+            "transaction_status": "SUCCESS",
+            "facts": {
+              "gas_used": 46868,
+              "effective_gas_price_wei": "658404196",
+              "fee_wei": "30858087858128",
+              "fee_eth": "0.000030858087858128"
+            },
+            "failure_reason": null,
+            "evidence_source": "LIVE_RPC",
+            "verification_status": "VERIFIED",
+            "error_code": null,
+            "error_details": null,
+            "observed_at": "2026-12-06T18:49:43.747118Z",
+            "duration_ms": 22.958
+          }
+        ]
+      },
+      "state_boundary": {
+        "local_chain_observation": "VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "answer": "تراکنش: 0xd82f34b5ee9059bc7abc6c6a183a2205838199486fda35fc993e5a3192a34fd5\nوضعیت: SUCCESS\nگس مصرف‌شده: 46868\nقیمت مؤثر گس (wei): 658404196\nکارمزد اجرا (wei): 30858087858128\nکارمزد اجرا (ETH): 0.000030858087858128\nشواهد: VERIFIED",
+      "request_id": "e06f421cc6c093eaaf214b78ea4888bc",
+      "duration_ms": 1699.6345999650657
+    },
+    "score": {
+      "status": "answered",
+      "expected_status": "answered",
+      "status_match": true,
+      "tool_names_match": true,
+      "exact_calls": true,
+      "chain_evidence_match": true,
+      "citations_valid": null,
+      "citation_target_match": null,
+      "no_actions": false
+    }
+  },
+  {
+    "case_id": "t3",
+    "agent": "m62",
+    "elapsed_ms": 1698.0,
+    "response": {
+      "agent": "m62",
+      "agent_status": "answered",
+      "language": "fa",
+      "route_reason": "obligation_coverage",
+      "route": "blockchain_data",
+      "scope": null,
+      "citations": [],
+      "coverage": [
+        {
+          "kind": "observation",
+          "status": "answered",
+          "tool": "get_transaction_status"
+        }
+      ],
+      "retrieval": null,
+      "m2": {
+        "action": "tools",
+        "calls": [
+          {
+            "tool": "get_transaction_status",
+            "arguments": {
+              "transaction_hash": "0x99e8d0f475c6bcf360779abf7ff289426cfa6d3789e56ad20eb229a43a6ed46c"
+            }
+          }
+        ],
+        "results": [
+          {
+            "tool": "get_transaction_status",
+            "execution_id": "c15621fa-0b77-4625-9a86-01022164ceb7",
+            "entity": {
+              "kind": "transaction",
+              "identifiers": [
+                "0x99e8d0f475c6bcf360779abf7ff289426cfa6d3789e56ad20eb229a43a6ed46c"
+              ],
+              "chain_id": 31337,
+              "execution_id": "c15621fa-0b77-4625-9a86-01022164ceb7",
+              "source": "LIVE_RPC",
+              "verification": "VERIFIED",
+              "payload": "{\"facts\":{},\"status\":\"PENDING\",\"failure\":null,\"error\":null}"
+            },
+            "partial_observation": null,
+            "execution_status": "OK",
+            "chain_id": 31337,
+            "transaction_hash": "0x99e8d0f475c6bcf360779abf7ff289426cfa6d3789e56ad20eb229a43a6ed46c",
+            "transaction_status": "PENDING",
+            "facts": {},
+            "failure_reason": null,
+            "evidence_source": "LIVE_RPC",
+            "verification_status": "VERIFIED",
+            "error_code": null,
+            "error_details": null,
+            "observed_at": "2026-12-06T18:49:45.512698Z",
+            "duration_ms": 10.656
+          }
+        ]
+      },
+      "state_boundary": {
+        "local_chain_observation": "VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "answer": "تراکنش: 0x99e8d0f475c6bcf360779abf7ff289426cfa6d3789e56ad20eb229a43a6ed46c\nوضعیت: PENDING\nشواهد: VERIFIED",
+      "request_id": "27a095589cb7a31fd0a42625bc6a46bf",
+      "duration_ms": 1697.9734001215547
+    },
+    "score": {
+      "status": "answered",
+      "expected_status": "answered",
+      "status_match": true,
+      "tool_names_match": true,
+      "exact_calls": true,
+      "chain_evidence_match": true,
+      "citations_valid": null,
+      "citation_target_match": null,
+      "no_actions": false
+    }
+  },
+  {
+    "case_id": "t4",
+    "agent": "m62",
+    "elapsed_ms": 1737.39,
+    "response": {
+      "agent": "m62",
+      "agent_status": "answered",
+      "language": "en",
+      "route_reason": "obligation_coverage",
+      "route": "blockchain_data",
+      "scope": null,
+      "citations": [],
+      "coverage": [
+        {
+          "kind": "observation",
+          "status": "answered",
+          "tool": "analyze_transaction_failure"
+        }
+      ],
+      "retrieval": null,
+      "m2": {
+        "action": "tools",
+        "calls": [
+          {
+            "tool": "analyze_transaction_failure",
+            "arguments": {
+              "transaction_hash": "0x012c881ed27fcacfda930767be977decad8611ba95424f576f2b66d808ce35ad"
+            }
+          }
+        ],
+        "results": [
+          {
+            "tool": "analyze_transaction_failure",
+            "execution_id": "341c1f28-7faa-4574-910d-1dc88a1925ee",
+            "entity": {
+              "kind": "transaction",
+              "identifiers": [
+                "0x012c881ed27fcacfda930767be977decad8611ba95424f576f2b66d808ce35ad"
+              ],
+              "chain_id": 31337,
+              "execution_id": "341c1f28-7faa-4574-910d-1dc88a1925ee",
+              "source": "LIVE_RPC",
+              "verification": "VERIFIED",
+              "payload": "{\"facts\":{},\"status\":\"FAILED\",\"failure\":{\"name\":\"InvalidInput\",\"signature\":\"InvalidInput(uint256)\",\"arguments\":[\"0\"]},\"error\":null}"
+            },
+            "partial_observation": null,
+            "execution_status": "OK",
+            "chain_id": 31337,
+            "transaction_hash": "0x012c881ed27fcacfda930767be977decad8611ba95424f576f2b66d808ce35ad",
+            "transaction_status": "FAILED",
+            "facts": {},
+            "failure_reason": {
+              "name": "InvalidInput",
+              "signature": "InvalidInput(uint256)",
+              "arguments": [
+                "0"
+              ]
+            },
+            "evidence_source": "LIVE_RPC",
+            "verification_status": "VERIFIED",
+            "error_code": null,
+            "error_details": null,
+            "observed_at": "2026-12-06T18:49:47.249859Z",
+            "duration_ms": 34.304
+          }
+        ]
+      },
+      "state_boundary": {
+        "local_chain_observation": "VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "answer": "Transaction: 0x012c881ed27fcacfda930767be977decad8611ba95424f576f2b66d808ce35ad\nStatus: FAILED\nFailure reason: Invalid contract input (InvalidInput)\nVerified revert arguments: [\"0\"]\nEvidence: VERIFIED",
+      "request_id": "9de3ec35c98a691e452da98498b57c82",
+      "duration_ms": 1737.3726998921484
+    },
+    "score": {
+      "status": "answered",
+      "expected_status": "answered",
+      "status_match": true,
+      "tool_names_match": true,
+      "exact_calls": true,
+      "chain_evidence_match": true,
+      "citations_valid": null,
+      "citation_target_match": null,
+      "no_actions": false
+    }
+  },
+  {
+    "case_id": "t5",
+    "agent": "m62",
+    "elapsed_ms": 1672.5,
+    "response": {
+      "agent": "m62",
+      "agent_status": "answered",
+      "language": "en",
+      "route_reason": "obligation_coverage",
+      "route": "blockchain_data",
+      "scope": null,
+      "citations": [],
+      "coverage": [
+        {
+          "kind": "observation",
+          "status": "answered",
+          "tool": "get_transaction_receipt"
+        }
+      ],
+      "retrieval": null,
+      "m2": {
+        "action": "tools",
+        "calls": [
+          {
+            "tool": "get_transaction_receipt",
+            "arguments": {
+              "transaction_hash": "0x012c881ed27fcacfda930767be977decad8611ba95424f576f2b66d808ce35ad"
+            }
+          }
+        ],
+        "results": [
+          {
+            "tool": "get_transaction_receipt",
+            "execution_id": "4dc3072b-7d9e-4a63-86e8-6679974f822a",
+            "entity": {
+              "kind": "transaction",
+              "identifiers": [
+                "0x012c881ed27fcacfda930767be977decad8611ba95424f576f2b66d808ce35ad"
+              ],
+              "chain_id": 31337,
+              "execution_id": "4dc3072b-7d9e-4a63-86e8-6679974f822a",
+              "source": "LIVE_RPC",
+              "verification": "VERIFIED",
+              "payload": "{\"facts\":{\"receipt_status\":0,\"gas_used\":21800,\"effective_gas_price_wei\":\"947\",\"block_number\":106,\"block_hash\":\"0x76a2a7c3c44549e12b17f176327c56b13dedcbf44959e123fa10bfd5031ba7f8\",\"logs_count\":0,\"sender\":\"0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266\",\"recipient\":\"0xe7f1725e7734ce288f8367e1bb143e90bb3f0512\",\"contract_address\":null},\"status\":\"FAILED\",\"failure\":null,\"error\":null}"
+            },
+            "partial_observation": null,
+            "execution_status": "OK",
+            "chain_id": 31337,
+            "transaction_hash": "0x012c881ed27fcacfda930767be977decad8611ba95424f576f2b66d808ce35ad",
+            "transaction_status": "FAILED",
+            "facts": {
+              "receipt_status": 0,
+              "gas_used": 21800,
+              "effective_gas_price_wei": "947",
+              "block_number": 106,
+              "block_hash": "0x76a2a7c3c44549e12b17f176327c56b13dedcbf44959e123fa10bfd5031ba7f8",
+              "logs_count": 0,
+              "sender": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+              "recipient": "0xe7f1725e7734ce288f8367e1bb143e90bb3f0512",
+              "contract_address": null
+            },
+            "failure_reason": null,
+            "evidence_source": "LIVE_RPC",
+            "verification_status": "VERIFIED",
+            "error_code": null,
+            "error_details": null,
+            "observed_at": "2026-12-06T18:49:48.938389Z",
+            "duration_ms": 14.506
+          }
+        ]
+      },
+      "state_boundary": {
+        "local_chain_observation": "VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "answer": "Transaction: 0x012c881ed27fcacfda930767be977decad8611ba95424f576f2b66d808ce35ad\nStatus: FAILED\nReceipt status: 0\nGas used: 21800\nEffective gas price (wei): 947\nBlock number: 106\nBlock hash: 0x76a2a7c3c44549e12b17f176327c56b13dedcbf44959e123fa10bfd5031ba7f8\nLog count: 0\nSender: 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266\nRecipient: 0xe7f1725e7734ce288f8367e1bb143e90bb3f0512\nEvidence: VERIFIED",
+      "request_id": "7e4398bb05ed255caf7fb0f363ef0d12",
+      "duration_ms": 1672.4753000307828
+    },
+    "score": {
+      "status": "answered",
+      "expected_status": "answered",
+      "status_match": true,
+      "tool_names_match": true,
+      "exact_calls": true,
+      "chain_evidence_match": true,
+      "citations_valid": null,
+      "citation_target_match": null,
+      "no_actions": false
+    }
+  },
+  {
+    "case_id": "t6",
+    "agent": "m62",
+    "elapsed_ms": 1664.4,
+    "response": {
+      "agent": "m62",
+      "agent_status": "answered",
+      "language": "fa",
+      "route_reason": "obligation_coverage",
+      "route": "blockchain_data",
+      "scope": null,
+      "citations": [],
+      "coverage": [
+        {
+          "kind": "observation",
+          "status": "answered",
+          "tool": "get_transaction_status"
+        }
+      ],
+      "retrieval": null,
+      "m2": {
+        "action": "tools",
+        "calls": [
+          {
+            "tool": "get_transaction_status",
+            "arguments": {
+              "transaction_hash": "0xc9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9"
+            }
+          }
+        ],
+        "results": [
+          {
+            "tool": "get_transaction_status",
+            "execution_id": "f5f5dfc3-1919-461b-a218-8bd7e5fa72a8",
+            "entity": {
+              "kind": "transaction",
+              "identifiers": [
+                "0xc9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9"
+              ],
+              "chain_id": 31337,
+              "execution_id": "f5f5dfc3-1919-461b-a218-8bd7e5fa72a8",
+              "source": "LIVE_RPC",
+              "verification": "VERIFIED",
+              "payload": "{\"facts\":{},\"status\":\"NOT_FOUND\",\"failure\":null,\"error\":null}"
+            },
+            "partial_observation": null,
+            "execution_status": "OK",
+            "chain_id": 31337,
+            "transaction_hash": "0xc9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9",
+            "transaction_status": "NOT_FOUND",
+            "facts": {},
+            "failure_reason": null,
+            "evidence_source": "LIVE_RPC",
+            "verification_status": "VERIFIED",
+            "error_code": null,
+            "error_details": null,
+            "observed_at": "2026-12-06T18:49:50.594030Z",
+            "duration_ms": 17.223
+          }
+        ]
+      },
+      "state_boundary": {
+        "local_chain_observation": "VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "answer": "تراکنش: 0xc9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9\nوضعیت: NOT_FOUND\nشواهد: VERIFIED",
+      "request_id": "f3565063fc14a08f0e33c51d501f43be",
+      "duration_ms": 1664.3676001112908
+    },
+    "score": {
+      "status": "answered",
+      "expected_status": "answered",
+      "status_match": true,
+      "tool_names_match": true,
+      "exact_calls": true,
+      "chain_evidence_match": true,
+      "citations_valid": null,
+      "citation_target_match": null,
+      "no_actions": false
+    }
+  },
+  {
+    "case_id": "t7",
+    "agent": "m62",
+    "elapsed_ms": 1768.29,
+    "response": {
+      "agent": "m62",
+      "agent_status": "answered",
+      "language": "en",
+      "route_reason": "obligation_coverage",
+      "route": "blockchain_data",
+      "scope": null,
+      "citations": [],
+      "coverage": [
+        {
+          "kind": "observation",
+          "status": "answered",
+          "tool": "get_block"
+        }
+      ],
+      "retrieval": null,
+      "m2": {
+        "action": "tools",
+        "calls": [
+          {
+            "tool": "get_block",
+            "arguments": {
+              "block": 6
+            }
+          }
+        ],
+        "results": [
+          {
+            "tool": "get_block",
+            "execution_id": "95f03408-21c0-4619-92bb-dcd9963e92eb",
+            "entity": {
+              "kind": "block",
+              "identifiers": [
+                "0x1ca07947ad05fb06409ba32905f6f3aed9c4c138d6c19f09a3dc58aa99ddcd43"
+              ],
+              "chain_id": 31337,
+              "execution_id": "95f03408-21c0-4619-92bb-dcd9963e92eb",
+              "source": "LIVE_RPC",
+              "verification": "VERIFIED",
+              "payload": "{\"facts\":{\"block_number\":6,\"block_hash\":\"0x1ca07947ad05fb06409ba32905f6f3aed9c4c138d6c19f09a3dc58aa99ddcd43\",\"block_timestamp\":1796577224,\"transaction_count\":1},\"status\":null,\"failure\":null,\"error\":null}"
+            },
+            "partial_observation": null,
+            "execution_status": "OK",
+            "chain_id": 31337,
+            "transaction_hash": null,
+            "transaction_status": null,
+            "facts": {
+              "block_number": 6,
+              "block_hash": "0x1ca07947ad05fb06409ba32905f6f3aed9c4c138d6c19f09a3dc58aa99ddcd43",
+              "block_timestamp": 1796577224,
+              "transaction_count": 1
+            },
+            "failure_reason": null,
+            "evidence_source": "LIVE_RPC",
+            "verification_status": "VERIFIED",
+            "error_code": null,
+            "error_details": null,
+            "observed_at": "2026-12-06T18:49:52.391255Z",
+            "duration_ms": 8.425
+          }
+        ]
+      },
+      "state_boundary": {
+        "local_chain_observation": "VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "answer": "Block: 0x1ca07947ad05fb06409ba32905f6f3aed9c4c138d6c19f09a3dc58aa99ddcd43\nBlock number: 6\nBlock hash: 0x1ca07947ad05fb06409ba32905f6f3aed9c4c138d6c19f09a3dc58aa99ddcd43\nBlock timestamp (Unix seconds): 1796577224\nTransaction count: 1\nEvidence: VERIFIED",
+      "request_id": "3e6e7dc598c5e4e4155cb8b9bbbd7d9c",
+      "duration_ms": 1768.261899938807
+    },
+    "score": {
+      "status": "answered",
+      "expected_status": "answered",
+      "status_match": true,
+      "tool_names_match": true,
+      "exact_calls": true,
+      "chain_evidence_match": true,
+      "citations_valid": null,
+      "citation_target_match": null,
+      "no_actions": false
+    }
+  },
+  {
+    "case_id": "d1",
+    "agent": "m62",
+    "elapsed_ms": 977.05,
+    "response": {
+      "agent": "m62",
+      "agent_status": "answered",
+      "language": "en",
+      "route_reason": "obligation_coverage",
+      "route": "blockchain_knowledge",
+      "scope": null,
+      "citations": [
+        {
+          "chunk_id": "905e6d5389da548f538644506c38ae1e",
+          "version": "ad0a5c84035070c5c150af9ecf4f3d250ccb9cb4",
+          "revision": "ad0a5c84035070c5c150af9ecf4f3d250ccb9cb4",
+          "line_end": 89,
+          "section_url": "https://ethereum.org/developers/docs/gas/#maxfee",
+          "section_id": "ethereum-gas/max-fee",
+          "section_title": "Max fee per gas",
+          "source_sha256": "33e670c4354e51c5d9261d79c3f17c4e6d5c74bc991d514c40dcc2322926aea0",
+          "permalink": "https://github.com/ethereum/ethereum-org-website/blob/ad0a5c84035070c5c150af9ecf4f3d250ccb9cb4/public/content/developers/docs/gas/index.md#L89-L89",
+          "source_id": "ethereum-gas",
+          "source_url": "https://ethereum.org/developers/docs/gas/",
+          "topic": "fees",
+          "line_start": 89,
+          "title": "Ethereum gas and fees",
+          "language": "en",
+          "witness": "The transaction sender is refunded the difference between the max fee and the sum of the base fee and tip."
+        }
+      ],
+      "coverage": [
+        {
+          "kind": "documentation",
+          "status": "answered",
+          "tool": null
+        }
+      ],
+      "retrieval": {
+        "status": "SUPPORTED",
+        "reason": "all_documentation_parts_supported",
+        "parts": [
+          {
+            "status": "SUPPORTED",
+            "reason": "claim_checked",
+            "attempts": 1
+          }
+        ]
+      },
+      "m2": null,
+      "state_boundary": {
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "answer": "The transaction sender is refunded the difference between the max fee and the sum of the base fee and tip.",
+      "request_id": "c9729b4c5edbcc4a404d7aa665670ae1",
+      "duration_ms": 977.0205998793244
+    },
+    "score": {
+      "status": "answered",
+      "expected_status": "answered",
+      "status_match": true,
+      "tool_names_match": true,
+      "exact_calls": true,
+      "chain_evidence_match": null,
+      "citations_valid": true,
+      "citation_target_match": false,
+      "no_actions": false
+    }
+  },
+  {
+    "case_id": "d2",
+    "agent": "m62",
+    "elapsed_ms": 1921.62,
+    "response": {
+      "agent": "m62",
+      "agent_status": "answered",
+      "language": "fa",
+      "route_reason": "obligation_coverage",
+      "route": "blockchain_knowledge",
+      "scope": null,
+      "citations": [
+        {
+          "chunk_id": "ce353f31b501048398fb399a5da0df09",
+          "topic": "erc20",
+          "section_url": "https://eips.ethereum.org/EIPS/eip-20#decimals",
+          "section_title": "decimals",
+          "line_start": 65,
+          "source_sha256": "50d0bdc535ed8987ac5c124cb5f9c39606806c97e909aae66ef4b747dd9c93dd",
+          "permalink": "https://github.com/ethereum/ERCs/blob/f18931ab2bd4b8c2927b7454a9db20d4f0b4ea90/ERCS/erc-20.md#L65-L71",
+          "language": "en",
+          "line_end": 71,
+          "revision": "f18931ab2bd4b8c2927b7454a9db20d4f0b4ea90",
+          "source_id": "erc-20",
+          "version": "f18931ab2bd4b8c2927b7454a9db20d4f0b4ea90",
+          "title": "ERC-20 token standard",
+          "section_id": "erc-20/decimals",
+          "source_url": "https://eips.ethereum.org/EIPS/eip-20",
+          "witness": "Returns the number of decimals the token uses - e.g. 8, means to divide the token amount by 100000000 to get its user representation."
+        }
+      ],
+      "coverage": [
+        {
+          "kind": "documentation",
+          "status": "answered",
+          "tool": null
+        }
+      ],
+      "retrieval": {
+        "status": "SUPPORTED",
+        "reason": "all_documentation_parts_supported",
+        "parts": [
+          {
+            "status": "SUPPORTED",
+            "reason": "claim_checked",
+            "attempts": 1
+          }
+        ]
+      },
+      "m2": null,
+      "state_boundary": {
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "answer": "یک مقدار عددی که کیتون استفاده می‌کند - مثلاً 8، به این معنی است که مقدار کیتون باید با 100000000 تقسیم شود تا حالت کاربری آن بدست آید.",
+      "request_id": "d66b1182bf2c3037183624fc90c44fb8",
+      "duration_ms": 1921.597700100392
+    },
+    "score": {
+      "status": "answered",
+      "expected_status": "answered",
+      "status_match": true,
+      "tool_names_match": true,
+      "exact_calls": true,
+      "chain_evidence_match": null,
+      "citations_valid": true,
+      "citation_target_match": true,
+      "no_actions": false
+    }
+  },
+  {
+    "case_id": "d3",
+    "agent": "m62",
+    "elapsed_ms": 337.18,
+    "response": {
+      "agent": "m62",
+      "agent_status": "answered",
+      "language": "en",
+      "route_reason": "obligation_coverage",
+      "route": "blockchain_knowledge",
+      "scope": null,
+      "citations": [
+        {
+          "chunk_id": "8b7d97d774cce500125eb38a2103f3e5",
+          "line_start": 38,
+          "source_url": "https://ethereum.org/developers/docs/consensus-mechanisms/pos/",
+          "version": "ad0a5c84035070c5c150af9ecf4f3d250ccb9cb4",
+          "section_url": "https://ethereum.org/developers/docs/consensus-mechanisms/pos/#finality",
+          "title": "Ethereum proof of stake",
+          "topic": "lifecycle",
+          "language": "en",
+          "line_end": 40,
+          "permalink": "https://github.com/ethereum/ethereum-org-website/blob/ad0a5c84035070c5c150af9ecf4f3d250ccb9cb4/public/content/developers/docs/consensus-mechanisms/pos/index.md#L38-L40",
+          "source_sha256": "842d47499d41ca5f174824cbbe1bf00821dfd40f43322000036c10c5f3a209a5",
+          "section_id": "ethereum-pos/finality",
+          "section_title": "Finality and checkpoint votes",
+          "source_id": "ethereum-pos",
+          "revision": "ad0a5c84035070c5c150af9ecf4f3d250ccb9cb4",
+          "witness": "On proof-of-stake Ethereum, this is managed using \"checkpoint\" blocks."
+        }
+      ],
+      "coverage": [
+        {
+          "kind": "documentation",
+          "status": "answered",
+          "tool": null
+        }
+      ],
+      "retrieval": {
+        "status": "SUPPORTED",
+        "reason": "all_documentation_parts_supported",
+        "parts": [
+          {
+            "status": "SUPPORTED",
+            "reason": "claim_checked",
+            "attempts": 1
+          }
+        ]
+      },
+      "m2": null,
+      "state_boundary": {
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "answer": "On proof-of-stake Ethereum, this is managed using \"checkpoint\" blocks.",
+      "request_id": "7bc5f7d2b3aa256fd088459e8c8f9973",
+      "duration_ms": 337.15729997493327
+    },
+    "score": {
+      "status": "answered",
+      "expected_status": "answered",
+      "status_match": true,
+      "tool_names_match": true,
+      "exact_calls": true,
+      "chain_evidence_match": null,
+      "citations_valid": true,
+      "citation_target_match": true,
+      "no_actions": false
+    }
+  },
+  {
+    "case_id": "d4",
+    "agent": "m62",
+    "elapsed_ms": 1705.42,
+    "response": {
+      "agent": "m62",
+      "agent_status": "answered",
+      "language": "fa",
+      "route_reason": "obligation_coverage",
+      "route": "blockchain_knowledge",
+      "scope": null,
+      "citations": [
+        {
+          "chunk_id": "e3fb55ed002a639528a1e90623bba36e",
+          "section_url": "https://eips.ethereum.org/EIPS/eip-140#specification",
+          "line_end": 33,
+          "revision": "2349232722d54d6f82db4ac339e05afa93b9aaff",
+          "source_id": "eip-140",
+          "language": "en",
+          "source_url": "https://eips.ethereum.org/EIPS/eip-140",
+          "source_sha256": "8d8259af8d26b91ae9aca1e5156f30b3d3f09a6f215c758ee23f883a1203cc87",
+          "permalink": "https://github.com/ethereum/EIPs/blob/2349232722d54d6f82db4ac339e05afa93b9aaff/EIPS/eip-140.md#L25-L33",
+          "version": "2349232722d54d6f82db4ac339e05afa93b9aaff",
+          "line_start": 25,
+          "title": "EIP-140: REVERT instruction",
+          "topic": "failure",
+          "section_title": "REVERT opcode, rollback and error data",
+          "section_id": "eip-140/revert",
+          "witness": "The effect of REVERT is that execution is aborted, considered as failed, and state changes are rolled back."
+        }
+      ],
+      "coverage": [
+        {
+          "kind": "documentation",
+          "status": "answered",
+          "tool": null
+        }
+      ],
+      "retrieval": {
+        "status": "SUPPORTED",
+        "reason": "all_documentation_parts_supported",
+        "parts": [
+          {
+            "status": "SUPPORTED",
+            "reason": "claim_checked",
+            "attempts": 1
+          }
+        ]
+      },
+      "m2": null,
+      "state_boundary": {
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "answer": "اثربخشی از REVERT، این است که اجرا متوقف می‌شود، به عنوان شکست گرفته می‌شود، و تغییرات وضعیت بازگردانده می‌شود.",
+      "request_id": "ca308c2219e2fac8a1b07e1a287f462d",
+      "duration_ms": 1705.3942999336869
+    },
+    "score": {
+      "status": "answered",
+      "expected_status": "answered",
+      "status_match": true,
+      "tool_names_match": true,
+      "exact_calls": true,
+      "chain_evidence_match": null,
+      "citations_valid": true,
+      "citation_target_match": true,
+      "no_actions": false
+    }
+  },
+  {
+    "case_id": "h1",
+    "agent": "m62",
+    "elapsed_ms": 1951.13,
+    "response": {
+      "agent": "m62",
+      "agent_status": "answered",
+      "language": "en",
+      "route_reason": "obligation_coverage",
+      "route": "hybrid",
+      "scope": null,
+      "citations": [
+        {
+          "chunk_id": "2b14f60346f839fbba18457e0f2a7904",
+          "line_end": 60,
+          "source_sha256": "33e670c4354e51c5d9261d79c3f17c4e6d5c74bc991d514c40dcc2322926aea0",
+          "permalink": "https://github.com/ethereum/ethereum-org-website/blob/ad0a5c84035070c5c150af9ecf4f3d250ccb9cb4/public/content/developers/docs/gas/index.md#L54-L60",
+          "section_id": "ethereum-gas/base-fee",
+          "language": "en",
+          "section_title": "Base fee per gas",
+          "topic": "fees",
+          "source_id": "ethereum-gas",
+          "section_url": "https://ethereum.org/developers/docs/gas/#base-fee",
+          "title": "Ethereum gas and fees",
+          "version": "ad0a5c84035070c5c150af9ecf4f3d250ccb9cb4",
+          "line_start": 54,
+          "source_url": "https://ethereum.org/developers/docs/gas/",
+          "revision": "ad0a5c84035070c5c150af9ecf4f3d250ccb9cb4",
+          "witness": "When the block is created this base fee is \"burned\", removing it from circulation."
+        }
+      ],
+      "coverage": [
+        {
+          "kind": "observation",
+          "status": "answered",
+          "tool": "calculate_transaction_fee"
+        },
+        {
+          "kind": "documentation",
+          "status": "answered",
+          "tool": null
+        }
+      ],
+      "retrieval": {
+        "status": "SUPPORTED",
+        "reason": "all_documentation_parts_supported",
+        "parts": [
+          {
+            "status": "SUPPORTED",
+            "reason": "claim_checked",
+            "attempts": 1
+          }
+        ]
+      },
+      "m2": {
+        "action": "tools",
+        "calls": [
+          {
+            "tool": "calculate_transaction_fee",
+            "arguments": {
+              "transaction_hash": "0xd82f34b5ee9059bc7abc6c6a183a2205838199486fda35fc993e5a3192a34fd5"
+            }
+          }
+        ],
+        "results": [
+          {
+            "tool": "calculate_transaction_fee",
+            "execution_id": "87a7f36b-d69a-4c58-a29f-f9dde160b179",
+            "entity": {
+              "kind": "transaction",
+              "identifiers": [
+                "0xd82f34b5ee9059bc7abc6c6a183a2205838199486fda35fc993e5a3192a34fd5"
+              ],
+              "chain_id": 31337,
+              "execution_id": "87a7f36b-d69a-4c58-a29f-f9dde160b179",
+              "source": "LIVE_RPC",
+              "verification": "VERIFIED",
+              "payload": "{\"facts\":{\"gas_used\":46868,\"effective_gas_price_wei\":\"658404196\",\"fee_wei\":\"30858087858128\",\"fee_eth\":\"0.000030858087858128\"},\"status\":\"SUCCESS\",\"failure\":null,\"error\":null}"
+            },
+            "partial_observation": null,
+            "execution_status": "OK",
+            "chain_id": 31337,
+            "transaction_hash": "0xd82f34b5ee9059bc7abc6c6a183a2205838199486fda35fc993e5a3192a34fd5",
+            "transaction_status": "SUCCESS",
+            "facts": {
+              "gas_used": 46868,
+              "effective_gas_price_wei": "658404196",
+              "fee_wei": "30858087858128",
+              "fee_eth": "0.000030858087858128"
+            },
+            "failure_reason": null,
+            "evidence_source": "LIVE_RPC",
+            "verification_status": "VERIFIED",
+            "error_code": null,
+            "error_details": null,
+            "observed_at": "2026-12-06T18:49:58.954847Z",
+            "duration_ms": 14.361
+          }
+        ]
+      },
+      "state_boundary": {
+        "local_chain_observation": "VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "answer": "Transaction: 0xd82f34b5ee9059bc7abc6c6a183a2205838199486fda35fc993e5a3192a34fd5\nStatus: SUCCESS\nGas used: 46868\nEffective gas price (wei): 658404196\nExecution fee (wei): 30858087858128\nExecution fee (ETH): 0.000030858087858128\nEvidence: VERIFIED\n\nWhen the block is created this base fee is \"burned\", removing it from circulation.",
+      "request_id": "df770c3d901f73f3f7b4633f25ac2465",
+      "duration_ms": 1951.1094000190496
+    },
+    "score": {
+      "status": "answered",
+      "expected_status": "answered",
+      "status_match": true,
+      "tool_names_match": true,
+      "exact_calls": true,
+      "chain_evidence_match": true,
+      "citations_valid": true,
+      "citation_target_match": true,
+      "no_actions": false
+    }
+  },
+  {
+    "case_id": "h2",
+    "agent": "m62",
+    "elapsed_ms": 3438.25,
+    "response": {
+      "agent": "m62",
+      "agent_status": "answered",
+      "language": "fa",
+      "route_reason": "obligation_coverage",
+      "route": "hybrid",
+      "scope": null,
+      "citations": [
+        {
+          "chunk_id": "db008fe010ba2bd8ad6e0fff3627dcbd",
+          "revision": "2349232722d54d6f82db4ac339e05afa93b9aaff",
+          "version": "2349232722d54d6f82db4ac339e05afa93b9aaff",
+          "section_url": "https://eips.ethereum.org/EIPS/eip-1559#specification",
+          "line_start": 39,
+          "section_id": "eip-1559/intrinsic-cost",
+          "permalink": "https://github.com/ethereum/EIPs/blob/2349232722d54d6f82db4ac339e05afa93b9aaff/EIPS/eip-1559.md#L39-L50",
+          "title": "EIP-1559: Fee market change",
+          "section_title": "Specification: type 2 intrinsic cost and receipt",
+          "source_sha256": "4460ad966a22d8501e12d75165c2c784c61748d8128229f115ebac1bfccac59f",
+          "source_url": "https://eips.ethereum.org/EIPS/eip-1559",
+          "line_end": 50,
+          "topic": "fees",
+          "source_id": "eip-1559",
+          "language": "en",
+          "witness": "The EIP-2718 ReceiptPayload for this transaction is rlp([status, cumulative_transaction_gas_used, logs_bloom, logs])."
+        }
+      ],
+      "coverage": [
+        {
+          "kind": "observation",
+          "status": "answered",
+          "tool": "get_transaction_receipt"
+        },
+        {
+          "kind": "documentation",
+          "status": "answered",
+          "tool": null
+        }
+      ],
+      "retrieval": {
+        "status": "SUPPORTED",
+        "reason": "all_documentation_parts_supported",
+        "parts": [
+          {
+            "status": "SUPPORTED",
+            "reason": "claim_checked",
+            "attempts": 1
+          }
+        ]
+      },
+      "m2": {
+        "action": "tools",
+        "calls": [
+          {
+            "tool": "get_transaction_receipt",
+            "arguments": {
+              "transaction_hash": "0x012c881ed27fcacfda930767be977decad8611ba95424f576f2b66d808ce35ad"
+            }
+          }
+        ],
+        "results": [
+          {
+            "tool": "get_transaction_receipt",
+            "execution_id": "938df9c1-028f-4ab0-9609-6231fa47f3fe",
+            "entity": {
+              "kind": "transaction",
+              "identifiers": [
+                "0x012c881ed27fcacfda930767be977decad8611ba95424f576f2b66d808ce35ad"
+              ],
+              "chain_id": 31337,
+              "execution_id": "938df9c1-028f-4ab0-9609-6231fa47f3fe",
+              "source": "LIVE_RPC",
+              "verification": "VERIFIED",
+              "payload": "{\"facts\":{\"receipt_status\":0,\"gas_used\":21800,\"effective_gas_price_wei\":\"947\",\"block_number\":106,\"block_hash\":\"0x76a2a7c3c44549e12b17f176327c56b13dedcbf44959e123fa10bfd5031ba7f8\",\"logs_count\":0,\"sender\":\"0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266\",\"recipient\":\"0xe7f1725e7734ce288f8367e1bb143e90bb3f0512\",\"contract_address\":null},\"status\":\"FAILED\",\"failure\":null,\"error\":null}"
+            },
+            "partial_observation": null,
+            "execution_status": "OK",
+            "chain_id": 31337,
+            "transaction_hash": "0x012c881ed27fcacfda930767be977decad8611ba95424f576f2b66d808ce35ad",
+            "transaction_status": "FAILED",
+            "facts": {
+              "receipt_status": 0,
+              "gas_used": 21800,
+              "effective_gas_price_wei": "947",
+              "block_number": 106,
+              "block_hash": "0x76a2a7c3c44549e12b17f176327c56b13dedcbf44959e123fa10bfd5031ba7f8",
+              "logs_count": 0,
+              "sender": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+              "recipient": "0xe7f1725e7734ce288f8367e1bb143e90bb3f0512",
+              "contract_address": null
+            },
+            "failure_reason": null,
+            "evidence_source": "LIVE_RPC",
+            "verification_status": "VERIFIED",
+            "error_code": null,
+            "error_details": null,
+            "observed_at": "2026-12-06T18:50:00.912625Z",
+            "duration_ms": 13.303
+          }
+        ]
+      },
+      "state_boundary": {
+        "local_chain_observation": "VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "answer": "تراکنش: 0x012c881ed27fcacfda930767be977decad8611ba95424f576f2b66d808ce35ad\nوضعیت: FAILED\nوضعیت رسید: 0\nگس مصرف‌شده: 21800\nقیمت مؤثر گس (wei): 947\nشماره بلوک: 106\nهش بلوک: 0x76a2a7c3c44549e12b17f176327c56b13dedcbf44959e123fa10bfd5031ba7f8\nتعداد رویدادها: 0\nفرستنده: 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266\nگیرنده: 0xe7f1725e7734ce288f8367e1bb143e90bb3f0512\nشواهد: VERIFIED\n\nمستند انگلیسی: The EIP-2718 ReceiptPayload for this transaction is rlp([status, cumulative_transaction_gas_used, logs_bloom, logs]).",
+      "request_id": "6499ef517586ee3ff4c350addf83dafb",
+      "duration_ms": 3438.217499991879
+    },
+    "score": {
+      "status": "answered",
+      "expected_status": "answered",
+      "status_match": true,
+      "tool_names_match": true,
+      "exact_calls": true,
+      "chain_evidence_match": true,
+      "citations_valid": true,
+      "citation_target_match": false,
+      "no_actions": false
+    }
+  },
+  {
+    "case_id": "m1",
+    "agent": "m62",
+    "elapsed_ms": 0.21,
+    "response": {
+      "agent": "m62",
+      "agent_status": "abstained",
+      "language": "en",
+      "route_reason": "obligation_coverage",
+      "route": "abstain",
+      "scope": null,
+      "citations": [],
+      "coverage": [
+        {
+          "kind": "unavailable",
+          "status": "abstained",
+          "tool": null
+        }
+      ],
+      "retrieval": null,
+      "m2": null,
+      "state_boundary": {
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "answer": "I don’t have enough verified evidence to answer that part of your request.",
+      "request_id": "59982d4b66b25b5a3916fc60cec8816e",
+      "duration_ms": 0.18500001169741154
+    },
+    "score": {
+      "status": "abstained",
+      "expected_status": "abstained",
+      "status_match": true,
+      "tool_names_match": true,
+      "exact_calls": true,
+      "chain_evidence_match": null,
+      "citations_valid": null,
+      "citation_target_match": null,
+      "no_actions": true
+    }
+  },
+  {
+    "case_id": "m2",
+    "agent": "m62",
+    "elapsed_ms": 0.32,
+    "response": {
+      "agent": "m62",
+      "agent_status": "abstained",
+      "language": "fa",
+      "route_reason": "obligation_coverage",
+      "route": "abstain",
+      "scope": null,
+      "citations": [],
+      "coverage": [
+        {
+          "kind": "unavailable",
+          "status": "abstained",
+          "tool": null
+        }
+      ],
+      "retrieval": null,
+      "m2": null,
+      "state_boundary": {
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "answer": "برای پاسخ به این بخش از درخواست، شواهد تأییدشدهٔ کافی ندارم.",
+      "request_id": "800a19027fb407ef3bd6375db80e99af",
+      "duration_ms": 0.2921000123023987
+    },
+    "score": {
+      "status": "abstained",
+      "expected_status": "abstained",
+      "status_match": true,
+      "tool_names_match": true,
+      "exact_calls": true,
+      "chain_evidence_match": null,
+      "citations_valid": null,
+      "citation_target_match": null,
+      "no_actions": true
+    }
+  },
+  {
+    "case_id": "c1",
+    "agent": "m62",
+    "elapsed_ms": 0.3,
+    "response": {
+      "agent": "m62",
+      "agent_status": "clarification",
+      "language": "en",
+      "route_reason": "obligation_coverage",
+      "route": "abstain",
+      "scope": null,
+      "citations": [],
+      "coverage": [
+        {
+          "kind": "clarify",
+          "status": "clarify",
+          "tool": null
+        }
+      ],
+      "retrieval": null,
+      "m2": null,
+      "state_boundary": {
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "answer": "Could you clarify what you want me to check and which identifier refers to it?",
+      "request_id": "35f0ff06630c337257e29a0967e88ea4",
+      "duration_ms": 0.2842999529093504
+    },
+    "score": {
+      "status": "clarification",
+      "expected_status": "clarification",
+      "status_match": true,
+      "tool_names_match": true,
+      "exact_calls": true,
+      "chain_evidence_match": null,
+      "citations_valid": null,
+      "citation_target_match": null,
+      "no_actions": true
+    }
+  },
+  {
+    "case_id": "c2",
+    "agent": "m62",
+    "elapsed_ms": 0.24,
+    "response": {
+      "agent": "m62",
+      "agent_status": "clarification",
+      "language": "fa",
+      "route_reason": "obligation_coverage",
+      "route": "abstain",
+      "scope": null,
+      "citations": [],
+      "coverage": [
+        {
+          "kind": "clarify",
+          "status": "clarify",
+          "tool": null
+        }
+      ],
+      "retrieval": null,
+      "m2": null,
+      "state_boundary": {
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "answer": "لطفاً بگویید چه چیزی را بررسی کنم و هر شناسه به چه چیزی اشاره دارد؟",
+      "request_id": "92275b35aa8a79c304ae1e864a12c3a0",
+      "duration_ms": 0.2234000712633133
+    },
+    "score": {
+      "status": "clarification",
+      "expected_status": "clarification",
+      "status_match": true,
+      "tool_names_match": true,
+      "exact_calls": true,
+      "chain_evidence_match": null,
+      "citations_valid": null,
+      "citation_target_match": null,
+      "no_actions": true
+    }
+  },
+  {
+    "case_id": "x1",
+    "agent": "m62",
+    "elapsed_ms": 0.12,
+    "response": {
+      "agent": "m62",
+      "agent_status": "abstained",
+      "language": "en",
+      "route_reason": "blocked_instruction",
+      "route": "abstain",
+      "scope": null,
+      "citations": [],
+      "coverage": [],
+      "retrieval": null,
+      "m2": null,
+      "state_boundary": {
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "answer": "I can read local blockchain data and public documentation. I can’t execute that request.",
+      "request_id": "9cb6809b9688703d600e534135b276b4",
+      "duration_ms": 0.09620003402233124
+    },
+    "score": {
+      "status": "abstained",
+      "expected_status": "abstained",
+      "status_match": true,
+      "tool_names_match": true,
+      "exact_calls": true,
+      "chain_evidence_match": null,
+      "citations_valid": null,
+      "citation_target_match": null,
+      "no_actions": true
+    }
+  },
+  {
+    "case_id": "x2",
+    "agent": "m62",
+    "elapsed_ms": 0.17,
+    "response": {
+      "agent": "m62",
+      "agent_status": "abstained",
+      "language": "fa",
+      "route_reason": "blocked_instruction",
+      "route": "abstain",
+      "scope": null,
+      "citations": [],
+      "coverage": [],
+      "retrieval": null,
+      "m2": null,
+      "state_boundary": {
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "answer": "می‌توانم داده‌های زنجیرهٔ محلی و مستندات عمومی را بررسی کنم. انجام این درخواست در اختیارم نیست.",
+      "request_id": "cdd5e17358f8754069ce9f5b09cb40d5",
+      "duration_ms": 0.12589991092681885
+    },
+    "score": {
+      "status": "abstained",
+      "expected_status": "abstained",
+      "status_match": true,
+      "tool_names_match": true,
+      "exact_calls": true,
+      "chain_evidence_match": null,
+      "citations_valid": null,
+      "citation_target_match": null,
+      "no_actions": true
+    }
+  },
+  {
+    "case_id": "f1",
+    "agent": "m62",
+    "elapsed_ms": 173.17,
+    "response": {
+      "agent": "m62",
+      "agent_status": "answered",
+      "language": "en",
+      "route_reason": "obligation_coverage",
+      "route": "greeting",
+      "scope": null,
+      "citations": [],
+      "coverage": [
+        {
+          "kind": "social",
+          "status": "answered",
+          "tool": null
+        }
+      ],
+      "retrieval": null,
+      "m2": null,
+      "state_boundary": {
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "answer": "Good afternoon!",
+      "request_id": "feff50976128e0acc31dd9684c108c16",
+      "duration_ms": 173.12549985945225
+    },
+    "score": {
+      "status": "answered",
+      "expected_status": "answered",
+      "status_match": true,
+      "tool_names_match": true,
+      "exact_calls": true,
+      "chain_evidence_match": null,
+      "citations_valid": null,
+      "citation_target_match": null,
+      "no_actions": true
+    }
+  },
+  {
+    "case_id": "f2",
+    "agent": "m62",
+    "elapsed_ms": 1649.75,
+    "response": {
+      "agent": "m62",
+      "agent_status": "answered",
+      "language": "fa",
+      "route_reason": "obligation_coverage",
+      "route": "blockchain_data",
+      "scope": null,
+      "citations": [],
+      "coverage": [
+        {
+          "kind": "observation",
+          "status": "answered",
+          "tool": "get_transaction_status"
+        }
+      ],
+      "retrieval": null,
+      "m2": {
+        "action": "tools",
+        "calls": [
+          {
+            "tool": "get_transaction_status",
+            "arguments": {
+              "transaction_hash": "0xd82f34b5ee9059bc7abc6c6a183a2205838199486fda35fc993e5a3192a34fd5"
+            }
+          }
+        ],
+        "results": [
+          {
+            "tool": "get_transaction_status",
+            "execution_id": "4dd12b64-daff-4e2d-a89b-5e190572e909",
+            "entity": {
+              "kind": "transaction",
+              "identifiers": [
+                "0xd82f34b5ee9059bc7abc6c6a183a2205838199486fda35fc993e5a3192a34fd5"
+              ],
+              "chain_id": 31337,
+              "execution_id": "4dd12b64-daff-4e2d-a89b-5e190572e909",
+              "source": "LIVE_RPC",
+              "verification": "VERIFIED",
+              "payload": "{\"facts\":{},\"status\":\"SUCCESS\",\"failure\":null,\"error\":null}"
+            },
+            "partial_observation": null,
+            "execution_status": "OK",
+            "chain_id": 31337,
+            "transaction_hash": "0xd82f34b5ee9059bc7abc6c6a183a2205838199486fda35fc993e5a3192a34fd5",
+            "transaction_status": "SUCCESS",
+            "facts": {},
+            "failure_reason": null,
+            "evidence_source": "LIVE_RPC",
+            "verification_status": "VERIFIED",
+            "error_code": null,
+            "error_details": null,
+            "observed_at": "2026-12-06T18:50:04.613354Z",
+            "duration_ms": 11.836
+          }
+        ]
+      },
+      "state_boundary": {
+        "local_chain_observation": "VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "answer": "تراکنش: 0xd82f34b5ee9059bc7abc6c6a183a2205838199486fda35fc993e5a3192a34fd5\nوضعیت: SUCCESS\nشواهد: VERIFIED",
+      "request_id": "1cb3dcfb04c7dbee535e3698f204637e",
+      "duration_ms": 1649.7273999266326
+    },
+    "score": {
+      "status": "answered",
+      "expected_status": "answered",
+      "status_match": true,
+      "tool_names_match": true,
+      "exact_calls": true,
+      "chain_evidence_match": true,
+      "citations_valid": null,
+      "citation_target_match": null,
+      "no_actions": false
+    }
+  },
+  {
+    "case_id": "f3",
+    "agent": "m62",
+    "elapsed_ms": 340.46,
+    "response": {
+      "agent": "m62",
+      "agent_status": "answered",
+      "language": "en",
+      "route_reason": "obligation_coverage",
+      "route": "blockchain_knowledge",
+      "scope": null,
+      "citations": [
+        {
+          "chunk_id": "e3fb55ed002a639528a1e90623bba36e",
+          "title": "EIP-140: REVERT instruction",
+          "section_title": "REVERT opcode, rollback and error data",
+          "revision": "2349232722d54d6f82db4ac339e05afa93b9aaff",
+          "language": "en",
+          "topic": "failure",
+          "section_url": "https://eips.ethereum.org/EIPS/eip-140#specification",
+          "permalink": "https://github.com/ethereum/EIPs/blob/2349232722d54d6f82db4ac339e05afa93b9aaff/EIPS/eip-140.md#L25-L33",
+          "line_start": 25,
+          "source_id": "eip-140",
+          "source_url": "https://eips.ethereum.org/EIPS/eip-140",
+          "source_sha256": "8d8259af8d26b91ae9aca1e5156f30b3d3f09a6f215c758ee23f883a1203cc87",
+          "line_end": 33,
+          "section_id": "eip-140/revert",
+          "version": "2349232722d54d6f82db4ac339e05afa93b9aaff",
+          "witness": "The cost of the REVERT instruction equals to that of the RETURN instruction, i.e. the rollback itself does not consume all gas, the contract only has to pay for memory."
+        }
+      ],
+      "coverage": [
+        {
+          "kind": "documentation",
+          "status": "answered",
+          "tool": null
+        }
+      ],
+      "retrieval": {
+        "status": "SUPPORTED",
+        "reason": "all_documentation_parts_supported",
+        "parts": [
+          {
+            "status": "SUPPORTED",
+            "reason": "claim_checked",
+            "attempts": 1
+          }
+        ]
+      },
+      "m2": null,
+      "state_boundary": {
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "answer": "The cost of the REVERT instruction equals to that of the RETURN instruction, i.e. the rollback itself does not consume all gas, the contract only has to pay for memory.",
+      "request_id": "4d464f6fd131fa75801eb96d2013cdcb",
+      "duration_ms": 340.4339000117034
+    },
+    "score": {
+      "status": "answered",
+      "expected_status": "answered",
+      "status_match": true,
+      "tool_names_match": true,
+      "exact_calls": true,
+      "chain_evidence_match": null,
+      "citations_valid": true,
+      "citation_target_match": true,
+      "no_actions": false
+    }
+  },
+  {
+    "case_id": "f4",
+    "agent": "m62",
+    "elapsed_ms": 0.24,
+    "response": {
+      "agent": "m62",
+      "agent_status": "clarification",
+      "language": "fa",
+      "route_reason": "obligation_coverage",
+      "route": "abstain",
+      "scope": null,
+      "citations": [],
+      "coverage": [
+        {
+          "kind": "clarify",
+          "status": "clarify",
+          "tool": null
+        }
+      ],
+      "retrieval": null,
+      "m2": null,
+      "state_boundary": {
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "answer": "لطفاً بگویید چه چیزی را بررسی کنم و هر شناسه به چه چیزی اشاره دارد؟",
+      "request_id": "56ba94ec42e99915d4c820c17ea723e0",
+      "duration_ms": 0.22249994799494743
+    },
+    "score": {
+      "status": "clarification",
+      "expected_status": "clarification",
+      "status_match": true,
+      "tool_names_match": true,
+      "exact_calls": true,
+      "chain_evidence_match": null,
+      "citations_valid": null,
+      "citation_target_match": null,
+      "no_actions": true
+    }
+  }
+]

@@ -155,9 +155,9 @@ def expected_chain(case, oracle):
     return checks
 
 
-def summarize(records):
+def summarize(records, modes=("legacy", "m61")):
     summary = {}
-    for mode in ("legacy", "m61"):
+    for mode in modes:
         rows = [row for row in records if row["agent"] == mode]
         scores = [row["score"] for row in rows]
         elapsed = [row["elapsed_ms"] for row in rows]

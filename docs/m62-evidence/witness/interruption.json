@@ -1,0 +1,8 @@
+{
+  "completed": false,
+  "reason": "PermissionError [WinError 5] during atomic result replacement",
+  "frozen_comparison_records": 26,
+  "published_demo_records": 26,
+  "records_serialized_before_failed_replace": 27,
+  "protected_before_after_equal": true
+}

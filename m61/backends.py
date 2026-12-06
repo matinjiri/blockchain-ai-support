@@ -25,6 +25,7 @@ def remaining(deadline, maximum=15):
 
 
 class Qwen:
+    trace_prefix = "m61"
     def __init__(self):
         self.opener = UsageOpener(build_opener(ProxyHandler({}), NoRedirect()))
         self.checked = False
@@ -43,12 +44,12 @@ class Qwen:
             if not any(row.get("name") == QWEN and row.get("digest") == QWEN_DIGEST for row in tags["models"]):
                 raise ValueError("Pinned Qwen model is unavailable")
             self.checked = True
-        with model_call("m61." + stage, "generation", QWEN) as generation:
+        with model_call(self.trace_prefix + "." + stage, "generation", QWEN) as generation:
             generation["model_id"] = QWEN
             body = {
                 "model": QWEN, "stream": False,
                 "messages": [{"role": "system", "content": system},
-                             {"role": "user", "content": json.dumps(data, ensure_ascii=False)}],
+                             {"role": "user", "content": data if isinstance(data, str) else json.dumps(data, ensure_ascii=False)}],
                 "options": {"temperature": 0, "seed": 61, "num_ctx": 4096, "num_predict": 330},
                 "keep_alive": "5m",
             }
@@ -82,12 +83,12 @@ class Documents:
             reader = Retriever(KNOWLEDGE / "chroma", index_key(manifest() + extra), self.embedder)
             self.readers["ethereum"] = CorpusReader(chunks, reader)
 
-    def search(self, query, deadline):
-        with span("m61.retrieval", "retriever") as observed:
+    def search(self, query, deadline, *, k=4, rank=None, per_section=1, prefix="m61"):
+        with span(prefix + ".retrieval", "retriever") as observed:
             observed.update(query_digest=sha256(query.encode()).hexdigest()[:16], query_chars=len(query))
             if self.readers is None:
                 self._initialize()
-            with model_call("m61.embeddings", "embedding", BGE) as embedding:
+            with model_call(prefix + ".embeddings", "embedding", BGE) as embedding:
                 embedding["model_id"] = BGE
                 vector = self.embedder.embed_until(query, deadline)
             rows = []
@@ -103,10 +104,18 @@ class Documents:
                     if chunk is None or chunk.text != text or chunk.metadata != meta:
                         raise ValueError("Retrieved evidence differs from its sealed corpus")
                     section = meta["section_id"]
-                    if section not in seen:
+                    if rank is not None or section not in seen:
                         metadata = public_metadata(meta) if meta.get("corpus") == CORPUS else meta
                         rows.append((distance, section, {"chunk_id": identifier, "text": text, **metadata}))
                         seen.add(section)
-            results = [row[2] for row in sorted(rows, key=lambda row: (row[0], row[1]))[:4]]
+            rows.sort(key=rank(query, rows) if rank else lambda row: (row[0], row[1]))
+            results = []
+            sections = {}
+            for _, section, row in rows:
+                if sections.get(section, 0) < per_section:
+                    results.append(row)
+                    sections[section] = sections.get(section, 0) + 1
+                    if len(results) == k:
+                        break
             observed["sections"] = [row["section_id"] for row in results]
             return results

@@ -32,7 +32,7 @@ product_route = partial(route, product=True)
 
 
 def response_status(result):
-    if result.get("agent") == "m61":
+    if result.get("agent") in {"m61", "m62"}:
         return result["agent_status"]
     if result.get("route") == "greeting":
         return "answered"
@@ -76,9 +76,12 @@ class AgentService:
         return self.exporter
 
     def ask(self, question, history=()):
-        if self.mode == "m61":
-            from m61.agent import Agent
+        if self.mode in {"m61", "m62"}:
             if self.experimental is None:
+                if self.mode == "m62":
+                    from m62.agent import Agent
+                else:
+                    from m61.agent import Agent
                 self.experimental = Agent(exporter=self.trace_exporter())
             return self.experimental.ask(question, history)
         if product_route(question).route == "greeting":
@@ -115,7 +118,7 @@ class AgentService:
         timer.daemon = True
         timer.start()
         try:
-            if self.mode == "m61":
+            if self.mode in {"m61", "m62"}:
                 if conversation is None or owner is None:
                     raise ValueError("Experimental requests require an owner and conversation")
                 result = self.ask(question, self.store.history(conversation, owner, turn))
@@ -141,20 +144,22 @@ class AgentService:
 
 def trace_rows(trace=None, cursor=None, mode="legacy"):
     from m61.agent import ENVIRONMENT as EXPERIMENT, TRACE
+    from m62.agent import ENVIRONMENT as DEMO, TRACE as DEMO_TRACE
 
     adapter = Langfuse()
     common = {"fromStartTime": min(AUTOMATION["started_utc"], M43_STARTED), "environment": ENVIRONMENT}
     experimental = {**common, "environment": EXPERIMENT}
+    demo = {**common, "environment": DEMO}
     if trace is None:
-        selected = experimental if mode == "m61" else common
-        params = {**selected, "name": TRACE if mode == "m61" else "m34.request",
-                  "limit": 35, "fields": "core,basic,io,metrics"}
+        selected, name = {"legacy": (common, "m34.request"), "m61": (experimental, TRACE),
+                          "m62": (demo, DEMO_TRACE)}[mode]
+        params = {**selected, "name": name, "limit": 35, "fields": "core,basic,io,metrics"}
         if cursor:
             params["cursor"] = cursor
         page = adapter.call("/api/public/v2/observations", params=params)
         return {"traces": page["data"], "cursor": page["meta"].get("cursor"), "host": adapter.host}
     rows = []
-    for boundary in (common, experimental):
+    for boundary in (common, experimental, demo):
         rows = [r for r in pages(adapter, "/api/public/v2/observations", **boundary, traceId=trace,
                                  fields="core,basic,model,usage,metrics,metadata,io", expandMetadata="true")
                 if r["traceId"] == trace]
