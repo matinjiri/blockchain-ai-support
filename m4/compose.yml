@@ -1,0 +1,115 @@
+# Local experiment based on Langfuse's v4.86.0 Compose deployment.
+name: blockchain-m4
+x-langfuse: &langfuse
+  restart: unless-stopped
+  depends_on:
+    postgres: {condition: service_healthy}
+    clickhouse: {condition: service_healthy}
+    object-store: {condition: service_healthy}
+    redis: {condition: service_healthy}
+x-settings: &settings
+  NEXTAUTH_URL: http://127.0.0.1:3104
+  DATABASE_URL: postgresql://langfuse:${M4_POSTGRES_PASSWORD:?Run m4 setup-env}@postgres:5432/langfuse
+  SALT: ${M4_SALT:?Run m4 setup-env}
+  ENCRYPTION_KEY: ${M4_ENCRYPTION_KEY:?Run m4 setup-env}
+  TELEMETRY_ENABLED: "false"
+  CLICKHOUSE_MIGRATION_URL: clickhouse://clickhouse:9000
+  CLICKHOUSE_URL: http://clickhouse:8123
+  CLICKHOUSE_USER: langfuse
+  CLICKHOUSE_PASSWORD: ${M4_CLICKHOUSE_PASSWORD:?Run m4 setup-env}
+  CLICKHOUSE_CLUSTER_ENABLED: "false"
+  REDIS_HOST: redis
+  REDIS_AUTH: ${M4_REDIS_PASSWORD:?Run m4 setup-env}
+  LANGFUSE_S3_EVENT_UPLOAD_BUCKET: langfuse
+  LANGFUSE_S3_EVENT_UPLOAD_REGION: auto
+  LANGFUSE_S3_EVENT_UPLOAD_ENDPOINT: http://object-store:8333
+  LANGFUSE_S3_EVENT_UPLOAD_ACCESS_KEY_ID: langfuse
+  LANGFUSE_S3_EVENT_UPLOAD_SECRET_ACCESS_KEY: ${M4_OBJECT_PASSWORD:?Run m4 setup-env}
+  LANGFUSE_S3_EVENT_UPLOAD_FORCE_PATH_STYLE: "true"
+  LANGFUSE_S3_MEDIA_UPLOAD_BUCKET: langfuse
+  LANGFUSE_S3_MEDIA_UPLOAD_REGION: auto
+  LANGFUSE_S3_MEDIA_UPLOAD_ENDPOINT: http://object-store:8333
+  LANGFUSE_S3_MEDIA_UPLOAD_ACCESS_KEY_ID: langfuse
+  LANGFUSE_S3_MEDIA_UPLOAD_SECRET_ACCESS_KEY: ${M4_OBJECT_PASSWORD:?Run m4 setup-env}
+  LANGFUSE_S3_MEDIA_UPLOAD_FORCE_PATH_STYLE: "true"
+
+services:
+  web:
+    <<: *langfuse
+    image: ghcr.io/langfuse/langfuse:4.86.0@sha256:514f9851ce7c8c8288a12620f99911f80aecc5aa49a43fe07eecf02cfc96546e
+    ports:
+      - "127.0.0.1:3104:3000"
+    environment:
+      <<: *settings
+      NEXTAUTH_SECRET: ${M4_NEXTAUTH_SECRET:?Run m4 setup-env}
+      AUTH_DISABLE_SIGNUP: "true"
+      LANGFUSE_INIT_ORG_ID: m4-local
+      LANGFUSE_INIT_ORG_NAME: Blockchain AI Support
+      LANGFUSE_INIT_PROJECT_ID: m4-blockchain
+      LANGFUSE_INIT_PROJECT_NAME: Blockchain AI Support M4
+      LANGFUSE_INIT_PROJECT_PUBLIC_KEY: ${M4_PUBLIC_KEY:?Run m4 setup-env}
+      LANGFUSE_INIT_PROJECT_SECRET_KEY: ${M4_SECRET_KEY:?Run m4 setup-env}
+      LANGFUSE_INIT_USER_EMAIL: operator@m4.invalid
+      LANGFUSE_INIT_USER_NAME: Local Operator
+      LANGFUSE_INIT_USER_PASSWORD: ${M4_ADMIN_PASSWORD:?Run m4 setup-env}
+  worker:
+    <<: *langfuse
+    image: ghcr.io/langfuse/langfuse-worker:4.86.0@sha256:cc6a5dbdcf0e164f94f3a78bcee97e971f7f22ed3ac374ea9c40e64455903811
+    environment: *settings
+  postgres:
+    image: docker.io/postgres:17.7-alpine@sha256:bb377b7239d2774ac8cc76f481596ce96c5a6b5e9d141f6d0a0ee371a6e7c0f2
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: langfuse
+      POSTGRES_DB: langfuse
+      POSTGRES_PASSWORD: ${M4_POSTGRES_PASSWORD:?Run m4 setup-env}
+    volumes: [postgres:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "langfuse"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+  clickhouse:
+    image: public.ecr.aws/docker/library/clickhouse:26.3@sha256:472077d4d322cb8214776db78a43036e23740479ca47ac9816462bfc8c79203f
+    restart: unless-stopped
+    environment:
+      CLICKHOUSE_USER: langfuse
+      CLICKHOUSE_PASSWORD: ${M4_CLICKHOUSE_PASSWORD:?Run m4 setup-env}
+    volumes: [clickhouse:/var/lib/clickhouse]
+    healthcheck:
+      test: ["CMD", "wget", "-qO", "/dev/null", "http://localhost:8123/ping"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+  object-store:
+    image: ghcr.io/chrislusf/seaweedfs:4.56@sha256:01e431db4f26c46be5c9a038e52931e7a067066b4d1fa3cbf08f720481f8466d
+    restart: unless-stopped
+    command: ["mini", "-dir=/data"]
+    environment:
+      AWS_ACCESS_KEY_ID: langfuse
+      AWS_SECRET_ACCESS_KEY: ${M4_OBJECT_PASSWORD:?Run m4 setup-env}
+      S3_BUCKET: langfuse
+    volumes: [objects:/data]
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO /dev/null http://127.0.0.1:9333/cluster/status"]
+      interval: 3s
+      timeout: 5s
+      retries: 20
+  redis:
+    image: docker.io/redis:7.4.7-alpine@sha256:02f2cc4882f8bf87c79a220ac958f58c700bdec0dfb9b9ea61b62fb0e8f1bfcf
+    restart: unless-stopped
+    command: ["redis-server", "--requirepass", "${M4_REDIS_PASSWORD:?Run m4 setup-env}", "--maxmemory-policy", "noeviction"]
+    environment:
+      REDISCLI_AUTH: ${M4_REDIS_PASSWORD:?Run m4 setup-env}
+    volumes: [redis:/data]
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+
+volumes:
+  postgres:
+  clickhouse:
+  objects:
+  redis:

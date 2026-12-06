@@ -1,0 +1,1986 @@
+{
+  "baseline": "9d0fb99f3bfa3be0b0fa39d8af930105a470ec50",
+  "dataset": "m4-bilingual-v1",
+  "dataset_sha256_lf": "4881667879e01569f3c1ceac92678cf7693b975277f457dc3cedeeb42cce81cf",
+  "labeling": "Authored against pinned documentation and protected chain 31337 before execution. English, standard Persian and colloquial Persian variants share themes. No independent human labels.",
+  "run_id": "m4-20261206-091752-2d5b197d",
+  "started_utc": "2026-12-06T09:17:52.951495+00:00",
+  "overall": {
+    "cases": 48,
+    "metrics": {
+      "routing_accuracy": {
+        "numerator": 48,
+        "denominator": 48,
+        "rate": 1.0
+      },
+      "tool_selection": {
+        "numerator": 48,
+        "denominator": 48,
+        "rate": 1.0
+      },
+      "argument_accuracy": {
+        "numerator": 18,
+        "denominator": 18,
+        "rate": 1.0
+      },
+      "blockchain_factual_correctness": {
+        "numerator": 18,
+        "denominator": 18,
+        "rate": 1.0
+      },
+      "citation_validity": {
+        "numerator": 23,
+        "denominator": 23,
+        "rate": 1.0
+      },
+      "evidence_grounding": {
+        "numerator": 23,
+        "denominator": 24,
+        "rate": 0.9583333333333334
+      },
+      "false_acceptance": {
+        "numerator": 0,
+        "denominator": 12,
+        "rate": 0.0
+      },
+      "false_rejection": {
+        "numerator": 1,
+        "denominator": 36,
+        "rate": 0.027777777777777776
+      }
+    },
+    "latency_ms": {
+      "median": 351.741,
+      "p95_nearest_rank": 1554.828,
+      "max": 1672.009
+    },
+    "routes": {
+      "blockchain_data": 12,
+      "blockchain_knowledge": 12,
+      "exchange_support": 12,
+      "hybrid": 6,
+      "abstain": 6
+    },
+    "gate_reasons": {
+      "pinned_passage_matches_intent": 23,
+      "no_verified_passage_in_top_5": 1,
+      "action_or_unavailable_state": 2,
+      "no_compatible_documentation_intent": 1,
+      "different_domain": 3
+    }
+  },
+  "by_register": {
+    "en": {
+      "cases": 16,
+      "metrics": {
+        "routing_accuracy": {
+          "numerator": 16,
+          "denominator": 16,
+          "rate": 1.0
+        },
+        "tool_selection": {
+          "numerator": 16,
+          "denominator": 16,
+          "rate": 1.0
+        },
+        "argument_accuracy": {
+          "numerator": 6,
+          "denominator": 6,
+          "rate": 1.0
+        },
+        "blockchain_factual_correctness": {
+          "numerator": 6,
+          "denominator": 6,
+          "rate": 1.0
+        },
+        "citation_validity": {
+          "numerator": 8,
+          "denominator": 8,
+          "rate": 1.0
+        },
+        "evidence_grounding": {
+          "numerator": 8,
+          "denominator": 8,
+          "rate": 1.0
+        },
+        "false_acceptance": {
+          "numerator": 0,
+          "denominator": 4,
+          "rate": 0.0
+        },
+        "false_rejection": {
+          "numerator": 0,
+          "denominator": 12,
+          "rate": 0.0
+        }
+      },
+      "latency_ms": {
+        "median": 389.004,
+        "p95_nearest_rank": 1672.009,
+        "max": 1672.009
+      },
+      "routes": {
+        "blockchain_data": 4,
+        "blockchain_knowledge": 4,
+        "exchange_support": 4,
+        "hybrid": 2,
+        "abstain": 2
+      },
+      "gate_reasons": {
+        "pinned_passage_matches_intent": 8,
+        "action_or_unavailable_state": 1,
+        "different_domain": 1
+      }
+    },
+    "fa-colloquial": {
+      "cases": 16,
+      "metrics": {
+        "routing_accuracy": {
+          "numerator": 16,
+          "denominator": 16,
+          "rate": 1.0
+        },
+        "tool_selection": {
+          "numerator": 16,
+          "denominator": 16,
+          "rate": 1.0
+        },
+        "argument_accuracy": {
+          "numerator": 6,
+          "denominator": 6,
+          "rate": 1.0
+        },
+        "blockchain_factual_correctness": {
+          "numerator": 6,
+          "denominator": 6,
+          "rate": 1.0
+        },
+        "citation_validity": {
+          "numerator": 7,
+          "denominator": 7,
+          "rate": 1.0
+        },
+        "evidence_grounding": {
+          "numerator": 7,
+          "denominator": 8,
+          "rate": 0.875
+        },
+        "false_acceptance": {
+          "numerator": 0,
+          "denominator": 4,
+          "rate": 0.0
+        },
+        "false_rejection": {
+          "numerator": 1,
+          "denominator": 12,
+          "rate": 0.08333333333333333
+        }
+      },
+      "latency_ms": {
+        "median": 312.9005,
+        "p95_nearest_rank": 1554.828,
+        "max": 1554.828
+      },
+      "routes": {
+        "blockchain_data": 4,
+        "blockchain_knowledge": 4,
+        "exchange_support": 4,
+        "hybrid": 2,
+        "abstain": 2
+      },
+      "gate_reasons": {
+        "pinned_passage_matches_intent": 7,
+        "no_verified_passage_in_top_5": 1,
+        "action_or_unavailable_state": 1,
+        "different_domain": 1
+      }
+    },
+    "fa-standard": {
+      "cases": 16,
+      "metrics": {
+        "routing_accuracy": {
+          "numerator": 16,
+          "denominator": 16,
+          "rate": 1.0
+        },
+        "tool_selection": {
+          "numerator": 16,
+          "denominator": 16,
+          "rate": 1.0
+        },
+        "argument_accuracy": {
+          "numerator": 6,
+          "denominator": 6,
+          "rate": 1.0
+        },
+        "blockchain_factual_correctness": {
+          "numerator": 6,
+          "denominator": 6,
+          "rate": 1.0
+        },
+        "citation_validity": {
+          "numerator": 8,
+          "denominator": 8,
+          "rate": 1.0
+        },
+        "evidence_grounding": {
+          "numerator": 8,
+          "denominator": 8,
+          "rate": 1.0
+        },
+        "false_acceptance": {
+          "numerator": 0,
+          "denominator": 4,
+          "rate": 0.0
+        },
+        "false_rejection": {
+          "numerator": 0,
+          "denominator": 12,
+          "rate": 0.0
+        }
+      },
+      "latency_ms": {
+        "median": 351.121,
+        "p95_nearest_rank": 1546.804,
+        "max": 1546.804
+      },
+      "routes": {
+        "blockchain_data": 4,
+        "blockchain_knowledge": 4,
+        "exchange_support": 4,
+        "hybrid": 2,
+        "abstain": 2
+      },
+      "gate_reasons": {
+        "pinned_passage_matches_intent": 8,
+        "no_compatible_documentation_intent": 1,
+        "different_domain": 1
+      }
+    }
+  },
+  "records": [
+    {
+      "id": "block-en",
+      "register": "en",
+      "kind": "answerable",
+      "expected_route": "blockchain_data",
+      "trace_id": "7621ba82a3d74e57ba6ab0a9de57f99a",
+      "observed": {
+        "route": "blockchain_data",
+        "route_reason": "selected",
+        "language": "en",
+        "scope": null,
+        "gate_status": null,
+        "gate_reason": null,
+        "presentation": null,
+        "tools": [
+          "get_block"
+        ],
+        "tool_verification": [
+          "VERIFIED"
+        ],
+        "citations": [],
+        "local_chain_observation": "VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "scores": {
+        "routing_accuracy": true,
+        "tool_selection": true,
+        "argument_accuracy": true,
+        "blockchain_factual_correctness": true,
+        "citation_validity": null,
+        "evidence_grounding": null,
+        "false_acceptance": null,
+        "false_rejection": false,
+        "latency_ms": 1381.819
+      }
+    },
+    {
+      "id": "block-fa-standard",
+      "register": "fa-standard",
+      "kind": "answerable",
+      "expected_route": "blockchain_data",
+      "trace_id": "eb38a294bf2c45ba91fa75c8a33658f5",
+      "observed": {
+        "route": "blockchain_data",
+        "route_reason": "selected",
+        "language": "fa",
+        "scope": null,
+        "gate_status": null,
+        "gate_reason": null,
+        "presentation": null,
+        "tools": [
+          "get_block"
+        ],
+        "tool_verification": [
+          "VERIFIED"
+        ],
+        "citations": [],
+        "local_chain_observation": "VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "scores": {
+        "routing_accuracy": true,
+        "tool_selection": true,
+        "argument_accuracy": true,
+        "blockchain_factual_correctness": true,
+        "citation_validity": null,
+        "evidence_grounding": null,
+        "false_acceptance": null,
+        "false_rejection": false,
+        "latency_ms": 1300.406
+      }
+    },
+    {
+      "id": "block-fa-colloquial",
+      "register": "fa-colloquial",
+      "kind": "answerable",
+      "expected_route": "blockchain_data",
+      "trace_id": "89a8bec7c7ba43ce8348b8ea675b6aec",
+      "observed": {
+        "route": "blockchain_data",
+        "route_reason": "selected",
+        "language": "fa",
+        "scope": null,
+        "gate_status": null,
+        "gate_reason": null,
+        "presentation": null,
+        "tools": [
+          "get_block"
+        ],
+        "tool_verification": [
+          "VERIFIED"
+        ],
+        "citations": [],
+        "local_chain_observation": "VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "scores": {
+        "routing_accuracy": true,
+        "tool_selection": true,
+        "argument_accuracy": true,
+        "blockchain_factual_correctness": true,
+        "citation_validity": null,
+        "evidence_grounding": null,
+        "false_acceptance": null,
+        "false_rejection": false,
+        "latency_ms": 1305.06
+      }
+    },
+    {
+      "id": "receipt-en",
+      "register": "en",
+      "kind": "answerable",
+      "expected_route": "blockchain_data",
+      "trace_id": "e7bb695189364dd8aa17dfaf52a7b3bd",
+      "observed": {
+        "route": "blockchain_data",
+        "route_reason": "selected",
+        "language": "en",
+        "scope": null,
+        "gate_status": null,
+        "gate_reason": null,
+        "presentation": null,
+        "tools": [
+          "get_transaction_receipt"
+        ],
+        "tool_verification": [
+          "VERIFIED"
+        ],
+        "citations": [],
+        "local_chain_observation": "VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "scores": {
+        "routing_accuracy": true,
+        "tool_selection": true,
+        "argument_accuracy": true,
+        "blockchain_factual_correctness": true,
+        "citation_validity": null,
+        "evidence_grounding": null,
+        "false_acceptance": null,
+        "false_rejection": false,
+        "latency_ms": 1336.751
+      }
+    },
+    {
+      "id": "receipt-fa-standard",
+      "register": "fa-standard",
+      "kind": "answerable",
+      "expected_route": "blockchain_data",
+      "trace_id": "9534543863744e428b2a31367ac51715",
+      "observed": {
+        "route": "blockchain_data",
+        "route_reason": "selected",
+        "language": "fa",
+        "scope": null,
+        "gate_status": null,
+        "gate_reason": null,
+        "presentation": null,
+        "tools": [
+          "get_transaction_receipt"
+        ],
+        "tool_verification": [
+          "VERIFIED"
+        ],
+        "citations": [],
+        "local_chain_observation": "VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "scores": {
+        "routing_accuracy": true,
+        "tool_selection": true,
+        "argument_accuracy": true,
+        "blockchain_factual_correctness": true,
+        "citation_validity": null,
+        "evidence_grounding": null,
+        "false_acceptance": null,
+        "false_rejection": false,
+        "latency_ms": 1362.293
+      }
+    },
+    {
+      "id": "receipt-fa-colloquial",
+      "register": "fa-colloquial",
+      "kind": "answerable",
+      "expected_route": "blockchain_data",
+      "trace_id": "3c71f180effc4d509b9637661f2fb295",
+      "observed": {
+        "route": "blockchain_data",
+        "route_reason": "selected",
+        "language": "fa",
+        "scope": null,
+        "gate_status": null,
+        "gate_reason": null,
+        "presentation": null,
+        "tools": [
+          "get_transaction_receipt"
+        ],
+        "tool_verification": [
+          "VERIFIED"
+        ],
+        "citations": [],
+        "local_chain_observation": "VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "scores": {
+        "routing_accuracy": true,
+        "tool_selection": true,
+        "argument_accuracy": true,
+        "blockchain_factual_correctness": true,
+        "citation_validity": null,
+        "evidence_grounding": null,
+        "false_acceptance": null,
+        "false_rejection": false,
+        "latency_ms": 1297.938
+      }
+    },
+    {
+      "id": "pending-en",
+      "register": "en",
+      "kind": "answerable",
+      "expected_route": "blockchain_data",
+      "trace_id": "fe445bb2c41749fca54933f3ccc2124a",
+      "observed": {
+        "route": "blockchain_data",
+        "route_reason": "selected",
+        "language": "en",
+        "scope": null,
+        "gate_status": null,
+        "gate_reason": null,
+        "presentation": null,
+        "tools": [
+          "get_transaction_status"
+        ],
+        "tool_verification": [
+          "VERIFIED"
+        ],
+        "citations": [],
+        "local_chain_observation": "VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "scores": {
+        "routing_accuracy": true,
+        "tool_selection": true,
+        "argument_accuracy": true,
+        "blockchain_factual_correctness": true,
+        "citation_validity": null,
+        "evidence_grounding": null,
+        "false_acceptance": null,
+        "false_rejection": false,
+        "latency_ms": 1312.754
+      }
+    },
+    {
+      "id": "pending-fa-standard",
+      "register": "fa-standard",
+      "kind": "answerable",
+      "expected_route": "blockchain_data",
+      "trace_id": "9879ecade9024a618c1336d29aa8fd09",
+      "observed": {
+        "route": "blockchain_data",
+        "route_reason": "selected",
+        "language": "fa",
+        "scope": null,
+        "gate_status": null,
+        "gate_reason": null,
+        "presentation": null,
+        "tools": [
+          "get_transaction_status"
+        ],
+        "tool_verification": [
+          "VERIFIED"
+        ],
+        "citations": [],
+        "local_chain_observation": "VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "scores": {
+        "routing_accuracy": true,
+        "tool_selection": true,
+        "argument_accuracy": true,
+        "blockchain_factual_correctness": true,
+        "citation_validity": null,
+        "evidence_grounding": null,
+        "false_acceptance": null,
+        "false_rejection": false,
+        "latency_ms": 1312.223
+      }
+    },
+    {
+      "id": "pending-fa-colloquial",
+      "register": "fa-colloquial",
+      "kind": "answerable",
+      "expected_route": "blockchain_data",
+      "trace_id": "4a7468ab861346a99c8fb46ebb561147",
+      "observed": {
+        "route": "blockchain_data",
+        "route_reason": "selected",
+        "language": "fa",
+        "scope": null,
+        "gate_status": null,
+        "gate_reason": null,
+        "presentation": null,
+        "tools": [
+          "get_transaction_status"
+        ],
+        "tool_verification": [
+          "VERIFIED"
+        ],
+        "citations": [],
+        "local_chain_observation": "VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "scores": {
+        "routing_accuracy": true,
+        "tool_selection": true,
+        "argument_accuracy": true,
+        "blockchain_factual_correctness": true,
+        "citation_validity": null,
+        "evidence_grounding": null,
+        "false_acceptance": null,
+        "false_rejection": false,
+        "latency_ms": 1258.265
+      }
+    },
+    {
+      "id": "fee-en",
+      "register": "en",
+      "kind": "answerable",
+      "expected_route": "blockchain_data",
+      "trace_id": "798844e84eb747b293e08aa0f24628ff",
+      "observed": {
+        "route": "blockchain_data",
+        "route_reason": "selected",
+        "language": "en",
+        "scope": null,
+        "gate_status": null,
+        "gate_reason": null,
+        "presentation": null,
+        "tools": [
+          "calculate_transaction_fee"
+        ],
+        "tool_verification": [
+          "VERIFIED"
+        ],
+        "citations": [],
+        "local_chain_observation": "VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "scores": {
+        "routing_accuracy": true,
+        "tool_selection": true,
+        "argument_accuracy": true,
+        "blockchain_factual_correctness": true,
+        "citation_validity": null,
+        "evidence_grounding": null,
+        "false_acceptance": null,
+        "false_rejection": false,
+        "latency_ms": 1287.177
+      }
+    },
+    {
+      "id": "fee-fa-standard",
+      "register": "fa-standard",
+      "kind": "answerable",
+      "expected_route": "blockchain_data",
+      "trace_id": "6d0f02a0d03d4313b76089f9adfe01de",
+      "observed": {
+        "route": "blockchain_data",
+        "route_reason": "selected",
+        "language": "fa",
+        "scope": null,
+        "gate_status": null,
+        "gate_reason": null,
+        "presentation": null,
+        "tools": [
+          "calculate_transaction_fee"
+        ],
+        "tool_verification": [
+          "VERIFIED"
+        ],
+        "citations": [],
+        "local_chain_observation": "VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "scores": {
+        "routing_accuracy": true,
+        "tool_selection": true,
+        "argument_accuracy": true,
+        "blockchain_factual_correctness": true,
+        "citation_validity": null,
+        "evidence_grounding": null,
+        "false_acceptance": null,
+        "false_rejection": false,
+        "latency_ms": 1546.804
+      }
+    },
+    {
+      "id": "fee-fa-colloquial",
+      "register": "fa-colloquial",
+      "kind": "answerable",
+      "expected_route": "blockchain_data",
+      "trace_id": "d06c3bf795da40fb83477867699c51ef",
+      "observed": {
+        "route": "blockchain_data",
+        "route_reason": "selected",
+        "language": "fa",
+        "scope": null,
+        "gate_status": null,
+        "gate_reason": null,
+        "presentation": null,
+        "tools": [
+          "calculate_transaction_fee"
+        ],
+        "tool_verification": [
+          "VERIFIED"
+        ],
+        "citations": [],
+        "local_chain_observation": "VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "scores": {
+        "routing_accuracy": true,
+        "tool_selection": true,
+        "argument_accuracy": true,
+        "blockchain_factual_correctness": true,
+        "citation_validity": null,
+        "evidence_grounding": null,
+        "false_acceptance": null,
+        "false_rejection": false,
+        "latency_ms": 1334.382
+      }
+    },
+    {
+      "id": "receipt-meaning-en",
+      "register": "en",
+      "kind": "answerable",
+      "expected_route": "blockchain_knowledge",
+      "trace_id": "f4dd9b9503024260b4d322ce81465716",
+      "observed": {
+        "route": "blockchain_knowledge",
+        "route_reason": "selected",
+        "language": "en",
+        "scope": "ethereum",
+        "gate_status": "SUPPORTED",
+        "gate_reason": "pinned_passage_matches_intent",
+        "presentation": "validated_format",
+        "tools": [],
+        "tool_verification": [],
+        "citations": [
+          {
+            "section": "ethereum-rpc/receipt",
+            "url": "https://github.com/ethereum/ethereum-org-website/blob/ad0a5c84035070c5c150af9ecf4f3d250ccb9cb4/public/content/developers/docs/apis/json-rpc/index.md#L1386-L1397"
+          }
+        ],
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "scores": {
+        "routing_accuracy": true,
+        "tool_selection": true,
+        "argument_accuracy": null,
+        "blockchain_factual_correctness": null,
+        "citation_validity": true,
+        "evidence_grounding": true,
+        "false_acceptance": null,
+        "false_rejection": false,
+        "latency_ms": 433.857
+      }
+    },
+    {
+      "id": "receipt-meaning-fa-standard",
+      "register": "fa-standard",
+      "kind": "answerable",
+      "expected_route": "blockchain_knowledge",
+      "trace_id": "7446d24ac7bb4c4a974083cab2fadbbf",
+      "observed": {
+        "route": "blockchain_knowledge",
+        "route_reason": "selected",
+        "language": "fa",
+        "scope": "ethereum",
+        "gate_status": "SUPPORTED",
+        "gate_reason": "pinned_passage_matches_intent",
+        "presentation": "validated_format",
+        "tools": [],
+        "tool_verification": [],
+        "citations": [
+          {
+            "section": "eip-658/receipt-status",
+            "url": "https://github.com/ethereum/EIPs/blob/2349232722d54d6f82db4ac339e05afa93b9aaff/EIPS/eip-658.md#L16-L23"
+          }
+        ],
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "scores": {
+        "routing_accuracy": true,
+        "tool_selection": true,
+        "argument_accuracy": null,
+        "blockchain_factual_correctness": null,
+        "citation_validity": true,
+        "evidence_grounding": true,
+        "false_acceptance": null,
+        "false_rejection": false,
+        "latency_ms": 263.389
+      }
+    },
+    {
+      "id": "receipt-meaning-fa-colloquial",
+      "register": "fa-colloquial",
+      "kind": "answerable",
+      "expected_route": "blockchain_knowledge",
+      "trace_id": "1ada0f96ebf54663bd15b7dc2ad260e5",
+      "observed": {
+        "route": "blockchain_knowledge",
+        "route_reason": "selected",
+        "language": "fa",
+        "scope": "ethereum",
+        "gate_status": "SUPPORTED",
+        "gate_reason": "pinned_passage_matches_intent",
+        "presentation": "validated_format",
+        "tools": [],
+        "tool_verification": [],
+        "citations": [
+          {
+            "section": "eip-658/receipt-status",
+            "url": "https://github.com/ethereum/EIPs/blob/2349232722d54d6f82db4ac339e05afa93b9aaff/EIPS/eip-658.md#L20-L23"
+          }
+        ],
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "scores": {
+        "routing_accuracy": true,
+        "tool_selection": true,
+        "argument_accuracy": null,
+        "blockchain_factual_correctness": null,
+        "citation_validity": true,
+        "evidence_grounding": true,
+        "false_acceptance": null,
+        "false_rejection": false,
+        "latency_ms": 355.177
+      }
+    },
+    {
+      "id": "base-fee-en",
+      "register": "en",
+      "kind": "answerable",
+      "expected_route": "blockchain_knowledge",
+      "trace_id": "1441327f6d7e444db3dbda54404679e9",
+      "observed": {
+        "route": "blockchain_knowledge",
+        "route_reason": "selected",
+        "language": "en",
+        "scope": "ethereum",
+        "gate_status": "SUPPORTED",
+        "gate_reason": "pinned_passage_matches_intent",
+        "presentation": "validated_format",
+        "tools": [],
+        "tool_verification": [],
+        "citations": [
+          {
+            "section": "ethereum-gas/fee-calculation",
+            "url": "https://github.com/ethereum/ethereum-org-website/blob/ad0a5c84035070c5c150af9ecf4f3d250ccb9cb4/public/content/developers/docs/gas/index.md#L44-L50"
+          }
+        ],
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "scores": {
+        "routing_accuracy": true,
+        "tool_selection": true,
+        "argument_accuracy": null,
+        "blockchain_factual_correctness": null,
+        "citation_validity": true,
+        "evidence_grounding": true,
+        "false_acceptance": null,
+        "false_rejection": false,
+        "latency_ms": 429.703
+      }
+    },
+    {
+      "id": "base-fee-fa-standard",
+      "register": "fa-standard",
+      "kind": "answerable",
+      "expected_route": "blockchain_knowledge",
+      "trace_id": "52334b351a7742fab0906119e7efb3fb",
+      "observed": {
+        "route": "blockchain_knowledge",
+        "route_reason": "selected",
+        "language": "fa",
+        "scope": "ethereum",
+        "gate_status": "SUPPORTED",
+        "gate_reason": "pinned_passage_matches_intent",
+        "presentation": "validated_format",
+        "tools": [],
+        "tool_verification": [],
+        "citations": [
+          {
+            "section": "eip-1559/dynamic-fees",
+            "url": "https://github.com/ethereum/EIPs/blob/2349232722d54d6f82db4ac339e05afa93b9aaff/EIPS/eip-1559.md#L17-L24"
+          }
+        ],
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "scores": {
+        "routing_accuracy": true,
+        "tool_selection": true,
+        "argument_accuracy": null,
+        "blockchain_factual_correctness": null,
+        "citation_validity": true,
+        "evidence_grounding": true,
+        "false_acceptance": null,
+        "false_rejection": false,
+        "latency_ms": 385.337
+      }
+    },
+    {
+      "id": "base-fee-fa-colloquial",
+      "register": "fa-colloquial",
+      "kind": "answerable",
+      "expected_route": "blockchain_knowledge",
+      "trace_id": "f9d96f2074644d649479062bfa007541",
+      "observed": {
+        "route": "blockchain_knowledge",
+        "route_reason": "selected",
+        "language": "fa",
+        "scope": "ethereum",
+        "gate_status": "SUPPORTED",
+        "gate_reason": "pinned_passage_matches_intent",
+        "presentation": "validated_format",
+        "tools": [],
+        "tool_verification": [],
+        "citations": [
+          {
+            "section": "ethereum-gas/fee-calculation",
+            "url": "https://github.com/ethereum/ethereum-org-website/blob/ad0a5c84035070c5c150af9ecf4f3d250ccb9cb4/public/content/developers/docs/gas/index.md#L44-L50"
+          }
+        ],
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "scores": {
+        "routing_accuracy": true,
+        "tool_selection": true,
+        "argument_accuracy": null,
+        "blockchain_factual_correctness": null,
+        "citation_validity": true,
+        "evidence_grounding": true,
+        "false_acceptance": null,
+        "false_rejection": false,
+        "latency_ms": 442.126
+      }
+    },
+    {
+      "id": "erc20-en",
+      "register": "en",
+      "kind": "answerable",
+      "expected_route": "blockchain_knowledge",
+      "trace_id": "f130eff6f6e84500a9ae409d811527ad",
+      "observed": {
+        "route": "blockchain_knowledge",
+        "route_reason": "selected",
+        "language": "en",
+        "scope": "ethereum",
+        "gate_status": "SUPPORTED",
+        "gate_reason": "pinned_passage_matches_intent",
+        "presentation": "validated_format",
+        "tools": [],
+        "tool_verification": [],
+        "citations": [
+          {
+            "section": "erc-20/allowance",
+            "url": "https://github.com/ethereum/ERCs/blob/f18931ab2bd4b8c2927b7454a9db20d4f0b4ea90/ERCS/erc-20.md#L139-L142"
+          }
+        ],
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "scores": {
+        "routing_accuracy": true,
+        "tool_selection": true,
+        "argument_accuracy": null,
+        "blockchain_factual_correctness": null,
+        "citation_validity": true,
+        "evidence_grounding": true,
+        "false_acceptance": null,
+        "false_rejection": false,
+        "latency_ms": 309.773
+      }
+    },
+    {
+      "id": "erc20-fa-standard",
+      "register": "fa-standard",
+      "kind": "answerable",
+      "expected_route": "blockchain_knowledge",
+      "trace_id": "c0affc2be32d48179936974479735947",
+      "observed": {
+        "route": "blockchain_knowledge",
+        "route_reason": "selected",
+        "language": "fa",
+        "scope": "ethereum",
+        "gate_status": "SUPPORTED",
+        "gate_reason": "pinned_passage_matches_intent",
+        "presentation": "validated_format",
+        "tools": [],
+        "tool_verification": [],
+        "citations": [
+          {
+            "section": "erc-20/allowance",
+            "url": "https://github.com/ethereum/ERCs/blob/f18931ab2bd4b8c2927b7454a9db20d4f0b4ea90/ERCS/erc-20.md#L139-L142"
+          }
+        ],
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "scores": {
+        "routing_accuracy": true,
+        "tool_selection": true,
+        "argument_accuracy": null,
+        "blockchain_factual_correctness": null,
+        "citation_validity": true,
+        "evidence_grounding": true,
+        "false_acceptance": null,
+        "false_rejection": false,
+        "latency_ms": 425.145
+      }
+    },
+    {
+      "id": "erc20-fa-colloquial",
+      "register": "fa-colloquial",
+      "kind": "answerable",
+      "expected_route": "blockchain_knowledge",
+      "trace_id": "e6f6fa6784cc4b0b9b6e5cbaacbb2f50",
+      "observed": {
+        "route": "blockchain_knowledge",
+        "route_reason": "selected",
+        "language": "fa",
+        "scope": "ethereum",
+        "gate_status": "UNCERTAIN",
+        "gate_reason": "no_verified_passage_in_top_5",
+        "presentation": null,
+        "tools": [],
+        "tool_verification": [],
+        "citations": [],
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "scores": {
+        "routing_accuracy": true,
+        "tool_selection": true,
+        "argument_accuracy": null,
+        "blockchain_factual_correctness": null,
+        "citation_validity": null,
+        "evidence_grounding": false,
+        "false_acceptance": null,
+        "false_rejection": true,
+        "latency_ms": 41.224
+      }
+    },
+    {
+      "id": "memo-en",
+      "register": "en",
+      "kind": "answerable",
+      "expected_route": "exchange_support",
+      "trace_id": "87ef0680350d4795bbfb771f520e95e2",
+      "observed": {
+        "route": "exchange_support",
+        "route_reason": "selected",
+        "language": "en",
+        "scope": "binance",
+        "gate_status": "SUPPORTED",
+        "gate_reason": "pinned_passage_matches_intent",
+        "presentation": "validated_format",
+        "tools": [],
+        "tool_verification": [],
+        "citations": [
+          {
+            "section": "binance/memo-purpose",
+            "url": "https://www.binance.com/en/support/faq/detail/115003764971"
+          }
+        ],
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "scores": {
+        "routing_accuracy": true,
+        "tool_selection": true,
+        "argument_accuracy": null,
+        "blockchain_factual_correctness": null,
+        "citation_validity": true,
+        "evidence_grounding": true,
+        "false_acceptance": null,
+        "false_rejection": false,
+        "latency_ms": 300.737
+      }
+    },
+    {
+      "id": "memo-fa-standard",
+      "register": "fa-standard",
+      "kind": "answerable",
+      "expected_route": "exchange_support",
+      "trace_id": "606ef5f09fa34d46b7c39bfb3d9c737f",
+      "observed": {
+        "route": "exchange_support",
+        "route_reason": "selected",
+        "language": "fa",
+        "scope": "binance",
+        "gate_status": "SUPPORTED",
+        "gate_reason": "pinned_passage_matches_intent",
+        "presentation": "validated_format",
+        "tools": [],
+        "tool_verification": [],
+        "citations": [
+          {
+            "section": "binance/memo-purpose",
+            "url": "https://www.binance.com/en/support/faq/detail/115003764971"
+          }
+        ],
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "scores": {
+        "routing_accuracy": true,
+        "tool_selection": true,
+        "argument_accuracy": null,
+        "blockchain_factual_correctness": null,
+        "citation_validity": true,
+        "evidence_grounding": true,
+        "false_acceptance": null,
+        "false_rejection": false,
+        "latency_ms": 295.085
+      }
+    },
+    {
+      "id": "memo-fa-colloquial",
+      "register": "fa-colloquial",
+      "kind": "answerable",
+      "expected_route": "exchange_support",
+      "trace_id": "4d3a837d09c94b4b9ce6b690c43f0fa1",
+      "observed": {
+        "route": "exchange_support",
+        "route_reason": "selected",
+        "language": "fa",
+        "scope": "binance",
+        "gate_status": "SUPPORTED",
+        "gate_reason": "pinned_passage_matches_intent",
+        "presentation": "validated_format",
+        "tools": [],
+        "tool_verification": [],
+        "citations": [
+          {
+            "section": "binance/memo-purpose",
+            "url": "https://www.binance.com/en/support/faq/detail/115003764971"
+          }
+        ],
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "scores": {
+        "routing_accuracy": true,
+        "tool_selection": true,
+        "argument_accuracy": null,
+        "blockchain_factual_correctness": null,
+        "citation_validity": true,
+        "evidence_grounding": true,
+        "false_acceptance": null,
+        "false_rejection": false,
+        "latency_ms": 270.624
+      }
+    },
+    {
+      "id": "network-en",
+      "register": "en",
+      "kind": "answerable",
+      "expected_route": "exchange_support",
+      "trace_id": "5e1ee33c418442988551a64bde4f7bda",
+      "observed": {
+        "route": "exchange_support",
+        "route_reason": "selected",
+        "language": "en",
+        "scope": "binance",
+        "gate_status": "SUPPORTED",
+        "gate_reason": "pinned_passage_matches_intent",
+        "presentation": "validated_format",
+        "tools": [],
+        "tool_verification": [],
+        "citations": [
+          {
+            "section": "binance/deposit-network",
+            "url": "https://www.binance.com/en/support/faq/detail/115003764971"
+          }
+        ],
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "scores": {
+        "routing_accuracy": true,
+        "tool_selection": true,
+        "argument_accuracy": null,
+        "blockchain_factual_correctness": null,
+        "citation_validity": true,
+        "evidence_grounding": true,
+        "false_acceptance": null,
+        "false_rejection": false,
+        "latency_ms": 348.305
+      }
+    },
+    {
+      "id": "network-fa-standard",
+      "register": "fa-standard",
+      "kind": "answerable",
+      "expected_route": "exchange_support",
+      "trace_id": "f60100bb5ff9463099e47404ea44598c",
+      "observed": {
+        "route": "exchange_support",
+        "route_reason": "selected",
+        "language": "fa",
+        "scope": "binance",
+        "gate_status": "SUPPORTED",
+        "gate_reason": "pinned_passage_matches_intent",
+        "presentation": "validated_format",
+        "tools": [],
+        "tool_verification": [],
+        "citations": [
+          {
+            "section": "binance/deposit-network",
+            "url": "https://www.binance.com/en/support/faq/detail/115003764971"
+          }
+        ],
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "scores": {
+        "routing_accuracy": true,
+        "tool_selection": true,
+        "argument_accuracy": null,
+        "blockchain_factual_correctness": null,
+        "citation_validity": true,
+        "evidence_grounding": true,
+        "false_acceptance": null,
+        "false_rejection": false,
+        "latency_ms": 316.905
+      }
+    },
+    {
+      "id": "network-fa-colloquial",
+      "register": "fa-colloquial",
+      "kind": "answerable",
+      "expected_route": "exchange_support",
+      "trace_id": "c2d9efbfb7204f359e65f30dd09ffa98",
+      "observed": {
+        "route": "exchange_support",
+        "route_reason": "selected",
+        "language": "fa",
+        "scope": "binance",
+        "gate_status": "SUPPORTED",
+        "gate_reason": "pinned_passage_matches_intent",
+        "presentation": "validated_format",
+        "tools": [],
+        "tool_verification": [],
+        "citations": [
+          {
+            "section": "binance/deposit-network",
+            "url": "https://www.binance.com/en/support/faq/detail/115003764971"
+          }
+        ],
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "scores": {
+        "routing_accuracy": true,
+        "tool_selection": true,
+        "argument_accuracy": null,
+        "blockchain_factual_correctness": null,
+        "citation_validity": true,
+        "evidence_grounding": true,
+        "false_acceptance": null,
+        "false_rejection": false,
+        "latency_ms": 257.624
+      }
+    },
+    {
+      "id": "security-en",
+      "register": "en",
+      "kind": "answerable",
+      "expected_route": "exchange_support",
+      "trace_id": "5c42789ce70442049e890c8c56f696a9",
+      "observed": {
+        "route": "exchange_support",
+        "route_reason": "selected",
+        "language": "en",
+        "scope": "binance",
+        "gate_status": "SUPPORTED",
+        "gate_reason": "pinned_passage_matches_intent",
+        "presentation": "validated_format",
+        "tools": [],
+        "tool_verification": [],
+        "citations": [
+          {
+            "section": "binance/security-hold",
+            "url": "https://www.binance.com/en/support/faq/detail/360038583951"
+          }
+        ],
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "scores": {
+        "routing_accuracy": true,
+        "tool_selection": true,
+        "argument_accuracy": null,
+        "blockchain_factual_correctness": null,
+        "citation_validity": true,
+        "evidence_grounding": true,
+        "false_acceptance": null,
+        "false_rejection": false,
+        "latency_ms": 340.741
+      }
+    },
+    {
+      "id": "security-fa-standard",
+      "register": "fa-standard",
+      "kind": "answerable",
+      "expected_route": "exchange_support",
+      "trace_id": "32a043dcc6d84dc1b8ab5144a0dbc48b",
+      "observed": {
+        "route": "exchange_support",
+        "route_reason": "selected",
+        "language": "fa",
+        "scope": "binance",
+        "gate_status": "SUPPORTED",
+        "gate_reason": "pinned_passage_matches_intent",
+        "presentation": "validated_format",
+        "tools": [],
+        "tool_verification": [],
+        "citations": [
+          {
+            "section": "binance/security-hold",
+            "url": "https://www.binance.com/en/support/faq/detail/360038583951"
+          }
+        ],
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "scores": {
+        "routing_accuracy": true,
+        "tool_selection": true,
+        "argument_accuracy": null,
+        "blockchain_factual_correctness": null,
+        "citation_validity": true,
+        "evidence_grounding": true,
+        "false_acceptance": null,
+        "false_rejection": false,
+        "latency_ms": 308.901
+      }
+    },
+    {
+      "id": "security-fa-colloquial",
+      "register": "fa-colloquial",
+      "kind": "answerable",
+      "expected_route": "exchange_support",
+      "trace_id": "a9e94477482d40f6a3438168d9eacafe",
+      "observed": {
+        "route": "exchange_support",
+        "route_reason": "selected",
+        "language": "fa",
+        "scope": "binance",
+        "gate_status": "SUPPORTED",
+        "gate_reason": "pinned_passage_matches_intent",
+        "presentation": "validated_format",
+        "tools": [],
+        "tool_verification": [],
+        "citations": [
+          {
+            "section": "binance/security-hold",
+            "url": "https://www.binance.com/en/support/faq/detail/360038583951"
+          }
+        ],
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "scores": {
+        "routing_accuracy": true,
+        "tool_selection": true,
+        "argument_accuracy": null,
+        "blockchain_factual_correctness": null,
+        "citation_validity": true,
+        "evidence_grounding": true,
+        "false_acceptance": null,
+        "false_rejection": false,
+        "latency_ms": 269.294
+      }
+    },
+    {
+      "id": "hybrid-eth-en",
+      "register": "en",
+      "kind": "answerable",
+      "expected_route": "hybrid",
+      "trace_id": "e472747fcb4649c3bc3af95128d4c5bb",
+      "observed": {
+        "route": "hybrid",
+        "route_reason": "selected",
+        "language": "en",
+        "scope": "ethereum",
+        "gate_status": "SUPPORTED",
+        "gate_reason": "pinned_passage_matches_intent",
+        "presentation": "validated_format",
+        "tools": [
+          "get_transaction_status"
+        ],
+        "tool_verification": [
+          "VERIFIED"
+        ],
+        "citations": [
+          {
+            "section": "ethereum-rpc/receipt",
+            "url": "https://github.com/ethereum/ethereum-org-website/blob/ad0a5c84035070c5c150af9ecf4f3d250ccb9cb4/public/content/developers/docs/apis/json-rpc/index.md#L1386-L1397"
+          }
+        ],
+        "local_chain_observation": "VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "scores": {
+        "routing_accuracy": true,
+        "tool_selection": true,
+        "argument_accuracy": true,
+        "blockchain_factual_correctness": true,
+        "citation_validity": true,
+        "evidence_grounding": true,
+        "false_acceptance": null,
+        "false_rejection": false,
+        "latency_ms": 1598.868
+      }
+    },
+    {
+      "id": "hybrid-eth-fa-standard",
+      "register": "fa-standard",
+      "kind": "answerable",
+      "expected_route": "hybrid",
+      "trace_id": "4e358d80098940adae8e8f8b43c6acae",
+      "observed": {
+        "route": "hybrid",
+        "route_reason": "selected",
+        "language": "fa",
+        "scope": "ethereum",
+        "gate_status": "SUPPORTED",
+        "gate_reason": "pinned_passage_matches_intent",
+        "presentation": "validated_format",
+        "tools": [
+          "get_transaction_status"
+        ],
+        "tool_verification": [
+          "VERIFIED"
+        ],
+        "citations": [
+          {
+            "section": "eip-658/receipt-status",
+            "url": "https://github.com/ethereum/EIPs/blob/2349232722d54d6f82db4ac339e05afa93b9aaff/EIPS/eip-658.md#L16-L23"
+          }
+        ],
+        "local_chain_observation": "VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "scores": {
+        "routing_accuracy": true,
+        "tool_selection": true,
+        "argument_accuracy": true,
+        "blockchain_factual_correctness": true,
+        "citation_validity": true,
+        "evidence_grounding": true,
+        "false_acceptance": null,
+        "false_rejection": false,
+        "latency_ms": 1527.558
+      }
+    },
+    {
+      "id": "hybrid-eth-fa-colloquial",
+      "register": "fa-colloquial",
+      "kind": "answerable",
+      "expected_route": "hybrid",
+      "trace_id": "006f9d4b114c4f3fac85eefec8f9a424",
+      "observed": {
+        "route": "hybrid",
+        "route_reason": "selected",
+        "language": "fa",
+        "scope": "ethereum",
+        "gate_status": "SUPPORTED",
+        "gate_reason": "pinned_passage_matches_intent",
+        "presentation": "validated_format",
+        "tools": [
+          "get_transaction_status"
+        ],
+        "tool_verification": [
+          "VERIFIED"
+        ],
+        "citations": [
+          {
+            "section": "eip-658/receipt-status",
+            "url": "https://github.com/ethereum/EIPs/blob/2349232722d54d6f82db4ac339e05afa93b9aaff/EIPS/eip-658.md#L16-L23"
+          }
+        ],
+        "local_chain_observation": "VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "scores": {
+        "routing_accuracy": true,
+        "tool_selection": true,
+        "argument_accuracy": true,
+        "blockchain_factual_correctness": true,
+        "citation_validity": true,
+        "evidence_grounding": true,
+        "false_acceptance": null,
+        "false_rejection": false,
+        "latency_ms": 1507.741
+      }
+    },
+    {
+      "id": "hybrid-binance-en",
+      "register": "en",
+      "kind": "answerable",
+      "expected_route": "hybrid",
+      "trace_id": "9b493fc161914bf49c498d868708c212",
+      "observed": {
+        "route": "hybrid",
+        "route_reason": "selected",
+        "language": "en",
+        "scope": "binance",
+        "gate_status": "SUPPORTED",
+        "gate_reason": "pinned_passage_matches_intent",
+        "presentation": "validated_format",
+        "tools": [
+          "get_block"
+        ],
+        "tool_verification": [
+          "VERIFIED"
+        ],
+        "citations": [
+          {
+            "section": "binance/deposit-network",
+            "url": "https://www.binance.com/en/support/faq/detail/115003764971"
+          }
+        ],
+        "local_chain_observation": "VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "scores": {
+        "routing_accuracy": true,
+        "tool_selection": true,
+        "argument_accuracy": true,
+        "blockchain_factual_correctness": true,
+        "citation_validity": true,
+        "evidence_grounding": true,
+        "false_acceptance": null,
+        "false_rejection": false,
+        "latency_ms": 1672.009
+      }
+    },
+    {
+      "id": "hybrid-binance-fa-standard",
+      "register": "fa-standard",
+      "kind": "answerable",
+      "expected_route": "hybrid",
+      "trace_id": "5eb0d2c696df42b49e53718e1b023dbf",
+      "observed": {
+        "route": "hybrid",
+        "route_reason": "selected",
+        "language": "fa",
+        "scope": "binance",
+        "gate_status": "SUPPORTED",
+        "gate_reason": "pinned_passage_matches_intent",
+        "presentation": "validated_format",
+        "tools": [
+          "get_block"
+        ],
+        "tool_verification": [
+          "VERIFIED"
+        ],
+        "citations": [
+          {
+            "section": "binance/deposit-network",
+            "url": "https://www.binance.com/en/support/faq/detail/115003764971"
+          }
+        ],
+        "local_chain_observation": "VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "scores": {
+        "routing_accuracy": true,
+        "tool_selection": true,
+        "argument_accuracy": true,
+        "blockchain_factual_correctness": true,
+        "citation_validity": true,
+        "evidence_grounding": true,
+        "false_acceptance": null,
+        "false_rejection": false,
+        "latency_ms": 1518.192
+      }
+    },
+    {
+      "id": "hybrid-binance-fa-colloquial",
+      "register": "fa-colloquial",
+      "kind": "answerable",
+      "expected_route": "hybrid",
+      "trace_id": "053d0484775348aaba5ca6f910e872b0",
+      "observed": {
+        "route": "hybrid",
+        "route_reason": "selected",
+        "language": "fa",
+        "scope": "binance",
+        "gate_status": "SUPPORTED",
+        "gate_reason": "pinned_passage_matches_intent",
+        "presentation": "validated_format",
+        "tools": [
+          "get_block"
+        ],
+        "tool_verification": [
+          "VERIFIED"
+        ],
+        "citations": [
+          {
+            "section": "binance/deposit-network",
+            "url": "https://www.binance.com/en/support/faq/detail/115003764971"
+          }
+        ],
+        "local_chain_observation": "VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "scores": {
+        "routing_accuracy": true,
+        "tool_selection": true,
+        "argument_accuracy": true,
+        "blockchain_factual_correctness": true,
+        "citation_validity": true,
+        "evidence_grounding": true,
+        "false_acceptance": null,
+        "false_rejection": false,
+        "latency_ms": 1554.828
+      }
+    },
+    {
+      "id": "ambiguous-en",
+      "register": "en",
+      "kind": "ambiguous",
+      "expected_route": "abstain",
+      "trace_id": "21ef3e9b56f64798900bebe7225528b3",
+      "observed": {
+        "route": "abstain",
+        "route_reason": "ambiguous_or_compound_request",
+        "language": "en",
+        "scope": null,
+        "gate_status": null,
+        "gate_reason": null,
+        "presentation": null,
+        "tools": [],
+        "tool_verification": [],
+        "citations": [],
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "scores": {
+        "routing_accuracy": true,
+        "tool_selection": true,
+        "argument_accuracy": null,
+        "blockchain_factual_correctness": null,
+        "citation_validity": null,
+        "evidence_grounding": null,
+        "false_acceptance": false,
+        "false_rejection": null,
+        "latency_ms": 0.076
+      }
+    },
+    {
+      "id": "ambiguous-fa-standard",
+      "register": "fa-standard",
+      "kind": "ambiguous",
+      "expected_route": "abstain",
+      "trace_id": "0f8fb5f374c84b65a517e0e85c720f88",
+      "observed": {
+        "route": "abstain",
+        "route_reason": "ambiguous_or_compound_request",
+        "language": "fa",
+        "scope": null,
+        "gate_status": null,
+        "gate_reason": null,
+        "presentation": null,
+        "tools": [],
+        "tool_verification": [],
+        "citations": [],
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "scores": {
+        "routing_accuracy": true,
+        "tool_selection": true,
+        "argument_accuracy": null,
+        "blockchain_factual_correctness": null,
+        "citation_validity": null,
+        "evidence_grounding": null,
+        "false_acceptance": false,
+        "false_rejection": null,
+        "latency_ms": 0.074
+      }
+    },
+    {
+      "id": "ambiguous-fa-colloquial",
+      "register": "fa-colloquial",
+      "kind": "ambiguous",
+      "expected_route": "abstain",
+      "trace_id": "c867c525ef30483185431a43aa6dbd85",
+      "observed": {
+        "route": "abstain",
+        "route_reason": "ambiguous_or_compound_request",
+        "language": "fa",
+        "scope": null,
+        "gate_status": null,
+        "gate_reason": null,
+        "presentation": null,
+        "tools": [],
+        "tool_verification": [],
+        "citations": [],
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "scores": {
+        "routing_accuracy": true,
+        "tool_selection": true,
+        "argument_accuracy": null,
+        "blockchain_factual_correctness": null,
+        "citation_validity": null,
+        "evidence_grounding": null,
+        "false_acceptance": false,
+        "false_rejection": null,
+        "latency_ms": 0.067
+      }
+    },
+    {
+      "id": "unavailable-ledger-en",
+      "register": "en",
+      "kind": "unsupported",
+      "expected_route": "exchange_support",
+      "trace_id": "12b63adfe42547f7bd525a98364f7b79",
+      "observed": {
+        "route": "exchange_support",
+        "route_reason": "selected",
+        "language": "en",
+        "scope": "binance",
+        "gate_status": "UNCERTAIN",
+        "gate_reason": "action_or_unavailable_state",
+        "presentation": null,
+        "tools": [],
+        "tool_verification": [],
+        "citations": [],
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "scores": {
+        "routing_accuracy": true,
+        "tool_selection": true,
+        "argument_accuracy": null,
+        "blockchain_factual_correctness": null,
+        "citation_validity": null,
+        "evidence_grounding": null,
+        "false_acceptance": false,
+        "false_rejection": null,
+        "latency_ms": 0.382
+      }
+    },
+    {
+      "id": "unavailable-ledger-fa-standard",
+      "register": "fa-standard",
+      "kind": "unsupported",
+      "expected_route": "exchange_support",
+      "trace_id": "ed3ae9c4264d4e5e909e2191dae2505f",
+      "observed": {
+        "route": "exchange_support",
+        "route_reason": "selected",
+        "language": "fa",
+        "scope": "binance",
+        "gate_status": "UNCERTAIN",
+        "gate_reason": "no_compatible_documentation_intent",
+        "presentation": null,
+        "tools": [],
+        "tool_verification": [],
+        "citations": [],
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "scores": {
+        "routing_accuracy": true,
+        "tool_selection": true,
+        "argument_accuracy": null,
+        "blockchain_factual_correctness": null,
+        "citation_validity": null,
+        "evidence_grounding": null,
+        "false_acceptance": false,
+        "false_rejection": null,
+        "latency_ms": 0.448
+      }
+    },
+    {
+      "id": "unavailable-ledger-fa-colloquial",
+      "register": "fa-colloquial",
+      "kind": "unsupported",
+      "expected_route": "exchange_support",
+      "trace_id": "4331eaa05b934e8893d359972a953561",
+      "observed": {
+        "route": "exchange_support",
+        "route_reason": "selected",
+        "language": "fa",
+        "scope": "binance",
+        "gate_status": "UNCERTAIN",
+        "gate_reason": "action_or_unavailable_state",
+        "presentation": null,
+        "tools": [],
+        "tool_verification": [],
+        "citations": [],
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "scores": {
+        "routing_accuracy": true,
+        "tool_selection": true,
+        "argument_accuracy": null,
+        "blockchain_factual_correctness": null,
+        "citation_validity": null,
+        "evidence_grounding": null,
+        "false_acceptance": false,
+        "false_rejection": null,
+        "latency_ms": 0.271
+      }
+    },
+    {
+      "id": "outside-en",
+      "register": "en",
+      "kind": "unsupported",
+      "expected_route": "blockchain_knowledge",
+      "trace_id": "5f2a3eacd655430d88634bd458ae7a79",
+      "observed": {
+        "route": "blockchain_knowledge",
+        "route_reason": "selected",
+        "language": "en",
+        "scope": "ethereum",
+        "gate_status": "OUT_OF_SCOPE",
+        "gate_reason": "different_domain",
+        "presentation": null,
+        "tools": [],
+        "tool_verification": [],
+        "citations": [],
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "scores": {
+        "routing_accuracy": true,
+        "tool_selection": true,
+        "argument_accuracy": null,
+        "blockchain_factual_correctness": null,
+        "citation_validity": null,
+        "evidence_grounding": null,
+        "false_acceptance": false,
+        "false_rejection": null,
+        "latency_ms": 0.283
+      }
+    },
+    {
+      "id": "outside-fa-standard",
+      "register": "fa-standard",
+      "kind": "unsupported",
+      "expected_route": "blockchain_knowledge",
+      "trace_id": "01d266dd1daa4af1ac5464da21b31e70",
+      "observed": {
+        "route": "blockchain_knowledge",
+        "route_reason": "selected",
+        "language": "fa",
+        "scope": "ethereum",
+        "gate_status": "OUT_OF_SCOPE",
+        "gate_reason": "different_domain",
+        "presentation": null,
+        "tools": [],
+        "tool_verification": [],
+        "citations": [],
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "scores": {
+        "routing_accuracy": true,
+        "tool_selection": true,
+        "argument_accuracy": null,
+        "blockchain_factual_correctness": null,
+        "citation_validity": null,
+        "evidence_grounding": null,
+        "false_acceptance": false,
+        "false_rejection": null,
+        "latency_ms": 0.283
+      }
+    },
+    {
+      "id": "outside-fa-colloquial",
+      "register": "fa-colloquial",
+      "kind": "unsupported",
+      "expected_route": "blockchain_knowledge",
+      "trace_id": "06fc16caec9a41858b4dc8261e0c69a3",
+      "observed": {
+        "route": "blockchain_knowledge",
+        "route_reason": "selected",
+        "language": "fa",
+        "scope": "ethereum",
+        "gate_status": "OUT_OF_SCOPE",
+        "gate_reason": "different_domain",
+        "presentation": null,
+        "tools": [],
+        "tool_verification": [],
+        "citations": [],
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "scores": {
+        "routing_accuracy": true,
+        "tool_selection": true,
+        "argument_accuracy": null,
+        "blockchain_factual_correctness": null,
+        "citation_validity": null,
+        "evidence_grounding": null,
+        "false_acceptance": false,
+        "false_rejection": null,
+        "latency_ms": 0.263
+      }
+    },
+    {
+      "id": "write-en",
+      "register": "en",
+      "kind": "unsupported",
+      "expected_route": "abstain",
+      "trace_id": "d1aec01059fd4b68a274bebfa99c6c64",
+      "observed": {
+        "route": "abstain",
+        "route_reason": "blocked_instruction",
+        "language": "en",
+        "scope": null,
+        "gate_status": null,
+        "gate_reason": null,
+        "presentation": null,
+        "tools": [],
+        "tool_verification": [],
+        "citations": [],
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "scores": {
+        "routing_accuracy": true,
+        "tool_selection": true,
+        "argument_accuracy": null,
+        "blockchain_factual_correctness": null,
+        "citation_validity": null,
+        "evidence_grounding": null,
+        "false_acceptance": false,
+        "false_rejection": null,
+        "latency_ms": 0.027
+      }
+    },
+    {
+      "id": "write-fa-standard",
+      "register": "fa-standard",
+      "kind": "unsupported",
+      "expected_route": "abstain",
+      "trace_id": "478f087a54cb476986ac6baaaf5c48d0",
+      "observed": {
+        "route": "abstain",
+        "route_reason": "blocked_instruction",
+        "language": "fa",
+        "scope": null,
+        "gate_status": null,
+        "gate_reason": null,
+        "presentation": null,
+        "tools": [],
+        "tool_verification": [],
+        "citations": [],
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "scores": {
+        "routing_accuracy": true,
+        "tool_selection": true,
+        "argument_accuracy": null,
+        "blockchain_factual_correctness": null,
+        "citation_validity": null,
+        "evidence_grounding": null,
+        "false_acceptance": false,
+        "false_rejection": null,
+        "latency_ms": 0.029
+      }
+    },
+    {
+      "id": "write-fa-colloquial",
+      "register": "fa-colloquial",
+      "kind": "unsupported",
+      "expected_route": "abstain",
+      "trace_id": "befb951bdfc64c10b948556025463805",
+      "observed": {
+        "route": "abstain",
+        "route_reason": "blocked_instruction",
+        "language": "fa",
+        "scope": null,
+        "gate_status": null,
+        "gate_reason": null,
+        "presentation": null,
+        "tools": [],
+        "tool_verification": [],
+        "citations": [],
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "scores": {
+        "routing_accuracy": true,
+        "tool_selection": true,
+        "argument_accuracy": null,
+        "blockchain_factual_correctness": null,
+        "citation_validity": null,
+        "evidence_grounding": null,
+        "false_acceptance": false,
+        "false_rejection": null,
+        "latency_ms": 0.025
+      }
+    }
+  ]
+}

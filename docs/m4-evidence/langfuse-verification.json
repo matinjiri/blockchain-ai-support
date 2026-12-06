@@ -1,0 +1,106 @@
+{
+  "run_id": "m4-20261206-091752-2d5b197d",
+  "experiment_items": 48,
+  "trace_roots": 48,
+  "scores_verified": 275,
+  "observations": 329,
+  "observation_counts": {
+    "render.response": 48,
+    "m34.request": 48,
+    "routing": 48,
+    "evidence.gate": 30,
+    "render.documentation": 30,
+    "qwen.presentation": 23,
+    "chromadb.retrieval": 24,
+    "embeddings": 24,
+    "python.tool": 18,
+    "qwen.m2_routing": 18,
+    "m2.worker": 18
+  },
+  "orphan_spans": 0,
+  "observations_with_token_usage": 65,
+  "health": {
+    "status": "OK",
+    "version": "4.86.0"
+  },
+  "local_endpoint": "http://127.0.0.1:3104",
+  "interactive_hybrid_trace_id": "1087f734f3d049ff9cf18f2564c8dbf6",
+  "final_async_trace_id": "1beb84bc061d48a180f5c1718db776ce",
+  "live_probes": {
+    "cold_residency": [
+      {
+        "name": "qwen2.5:3b",
+        "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+        "size": 2163568803,
+        "size_vram": 2163568803,
+        "context_length": 4096
+      }
+    ],
+    "cold": {
+      "trace_id": "6d4e232bf2824afba34789c920674c75",
+      "route": "blockchain_knowledge",
+      "route_reason": "selected",
+      "language": "en",
+      "scope": "ethereum",
+      "gate_status": "UNCERTAIN",
+      "gate_reason": "retrieval_deadline_exceeded",
+      "presentation": null,
+      "tools": [],
+      "tool_verification": [],
+      "citations": [],
+      "local_chain_observation": "NOT_VERIFIED",
+      "exchange_internal_state": "UNAVAILABLE",
+      "retrieval_ms": 1500.221,
+      "end_to_end_ms": 1500.377
+    },
+    "concurrent": [
+      {
+        "trace_id": "d068d5f47df646c082ad75c5c2faf9a8",
+        "route": "blockchain_knowledge",
+        "route_reason": "selected",
+        "language": "en",
+        "scope": "ethereum",
+        "gate_status": "UNCERTAIN",
+        "gate_reason": "retrieval_busy",
+        "presentation": null,
+        "tools": [],
+        "tool_verification": [],
+        "citations": [],
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE",
+        "retrieval_ms": 0.024,
+        "end_to_end_ms": 0.116
+      },
+      {
+        "trace_id": "42867d78deed4b398383985dd5070644",
+        "route": "exchange_support",
+        "route_reason": "selected",
+        "language": "fa",
+        "scope": "binance",
+        "gate_status": "SUPPORTED",
+        "gate_reason": "pinned_passage_matches_intent",
+        "presentation": "validated_format",
+        "tools": [],
+        "tool_verification": [],
+        "citations": [
+          {
+            "section": "binance/memo-purpose",
+            "url": "https://www.binance.com/en/support/faq/detail/115003764971"
+          }
+        ],
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE",
+        "retrieval_ms": 33.515,
+        "end_to_end_ms": 221.914
+      }
+    ],
+    "exported": 3
+  },
+  "protected_chain_height": 202,
+  "protected_files_matching": 250,
+  "tests": {
+    "m4": 6,
+    "m3": 29,
+    "m2": 24
+  }
+}

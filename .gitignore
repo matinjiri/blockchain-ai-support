@@ -40,3 +40,4 @@ output/m1-remediation/workspace/
 hardhat.log
 hardhat-error.log
 /.m3/
+/.m4/

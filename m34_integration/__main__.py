@@ -38,12 +38,15 @@ def application(root, m2_python, trace_file):
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--experimental-rag", action="store_true", help="Enable the experimental M3.4 path")
+    parser.add_argument("--langfuse", action="store_true", help="Export privacy-filtered local M4 traces")
     parser.add_argument("--json", action="store_true", help="Include routing and evidence for each response")
     parser.add_argument("--root", type=Path, default=PROJECT / ".m3", help="Existing pinned M3 workspace")
     parser.add_argument("--m2-python", type=Path, default=DEFAULT_PYTHON)
     parser.add_argument("--trace-file", type=Path, help="Local JSONL trace destination")
     parser.add_argument("question", nargs="?")
     args = parser.parse_args(argv)
+    if args.langfuse and not args.experimental_rag:
+        parser.error("--langfuse requires --experimental-rag")
     m2_python = args.m2_python.resolve()
     if not args.experimental_rag:
         command = [str(m2_python), "-B", "-X", "utf8", "-m", "m2_agent"]
@@ -54,6 +57,17 @@ def main(argv=None):
         return subprocess.run(command, cwd=PROJECT, check=False).returncode
 
     agent = application(args.root, m2_python, args.trace_file or args.root / "m34" / "trace.jsonl")
+    exporter = None
+    if args.langfuse:
+        from m4.instrument import instrument
+        from m4.langfuse import Langfuse
+        from m4.telemetry import Exporter
+
+        try:
+            exporter = Exporter(Langfuse())
+        except (OSError, KeyError, ValueError):
+            print("Local Langfuse configuration unavailable.", file=sys.stderr)
+        agent = instrument(agent, m2_python, exporter)
 
     def respond(question):
         result = agent.ask(question)
@@ -61,19 +75,25 @@ def main(argv=None):
         if result.get("trace_error"):
             print("The local M3.4 trace could not be written.", file=sys.stderr)
 
-    if args.question is not None:
-        respond(args.question)
+    try:
+        if args.question is not None:
+            respond(args.question)
+            return 0
+        while True:
+            try:
+                question = input("> ").strip()
+            except (EOFError, KeyboardInterrupt):
+                break
+            if question.casefold() in {"/quit", "/exit"}:
+                break
+            if question:
+                respond(question)
         return 0
-    while True:
-        try:
-            question = input("> ").strip()
-        except (EOFError, KeyboardInterrupt):
-            break
-        if question.casefold() in {"/quit", "/exit"}:
-            break
-        if question:
-            respond(question)
-    return 0
+    finally:
+        if exporter is not None:
+            exporter.close()
+            if exporter.failed or exporter.dropped:
+                print(f"Langfuse traces failed or dropped: {exporter.failed + exporter.dropped}", file=sys.stderr)
 
 
 if __name__ == "__main__":

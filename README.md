@@ -84,3 +84,7 @@ Use the existing M3 environment and the explicit feature flag from the project r
 ```
 
 The [experiment runbook](docs/M34_EXPERIMENT.md) covers both collections, hybrid requests, the original M2 fallback, and the remaining production readiness criteria.
+
+## M4 local evaluation and observability
+
+The [M4 runbook](docs/M4_EVALUATION_OBSERVABILITY.md) covers the loopback Docker deployment, opt-in Langfuse tracing, the deterministic bilingual evaluation, and verified dashboard evidence.
