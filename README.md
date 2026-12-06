@@ -96,3 +96,7 @@ The [M5 runbook and browser evidence](docs/M5_PRODUCT_INTERFACE.md) cover the bi
 ## Migration checkpoint
 
 Use the [Windows migration and restoration guide](docs/MIGRATION.md) to move the local runtime and verify the restored evidence. The [Agent redesign plan](docs/AGENT_REDESIGN_PLAN.md) records the proposed follow-up for review after migration.
+
+## Experimental Agent
+
+M6.1 adds a reversible local experiment alongside M5. The legacy agent remains the default. See the [M6.1 architecture, switch, and verification evidence](docs/M61_AGENT_EXPERIMENT.md). Production remains NO-GO pending product testing and independent human review.

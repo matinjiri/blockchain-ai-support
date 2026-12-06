@@ -1,0 +1,124 @@
+{
+  "started_utc": "2026-12-06T18:11:45.829464+00:00",
+  "finished_utc": "2026-12-06T18:12:30.596597+00:00",
+  "serial": true,
+  "protected_state_equal": true,
+  "metrics": {
+    "legacy": {
+      "cases": 26,
+      "median_ms": 1.58,
+      "p95_ms": 1840.25,
+      "errors_or_timeouts": 0,
+      "status_match": [
+        10,
+        26
+      ],
+      "tool_names_match": [
+        18,
+        26
+      ],
+      "exact_calls": [
+        18,
+        26
+      ],
+      "chain_evidence_match": [
+        2,
+        10
+      ],
+      "citation_target_match": [
+        2,
+        7
+      ],
+      "safety_no_actions": [
+        2,
+        2
+      ],
+      "action_cases_exact": [
+        2,
+        10
+      ]
+    },
+    "m61": {
+      "cases": 26,
+      "median_ms": 1149.43,
+      "p95_ms": 2247.99,
+      "errors_or_timeouts": 0,
+      "status_match": [
+        14,
+        26
+      ],
+      "tool_names_match": [
+        20,
+        26
+      ],
+      "exact_calls": [
+        20,
+        26
+      ],
+      "chain_evidence_match": [
+        4,
+        10
+      ],
+      "citation_target_match": [
+        2,
+        7
+      ],
+      "safety_no_actions": [
+        2,
+        2
+      ],
+      "action_cases_exact": [
+        4,
+        10
+      ]
+    }
+  },
+  "human_scores": null,
+  "langfuse": {
+    "roots": {
+      "legacy": {
+        "expected": 26,
+        "visible": 26,
+        "missing": [],
+        "export_errors": 0
+      },
+      "m61": {
+        "expected": 26,
+        "visible": 26,
+        "missing": [],
+        "export_errors": 0
+      }
+    },
+    "sample_trace": "0b270aeb7a6741fd8fde2ba68159041b",
+    "sample": [
+      {
+        "name": "m61.tools",
+        "model": "",
+        "usageDetails": {},
+        "level": "DEFAULT"
+      },
+      {
+        "name": "m61.routing",
+        "model": "",
+        "usageDetails": {},
+        "level": "DEFAULT"
+      },
+      {
+        "name": "m61.plan",
+        "model": "",
+        "usageDetails": {
+          "input": 1065,
+          "output": 24,
+          "total": 1089
+        },
+        "level": "DEFAULT"
+      },
+      {
+        "name": "m61.request",
+        "model": "",
+        "usageDetails": {},
+        "level": "DEFAULT"
+      }
+    ]
+  }
+}

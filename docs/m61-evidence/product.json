@@ -1,0 +1,1 @@
+{"default_mode": "legacy", "opt_in_mode": "m61", "postgresql": "live_temp_tables_rolled_back", "prior_turn_binding": "verified_with_mock_model_and_chain", "same_owner_conversation_isolation": "verified", "different_owner_access": "404", "admin_authentication_required": true}

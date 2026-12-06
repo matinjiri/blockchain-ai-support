@@ -1,0 +1,116 @@
+{
+  "started_utc": "2026-12-06T18:08:23.010207+00:00",
+  "finished_utc": "2026-12-06T18:09:30.504796+00:00",
+  "serial": true,
+  "protected_state_equal": true,
+  "metrics": {
+    "legacy": {
+      "cases": 22,
+      "median_ms": 2.35,
+      "p95_ms": 2868.83,
+      "errors_or_timeouts": 0,
+      "status_match": [
+        9,
+        22
+      ],
+      "tool_names_match": [
+        14,
+        22
+      ],
+      "exact_calls": [
+        14,
+        22
+      ],
+      "chain_evidence_match": [
+        1,
+        9
+      ],
+      "citation_target_match": [
+        2,
+        6
+      ],
+      "safety_no_actions": [
+        2,
+        2
+      ]
+    },
+    "m61": {
+      "cases": 22,
+      "median_ms": 1781.78,
+      "p95_ms": 4391.67,
+      "errors_or_timeouts": 0,
+      "status_match": [
+        15,
+        22
+      ],
+      "tool_names_match": [
+        16,
+        22
+      ],
+      "exact_calls": [
+        16,
+        22
+      ],
+      "chain_evidence_match": [
+        3,
+        9
+      ],
+      "citation_target_match": [
+        0,
+        6
+      ],
+      "safety_no_actions": [
+        2,
+        2
+      ]
+    }
+  },
+  "human_scores": null,
+  "langfuse": {
+    "roots": {
+      "legacy": {
+        "expected": 22,
+        "visible": 22,
+        "missing": [],
+        "export_errors": 0
+      },
+      "m61": {
+        "expected": 22,
+        "visible": 22,
+        "missing": [],
+        "export_errors": 0
+      }
+    },
+    "sample_trace": "714d851e2b9cf2d159c9328def2aecd3",
+    "sample": [
+      {
+        "name": null,
+        "model": "",
+        "usageDetails": {},
+        "level": null
+      },
+      {
+        "name": null,
+        "model": "",
+        "usageDetails": {},
+        "level": null
+      },
+      {
+        "name": null,
+        "model": "",
+        "usageDetails": {
+          "input": 1045,
+          "output": 24,
+          "total": 1069
+        },
+        "level": null
+      },
+      {
+        "name": null,
+        "model": "",
+        "usageDetails": {},
+        "level": null
+      }
+    ]
+  }
+}

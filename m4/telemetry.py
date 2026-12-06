@@ -35,14 +35,14 @@ class Capture:
     def now(self):
         return self.clock_origin + perf_counter_ns()
 
-    def bundle(self, trace_id, *, stop=None):
+    def bundle(self, trace_id, *, stop=None, environment=ENVIRONMENT, trace_name="m34.request"):
         end = self.now() if stop is None else stop
         with self.lock:
             rows = [
                 {**row, "metadata": dict(row["metadata"])}
                 for row in self.spans if row["started"] <= end
             ]
-        common = {"langfuse.environment": ENVIRONMENT, "langfuse.trace.name": "m34.request"}
+        common = {"langfuse.environment": environment, "langfuse.trace.name": trace_name}
         spans = []
         for row in rows:
             metadata = row["metadata"]

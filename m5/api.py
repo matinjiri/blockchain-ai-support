@@ -13,13 +13,13 @@ from fastapi.responses import JSONResponse
 import psycopg
 from pydantic import BaseModel, Field, model_validator
 
-from .config import API, WEB, settings
+from .config import API, WEB, agent_mode, settings
 from .services import AgentService, AUTOMATION, annotate, health, trace_rows
 from .store import Store
 
 ENV = settings()
 store = Store(ENV["M5_DATABASE_PASSWORD"])
-agent = AgentService(store)
+agent = AgentService(store, mode=agent_mode(ENV))
 review_lock = Lock()
 
 
@@ -135,7 +135,7 @@ def send(conversation: UUID, body: TurnInput, owner_id=Depends(owner)):
     if not row:
         raise HTTPException(404, "Conversation or matching message not found")
     if new:
-        agent.start(body.id, question)
+        agent.start(body.id, question, conversation=conversation, owner=owner_id)
     return row
 
 
@@ -187,9 +187,10 @@ TraceId = Annotated[str, Field(pattern=r"^[a-f0-9]{32}$")]
 
 
 @app.get("/api/admin/traces", dependencies=[Depends(admin)])
-def traces(cursor: Annotated[str | None, Query(max_length=2048)] = None):
+def traces(cursor: Annotated[str | None, Query(max_length=2048)] = None,
+           source: Literal["legacy", "m61"] | None = None):
     try:
-        return trace_rows(cursor=cursor)
+        return trace_rows(cursor=cursor, mode=source or agent.mode)
     except (OSError, KeyError, ValueError, RuntimeError):
         raise HTTPException(503, "Local Langfuse is unavailable") from None
 

@@ -105,6 +105,21 @@ class Store:
                     "select * from turns where conversation_id=%s order by created_at,id", (id_,)).fetchall()
             return record
 
+    def history(self, conversation, owner, turn):
+        with self.query() as conn:
+            rows = conn.execute("""
+                select left(prior.question, 520) as question,
+                       case when prior.status in ('answered','partial','clarification')
+                            then left(prior.answer, 420) end as answer
+                from conversations c
+                join turns target_turn on target_turn.conversation_id=c.id and target_turn.id=%s
+                join turns prior on prior.conversation_id=c.id
+                where c.id=%s and c.owner=%s and prior.status<>'pending'
+                  and (prior.created_at,prior.id)<(target_turn.created_at,target_turn.id)
+                order by prior.created_at desc,prior.id desc limit 6
+            """, (turn, conversation, owner)).fetchall()
+        return list(reversed(rows))
+
     def create_turn(self, conversation, owner, turn, question, locale):
         with self.query() as conn:
             owned = conn.execute("select id from conversations where id=%s and owner=%s for update",

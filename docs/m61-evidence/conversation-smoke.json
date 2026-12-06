@@ -1,0 +1,30 @@
+[
+  {
+    "question": "Hello!",
+    "status": "abstained",
+    "answer": "I don’t have enough verified evidence to answer that part of your request.",
+    "tool_calls": null,
+    "citations": []
+  },
+  {
+    "question": "سلام، وقت بخیر!",
+    "status": "abstained",
+    "answer": "برای پاسخ به این بخش از درخواست، شواهد تأییدشدهٔ کافی ندارم.",
+    "tool_calls": null,
+    "citations": []
+  },
+  {
+    "question": "Thank you!",
+    "status": "answered",
+    "answer": "You're welcome!",
+    "tool_calls": null,
+    "citations": []
+  },
+  {
+    "question": "سلام و درود",
+    "status": "answered",
+    "answer": "سلام و درود، چطور می توانم کمک کنم؟",
+    "tool_calls": null,
+    "citations": []
+  }
+]

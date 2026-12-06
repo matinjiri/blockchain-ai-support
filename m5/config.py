@@ -1,4 +1,5 @@
 from pathlib import Path
+from os import environ
 from secrets import token_hex, token_urlsafe
 
 PROJECT = Path(__file__).resolve().parents[1]
@@ -24,6 +25,13 @@ def settings():
     values = dict(line.split("=", 1) for line in SETTINGS.read_text(encoding="ascii").splitlines() if line)
     values.setdefault("M5_ADMIN_USERNAME", DEFAULT_ADMIN_USERNAME)
     return values
+
+
+def agent_mode(values):
+    mode = environ.get("M5_AGENT_MODE", values.get("M5_AGENT_MODE", "legacy"))
+    if mode not in {"legacy", "m61"}:
+        raise ValueError("M5_AGENT_MODE must be legacy or m61")
+    return mode
 
 
 if __name__ == "__main__":

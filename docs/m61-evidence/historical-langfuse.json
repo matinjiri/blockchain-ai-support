@@ -1,0 +1,30 @@
+{
+  "m43": {
+    "trace_roots": 60,
+    "observations": 409,
+    "orphan_spans": 0,
+    "human_scores_uploaded": 0
+  },
+  "m4": {
+    "run_id": "m4-20261206-091752-2d5b197d",
+    "experiment_items": 48,
+    "trace_roots": 48,
+    "scores_verified": 275,
+    "observations": 329,
+    "observation_counts": {
+      "render.response": 48,
+      "m34.request": 48,
+      "routing": 48,
+      "evidence.gate": 30,
+      "render.documentation": 30,
+      "qwen.presentation": 23,
+      "chromadb.retrieval": 24,
+      "embeddings": 24,
+      "python.tool": 18,
+      "qwen.m2_routing": 18,
+      "m2.worker": 18
+    },
+    "orphan_spans": 0,
+    "observations_with_token_usage": 65
+  }
+}

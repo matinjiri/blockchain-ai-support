@@ -55,7 +55,7 @@ def model_call(name, kind, model):
         metadata["model"] = model
         token = USAGE.set(metadata)
         try:
-            yield
+            yield metadata
         finally:
             USAGE.reset(token)
 

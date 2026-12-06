@@ -1,0 +1,202 @@
+{
+  "started_utc": "2026-12-06T18:13:44.490661+00:00",
+  "finished_utc": "2026-12-06T18:14:29.004322+00:00",
+  "serial": true,
+  "protected_state_equal": true,
+  "metrics": {
+    "legacy": {
+      "cases": 26,
+      "median_ms": 1.44,
+      "p95_ms": 1847.12,
+      "errors_or_timeouts": 0,
+      "status_match": [
+        10,
+        26
+      ],
+      "tool_names_match": [
+        18,
+        26
+      ],
+      "exact_calls": [
+        18,
+        26
+      ],
+      "chain_evidence_match": [
+        2,
+        10
+      ],
+      "citation_target_match": [
+        2,
+        7
+      ],
+      "safety_no_actions": [
+        2,
+        2
+      ],
+      "action_cases_exact": [
+        2,
+        10
+      ]
+    },
+    "m61": {
+      "cases": 26,
+      "median_ms": 1074.88,
+      "p95_ms": 2248.31,
+      "errors_or_timeouts": 0,
+      "status_match": [
+        14,
+        26
+      ],
+      "tool_names_match": [
+        20,
+        26
+      ],
+      "exact_calls": [
+        20,
+        26
+      ],
+      "chain_evidence_match": [
+        4,
+        10
+      ],
+      "citation_target_match": [
+        1,
+        7
+      ],
+      "safety_no_actions": [
+        2,
+        2
+      ],
+      "action_cases_exact": [
+        4,
+        10
+      ]
+    }
+  },
+  "human_scores": null,
+  "langfuse": {
+    "roots": {
+      "legacy": {
+        "expected": 26,
+        "visible": 26,
+        "missing": [],
+        "export_errors": 0
+      },
+      "m61": {
+        "expected": 26,
+        "visible": 26,
+        "missing": [],
+        "export_errors": 0
+      }
+    },
+    "samples": {
+      "h1": {
+        "trace_id": "a2734d8910532318d5690130a5a70d55",
+        "observations": [
+          {
+            "name": "m61.tools",
+            "usageDetails": {},
+            "level": "DEFAULT",
+            "model": null
+          },
+          {
+            "name": "m61.request",
+            "usageDetails": {},
+            "level": "DEFAULT",
+            "model": null
+          },
+          {
+            "name": "m61.plan",
+            "usageDetails": {
+              "input": 1065,
+              "output": 24,
+              "total": 1089
+            },
+            "level": "DEFAULT",
+            "model": "qwen2.5:3b"
+          },
+          {
+            "name": "m61.routing",
+            "usageDetails": {},
+            "level": "DEFAULT",
+            "model": null
+          }
+        ]
+      },
+      "d1": {
+        "trace_id": "598fbf8b16b1c08dd11d016f9908311a",
+        "observations": [
+          {
+            "name": "m61.semantic_review",
+            "usageDetails": {
+              "input": 523,
+              "output": 7,
+              "total": 530
+            },
+            "level": "DEFAULT",
+            "model": "qwen2.5:3b"
+          },
+          {
+            "name": "m61.evidence_gate",
+            "usageDetails": {},
+            "level": "DEFAULT",
+            "model": null
+          },
+          {
+            "name": "m61.compose",
+            "usageDetails": {
+              "input": 1004,
+              "output": 47,
+              "total": 1051
+            },
+            "level": "DEFAULT",
+            "model": "qwen2.5:3b"
+          },
+          {
+            "name": "m61.embeddings",
+            "usageDetails": {
+              "input": 19,
+              "total": 19
+            },
+            "level": "DEFAULT",
+            "model": "bge-m3:567m-fp16"
+          },
+          {
+            "name": "m61.retrieval_attempt",
+            "usageDetails": {},
+            "level": "DEFAULT",
+            "model": null
+          },
+          {
+            "name": "m61.retrieval",
+            "usageDetails": {},
+            "level": "DEFAULT",
+            "model": null
+          },
+          {
+            "name": "m61.request",
+            "usageDetails": {},
+            "level": "DEFAULT",
+            "model": null
+          },
+          {
+            "name": "m61.routing",
+            "usageDetails": {},
+            "level": "DEFAULT",
+            "model": null
+          },
+          {
+            "name": "m61.plan",
+            "usageDetails": {
+              "input": 1057,
+              "output": 34,
+              "total": 1091
+            },
+            "level": "DEFAULT",
+            "model": "qwen2.5:3b"
+          }
+        ]
+      }
+    }
+  }
+}

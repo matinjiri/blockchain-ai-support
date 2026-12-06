@@ -32,6 +32,8 @@ product_route = partial(route, product=True)
 
 
 def response_status(result):
+    if result.get("agent") == "m61":
+        return result["agent_status"]
     if result.get("route") == "greeting":
         return "answered"
     gate = result["retrieval"] or {}
@@ -55,12 +57,14 @@ def response_status(result):
 
 
 class AgentService:
-    def __init__(self, store, deadline=60):
+    def __init__(self, store, deadline=60, *, mode="legacy"):
         self.store = store
         self.deadline = deadline
         self.pool = ThreadPoolExecutor(max_workers=1, thread_name_prefix="m5-agent")
         self.slot = Lock()
         self.agent = None
+        self.experimental = None
+        self.mode = mode
         self.exporter = None
 
     def trace_exporter(self):
@@ -71,7 +75,12 @@ class AgentService:
                 pass
         return self.exporter
 
-    def ask(self, question):
+    def ask(self, question, history=()):
+        if self.mode == "m61":
+            from m61.agent import Agent
+            if self.experimental is None:
+                self.experimental = Agent(exporter=self.trace_exporter())
+            return self.experimental.ask(question, history)
         if product_route(question).route == "greeting":
             greeting = Application(None, None, None, router=product_route)
             return instrument(greeting, DEFAULT_PYTHON, self.trace_exporter()).ask(question)
@@ -81,12 +90,12 @@ class AgentService:
             self.agent = instrument(base, DEFAULT_PYTHON, self.trace_exporter())
         return self.agent.ask(question)
 
-    def start(self, turn, question):
+    def start(self, turn, question, *, conversation=None, owner=None):
         if not self.slot.acquire(blocking=False):
             self.store.finish(turn, "abstained", 0, error="agent_busy")
             return
         try:
-            self.pool.submit(self._run, turn, question)
+            self.pool.submit(self._run, turn, question, conversation, owner)
         except RuntimeError:
             self.slot.release()
             self.store.finish(turn, "error", 0, error="agent_unavailable")
@@ -94,7 +103,7 @@ class AgentService:
     def _timeout(self, turn):
         self.store.finish(turn, "timeout", self.deadline * 1000, error="request_timeout")
 
-    def _run(self, turn, question):
+    def _run(self, turn, question, conversation=None, owner=None):
         start = perf_counter()
         expired = Event()
 
@@ -106,7 +115,12 @@ class AgentService:
         timer.daemon = True
         timer.start()
         try:
-            result = self.ask(question)
+            if self.mode == "m61":
+                if conversation is None or owner is None:
+                    raise ValueError("Experimental requests require an owner and conversation")
+                result = self.ask(question, self.store.history(conversation, owner, turn))
+            else:
+                result = self.ask(question)
             duration = (perf_counter() - start) * 1000
             if expired.is_set() or duration >= self.deadline * 1000:
                 self._timeout(turn)
@@ -125,18 +139,27 @@ class AgentService:
             self.exporter.close()
 
 
-def trace_rows(trace=None, cursor=None):
+def trace_rows(trace=None, cursor=None, mode="legacy"):
+    from m61.agent import ENVIRONMENT as EXPERIMENT, TRACE
+
     adapter = Langfuse()
     common = {"fromStartTime": min(AUTOMATION["started_utc"], M43_STARTED), "environment": ENVIRONMENT}
+    experimental = {**common, "environment": EXPERIMENT}
     if trace is None:
-        params = {**common, "name": "m34.request", "limit": 35, "fields": "core,basic,io,metrics"}
+        selected = experimental if mode == "m61" else common
+        params = {**selected, "name": TRACE if mode == "m61" else "m34.request",
+                  "limit": 35, "fields": "core,basic,io,metrics"}
         if cursor:
             params["cursor"] = cursor
         page = adapter.call("/api/public/v2/observations", params=params)
         return {"traces": page["data"], "cursor": page["meta"].get("cursor"), "host": adapter.host}
-    rows = list(pages(adapter, "/api/public/v2/observations", **common, traceId=trace,
-                      fields="core,basic,model,usage,metrics,metadata,io", expandMetadata="true"))
-    rows = [r for r in rows if r["traceId"] == trace]
+    rows = []
+    for boundary in (common, experimental):
+        rows = [r for r in pages(adapter, "/api/public/v2/observations", **boundary, traceId=trace,
+                                 fields="core,basic,model,usage,metrics,metadata,io", expandMetadata="true")
+                if r["traceId"] == trace]
+        if rows:
+            break
     return {"observations": sorted(rows, key=lambda row: row["startTime"]),
             "url": f"{adapter.host}/project/{PROJECT_ID}/traces/{trace}"}
 

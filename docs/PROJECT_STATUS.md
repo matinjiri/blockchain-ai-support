@@ -112,4 +112,10 @@ See the [remediation report](M2_REMEDIATION_REPORT.md), [final audit](M2_FINAL_A
 
 ## Migration checkpoint
 
-The December 6, 2026 checkpoint archives the M1 operational and M4.3 replay fixtures, the existing relay launcher, the evaluation trace exports, and the product-testing findings. The live chain and the two original logical index fingerprints matched their recorded evidence. PostgreSQL and Langfuse require private volume backups for full state restoration. The proposed Agent redesign is documented for review after migration. Implementation has not started. **Production remains NO-GO.** [Migration guide](MIGRATION.md) · [Checkpoint evidence](migration-evidence/checkpoint.json) · [Proposed redesign](AGENT_REDESIGN_PLAN.md)
+The December 6, 2026 checkpoint archives the M1 operational and M4.3 replay fixtures, the existing relay launcher, the evaluation trace exports, and the product-testing findings. The live chain and the two original logical index fingerprints matched their recorded evidence. PostgreSQL and Langfuse require private volume backups for full state restoration. The proposed Agent redesign is documented for review after migration. The checkpoint predates implementation. **Production remains NO-GO.** [Migration guide](MIGRATION.md) · [Checkpoint evidence](migration-evidence/checkpoint.json) · [Proposed redesign](AGENT_REDESIGN_PLAN.md)
+
+## M6.1 experimental LLM agent
+
+Implemented alongside the legacy agent with a reversible environment switch. The legacy implementation remains the default. The candidate uses structured Qwen tool selection, owner-bound PostgreSQL history, sealed-corpus retrieval, claim-level evidence checks, and separate Langfuse traces. **Production remains NO-GO.** Awaiting local product testing and independent human review. [Architecture, comparison, and runbook](M61_AGENT_EXPERIMENT.md)
+
+The final serial comparison measured 4/10 exact chain cases and 1/7 expected citation targets. Both tested write and injection requests abstained before tool access. All 109 automated checks passed, both agents exported 26/26 trace roots, and the protected M1 chain and dataset matched their pre-run snapshots.

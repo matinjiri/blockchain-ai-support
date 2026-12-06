@@ -1,0 +1,11 @@
+{
+  "manifest_records": 250,
+  "checksum_matches": 247,
+  "missing_tracked": [],
+  "missing_untracked": [
+    "output/m1-local-baseline-2026-12-05/promote.request",
+    "output/m1-local-baseline-2026-12-05/supervisor-error.log",
+    "output/m1-local-baseline-2026-12-05/supervisor.log"
+  ],
+  "checksum_mismatches": []
+}
