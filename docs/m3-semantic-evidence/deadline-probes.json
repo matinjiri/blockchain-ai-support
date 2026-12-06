@@ -1,0 +1,162 @@
+{
+  "measurement": "Local cold request after evicting only BGE-M3 from memory, warmed request, controlled stalled retrieval and simulated transport faults. Model bytes and configuration are unchanged.",
+  "deadline_ms": 1500,
+  "residency_before_eviction": [
+    {
+      "name": "bge-m3:567m-fp16",
+      "digest": "7907646426070047a77226ac3e684fbbe8410524f7b4a74d02837e43f2146bab",
+      "size": 689187061,
+      "size_vram": 689187061,
+      "context_length": 4096
+    }
+  ],
+  "cold_residency": [],
+  "cold": {
+    "result": {
+      "status": "UNCERTAIN",
+      "reason": "retrieval_deadline_exceeded",
+      "intent": null,
+      "citations": [],
+      "scope": "ethereum",
+      "evidence_class": null,
+      "verified_state": {
+        "on_chain_transaction": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      }
+    },
+    "trace": null,
+    "timing": {
+      "gate_ms": 1498.9102999679744,
+      "retrieval_attempted": true
+    }
+  },
+  "warm_residency": [
+    {
+      "name": "bge-m3:567m-fp16",
+      "digest": "7907646426070047a77226ac3e684fbbe8410524f7b4a74d02837e43f2146bab",
+      "size": 689187061,
+      "size_vram": 689187061,
+      "context_length": 4096
+    }
+  ],
+  "warm": {
+    "result": {
+      "status": "SUPPORTED",
+      "reason": "pinned_passage_matches_intent",
+      "intent": "receipt_status",
+      "citations": [
+        {
+          "section_id": "ethereum-rpc/receipt",
+          "section_title": "eth_getTransactionReceipt, status and effective gas price",
+          "permalink": "https://github.com/ethereum/ethereum-org-website/blob/ad0a5c84035070c5c150af9ecf4f3d250ccb9cb4/public/content/developers/docs/apis/json-rpc/index.md#L1386-L1397",
+          "source_url": "https://ethereum.org/developers/docs/apis/json-rpc/",
+          "version": "ad0a5c84035070c5c150af9ecf4f3d250ccb9cb4",
+          "line_start": 1386,
+          "line_end": 1397,
+          "chunk_id": "da76da3a37bf0101cf7ebd155d4459d4"
+        }
+      ],
+      "scope": "ethereum",
+      "evidence_class": "public_protocol_documentation",
+      "verified_state": {
+        "on_chain_transaction": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      }
+    },
+    "trace": {
+      "ranked_sections": [
+        "ethereum-rpc/receipt",
+        "eip-658/receipt-status",
+        "ethereum-rpc/transaction-lookup",
+        "erc-6093/invalid-receiver",
+        "ethereum-rpc/call",
+        "ethereum-transactions/typed-envelope",
+        "ethereum-rpc/nonce",
+        "ethereum-transactions/fields",
+        "ethereum-intro/ethereum",
+        "openzeppelin-erc20/infinite-approve"
+      ],
+      "embedding_ms": 15.189299825578928
+    },
+    "timing": {
+      "gate_ms": 21.282299887388945,
+      "retrieval_attempted": true
+    }
+  },
+  "slow": {
+    "result": {
+      "status": "UNCERTAIN",
+      "reason": "retrieval_deadline_exceeded",
+      "intent": null,
+      "citations": [],
+      "scope": "ethereum",
+      "evidence_class": null,
+      "verified_state": {
+        "on_chain_transaction": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      }
+    },
+    "trace": null,
+    "timing": {
+      "gate_ms": 1491.9123998843133,
+      "retrieval_attempted": true
+    }
+  },
+  "concurrent_while_stalled": {
+    "result": {
+      "status": "UNCERTAIN",
+      "reason": "retrieval_busy",
+      "intent": null,
+      "citations": [],
+      "scope": "ethereum",
+      "evidence_class": null,
+      "verified_state": {
+        "on_chain_transaction": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      }
+    },
+    "trace": null,
+    "timing": {
+      "gate_ms": 0.2989000640809536,
+      "retrieval_attempted": true
+    }
+  },
+  "connection_refused": {
+    "result": {
+      "status": "UNCERTAIN",
+      "reason": "retrieval_unavailable",
+      "intent": null,
+      "citations": [],
+      "scope": "ethereum",
+      "evidence_class": null,
+      "verified_state": {
+        "on_chain_transaction": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      }
+    },
+    "trace": null,
+    "timing": {
+      "gate_ms": 0.42639998719096184,
+      "retrieval_attempted": true
+    }
+  },
+  "transport_timeout": {
+    "result": {
+      "status": "UNCERTAIN",
+      "reason": "retrieval_deadline_exceeded",
+      "intent": null,
+      "citations": [],
+      "scope": "ethereum",
+      "evidence_class": null,
+      "verified_state": {
+        "on_chain_transaction": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      }
+    },
+    "trace": null,
+    "timing": {
+      "gate_ms": 0.5354001186788082,
+      "retrieval_attempted": true
+    }
+  }
+}
