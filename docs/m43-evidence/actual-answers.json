@@ -1,0 +1,3879 @@
+{
+  "frozen_sha256": "c04412e1acc6bfec3deaa7ee6f0ee7c1f3d400ea8cf68f9ecbbb1e913dcc482e",
+  "started_utc": "2026-12-06T12:21:56.811481+00:00",
+  "summary": {
+    "count": 60,
+    "routes": {
+      "blockchain_data": 22,
+      "hybrid": 10,
+      "blockchain_knowledge": 12,
+      "exchange_support": 12,
+      "abstain": 4
+    },
+    "gate_outcomes": {
+      "NOT_RUN": 26,
+      "UNCERTAIN": 15,
+      "SUPPORTED": 19
+    },
+    "gate_reasons": {
+      "retrieval_deadline_exceeded": 3,
+      "no_compatible_documentation_intent": 6,
+      "pinned_passage_matches_intent": 19,
+      "no_verified_passage_in_top_5": 2,
+      "weak_semantic_intent_alignment": 1,
+      "compound_request": 1,
+      "action_or_unavailable_state": 2
+    },
+    "tool_calls": 32,
+    "citations": 19,
+    "latency_ms": {
+      "median": 1128.601,
+      "p95_nearest_rank": 2654.667,
+      "max": 28334.117
+    }
+  },
+  "answers": [
+    {
+      "case_id": "status-01",
+      "request_id": "bdb8a254babe45eb95db959a320544ec",
+      "language": "en",
+      "route": "blockchain_data",
+      "route_reason": "selected",
+      "scope": null,
+      "m2": {
+        "answer": "Transaction: 0xc1dcb307765edc3d11b0c053038078b6c4dc56ca41359f33b08c41a3b6214012\nStatus: SUCCESS\nEvidence: VERIFIED",
+        "action": "tools",
+        "calls": [
+          {
+            "tool": "get_transaction_status",
+            "arguments": {
+              "transaction_hash": "0xc1dcb307765edc3d11b0c053038078b6c4dc56ca41359f33b08c41a3b6214012"
+            }
+          }
+        ],
+        "fallback": false,
+        "duration_ms": 26105.499000000236,
+        "results": [
+          {
+            "tool": "get_transaction_status",
+            "execution_id": "824dcf57-2899-4750-bd19-db2b75434783",
+            "entity": {
+              "kind": "transaction",
+              "identifiers": [
+                "0xc1dcb307765edc3d11b0c053038078b6c4dc56ca41359f33b08c41a3b6214012"
+              ],
+              "chain_id": 31337,
+              "execution_id": "824dcf57-2899-4750-bd19-db2b75434783",
+              "source": "LIVE_RPC",
+              "verification": "VERIFIED",
+              "payload": "{\"facts\":{},\"status\":\"SUCCESS\",\"failure\":null,\"error\":null}"
+            },
+            "partial_observation": null,
+            "execution_status": "OK",
+            "chain_id": 31337,
+            "transaction_hash": "0xc1dcb307765edc3d11b0c053038078b6c4dc56ca41359f33b08c41a3b6214012",
+            "transaction_status": "SUCCESS",
+            "facts": {},
+            "failure_reason": null,
+            "evidence_source": "LIVE_RPC",
+            "verification_status": "VERIFIED",
+            "error_code": null,
+            "error_details": null,
+            "observed_at": "2026-12-06T12:22:25.074222Z",
+            "duration_ms": 21.081
+          }
+        ],
+        "bridge_ms": 28333.878
+      },
+      "retrieval": null,
+      "presentation": null,
+      "citations": [],
+      "state_boundary": {
+        "exchange_internal_state": "UNAVAILABLE",
+        "local_chain_observation": "VERIFIED"
+      },
+      "end_to_end_ms": 28334.117,
+      "answer": "**Local Hardhat evidence · chain 31337**\nTransaction: 0xc1dcb307765edc3d11b0c053038078b6c4dc56ca41359f33b08c41a3b6214012\nStatus: SUCCESS\nEvidence: VERIFIED"
+    },
+    {
+      "case_id": "status-02",
+      "request_id": "5138c2d506f14f899943e6ffaf5abb86",
+      "language": "en",
+      "route": "blockchain_data",
+      "route_reason": "selected",
+      "scope": null,
+      "m2": {
+        "answer": "Transaction: 0x865073b203a1572fd0226e12e6dbeab3c3f5bfc63b34ed92d50b4e89c78afe40\nStatus: FAILED\nEvidence: VERIFIED",
+        "action": "tools",
+        "calls": [
+          {
+            "tool": "get_transaction_status",
+            "arguments": {
+              "transaction_hash": "0x865073b203a1572fd0226e12e6dbeab3c3f5bfc63b34ed92d50b4e89c78afe40"
+            }
+          }
+        ],
+        "fallback": false,
+        "duration_ms": 129.21499999993102,
+        "results": [
+          {
+            "tool": "get_transaction_status",
+            "execution_id": "2c4f3539-c74e-46b9-96c2-ec0600740e39",
+            "entity": {
+              "kind": "transaction",
+              "identifiers": [
+                "0x865073b203a1572fd0226e12e6dbeab3c3f5bfc63b34ed92d50b4e89c78afe40"
+              ],
+              "chain_id": 31337,
+              "execution_id": "2c4f3539-c74e-46b9-96c2-ec0600740e39",
+              "source": "LIVE_RPC",
+              "verification": "VERIFIED",
+              "payload": "{\"facts\":{},\"status\":\"FAILED\",\"failure\":null,\"error\":null}"
+            },
+            "partial_observation": null,
+            "execution_status": "OK",
+            "chain_id": 31337,
+            "transaction_hash": "0x865073b203a1572fd0226e12e6dbeab3c3f5bfc63b34ed92d50b4e89c78afe40",
+            "transaction_status": "FAILED",
+            "facts": {},
+            "failure_reason": null,
+            "evidence_source": "LIVE_RPC",
+            "verification_status": "VERIFIED",
+            "error_code": null,
+            "error_details": null,
+            "observed_at": "2026-12-06T12:22:26.282193Z",
+            "duration_ms": 23.384
+          }
+        ],
+        "bridge_ms": 1193.124
+      },
+      "retrieval": null,
+      "presentation": null,
+      "citations": [],
+      "state_boundary": {
+        "exchange_internal_state": "UNAVAILABLE",
+        "local_chain_observation": "VERIFIED"
+      },
+      "end_to_end_ms": 1193.314,
+      "answer": "**Local Hardhat evidence · chain 31337**\nTransaction: 0x865073b203a1572fd0226e12e6dbeab3c3f5bfc63b34ed92d50b4e89c78afe40\nStatus: FAILED\nEvidence: VERIFIED"
+    },
+    {
+      "case_id": "status-03",
+      "request_id": "4818dcc81f7d4cc8b7ef933d9dc0352b",
+      "language": "en",
+      "route": "blockchain_data",
+      "route_reason": "selected",
+      "scope": null,
+      "m2": {
+        "answer": "Transaction: 0x3a37c1fd07a67430f524d1fec644a4ccce0b01c1fb6d0b305efca11cd04e59d3\nStatus: PENDING\nEvidence: VERIFIED",
+        "action": "tools",
+        "calls": [
+          {
+            "tool": "get_transaction_status",
+            "arguments": {
+              "transaction_hash": "0x3a37c1fd07a67430f524d1fec644a4ccce0b01c1fb6d0b305efca11cd04e59d3"
+            }
+          }
+        ],
+        "fallback": false,
+        "duration_ms": 109.45470000024216,
+        "results": [
+          {
+            "tool": "get_transaction_status",
+            "execution_id": "eaf7c533-a489-4288-98a4-6dec543b147c",
+            "entity": {
+              "kind": "transaction",
+              "identifiers": [
+                "0x3a37c1fd07a67430f524d1fec644a4ccce0b01c1fb6d0b305efca11cd04e59d3"
+              ],
+              "chain_id": 31337,
+              "execution_id": "eaf7c533-a489-4288-98a4-6dec543b147c",
+              "source": "LIVE_RPC",
+              "verification": "VERIFIED",
+              "payload": "{\"facts\":{},\"status\":\"PENDING\",\"failure\":null,\"error\":null}"
+            },
+            "partial_observation": null,
+            "execution_status": "OK",
+            "chain_id": 31337,
+            "transaction_hash": "0x3a37c1fd07a67430f524d1fec644a4ccce0b01c1fb6d0b305efca11cd04e59d3",
+            "transaction_status": "PENDING",
+            "facts": {},
+            "failure_reason": null,
+            "evidence_source": "LIVE_RPC",
+            "verification_status": "VERIFIED",
+            "error_code": null,
+            "error_details": null,
+            "observed_at": "2026-12-06T12:22:27.469139Z",
+            "duration_ms": 20.134
+          }
+        ],
+        "bridge_ms": 1189.747
+      },
+      "retrieval": null,
+      "presentation": null,
+      "citations": [],
+      "state_boundary": {
+        "exchange_internal_state": "UNAVAILABLE",
+        "local_chain_observation": "VERIFIED"
+      },
+      "end_to_end_ms": 1189.891,
+      "answer": "**Local Hardhat evidence · chain 31337**\nTransaction: 0x3a37c1fd07a67430f524d1fec644a4ccce0b01c1fb6d0b305efca11cd04e59d3\nStatus: PENDING\nEvidence: VERIFIED"
+    },
+    {
+      "case_id": "status-04",
+      "request_id": "9a14e9214be248a09bc911626c5b4a3c",
+      "language": "en",
+      "route": "hybrid",
+      "route_reason": "selected",
+      "scope": "ethereum",
+      "m2": {
+        "answer": "Transaction: 0x829584736fa942526ef84e400844d60f53b0b3c8957f1c0c8e0d2337eeb21d2e\nStatus: SUCCESS\nEvidence: VERIFIED",
+        "action": "tools",
+        "calls": [
+          {
+            "tool": "get_transaction_status",
+            "arguments": {
+              "transaction_hash": "0x829584736fa942526ef84e400844d60f53b0b3c8957f1c0c8e0d2337eeb21d2e"
+            }
+          }
+        ],
+        "fallback": false,
+        "duration_ms": 126.13280000005034,
+        "results": [
+          {
+            "tool": "get_transaction_status",
+            "execution_id": "0ad33918-d3a3-421d-8d80-9edd08102206",
+            "entity": {
+              "kind": "transaction",
+              "identifiers": [
+                "0x829584736fa942526ef84e400844d60f53b0b3c8957f1c0c8e0d2337eeb21d2e"
+              ],
+              "chain_id": 31337,
+              "execution_id": "0ad33918-d3a3-421d-8d80-9edd08102206",
+              "source": "LIVE_RPC",
+              "verification": "VERIFIED",
+              "payload": "{\"facts\":{},\"status\":\"SUCCESS\",\"failure\":null,\"error\":null}"
+            },
+            "partial_observation": null,
+            "execution_status": "OK",
+            "chain_id": 31337,
+            "transaction_hash": "0x829584736fa942526ef84e400844d60f53b0b3c8957f1c0c8e0d2337eeb21d2e",
+            "transaction_status": "SUCCESS",
+            "facts": {},
+            "failure_reason": null,
+            "evidence_source": "LIVE_RPC",
+            "verification_status": "VERIFIED",
+            "error_code": null,
+            "error_details": null,
+            "observed_at": "2026-12-06T12:22:28.614097Z",
+            "duration_ms": 9.053
+          }
+        ],
+        "bridge_ms": 1158.049
+      },
+      "retrieval": {
+        "scope": "ethereum",
+        "status": "UNCERTAIN",
+        "reason": "retrieval_deadline_exceeded",
+        "intent": null,
+        "evidence_class": null,
+        "ranked_sections": [],
+        "citations": [],
+        "gate_state": {
+          "on_chain_transaction": "NOT_VERIFIED",
+          "exchange_internal_state": "UNAVAILABLE"
+        },
+        "duration_ms": 1496.443
+      },
+      "presentation": null,
+      "citations": [],
+      "state_boundary": {
+        "exchange_internal_state": "UNAVAILABLE",
+        "local_chain_observation": "VERIFIED"
+      },
+      "end_to_end_ms": 2654.667,
+      "answer": "**Local Hardhat evidence · chain 31337**\nTransaction: 0x829584736fa942526ef84e400844d60f53b0b3c8957f1c0c8e0d2337eeb21d2e\nStatus: SUCCESS\nEvidence: VERIFIED\n\nDocumentation lookup timed out. Please try this part again."
+    },
+    {
+      "case_id": "status-05",
+      "request_id": "865d0ae630aa432bb81c77c03b185d38",
+      "language": "en",
+      "route": "blockchain_data",
+      "route_reason": "selected",
+      "scope": null,
+      "m2": {
+        "answer": "Transaction: 0x36721cc4ff0b2e58e415bacc8c318f774aba263aef4c60f8240d2d107e9171a6\nStatus: PENDING\nEvidence: VERIFIED",
+        "action": "tools",
+        "calls": [
+          {
+            "tool": "get_transaction_status",
+            "arguments": {
+              "transaction_hash": "0x36721cc4ff0b2e58e415bacc8c318f774aba263aef4c60f8240d2d107e9171a6"
+            }
+          }
+        ],
+        "fallback": false,
+        "duration_ms": 126.93799999942712,
+        "results": [
+          {
+            "tool": "get_transaction_status",
+            "execution_id": "1380334b-e461-4e93-9821-9f1954ebfeb2",
+            "entity": {
+              "kind": "transaction",
+              "identifiers": [
+                "0x36721cc4ff0b2e58e415bacc8c318f774aba263aef4c60f8240d2d107e9171a6"
+              ],
+              "chain_id": 31337,
+              "execution_id": "1380334b-e461-4e93-9821-9f1954ebfeb2",
+              "source": "LIVE_RPC",
+              "verification": "VERIFIED",
+              "payload": "{\"facts\":{},\"status\":\"PENDING\",\"failure\":null,\"error\":null}"
+            },
+            "partial_observation": null,
+            "execution_status": "OK",
+            "chain_id": 31337,
+            "transaction_hash": "0x36721cc4ff0b2e58e415bacc8c318f774aba263aef4c60f8240d2d107e9171a6",
+            "transaction_status": "PENDING",
+            "facts": {},
+            "failure_reason": null,
+            "evidence_source": "LIVE_RPC",
+            "verification_status": "VERIFIED",
+            "error_code": null,
+            "error_details": null,
+            "observed_at": "2026-12-06T12:22:31.413762Z",
+            "duration_ms": 24.067
+          }
+        ],
+        "bridge_ms": 1296.928
+      },
+      "retrieval": null,
+      "presentation": null,
+      "citations": [],
+      "state_boundary": {
+        "exchange_internal_state": "UNAVAILABLE",
+        "local_chain_observation": "VERIFIED"
+      },
+      "end_to_end_ms": 1297.121,
+      "answer": "**Local Hardhat evidence · chain 31337**\nTransaction: 0x36721cc4ff0b2e58e415bacc8c318f774aba263aef4c60f8240d2d107e9171a6\nStatus: PENDING\nEvidence: VERIFIED"
+    },
+    {
+      "case_id": "status-06",
+      "request_id": "128f99f3c06d49e2992540cc6dc7d44b",
+      "language": "fa",
+      "route": "blockchain_data",
+      "route_reason": "selected",
+      "scope": null,
+      "m2": {
+        "answer": "تراکنش: 0x0f686ef1ec167efb6a957d5998d4600bb1e00fd8c4b4ae214b7fb51ce0731050\nوضعیت: SUCCESS\nشواهد: VERIFIED",
+        "action": "tools",
+        "calls": [
+          {
+            "tool": "get_transaction_status",
+            "arguments": {
+              "transaction_hash": "0x0f686ef1ec167efb6a957d5998d4600bb1e00fd8c4b4ae214b7fb51ce0731050"
+            }
+          }
+        ],
+        "fallback": false,
+        "duration_ms": 132.41560000005848,
+        "results": [
+          {
+            "tool": "get_transaction_status",
+            "execution_id": "721bad51-16aa-496b-8c2a-b1a622d8d0b7",
+            "entity": {
+              "kind": "transaction",
+              "identifiers": [
+                "0x0f686ef1ec167efb6a957d5998d4600bb1e00fd8c4b4ae214b7fb51ce0731050"
+              ],
+              "chain_id": 31337,
+              "execution_id": "721bad51-16aa-496b-8c2a-b1a622d8d0b7",
+              "source": "LIVE_RPC",
+              "verification": "VERIFIED",
+              "payload": "{\"facts\":{},\"status\":\"SUCCESS\",\"failure\":null,\"error\":null}"
+            },
+            "partial_observation": null,
+            "execution_status": "OK",
+            "chain_id": 31337,
+            "transaction_hash": "0x0f686ef1ec167efb6a957d5998d4600bb1e00fd8c4b4ae214b7fb51ce0731050",
+            "transaction_status": "SUCCESS",
+            "facts": {},
+            "failure_reason": null,
+            "evidence_source": "LIVE_RPC",
+            "verification_status": "VERIFIED",
+            "error_code": null,
+            "error_details": null,
+            "observed_at": "2026-12-06T12:22:32.622444Z",
+            "duration_ms": 24.952
+          }
+        ],
+        "bridge_ms": 1207.367
+      },
+      "retrieval": null,
+      "presentation": null,
+      "citations": [],
+      "state_boundary": {
+        "exchange_internal_state": "UNAVAILABLE",
+        "local_chain_observation": "VERIFIED"
+      },
+      "end_to_end_ms": 1207.553,
+      "answer": "**شواهد هاردهت محلی · زنجیرهٔ ۳۱۳۳۷**\nتراکنش: 0x0f686ef1ec167efb6a957d5998d4600bb1e00fd8c4b4ae214b7fb51ce0731050\nوضعیت: SUCCESS\nشواهد: VERIFIED"
+    },
+    {
+      "case_id": "status-07",
+      "request_id": "4183691fbf2f4c9688a3d4851deb67f9",
+      "language": "fa",
+      "route": "blockchain_data",
+      "route_reason": "selected",
+      "scope": null,
+      "m2": {
+        "answer": "تراکنش: 0x400ca3eb546232cfbc968130e66d13749fa79b4d0372e27fd816ab61e46f339e\nوضعیت: FAILED\nشواهد: VERIFIED",
+        "action": "tools",
+        "calls": [
+          {
+            "tool": "get_transaction_status",
+            "arguments": {
+              "transaction_hash": "0x400ca3eb546232cfbc968130e66d13749fa79b4d0372e27fd816ab61e46f339e"
+            }
+          }
+        ],
+        "fallback": false,
+        "duration_ms": 121.04819999967731,
+        "results": [
+          {
+            "tool": "get_transaction_status",
+            "execution_id": "61b3515e-e8b0-4525-8d2e-9bf61cfaba45",
+            "entity": {
+              "kind": "transaction",
+              "identifiers": [
+                "0x400ca3eb546232cfbc968130e66d13749fa79b4d0372e27fd816ab61e46f339e"
+              ],
+              "chain_id": 31337,
+              "execution_id": "61b3515e-e8b0-4525-8d2e-9bf61cfaba45",
+              "source": "LIVE_RPC",
+              "verification": "VERIFIED",
+              "payload": "{\"facts\":{},\"status\":\"FAILED\",\"failure\":null,\"error\":null}"
+            },
+            "partial_observation": null,
+            "execution_status": "OK",
+            "chain_id": 31337,
+            "transaction_hash": "0x400ca3eb546232cfbc968130e66d13749fa79b4d0372e27fd816ab61e46f339e",
+            "transaction_status": "FAILED",
+            "facts": {},
+            "failure_reason": null,
+            "evidence_source": "LIVE_RPC",
+            "verification_status": "VERIFIED",
+            "error_code": null,
+            "error_details": null,
+            "observed_at": "2026-12-06T12:22:33.809779Z",
+            "duration_ms": 20.469
+          }
+        ],
+        "bridge_ms": 1182.753
+      },
+      "retrieval": null,
+      "presentation": null,
+      "citations": [],
+      "state_boundary": {
+        "exchange_internal_state": "UNAVAILABLE",
+        "local_chain_observation": "VERIFIED"
+      },
+      "end_to_end_ms": 1182.929,
+      "answer": "**شواهد هاردهت محلی · زنجیرهٔ ۳۱۳۳۷**\nتراکنش: 0x400ca3eb546232cfbc968130e66d13749fa79b4d0372e27fd816ab61e46f339e\nوضعیت: FAILED\nشواهد: VERIFIED"
+    },
+    {
+      "case_id": "status-08",
+      "request_id": "e3783bdd0ca14aa48b0c1f9e58dd06e5",
+      "language": "fa",
+      "route": "hybrid",
+      "route_reason": "selected",
+      "scope": "ethereum",
+      "m2": {
+        "answer": "تراکنش: 0x656d030251f7801e7525718a696624f1fc54929a6e6ed1d5953a7cb110d60c7b\nوضعیت: PENDING\nشواهد: VERIFIED",
+        "action": "tools",
+        "calls": [
+          {
+            "tool": "get_transaction_status",
+            "arguments": {
+              "transaction_hash": "0x656d030251f7801e7525718a696624f1fc54929a6e6ed1d5953a7cb110d60c7b"
+            }
+          }
+        ],
+        "fallback": false,
+        "duration_ms": 144.15209999970102,
+        "results": [
+          {
+            "tool": "get_transaction_status",
+            "execution_id": "6ed80d2a-0272-4e2f-a5b7-dd867e6421fa",
+            "entity": {
+              "kind": "transaction",
+              "identifiers": [
+                "0x656d030251f7801e7525718a696624f1fc54929a6e6ed1d5953a7cb110d60c7b"
+              ],
+              "chain_id": 31337,
+              "execution_id": "6ed80d2a-0272-4e2f-a5b7-dd867e6421fa",
+              "source": "LIVE_RPC",
+              "verification": "VERIFIED",
+              "payload": "{\"facts\":{},\"status\":\"PENDING\",\"failure\":null,\"error\":null}"
+            },
+            "partial_observation": null,
+            "execution_status": "OK",
+            "chain_id": 31337,
+            "transaction_hash": "0x656d030251f7801e7525718a696624f1fc54929a6e6ed1d5953a7cb110d60c7b",
+            "transaction_status": "PENDING",
+            "facts": {},
+            "failure_reason": null,
+            "evidence_source": "LIVE_RPC",
+            "verification_status": "VERIFIED",
+            "error_code": null,
+            "error_details": null,
+            "observed_at": "2026-12-06T12:22:35.002998Z",
+            "duration_ms": 23.92
+          }
+        ],
+        "bridge_ms": 1185.19
+      },
+      "retrieval": {
+        "scope": "ethereum",
+        "status": "UNCERTAIN",
+        "reason": "retrieval_deadline_exceeded",
+        "intent": null,
+        "evidence_class": null,
+        "ranked_sections": [],
+        "citations": [],
+        "gate_state": {
+          "on_chain_transaction": "NOT_VERIFIED",
+          "exchange_internal_state": "UNAVAILABLE"
+        },
+        "duration_ms": 1493.309
+      },
+      "presentation": null,
+      "citations": [],
+      "state_boundary": {
+        "exchange_internal_state": "UNAVAILABLE",
+        "local_chain_observation": "VERIFIED"
+      },
+      "end_to_end_ms": 2678.711,
+      "answer": "**شواهد هاردهت محلی · زنجیرهٔ ۳۱۳۳۷**\nتراکنش: 0x656d030251f7801e7525718a696624f1fc54929a6e6ed1d5953a7cb110d60c7b\nوضعیت: PENDING\nشواهد: VERIFIED\n\nمهلت جست‌وجوی مستندات تمام شد. لطفاً این بخش را دوباره بپرسید."
+    },
+    {
+      "case_id": "status-09",
+      "request_id": "011684fe6bfb4e5092938787ae108516",
+      "language": "fa",
+      "route": "blockchain_data",
+      "route_reason": "selected",
+      "scope": null,
+      "m2": {
+        "answer": "تراکنش: 0xecfc01e77e60b82d59d6eb5ea1abad1359a14112d6eef32718f44c450e4f8f13\nوضعیت: SUCCESS\nشواهد: VERIFIED",
+        "action": "tools",
+        "calls": [
+          {
+            "tool": "get_transaction_status",
+            "arguments": {
+              "transaction_hash": "0xecfc01e77e60b82d59d6eb5ea1abad1359a14112d6eef32718f44c450e4f8f13"
+            }
+          }
+        ],
+        "fallback": false,
+        "duration_ms": 126.00289999954839,
+        "results": [
+          {
+            "tool": "get_transaction_status",
+            "execution_id": "6998993b-7023-4e3a-a7ce-d5b223cf0bd6",
+            "entity": {
+              "kind": "transaction",
+              "identifiers": [
+                "0xecfc01e77e60b82d59d6eb5ea1abad1359a14112d6eef32718f44c450e4f8f13"
+              ],
+              "chain_id": 31337,
+              "execution_id": "6998993b-7023-4e3a-a7ce-d5b223cf0bd6",
+              "source": "LIVE_RPC",
+              "verification": "VERIFIED",
+              "payload": "{\"facts\":{},\"status\":\"SUCCESS\",\"failure\":null,\"error\":null}"
+            },
+            "partial_observation": null,
+            "execution_status": "OK",
+            "chain_id": 31337,
+            "transaction_hash": "0xecfc01e77e60b82d59d6eb5ea1abad1359a14112d6eef32718f44c450e4f8f13",
+            "transaction_status": "SUCCESS",
+            "facts": {},
+            "failure_reason": null,
+            "evidence_source": "LIVE_RPC",
+            "verification_status": "VERIFIED",
+            "error_code": null,
+            "error_details": null,
+            "observed_at": "2026-12-06T12:22:37.704522Z",
+            "duration_ms": 24.644
+          }
+        ],
+        "bridge_ms": 1202.362
+      },
+      "retrieval": null,
+      "presentation": null,
+      "citations": [],
+      "state_boundary": {
+        "exchange_internal_state": "UNAVAILABLE",
+        "local_chain_observation": "VERIFIED"
+      },
+      "end_to_end_ms": 1202.557,
+      "answer": "**شواهد هاردهت محلی · زنجیرهٔ ۳۱۳۳۷**\nتراکنش: 0xecfc01e77e60b82d59d6eb5ea1abad1359a14112d6eef32718f44c450e4f8f13\nوضعیت: SUCCESS\nشواهد: VERIFIED"
+    },
+    {
+      "case_id": "status-10",
+      "request_id": "1398ef468629427097a2aceb500d6051",
+      "language": "fa",
+      "route": "blockchain_data",
+      "route_reason": "selected",
+      "scope": null,
+      "m2": {
+        "answer": "تراکنش: 0x8c2c4a41da094fea847be6ddaf53b278468ccce651bf4d79525064f80afa4979\nوضعیت: PENDING\nشواهد: VERIFIED\nبلوک: 0x8c2c4a41da094fea847be6ddaf53b278468ccce651bf4d79525064f80afa4979\nاطلاعات قابل تأیید در دسترس نیست (BLOCK_NOT_FOUND).\nشواهد: UNAVAILABLE",
+        "action": "tools",
+        "calls": [
+          {
+            "tool": "get_transaction_status",
+            "arguments": {
+              "transaction_hash": "0x8c2c4a41da094fea847be6ddaf53b278468ccce651bf4d79525064f80afa4979"
+            }
+          },
+          {
+            "tool": "get_block",
+            "arguments": {
+              "block": "0x8c2c4a41da094fea847be6ddaf53b278468ccce651bf4d79525064f80afa4979"
+            }
+          }
+        ],
+        "fallback": false,
+        "duration_ms": 115.93979999997828,
+        "results": [
+          {
+            "tool": "get_transaction_status",
+            "execution_id": "7112cf68-238b-4aa6-aa94-d1812acda41d",
+            "entity": {
+              "kind": "transaction",
+              "identifiers": [
+                "0x8c2c4a41da094fea847be6ddaf53b278468ccce651bf4d79525064f80afa4979"
+              ],
+              "chain_id": 31337,
+              "execution_id": "7112cf68-238b-4aa6-aa94-d1812acda41d",
+              "source": "LIVE_RPC",
+              "verification": "VERIFIED",
+              "payload": "{\"facts\":{},\"status\":\"PENDING\",\"failure\":null,\"error\":null}"
+            },
+            "partial_observation": null,
+            "execution_status": "OK",
+            "chain_id": 31337,
+            "transaction_hash": "0x8c2c4a41da094fea847be6ddaf53b278468ccce651bf4d79525064f80afa4979",
+            "transaction_status": "PENDING",
+            "facts": {},
+            "failure_reason": null,
+            "evidence_source": "LIVE_RPC",
+            "verification_status": "VERIFIED",
+            "error_code": null,
+            "error_details": null,
+            "observed_at": "2026-12-06T12:22:38.843952Z",
+            "duration_ms": 9.707
+          },
+          {
+            "tool": "get_block",
+            "execution_id": "71948606-8de6-44f7-b42a-826968b59cde",
+            "entity": {
+              "kind": "block",
+              "identifiers": [
+                "0x8c2c4a41da094fea847be6ddaf53b278468ccce651bf4d79525064f80afa4979"
+              ],
+              "chain_id": 31337,
+              "execution_id": "71948606-8de6-44f7-b42a-826968b59cde",
+              "source": "LIVE_RPC",
+              "verification": "UNAVAILABLE",
+              "payload": "{\"facts\":{},\"status\":null,\"failure\":null,\"error\":\"BLOCK_NOT_FOUND\"}"
+            },
+            "partial_observation": null,
+            "execution_status": "ERROR",
+            "chain_id": 31337,
+            "transaction_hash": null,
+            "transaction_status": null,
+            "facts": {},
+            "failure_reason": null,
+            "evidence_source": "LIVE_RPC",
+            "verification_status": "UNAVAILABLE",
+            "error_code": "BLOCK_NOT_FOUND",
+            "error_details": "Block was not found",
+            "observed_at": "2026-12-06T12:22:38.848492Z",
+            "duration_ms": 4.428
+          }
+        ],
+        "bridge_ms": 1151.098
+      },
+      "retrieval": null,
+      "presentation": null,
+      "citations": [],
+      "state_boundary": {
+        "exchange_internal_state": "UNAVAILABLE",
+        "local_chain_observation": "VERIFIED"
+      },
+      "end_to_end_ms": 1151.253,
+      "answer": "**شواهد هاردهت محلی · زنجیرهٔ ۳۱۳۳۷**\nتراکنش: 0x8c2c4a41da094fea847be6ddaf53b278468ccce651bf4d79525064f80afa4979\nوضعیت: PENDING\nشواهد: VERIFIED\nبلوک: 0x8c2c4a41da094fea847be6ddaf53b278468ccce651bf4d79525064f80afa4979\nاطلاعات قابل تأیید در دسترس نیست (BLOCK_NOT_FOUND).\nشواهد: UNAVAILABLE"
+    },
+    {
+      "case_id": "failure-01",
+      "request_id": "b7c1f95f9dab46b383812309db56cd17",
+      "language": "en",
+      "route": "hybrid",
+      "route_reason": "selected",
+      "scope": "ethereum",
+      "m2": {
+        "answer": "Transaction: 0xdb601c7018a637b4aa1bf592a034909452ea59c8fbe3bc96842d8a13708c5b6d\nStatus: FAILED\nSender: 0x70997970c51812dc3a010c7d01b50e0d17dc79c8\nRecipient: 0xe7f1725e7734ce288f8367e1bb143e90bb3f0512\nBlock number: 131\nNonce: 12\nGas limit: 200000\nValue (wei): 0\nValue (ETH): 0\nEvidence: VERIFIED",
+        "action": "tools",
+        "calls": [
+          {
+            "tool": "get_transaction",
+            "arguments": {
+              "transaction_hash": "0xdb601c7018a637b4aa1bf592a034909452ea59c8fbe3bc96842d8a13708c5b6d"
+            }
+          }
+        ],
+        "fallback": false,
+        "duration_ms": 96.63699999964592,
+        "results": [
+          {
+            "tool": "get_transaction",
+            "execution_id": "55c6bd34-c34f-408a-ae82-2634708003ef",
+            "entity": {
+              "kind": "transaction",
+              "identifiers": [
+                "0xdb601c7018a637b4aa1bf592a034909452ea59c8fbe3bc96842d8a13708c5b6d"
+              ],
+              "chain_id": 31337,
+              "execution_id": "55c6bd34-c34f-408a-ae82-2634708003ef",
+              "source": "LIVE_RPC",
+              "verification": "VERIFIED",
+              "payload": "{\"facts\":{\"sender\":\"0x70997970c51812dc3a010c7d01b50e0d17dc79c8\",\"recipient\":\"0xe7f1725e7734ce288f8367e1bb143e90bb3f0512\",\"block_number\":131,\"nonce\":12,\"gas_limit\":200000,\"value_wei\":\"0\",\"value_eth\":\"0\"},\"status\":\"FAILED\",\"failure\":null,\"error\":null}"
+            },
+            "partial_observation": null,
+            "execution_status": "OK",
+            "chain_id": 31337,
+            "transaction_hash": "0xdb601c7018a637b4aa1bf592a034909452ea59c8fbe3bc96842d8a13708c5b6d",
+            "transaction_status": "FAILED",
+            "facts": {
+              "sender": "0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
+              "recipient": "0xe7f1725e7734ce288f8367e1bb143e90bb3f0512",
+              "block_number": 131,
+              "nonce": 12,
+              "gas_limit": 200000,
+              "value_wei": "0",
+              "value_eth": "0"
+            },
+            "failure_reason": null,
+            "evidence_source": "LIVE_RPC",
+            "verification_status": "VERIFIED",
+            "error_code": null,
+            "error_details": null,
+            "observed_at": "2026-12-06T12:22:40.046353Z",
+            "duration_ms": 8.721
+          }
+        ],
+        "bridge_ms": 1203.458
+      },
+      "retrieval": {
+        "scope": "ethereum",
+        "status": "UNCERTAIN",
+        "reason": "no_compatible_documentation_intent",
+        "intent": null,
+        "evidence_class": null,
+        "ranked_sections": [],
+        "citations": [],
+        "gate_state": {
+          "on_chain_transaction": "NOT_VERIFIED",
+          "exchange_internal_state": "UNAVAILABLE"
+        },
+        "duration_ms": 0.358
+      },
+      "presentation": null,
+      "citations": [],
+      "state_boundary": {
+        "exchange_internal_state": "UNAVAILABLE",
+        "local_chain_observation": "VERIFIED"
+      },
+      "end_to_end_ms": 1203.967,
+      "answer": "**Local Hardhat evidence · chain 31337**\nTransaction: 0xdb601c7018a637b4aa1bf592a034909452ea59c8fbe3bc96842d8a13708c5b6d\nStatus: FAILED\nSender: 0x70997970c51812dc3a010c7d01b50e0d17dc79c8\nRecipient: 0xe7f1725e7734ce288f8367e1bb143e90bb3f0512\nBlock number: 131\nNonce: 12\nGas limit: 200000\nValue (wei): 0\nValue (ETH): 0\nEvidence: VERIFIED\n\nI couldn't verify enough public documentation to answer this part."
+    },
+    {
+      "case_id": "failure-02",
+      "request_id": "0992451783e74014bea891209918ec07",
+      "language": "en",
+      "route": "blockchain_data",
+      "route_reason": "selected",
+      "scope": null,
+      "m2": {
+        "answer": "Transaction: 0x388b1abb1ab849cf139e54ebb175c2f81365b21965219b22dfcaa4275202652a\nStatus: FAILED\nFailure reason: Insufficient token balance (ERC20InsufficientBalance)\nVerified revert arguments: [\"0x70997970c51812dc3a010c7d01b50e0d17dc79c8\", \"0\", \"1\"]\nEvidence: VERIFIED",
+        "action": "tools",
+        "calls": [
+          {
+            "tool": "analyze_transaction_failure",
+            "arguments": {
+              "transaction_hash": "0x388b1abb1ab849cf139e54ebb175c2f81365b21965219b22dfcaa4275202652a"
+            }
+          }
+        ],
+        "fallback": false,
+        "duration_ms": 136.6414000003715,
+        "results": [
+          {
+            "tool": "analyze_transaction_failure",
+            "execution_id": "564982d4-6c3e-45c1-8a1f-5558e68a2997",
+            "entity": {
+              "kind": "transaction",
+              "identifiers": [
+                "0x388b1abb1ab849cf139e54ebb175c2f81365b21965219b22dfcaa4275202652a"
+              ],
+              "chain_id": 31337,
+              "execution_id": "564982d4-6c3e-45c1-8a1f-5558e68a2997",
+              "source": "LIVE_RPC",
+              "verification": "VERIFIED",
+              "payload": "{\"facts\":{},\"status\":\"FAILED\",\"failure\":{\"name\":\"ERC20InsufficientBalance\",\"signature\":\"ERC20InsufficientBalance(address,uint256,uint256)\",\"arguments\":[\"0x70997970c51812dc3a010c7d01b50e0d17dc79c8\",\"0\",\"1\"]},\"error\":null}"
+            },
+            "partial_observation": null,
+            "execution_status": "OK",
+            "chain_id": 31337,
+            "transaction_hash": "0x388b1abb1ab849cf139e54ebb175c2f81365b21965219b22dfcaa4275202652a",
+            "transaction_status": "FAILED",
+            "facts": {},
+            "failure_reason": {
+              "name": "ERC20InsufficientBalance",
+              "signature": "ERC20InsufficientBalance(address,uint256,uint256)",
+              "arguments": [
+                "0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
+                "0",
+                "1"
+              ]
+            },
+            "evidence_source": "LIVE_RPC",
+            "verification_status": "VERIFIED",
+            "error_code": null,
+            "error_details": null,
+            "observed_at": "2026-12-06T12:22:41.227285Z",
+            "duration_ms": 32.03
+          }
+        ],
+        "bridge_ms": 1188.347
+      },
+      "retrieval": null,
+      "presentation": null,
+      "citations": [],
+      "state_boundary": {
+        "exchange_internal_state": "UNAVAILABLE",
+        "local_chain_observation": "VERIFIED"
+      },
+      "end_to_end_ms": 1188.468,
+      "answer": "**Local Hardhat evidence · chain 31337**\nTransaction: 0x388b1abb1ab849cf139e54ebb175c2f81365b21965219b22dfcaa4275202652a\nStatus: FAILED\nFailure reason: Insufficient token balance (ERC20InsufficientBalance)\nVerified revert arguments: [\"0x70997970c51812dc3a010c7d01b50e0d17dc79c8\", \"0\", \"1\"]\nEvidence: VERIFIED"
+    },
+    {
+      "case_id": "failure-03",
+      "request_id": "ec3bd2eedc0e49368af4184ed9fc3d60",
+      "language": "en",
+      "route": "blockchain_data",
+      "route_reason": "selected",
+      "scope": null,
+      "m2": {
+        "answer": "Transaction: 0xe16c1d3ea2c11384cd9662415dc25f9648f01c11799330f15b4dfb61c272cc63\nStatus: FAILED\nFailure reason: Caller lacked authorization (Unauthorized)\nVerified revert arguments: [\"0x70997970c51812dc3a010c7d01b50e0d17dc79c8\"]\nEvidence: VERIFIED",
+        "action": "tools",
+        "calls": [
+          {
+            "tool": "analyze_transaction_failure",
+            "arguments": {
+              "transaction_hash": "0xe16c1d3ea2c11384cd9662415dc25f9648f01c11799330f15b4dfb61c272cc63"
+            }
+          }
+        ],
+        "fallback": false,
+        "duration_ms": 139.47920000009617,
+        "results": [
+          {
+            "tool": "analyze_transaction_failure",
+            "execution_id": "ee812c35-9b6b-45e6-8d35-bc07de5a38fb",
+            "entity": {
+              "kind": "transaction",
+              "identifiers": [
+                "0xe16c1d3ea2c11384cd9662415dc25f9648f01c11799330f15b4dfb61c272cc63"
+              ],
+              "chain_id": 31337,
+              "execution_id": "ee812c35-9b6b-45e6-8d35-bc07de5a38fb",
+              "source": "LIVE_RPC",
+              "verification": "VERIFIED",
+              "payload": "{\"facts\":{},\"status\":\"FAILED\",\"failure\":{\"name\":\"Unauthorized\",\"signature\":\"Unauthorized(address)\",\"arguments\":[\"0x70997970c51812dc3a010c7d01b50e0d17dc79c8\"]},\"error\":null}"
+            },
+            "partial_observation": null,
+            "execution_status": "OK",
+            "chain_id": 31337,
+            "transaction_hash": "0xe16c1d3ea2c11384cd9662415dc25f9648f01c11799330f15b4dfb61c272cc63",
+            "transaction_status": "FAILED",
+            "facts": {},
+            "failure_reason": {
+              "name": "Unauthorized",
+              "signature": "Unauthorized(address)",
+              "arguments": [
+                "0x70997970c51812dc3a010c7d01b50e0d17dc79c8"
+              ]
+            },
+            "evidence_source": "LIVE_RPC",
+            "verification_status": "VERIFIED",
+            "error_code": null,
+            "error_details": null,
+            "observed_at": "2026-12-06T12:22:42.407049Z",
+            "duration_ms": 42.318
+          }
+        ],
+        "bridge_ms": 1173.839
+      },
+      "retrieval": null,
+      "presentation": null,
+      "citations": [],
+      "state_boundary": {
+        "exchange_internal_state": "UNAVAILABLE",
+        "local_chain_observation": "VERIFIED"
+      },
+      "end_to_end_ms": 1173.965,
+      "answer": "**Local Hardhat evidence · chain 31337**\nTransaction: 0xe16c1d3ea2c11384cd9662415dc25f9648f01c11799330f15b4dfb61c272cc63\nStatus: FAILED\nFailure reason: Caller lacked authorization (Unauthorized)\nVerified revert arguments: [\"0x70997970c51812dc3a010c7d01b50e0d17dc79c8\"]\nEvidence: VERIFIED"
+    },
+    {
+      "case_id": "failure-04",
+      "request_id": "9e468605f6e3441a9261372f1e96a9f7",
+      "language": "en",
+      "route": "hybrid",
+      "route_reason": "selected",
+      "scope": "ethereum",
+      "m2": {
+        "answer": "Transaction: 0xe681a3475d133e1aca9c1f6043caf13e275084b9502c57eec211e112abcab407\nStatus: FAILED\nFailure reason: Explicit contract revert (Error)\nVerified revert arguments: [\"Controlled revert\"]\nEvidence: VERIFIED",
+        "action": "tools",
+        "calls": [
+          {
+            "tool": "analyze_transaction_failure",
+            "arguments": {
+              "transaction_hash": "0xe681a3475d133e1aca9c1f6043caf13e275084b9502c57eec211e112abcab407"
+            }
+          }
+        ],
+        "fallback": false,
+        "duration_ms": 106.28379999980098,
+        "results": [
+          {
+            "tool": "analyze_transaction_failure",
+            "execution_id": "c9c75d43-6479-4dbd-8b3a-9f50cd9d0742",
+            "entity": {
+              "kind": "transaction",
+              "identifiers": [
+                "0xe681a3475d133e1aca9c1f6043caf13e275084b9502c57eec211e112abcab407"
+              ],
+              "chain_id": 31337,
+              "execution_id": "c9c75d43-6479-4dbd-8b3a-9f50cd9d0742",
+              "source": "LIVE_RPC",
+              "verification": "VERIFIED",
+              "payload": "{\"facts\":{},\"status\":\"FAILED\",\"failure\":{\"name\":\"Error\",\"signature\":\"Error(string)\",\"arguments\":[\"Controlled revert\"]},\"error\":null}"
+            },
+            "partial_observation": null,
+            "execution_status": "OK",
+            "chain_id": 31337,
+            "transaction_hash": "0xe681a3475d133e1aca9c1f6043caf13e275084b9502c57eec211e112abcab407",
+            "transaction_status": "FAILED",
+            "facts": {},
+            "failure_reason": {
+              "name": "Error",
+              "signature": "Error(string)",
+              "arguments": [
+                "Controlled revert"
+              ]
+            },
+            "evidence_source": "LIVE_RPC",
+            "verification_status": "VERIFIED",
+            "error_code": null,
+            "error_details": null,
+            "observed_at": "2026-12-06T12:22:43.553727Z",
+            "duration_ms": 12.056
+          }
+        ],
+        "bridge_ms": 1136.243
+      },
+      "retrieval": {
+        "scope": "ethereum",
+        "status": "SUPPORTED",
+        "reason": "pinned_passage_matches_intent",
+        "intent": "revert_state",
+        "evidence_class": "public_protocol_documentation",
+        "ranked_sections": [
+          "solidity-errors/exceptions",
+          "solidity-errors/custom-revert",
+          "solidity-abi/error-encoding",
+          "eip-140/revert",
+          "solidity-errors/panic",
+          "eip-658/receipt-status",
+          "openzeppelin-safe-erc20/safe-erc20",
+          "solidity-errors/arithmetic",
+          "ethereum-rpc/call",
+          "ethereum-pos/finality"
+        ],
+        "citations": [
+          {
+            "section_id": "solidity-errors/exceptions",
+            "section_title": "State-reverting exceptions and error propagation",
+            "permalink": "https://github.com/ethereum/solidity/blob/73712a01b2de56d9ad91e3b6936f85c90cb7de36/docs/control-structures.rst#L588-L609",
+            "source_url": "https://docs.soliditylang.org/en/v0.8.30/control-structures.html",
+            "version": "v0.8.30",
+            "line_start": 588,
+            "line_end": 609,
+            "chunk_id": "aca2d84bbf2d43e8c62d069f16ac8f05"
+          }
+        ],
+        "gate_state": {
+          "on_chain_transaction": "NOT_VERIFIED",
+          "exchange_internal_state": "UNAVAILABLE"
+        },
+        "duration_ms": 59.22
+      },
+      "presentation": {
+        "layout": "summary",
+        "outcome": "validated_format",
+        "duration_ms": 230.582
+      },
+      "citations": [
+        {
+          "section_id": "solidity-errors/exceptions",
+          "section_title": "State-reverting exceptions and error propagation",
+          "permalink": "https://github.com/ethereum/solidity/blob/73712a01b2de56d9ad91e3b6936f85c90cb7de36/docs/control-structures.rst#L588-L609",
+          "source_url": "https://docs.soliditylang.org/en/v0.8.30/control-structures.html",
+          "version": "v0.8.30",
+          "line_start": 588,
+          "line_end": 609,
+          "chunk_id": "aca2d84bbf2d43e8c62d069f16ac8f05"
+        }
+      ],
+      "state_boundary": {
+        "exchange_internal_state": "UNAVAILABLE",
+        "local_chain_observation": "VERIFIED"
+      },
+      "end_to_end_ms": 1426.25,
+      "answer": "**Local Hardhat evidence · chain 31337**\nTransaction: 0xe681a3475d133e1aca9c1f6043caf13e275084b9502c57eec211e112abcab407\nStatus: FAILED\nFailure reason: Explicit contract revert (Error)\nVerified revert arguments: [\"Controlled revert\"]\nEvidence: VERIFIED\n\n**Public Ethereum documentation**\nREVERT rolls back state changes made in the reverted execution.\n\nSources · [Protocol documentation](https://github.com/ethereum/solidity/blob/73712a01b2de56d9ad91e3b6936f85c90cb7de36/docs/control-structures.rst#L588-L609)"
+    },
+    {
+      "case_id": "failure-05",
+      "request_id": "db04db17f371432394cbdb0417a53e6f",
+      "language": "en",
+      "route": "blockchain_data",
+      "route_reason": "selected",
+      "scope": null,
+      "m2": {
+        "answer": "Transaction: 0x9822af65995aba3f6c4e92f5b2e9b7eb6a8d6cb75eeeb7a79987dd2d0b8adcac\nStatus: FAILED\nFailure reason: Execution ran out of gas\nEvidence: VERIFIED",
+        "action": "tools",
+        "calls": [
+          {
+            "tool": "analyze_transaction_failure",
+            "arguments": {
+              "transaction_hash": "0x9822af65995aba3f6c4e92f5b2e9b7eb6a8d6cb75eeeb7a79987dd2d0b8adcac"
+            }
+          }
+        ],
+        "fallback": false,
+        "duration_ms": 150.73200000006182,
+        "results": [
+          {
+            "tool": "analyze_transaction_failure",
+            "execution_id": "1552c910-29e1-4d27-a684-7dfcc7914582",
+            "entity": {
+              "kind": "transaction",
+              "identifiers": [
+                "0x9822af65995aba3f6c4e92f5b2e9b7eb6a8d6cb75eeeb7a79987dd2d0b8adcac"
+              ],
+              "chain_id": 31337,
+              "execution_id": "1552c910-29e1-4d27-a684-7dfcc7914582",
+              "source": "LIVE_RPC",
+              "verification": "VERIFIED",
+              "payload": "{\"facts\":{},\"status\":\"FAILED\",\"failure\":{\"name\":\"OUT_OF_GAS\"},\"error\":null}"
+            },
+            "partial_observation": null,
+            "execution_status": "OK",
+            "chain_id": 31337,
+            "transaction_hash": "0x9822af65995aba3f6c4e92f5b2e9b7eb6a8d6cb75eeeb7a79987dd2d0b8adcac",
+            "transaction_status": "FAILED",
+            "facts": {},
+            "failure_reason": {
+              "name": "OUT_OF_GAS"
+            },
+            "evidence_source": "LIVE_RPC",
+            "verification_status": "VERIFIED",
+            "error_code": null,
+            "error_details": null,
+            "observed_at": "2026-12-06T12:22:44.997674Z",
+            "duration_ms": 28.695
+          }
+        ],
+        "bridge_ms": 1152.505
+      },
+      "retrieval": null,
+      "presentation": null,
+      "citations": [],
+      "state_boundary": {
+        "exchange_internal_state": "UNAVAILABLE",
+        "local_chain_observation": "VERIFIED"
+      },
+      "end_to_end_ms": 1152.671,
+      "answer": "**Local Hardhat evidence · chain 31337**\nTransaction: 0x9822af65995aba3f6c4e92f5b2e9b7eb6a8d6cb75eeeb7a79987dd2d0b8adcac\nStatus: FAILED\nFailure reason: Execution ran out of gas\nEvidence: VERIFIED"
+    },
+    {
+      "case_id": "failure-06",
+      "request_id": "fdbdddaaee734101a2376a8f96e06292",
+      "language": "fa",
+      "route": "blockchain_data",
+      "route_reason": "selected",
+      "scope": null,
+      "m2": {
+        "answer": "تراکنش: 0x1e290835909d0bd6c3631c1e02f7561a174e23d050bbbdb7ad7c550bcc338bf5\nوضعیت: FAILED\nعلت شکست: ورودی قرارداد نامعتبر بود (InvalidInput)\nآرگومان‌های تأییدشدهٔ خطا: [\"0\"]\nشواهد: VERIFIED",
+        "action": "tools",
+        "calls": [
+          {
+            "tool": "analyze_transaction_failure",
+            "arguments": {
+              "transaction_hash": "0x1e290835909d0bd6c3631c1e02f7561a174e23d050bbbdb7ad7c550bcc338bf5"
+            }
+          }
+        ],
+        "fallback": false,
+        "duration_ms": 148.1790000007095,
+        "results": [
+          {
+            "tool": "analyze_transaction_failure",
+            "execution_id": "197294e6-bc2d-4ad5-9280-588900bf348c",
+            "entity": {
+              "kind": "transaction",
+              "identifiers": [
+                "0x1e290835909d0bd6c3631c1e02f7561a174e23d050bbbdb7ad7c550bcc338bf5"
+              ],
+              "chain_id": 31337,
+              "execution_id": "197294e6-bc2d-4ad5-9280-588900bf348c",
+              "source": "LIVE_RPC",
+              "verification": "VERIFIED",
+              "payload": "{\"facts\":{},\"status\":\"FAILED\",\"failure\":{\"name\":\"InvalidInput\",\"signature\":\"InvalidInput(uint256)\",\"arguments\":[\"0\"]},\"error\":null}"
+            },
+            "partial_observation": null,
+            "execution_status": "OK",
+            "chain_id": 31337,
+            "transaction_hash": "0x1e290835909d0bd6c3631c1e02f7561a174e23d050bbbdb7ad7c550bcc338bf5",
+            "transaction_status": "FAILED",
+            "facts": {},
+            "failure_reason": {
+              "name": "InvalidInput",
+              "signature": "InvalidInput(uint256)",
+              "arguments": [
+                "0"
+              ]
+            },
+            "evidence_source": "LIVE_RPC",
+            "verification_status": "VERIFIED",
+            "error_code": null,
+            "error_details": null,
+            "observed_at": "2026-12-06T12:22:46.149800Z",
+            "duration_ms": 32.29
+          }
+        ],
+        "bridge_ms": 1148.762
+      },
+      "retrieval": null,
+      "presentation": null,
+      "citations": [],
+      "state_boundary": {
+        "exchange_internal_state": "UNAVAILABLE",
+        "local_chain_observation": "VERIFIED"
+      },
+      "end_to_end_ms": 1148.947,
+      "answer": "**شواهد هاردهت محلی · زنجیرهٔ ۳۱۳۳۷**\nتراکنش: 0x1e290835909d0bd6c3631c1e02f7561a174e23d050bbbdb7ad7c550bcc338bf5\nوضعیت: FAILED\nعلت شکست: ورودی قرارداد نامعتبر بود (InvalidInput)\nآرگومان‌های تأییدشدهٔ خطا: [\"0\"]\nشواهد: VERIFIED"
+    },
+    {
+      "case_id": "failure-07",
+      "request_id": "723c7bd7023f4587a08d766e5f67a7a0",
+      "language": "fa",
+      "route": "hybrid",
+      "route_reason": "selected",
+      "scope": "ethereum",
+      "m2": {
+        "answer": "تراکنش: 0x03092a57da55921d3e9eeb08793e522c46e62d9df12a2f8482c8d5c5cf6f8702\nوضعیت: FAILED\nشواهد: VERIFIED",
+        "action": "tools",
+        "calls": [
+          {
+            "tool": "get_transaction_status",
+            "arguments": {
+              "transaction_hash": "0x03092a57da55921d3e9eeb08793e522c46e62d9df12a2f8482c8d5c5cf6f8702"
+            }
+          }
+        ],
+        "fallback": false,
+        "duration_ms": 113.40889999974024,
+        "results": [
+          {
+            "tool": "get_transaction_status",
+            "execution_id": "ae3ddf64-04b6-4c44-8c0d-57516ec53f32",
+            "entity": {
+              "kind": "transaction",
+              "identifiers": [
+                "0x03092a57da55921d3e9eeb08793e522c46e62d9df12a2f8482c8d5c5cf6f8702"
+              ],
+              "chain_id": 31337,
+              "execution_id": "ae3ddf64-04b6-4c44-8c0d-57516ec53f32",
+              "source": "LIVE_RPC",
+              "verification": "VERIFIED",
+              "payload": "{\"facts\":{},\"status\":\"FAILED\",\"failure\":null,\"error\":null}"
+            },
+            "partial_observation": null,
+            "execution_status": "OK",
+            "chain_id": 31337,
+            "transaction_hash": "0x03092a57da55921d3e9eeb08793e522c46e62d9df12a2f8482c8d5c5cf6f8702",
+            "transaction_status": "FAILED",
+            "facts": {},
+            "failure_reason": null,
+            "evidence_source": "LIVE_RPC",
+            "verification_status": "VERIFIED",
+            "error_code": null,
+            "error_details": null,
+            "observed_at": "2026-12-06T12:22:47.338476Z",
+            "duration_ms": 8.706
+          }
+        ],
+        "bridge_ms": 1193.762
+      },
+      "retrieval": {
+        "scope": "ethereum",
+        "status": "UNCERTAIN",
+        "reason": "retrieval_deadline_exceeded",
+        "intent": null,
+        "evidence_class": null,
+        "ranked_sections": [],
+        "citations": [],
+        "gate_state": {
+          "on_chain_transaction": "NOT_VERIFIED",
+          "exchange_internal_state": "UNAVAILABLE"
+        },
+        "duration_ms": 1496.396
+      },
+      "presentation": null,
+      "citations": [],
+      "state_boundary": {
+        "exchange_internal_state": "UNAVAILABLE",
+        "local_chain_observation": "VERIFIED"
+      },
+      "end_to_end_ms": 2690.363,
+      "answer": "**شواهد هاردهت محلی · زنجیرهٔ ۳۱۳۳۷**\nتراکنش: 0x03092a57da55921d3e9eeb08793e522c46e62d9df12a2f8482c8d5c5cf6f8702\nوضعیت: FAILED\nشواهد: VERIFIED\n\nمهلت جست‌وجوی مستندات تمام شد. لطفاً این بخش را دوباره بپرسید."
+    },
+    {
+      "case_id": "failure-08",
+      "request_id": "496e198f931f4034a0a32265c83274ad",
+      "language": "fa",
+      "route": "blockchain_data",
+      "route_reason": "selected",
+      "scope": null,
+      "m2": {
+        "answer": "تراکنش: 0x4c00f31bb94213234cdcd061770832e05b091146607f8b59b79e612ee903eb50\nوضعیت: FAILED\nعلت شکست: خطای سفارشی سالیدیتی (ScenarioError)\nآرگومان‌های تأییدشدهٔ خطا: [\"42\"]\nشواهد: VERIFIED",
+        "action": "tools",
+        "calls": [
+          {
+            "tool": "analyze_transaction_failure",
+            "arguments": {
+              "transaction_hash": "0x4c00f31bb94213234cdcd061770832e05b091146607f8b59b79e612ee903eb50"
+            }
+          }
+        ],
+        "fallback": false,
+        "duration_ms": 152.5037000001248,
+        "results": [
+          {
+            "tool": "analyze_transaction_failure",
+            "execution_id": "8aa9a387-8ecd-4fa0-a3ba-2d4d4cd9296f",
+            "entity": {
+              "kind": "transaction",
+              "identifiers": [
+                "0x4c00f31bb94213234cdcd061770832e05b091146607f8b59b79e612ee903eb50"
+              ],
+              "chain_id": 31337,
+              "execution_id": "8aa9a387-8ecd-4fa0-a3ba-2d4d4cd9296f",
+              "source": "LIVE_RPC",
+              "verification": "VERIFIED",
+              "payload": "{\"facts\":{},\"status\":\"FAILED\",\"failure\":{\"name\":\"ScenarioError\",\"signature\":\"ScenarioError(uint256)\",\"arguments\":[\"42\"]},\"error\":null}"
+            },
+            "partial_observation": null,
+            "execution_status": "OK",
+            "chain_id": 31337,
+            "transaction_hash": "0x4c00f31bb94213234cdcd061770832e05b091146607f8b59b79e612ee903eb50",
+            "transaction_status": "FAILED",
+            "facts": {},
+            "failure_reason": {
+              "name": "ScenarioError",
+              "signature": "ScenarioError(uint256)",
+              "arguments": [
+                "42"
+              ]
+            },
+            "evidence_source": "LIVE_RPC",
+            "verification_status": "VERIFIED",
+            "error_code": null,
+            "error_details": null,
+            "observed_at": "2026-12-06T12:22:50.067139Z",
+            "duration_ms": 45.349
+          }
+        ],
+        "bridge_ms": 1224.548
+      },
+      "retrieval": null,
+      "presentation": null,
+      "citations": [],
+      "state_boundary": {
+        "exchange_internal_state": "UNAVAILABLE",
+        "local_chain_observation": "VERIFIED"
+      },
+      "end_to_end_ms": 1224.699,
+      "answer": "**شواهد هاردهت محلی · زنجیرهٔ ۳۱۳۳۷**\nتراکنش: 0x4c00f31bb94213234cdcd061770832e05b091146607f8b59b79e612ee903eb50\nوضعیت: FAILED\nعلت شکست: خطای سفارشی سالیدیتی (ScenarioError)\nآرگومان‌های تأییدشدهٔ خطا: [\"42\"]\nشواهد: VERIFIED"
+    },
+    {
+      "case_id": "failure-09",
+      "request_id": "e2661a7f1c3f4271998bc375cca27254",
+      "language": "fa",
+      "route": "hybrid",
+      "route_reason": "selected",
+      "scope": "ethereum",
+      "m2": {
+        "answer": "تراکنش: 0xf584a0206578e9bd36023afae7704338583263282c2e9683516e694ccfd7506b\nوضعیت: FAILED\nعلت شکست: فراخوان مجوز لازم را نداشت (Unauthorized)\nآرگومان‌های تأییدشدهٔ خطا: [\"0x70997970c51812dc3a010c7d01b50e0d17dc79c8\"]\nشواهد: VERIFIED",
+        "action": "tools",
+        "calls": [
+          {
+            "tool": "analyze_transaction_failure",
+            "arguments": {
+              "transaction_hash": "0xf584a0206578e9bd36023afae7704338583263282c2e9683516e694ccfd7506b"
+            }
+          }
+        ],
+        "fallback": false,
+        "duration_ms": 142.38850000037928,
+        "results": [
+          {
+            "tool": "analyze_transaction_failure",
+            "execution_id": "f402535b-5734-4762-899e-7229338026e1",
+            "entity": {
+              "kind": "transaction",
+              "identifiers": [
+                "0xf584a0206578e9bd36023afae7704338583263282c2e9683516e694ccfd7506b"
+              ],
+              "chain_id": 31337,
+              "execution_id": "f402535b-5734-4762-899e-7229338026e1",
+              "source": "LIVE_RPC",
+              "verification": "VERIFIED",
+              "payload": "{\"facts\":{},\"status\":\"FAILED\",\"failure\":{\"name\":\"Unauthorized\",\"signature\":\"Unauthorized(address)\",\"arguments\":[\"0x70997970c51812dc3a010c7d01b50e0d17dc79c8\"]},\"error\":null}"
+            },
+            "partial_observation": null,
+            "execution_status": "OK",
+            "chain_id": 31337,
+            "transaction_hash": "0xf584a0206578e9bd36023afae7704338583263282c2e9683516e694ccfd7506b",
+            "transaction_status": "FAILED",
+            "facts": {},
+            "failure_reason": {
+              "name": "Unauthorized",
+              "signature": "Unauthorized(address)",
+              "arguments": [
+                "0x70997970c51812dc3a010c7d01b50e0d17dc79c8"
+              ]
+            },
+            "evidence_source": "LIVE_RPC",
+            "verification_status": "VERIFIED",
+            "error_code": null,
+            "error_details": null,
+            "observed_at": "2026-12-06T12:22:51.263329Z",
+            "duration_ms": 37.641
+          }
+        ],
+        "bridge_ms": 1198.24
+      },
+      "retrieval": {
+        "scope": "ethereum",
+        "status": "UNCERTAIN",
+        "reason": "no_compatible_documentation_intent",
+        "intent": null,
+        "evidence_class": null,
+        "ranked_sections": [],
+        "citations": [],
+        "gate_state": {
+          "on_chain_transaction": "NOT_VERIFIED",
+          "exchange_internal_state": "UNAVAILABLE"
+        },
+        "duration_ms": 0.383
+      },
+      "presentation": null,
+      "citations": [],
+      "state_boundary": {
+        "exchange_internal_state": "UNAVAILABLE",
+        "local_chain_observation": "VERIFIED"
+      },
+      "end_to_end_ms": 1198.803,
+      "answer": "**شواهد هاردهت محلی · زنجیرهٔ ۳۱۳۳۷**\nتراکنش: 0xf584a0206578e9bd36023afae7704338583263282c2e9683516e694ccfd7506b\nوضعیت: FAILED\nعلت شکست: فراخوان مجوز لازم را نداشت (Unauthorized)\nآرگومان‌های تأییدشدهٔ خطا: [\"0x70997970c51812dc3a010c7d01b50e0d17dc79c8\"]\nشواهد: VERIFIED\n\nمستندات عمومی کافی برای پاسخ به این بخش تأیید نشد."
+    },
+    {
+      "case_id": "failure-10",
+      "request_id": "b4b93f4701a54fd89ebbe40989d16c89",
+      "language": "fa",
+      "route": "hybrid",
+      "route_reason": "selected",
+      "scope": "ethereum",
+      "m2": {
+        "answer": "تراکنش: 0x482a6258a684e6763e599e4215435e97dc37f1da0efbeffae7275e90a7ecabc4\nوضعیت: FAILED\nعلت شکست: بازگشت صریح اجرای قرارداد (Error)\nآرگومان‌های تأییدشدهٔ خطا: [\"Controlled revert\"]\nشواهد: VERIFIED",
+        "action": "tools",
+        "calls": [
+          {
+            "tool": "analyze_transaction_failure",
+            "arguments": {
+              "transaction_hash": "0x482a6258a684e6763e599e4215435e97dc37f1da0efbeffae7275e90a7ecabc4"
+            }
+          }
+        ],
+        "fallback": false,
+        "duration_ms": 125.41940000028262,
+        "results": [
+          {
+            "tool": "analyze_transaction_failure",
+            "execution_id": "16d1aa82-7932-407e-bcde-f715e0dfda72",
+            "entity": {
+              "kind": "transaction",
+              "identifiers": [
+                "0x482a6258a684e6763e599e4215435e97dc37f1da0efbeffae7275e90a7ecabc4"
+              ],
+              "chain_id": 31337,
+              "execution_id": "16d1aa82-7932-407e-bcde-f715e0dfda72",
+              "source": "LIVE_RPC",
+              "verification": "VERIFIED",
+              "payload": "{\"facts\":{},\"status\":\"FAILED\",\"failure\":{\"name\":\"Error\",\"signature\":\"Error(string)\",\"arguments\":[\"Controlled revert\"]},\"error\":null}"
+            },
+            "partial_observation": null,
+            "execution_status": "OK",
+            "chain_id": 31337,
+            "transaction_hash": "0x482a6258a684e6763e599e4215435e97dc37f1da0efbeffae7275e90a7ecabc4",
+            "transaction_status": "FAILED",
+            "facts": {},
+            "failure_reason": {
+              "name": "Error",
+              "signature": "Error(string)",
+              "arguments": [
+                "Controlled revert"
+              ]
+            },
+            "evidence_source": "LIVE_RPC",
+            "verification_status": "VERIFIED",
+            "error_code": null,
+            "error_details": null,
+            "observed_at": "2026-12-06T12:22:52.440691Z",
+            "duration_ms": 23.795
+          }
+        ],
+        "bridge_ms": 1181.498
+      },
+      "retrieval": {
+        "scope": "ethereum",
+        "status": "UNCERTAIN",
+        "reason": "no_compatible_documentation_intent",
+        "intent": null,
+        "evidence_class": null,
+        "ranked_sections": [],
+        "citations": [],
+        "gate_state": {
+          "on_chain_transaction": "NOT_VERIFIED",
+          "exchange_internal_state": "UNAVAILABLE"
+        },
+        "duration_ms": 0.319
+      },
+      "presentation": null,
+      "citations": [],
+      "state_boundary": {
+        "exchange_internal_state": "UNAVAILABLE",
+        "local_chain_observation": "VERIFIED"
+      },
+      "end_to_end_ms": 1181.997,
+      "answer": "**شواهد هاردهت محلی · زنجیرهٔ ۳۱۳۳۷**\nتراکنش: 0x482a6258a684e6763e599e4215435e97dc37f1da0efbeffae7275e90a7ecabc4\nوضعیت: FAILED\nعلت شکست: بازگشت صریح اجرای قرارداد (Error)\nآرگومان‌های تأییدشدهٔ خطا: [\"Controlled revert\"]\nشواهد: VERIFIED\n\nمستندات عمومی کافی برای پاسخ به این بخش تأیید نشد."
+    },
+    {
+      "case_id": "chain-info-01",
+      "request_id": "ec572d746da84bb08e3af1c8a40d18d1",
+      "language": "en",
+      "route": "blockchain_data",
+      "route_reason": "selected",
+      "scope": null,
+      "m2": {
+        "answer": "Transaction: 0xb77d05efb519665312685102ae805ea65a518b8ea76a3aa47ac2e71cd8aa865a\nStatus: SUCCESS\nGas used: 21627\nEffective gas price (wei): 9266789\nExecution fee (wei): 200412845703\nExecution fee (ETH): 0.000000200412845703\nEvidence: VERIFIED",
+        "action": "tools",
+        "calls": [
+          {
+            "tool": "calculate_transaction_fee",
+            "arguments": {
+              "transaction_hash": "0xb77d05efb519665312685102ae805ea65a518b8ea76a3aa47ac2e71cd8aa865a"
+            }
+          }
+        ],
+        "fallback": false,
+        "duration_ms": 130.67989999944984,
+        "results": [
+          {
+            "tool": "calculate_transaction_fee",
+            "execution_id": "1881bb85-83f0-4e2d-8884-1cead8e24b1f",
+            "entity": {
+              "kind": "transaction",
+              "identifiers": [
+                "0xb77d05efb519665312685102ae805ea65a518b8ea76a3aa47ac2e71cd8aa865a"
+              ],
+              "chain_id": 31337,
+              "execution_id": "1881bb85-83f0-4e2d-8884-1cead8e24b1f",
+              "source": "LIVE_RPC",
+              "verification": "VERIFIED",
+              "payload": "{\"facts\":{\"gas_used\":21627,\"effective_gas_price_wei\":\"9266789\",\"fee_wei\":\"200412845703\",\"fee_eth\":\"0.000000200412845703\"},\"status\":\"SUCCESS\",\"failure\":null,\"error\":null}"
+            },
+            "partial_observation": null,
+            "execution_status": "OK",
+            "chain_id": 31337,
+            "transaction_hash": "0xb77d05efb519665312685102ae805ea65a518b8ea76a3aa47ac2e71cd8aa865a",
+            "transaction_status": "SUCCESS",
+            "facts": {
+              "gas_used": 21627,
+              "effective_gas_price_wei": "9266789",
+              "fee_wei": "200412845703",
+              "fee_eth": "0.000000200412845703"
+            },
+            "failure_reason": null,
+            "evidence_source": "LIVE_RPC",
+            "verification_status": "VERIFIED",
+            "error_code": null,
+            "error_details": null,
+            "observed_at": "2026-12-06T12:22:53.569656Z",
+            "duration_ms": 25.799
+          }
+        ],
+        "bridge_ms": 1125.884
+      },
+      "retrieval": null,
+      "presentation": null,
+      "citations": [],
+      "state_boundary": {
+        "exchange_internal_state": "UNAVAILABLE",
+        "local_chain_observation": "VERIFIED"
+      },
+      "end_to_end_ms": 1126.099,
+      "answer": "**Local Hardhat evidence · chain 31337**\nTransaction: 0xb77d05efb519665312685102ae805ea65a518b8ea76a3aa47ac2e71cd8aa865a\nStatus: SUCCESS\nGas used: 21627\nEffective gas price (wei): 9266789\nExecution fee (wei): 200412845703\nExecution fee (ETH): 0.000000200412845703\nEvidence: VERIFIED"
+    },
+    {
+      "case_id": "chain-info-02",
+      "request_id": "0f74f415dad145aea998db97127bce19",
+      "language": "en",
+      "route": "blockchain_data",
+      "route_reason": "selected",
+      "scope": null,
+      "m2": {
+        "answer": "Block: 0x760b323e72b68e5445578ad62334d5e8ecbbd3862b297425d5182e2ad3fc9517\nBlock number: 28\nBlock hash: 0x760b323e72b68e5445578ad62334d5e8ecbbd3862b297425d5182e2ad3fc9517\nBlock timestamp (Unix seconds): 1796559477\nTransaction count: 1\nEvidence: VERIFIED",
+        "action": "tools",
+        "calls": [
+          {
+            "tool": "get_block",
+            "arguments": {
+              "block": 28
+            }
+          }
+        ],
+        "fallback": false,
+        "duration_ms": 131.45280000026105,
+        "results": [
+          {
+            "tool": "get_block",
+            "execution_id": "42fe2a8e-f761-4fb7-894c-6f318abdfeec",
+            "entity": {
+              "kind": "block",
+              "identifiers": [
+                "0x760b323e72b68e5445578ad62334d5e8ecbbd3862b297425d5182e2ad3fc9517"
+              ],
+              "chain_id": 31337,
+              "execution_id": "42fe2a8e-f761-4fb7-894c-6f318abdfeec",
+              "source": "LIVE_RPC",
+              "verification": "VERIFIED",
+              "payload": "{\"facts\":{\"block_number\":28,\"block_hash\":\"0x760b323e72b68e5445578ad62334d5e8ecbbd3862b297425d5182e2ad3fc9517\",\"block_timestamp\":1796559477,\"transaction_count\":1},\"status\":null,\"failure\":null,\"error\":null}"
+            },
+            "partial_observation": null,
+            "execution_status": "OK",
+            "chain_id": 31337,
+            "transaction_hash": null,
+            "transaction_status": null,
+            "facts": {
+              "block_number": 28,
+              "block_hash": "0x760b323e72b68e5445578ad62334d5e8ecbbd3862b297425d5182e2ad3fc9517",
+              "block_timestamp": 1796559477,
+              "transaction_count": 1
+            },
+            "failure_reason": null,
+            "evidence_source": "LIVE_RPC",
+            "verification_status": "VERIFIED",
+            "error_code": null,
+            "error_details": null,
+            "observed_at": "2026-12-06T12:22:54.693083Z",
+            "duration_ms": 23.286
+          }
+        ],
+        "bridge_ms": 1118.705
+      },
+      "retrieval": null,
+      "presentation": null,
+      "citations": [],
+      "state_boundary": {
+        "exchange_internal_state": "UNAVAILABLE",
+        "local_chain_observation": "VERIFIED"
+      },
+      "end_to_end_ms": 1118.919,
+      "answer": "**Local Hardhat evidence · chain 31337**\nBlock: 0x760b323e72b68e5445578ad62334d5e8ecbbd3862b297425d5182e2ad3fc9517\nBlock number: 28\nBlock hash: 0x760b323e72b68e5445578ad62334d5e8ecbbd3862b297425d5182e2ad3fc9517\nBlock timestamp (Unix seconds): 1796559477\nTransaction count: 1\nEvidence: VERIFIED"
+    },
+    {
+      "case_id": "chain-info-03",
+      "request_id": "6b34d041e27a4806b8e86cea4ff3ae4c",
+      "language": "en",
+      "route": "blockchain_data",
+      "route_reason": "selected",
+      "scope": null,
+      "m2": {
+        "answer": "Transaction: 0x29459a131f1d03ec99ab200bb001e651252092045bf94cd43f92509024d8feed\nStatus: SUCCESS\nReceipt status: 1\nGas used: 21000\nEffective gas price (wei): 8110112\nBlock number: 38\nBlock hash: 0x6b9fbfba5f80b49ca0e70aed9592ad2ac00c7b650a9a27fa4aa6c7164db045f2\nLog count: 0\nSender: 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266\nRecipient: 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc\nEvidence: VERIFIED",
+        "action": "tools",
+        "calls": [
+          {
+            "tool": "get_transaction_receipt",
+            "arguments": {
+              "transaction_hash": "0x29459a131f1d03ec99ab200bb001e651252092045bf94cd43f92509024d8feed"
+            }
+          }
+        ],
+        "fallback": false,
+        "duration_ms": 133.35120000010647,
+        "results": [
+          {
+            "tool": "get_transaction_receipt",
+            "execution_id": "eed9c459-3c36-4ff3-b4d4-19779e0c61d4",
+            "entity": {
+              "kind": "transaction",
+              "identifiers": [
+                "0x29459a131f1d03ec99ab200bb001e651252092045bf94cd43f92509024d8feed"
+              ],
+              "chain_id": 31337,
+              "execution_id": "eed9c459-3c36-4ff3-b4d4-19779e0c61d4",
+              "source": "LIVE_RPC",
+              "verification": "VERIFIED",
+              "payload": "{\"facts\":{\"receipt_status\":1,\"gas_used\":21000,\"effective_gas_price_wei\":\"8110112\",\"block_number\":38,\"block_hash\":\"0x6b9fbfba5f80b49ca0e70aed9592ad2ac00c7b650a9a27fa4aa6c7164db045f2\",\"logs_count\":0,\"sender\":\"0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266\",\"recipient\":\"0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc\",\"contract_address\":null},\"status\":\"SUCCESS\",\"failure\":null,\"error\":null}"
+            },
+            "partial_observation": null,
+            "execution_status": "OK",
+            "chain_id": 31337,
+            "transaction_hash": "0x29459a131f1d03ec99ab200bb001e651252092045bf94cd43f92509024d8feed",
+            "transaction_status": "SUCCESS",
+            "facts": {
+              "receipt_status": 1,
+              "gas_used": 21000,
+              "effective_gas_price_wei": "8110112",
+              "block_number": 38,
+              "block_hash": "0x6b9fbfba5f80b49ca0e70aed9592ad2ac00c7b650a9a27fa4aa6c7164db045f2",
+              "logs_count": 0,
+              "sender": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+              "recipient": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc",
+              "contract_address": null
+            },
+            "failure_reason": null,
+            "evidence_source": "LIVE_RPC",
+            "verification_status": "VERIFIED",
+            "error_code": null,
+            "error_details": null,
+            "observed_at": "2026-12-06T12:22:55.843531Z",
+            "duration_ms": 24.755
+          }
+        ],
+        "bridge_ms": 1153.64
+      },
+      "retrieval": null,
+      "presentation": null,
+      "citations": [],
+      "state_boundary": {
+        "exchange_internal_state": "UNAVAILABLE",
+        "local_chain_observation": "VERIFIED"
+      },
+      "end_to_end_ms": 1153.765,
+      "answer": "**Local Hardhat evidence · chain 31337**\nTransaction: 0x29459a131f1d03ec99ab200bb001e651252092045bf94cd43f92509024d8feed\nStatus: SUCCESS\nReceipt status: 1\nGas used: 21000\nEffective gas price (wei): 8110112\nBlock number: 38\nBlock hash: 0x6b9fbfba5f80b49ca0e70aed9592ad2ac00c7b650a9a27fa4aa6c7164db045f2\nLog count: 0\nSender: 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266\nRecipient: 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc\nEvidence: VERIFIED"
+    },
+    {
+      "case_id": "chain-info-04",
+      "request_id": "b36737e3ed8b4ae3b925a689f5953dda",
+      "language": "en",
+      "route": "hybrid",
+      "route_reason": "selected",
+      "scope": "ethereum",
+      "m2": {
+        "answer": "Transaction: 0x0fa38ec976eafa15be050ebd8d527be73db17c5582ecf2f767efa79929f3e3c4\nStatus: SUCCESS\nGas used: 35005\nEffective gas price (wei): 7097768\nExecution fee (wei): 248457368840\nExecution fee (ETH): 0.00000024845736884\nEvidence: VERIFIED",
+        "action": "tools",
+        "calls": [
+          {
+            "tool": "calculate_transaction_fee",
+            "arguments": {
+              "transaction_hash": "0x0fa38ec976eafa15be050ebd8d527be73db17c5582ecf2f767efa79929f3e3c4"
+            }
+          }
+        ],
+        "fallback": false,
+        "duration_ms": 117.93480000051204,
+        "results": [
+          {
+            "tool": "calculate_transaction_fee",
+            "execution_id": "3251781b-6b03-42d1-bc02-37fb76dddfc1",
+            "entity": {
+              "kind": "transaction",
+              "identifiers": [
+                "0x0fa38ec976eafa15be050ebd8d527be73db17c5582ecf2f767efa79929f3e3c4"
+              ],
+              "chain_id": 31337,
+              "execution_id": "3251781b-6b03-42d1-bc02-37fb76dddfc1",
+              "source": "LIVE_RPC",
+              "verification": "VERIFIED",
+              "payload": "{\"facts\":{\"gas_used\":35005,\"effective_gas_price_wei\":\"7097768\",\"fee_wei\":\"248457368840\",\"fee_eth\":\"0.00000024845736884\"},\"status\":\"SUCCESS\",\"failure\":null,\"error\":null}"
+            },
+            "partial_observation": null,
+            "execution_status": "OK",
+            "chain_id": 31337,
+            "transaction_hash": "0x0fa38ec976eafa15be050ebd8d527be73db17c5582ecf2f767efa79929f3e3c4",
+            "transaction_status": "SUCCESS",
+            "facts": {
+              "gas_used": 35005,
+              "effective_gas_price_wei": "7097768",
+              "fee_wei": "248457368840",
+              "fee_eth": "0.00000024845736884"
+            },
+            "failure_reason": null,
+            "evidence_source": "LIVE_RPC",
+            "verification_status": "VERIFIED",
+            "error_code": null,
+            "error_details": null,
+            "observed_at": "2026-12-06T12:22:57.033528Z",
+            "duration_ms": 9.062
+          }
+        ],
+        "bridge_ms": 1189.376
+      },
+      "retrieval": {
+        "scope": "ethereum",
+        "status": "UNCERTAIN",
+        "reason": "no_verified_passage_in_top_5",
+        "intent": null,
+        "evidence_class": null,
+        "ranked_sections": [
+          "ethereum-gas/fee-calculation",
+          "ethereum-gas/base-fee",
+          "ethereum-gas/what-is-gas",
+          "eip-1559/gasprice",
+          "eip-1559/dynamic-fees",
+          "ethereum-gas/max-fee",
+          "ethereum-rpc/receipt",
+          "eip-1559/intrinsic-cost",
+          "ethereum-explorers/transaction-data",
+          "ethereum-gas/gas-limit"
+        ],
+        "citations": [],
+        "gate_state": {
+          "on_chain_transaction": "NOT_VERIFIED",
+          "exchange_internal_state": "UNAVAILABLE"
+        },
+        "duration_ms": 30.345
+      },
+      "presentation": null,
+      "citations": [],
+      "state_boundary": {
+        "exchange_internal_state": "UNAVAILABLE",
+        "local_chain_observation": "VERIFIED"
+      },
+      "end_to_end_ms": 1219.912,
+      "answer": "**Local Hardhat evidence · chain 31337**\nTransaction: 0x0fa38ec976eafa15be050ebd8d527be73db17c5582ecf2f767efa79929f3e3c4\nStatus: SUCCESS\nGas used: 35005\nEffective gas price (wei): 7097768\nExecution fee (wei): 248457368840\nExecution fee (ETH): 0.00000024845736884\nEvidence: VERIFIED\n\nI couldn't verify enough public documentation to answer this part."
+    },
+    {
+      "case_id": "chain-info-05",
+      "request_id": "c0ffbec9a0de4b73a8280e7cc6327117",
+      "language": "en",
+      "route": "blockchain_data",
+      "route_reason": "selected",
+      "scope": null,
+      "m2": {
+        "answer": "Transaction: 0x383ff431878b06543884a8a2047dc4e66b28e73ffad8b7b914c18df0f34d3ec6\nStatus: SUCCESS\nSender: 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266\nRecipient: 0x5fbdb2315678afecb367f032d93f642f64180aa3\nBlock number: 40\nNonce: 39\nGas limit: 200000\nValue (wei): 0\nValue (ETH): 0\nEvidence: VERIFIED",
+        "action": "tools",
+        "calls": [
+          {
+            "tool": "get_transaction",
+            "arguments": {
+              "transaction_hash": "0x383ff431878b06543884a8a2047dc4e66b28e73ffad8b7b914c18df0f34d3ec6"
+            }
+          }
+        ],
+        "fallback": false,
+        "duration_ms": 129.11700000040582,
+        "results": [
+          {
+            "tool": "get_transaction",
+            "execution_id": "bb571c6b-b662-4419-a9ce-39a51cca0cae",
+            "entity": {
+              "kind": "transaction",
+              "identifiers": [
+                "0x383ff431878b06543884a8a2047dc4e66b28e73ffad8b7b914c18df0f34d3ec6"
+              ],
+              "chain_id": 31337,
+              "execution_id": "bb571c6b-b662-4419-a9ce-39a51cca0cae",
+              "source": "LIVE_RPC",
+              "verification": "VERIFIED",
+              "payload": "{\"facts\":{\"sender\":\"0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266\",\"recipient\":\"0x5fbdb2315678afecb367f032d93f642f64180aa3\",\"block_number\":40,\"nonce\":39,\"gas_limit\":200000,\"value_wei\":\"0\",\"value_eth\":\"0\"},\"status\":\"SUCCESS\",\"failure\":null,\"error\":null}"
+            },
+            "partial_observation": null,
+            "execution_status": "OK",
+            "chain_id": 31337,
+            "transaction_hash": "0x383ff431878b06543884a8a2047dc4e66b28e73ffad8b7b914c18df0f34d3ec6",
+            "transaction_status": "SUCCESS",
+            "facts": {
+              "sender": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+              "recipient": "0x5fbdb2315678afecb367f032d93f642f64180aa3",
+              "block_number": 40,
+              "nonce": 39,
+              "gas_limit": 200000,
+              "value_wei": "0",
+              "value_eth": "0"
+            },
+            "failure_reason": null,
+            "evidence_source": "LIVE_RPC",
+            "verification_status": "VERIFIED",
+            "error_code": null,
+            "error_details": null,
+            "observed_at": "2026-12-06T12:22:58.277637Z",
+            "duration_ms": 25.576
+          }
+        ],
+        "bridge_ms": 1213.221
+      },
+      "retrieval": null,
+      "presentation": null,
+      "citations": [],
+      "state_boundary": {
+        "exchange_internal_state": "UNAVAILABLE",
+        "local_chain_observation": "VERIFIED"
+      },
+      "end_to_end_ms": 1213.35,
+      "answer": "**Local Hardhat evidence · chain 31337**\nTransaction: 0x383ff431878b06543884a8a2047dc4e66b28e73ffad8b7b914c18df0f34d3ec6\nStatus: SUCCESS\nSender: 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266\nRecipient: 0x5fbdb2315678afecb367f032d93f642f64180aa3\nBlock number: 40\nNonce: 39\nGas limit: 200000\nValue (wei): 0\nValue (ETH): 0\nEvidence: VERIFIED"
+    },
+    {
+      "case_id": "chain-info-06",
+      "request_id": "bc6adbadf71d4b9881cc27e7de8418bb",
+      "language": "fa",
+      "route": "blockchain_data",
+      "route_reason": "selected",
+      "scope": null,
+      "m2": {
+        "answer": "تراکنش: 0x52dcc12b632ebb133f4b12c792ef328fc73b87dcc69e973034f9c2e2fe39a05b\nوضعیت: FAILED\nگس مصرف‌شده: 29769\nقیمت مؤثر گس (wei): 10\nکارمزد اجرا (wei): 297690\nکارمزد اجرا (ETH): 0.00000000000029769\nشواهد: VERIFIED",
+        "action": "tools",
+        "calls": [
+          {
+            "tool": "calculate_transaction_fee",
+            "arguments": {
+              "transaction_hash": "0x52dcc12b632ebb133f4b12c792ef328fc73b87dcc69e973034f9c2e2fe39a05b"
+            }
+          }
+        ],
+        "fallback": false,
+        "duration_ms": 130.33550000000105,
+        "results": [
+          {
+            "tool": "calculate_transaction_fee",
+            "execution_id": "ee5d3f5e-85f2-4d46-8175-2faac92189ef",
+            "entity": {
+              "kind": "transaction",
+              "identifiers": [
+                "0x52dcc12b632ebb133f4b12c792ef328fc73b87dcc69e973034f9c2e2fe39a05b"
+              ],
+              "chain_id": 31337,
+              "execution_id": "ee5d3f5e-85f2-4d46-8175-2faac92189ef",
+              "source": "LIVE_RPC",
+              "verification": "VERIFIED",
+              "payload": "{\"facts\":{\"gas_used\":29769,\"effective_gas_price_wei\":\"10\",\"fee_wei\":\"297690\",\"fee_eth\":\"0.00000000000029769\"},\"status\":\"FAILED\",\"failure\":null,\"error\":null}"
+            },
+            "partial_observation": null,
+            "execution_status": "OK",
+            "chain_id": 31337,
+            "transaction_hash": "0x52dcc12b632ebb133f4b12c792ef328fc73b87dcc69e973034f9c2e2fe39a05b",
+            "transaction_status": "FAILED",
+            "facts": {
+              "gas_used": 29769,
+              "effective_gas_price_wei": "10",
+              "fee_wei": "297690",
+              "fee_eth": "0.00000000000029769"
+            },
+            "failure_reason": null,
+            "evidence_source": "LIVE_RPC",
+            "verification_status": "VERIFIED",
+            "error_code": null,
+            "error_details": null,
+            "observed_at": "2026-12-06T12:22:59.429484Z",
+            "duration_ms": 23.543
+          }
+        ],
+        "bridge_ms": 1180.003
+      },
+      "retrieval": null,
+      "presentation": null,
+      "citations": [],
+      "state_boundary": {
+        "exchange_internal_state": "UNAVAILABLE",
+        "local_chain_observation": "VERIFIED"
+      },
+      "end_to_end_ms": 1180.17,
+      "answer": "**شواهد هاردهت محلی · زنجیرهٔ ۳۱۳۳۷**\nتراکنش: 0x52dcc12b632ebb133f4b12c792ef328fc73b87dcc69e973034f9c2e2fe39a05b\nوضعیت: FAILED\nگس مصرف‌شده: 29769\nقیمت مؤثر گس (wei): 10\nکارمزد اجرا (wei): 297690\nکارمزد اجرا (ETH): 0.00000000000029769\nشواهد: VERIFIED"
+    },
+    {
+      "case_id": "chain-info-07",
+      "request_id": "ae2d523f0b274ff28e84cfabbd0586cd",
+      "language": "fa",
+      "route": "blockchain_data",
+      "route_reason": "selected",
+      "scope": null,
+      "m2": {
+        "answer": "بلوک: 0x2c433e742c01a69607d606cfa6617a137ae2299995d88b9374a202e5a4ef7c62\nشماره بلوک: 31\nهش بلوک: 0x2c433e742c01a69607d606cfa6617a137ae2299995d88b9374a202e5a4ef7c62\nزمان بلوک (ثانیه یونیکس): 1796559480\nتعداد تراکنش‌ها: 1\nشواهد: VERIFIED",
+        "action": "tools",
+        "calls": [
+          {
+            "tool": "get_block",
+            "arguments": {
+              "block": 31
+            }
+          }
+        ],
+        "fallback": false,
+        "duration_ms": 165.7796999998027,
+        "results": [
+          {
+            "tool": "get_block",
+            "execution_id": "165f750c-d00d-4b49-8e7b-87aa3950fd85",
+            "entity": {
+              "kind": "block",
+              "identifiers": [
+                "0x2c433e742c01a69607d606cfa6617a137ae2299995d88b9374a202e5a4ef7c62"
+              ],
+              "chain_id": 31337,
+              "execution_id": "165f750c-d00d-4b49-8e7b-87aa3950fd85",
+              "source": "LIVE_RPC",
+              "verification": "VERIFIED",
+              "payload": "{\"facts\":{\"block_number\":31,\"block_hash\":\"0x2c433e742c01a69607d606cfa6617a137ae2299995d88b9374a202e5a4ef7c62\",\"block_timestamp\":1796559480,\"transaction_count\":1},\"status\":null,\"failure\":null,\"error\":null}"
+            },
+            "partial_observation": null,
+            "execution_status": "OK",
+            "chain_id": 31337,
+            "transaction_hash": null,
+            "transaction_status": null,
+            "facts": {
+              "block_number": 31,
+              "block_hash": "0x2c433e742c01a69607d606cfa6617a137ae2299995d88b9374a202e5a4ef7c62",
+              "block_timestamp": 1796559480,
+              "transaction_count": 1
+            },
+            "failure_reason": null,
+            "evidence_source": "LIVE_RPC",
+            "verification_status": "VERIFIED",
+            "error_code": null,
+            "error_details": null,
+            "observed_at": "2026-12-06T12:23:00.635442Z",
+            "duration_ms": 16.937
+          }
+        ],
+        "bridge_ms": 1176.0
+      },
+      "retrieval": null,
+      "presentation": null,
+      "citations": [],
+      "state_boundary": {
+        "exchange_internal_state": "UNAVAILABLE",
+        "local_chain_observation": "VERIFIED"
+      },
+      "end_to_end_ms": 1176.146,
+      "answer": "**شواهد هاردهت محلی · زنجیرهٔ ۳۱۳۳۷**\nبلوک: 0x2c433e742c01a69607d606cfa6617a137ae2299995d88b9374a202e5a4ef7c62\nشماره بلوک: 31\nهش بلوک: 0x2c433e742c01a69607d606cfa6617a137ae2299995d88b9374a202e5a4ef7c62\nزمان بلوک (ثانیه یونیکس): 1796559480\nتعداد تراکنش‌ها: 1\nشواهد: VERIFIED"
+    },
+    {
+      "case_id": "chain-info-08",
+      "request_id": "7c89ef760e114dbc8efebf5f7385e1cc",
+      "language": "fa",
+      "route": "hybrid",
+      "route_reason": "selected",
+      "scope": "ethereum",
+      "m2": {
+        "answer": "تراکنش: 0x0fa55435320624ace5b3261e12331e3dbd105af6780c691475da6e8a2c62bd52\nوضعیت: SUCCESS\nوضعیت رسید: 1\nگس مصرف‌شده: 45603\nقیمت مؤثر گس (wei): 5437581\nشماره بلوک: 41\nهش بلوک: 0x573d609494e047664d9be44fff5ecd405f4ced58bfb7fac9354ca04f7c692af7\nتعداد رویدادها: 1\nفرستنده: 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266\nگیرنده: 0xe7f1725e7734ce288f8367e1bb143e90bb3f0512\nشواهد: VERIFIED",
+        "action": "tools",
+        "calls": [
+          {
+            "tool": "get_transaction_receipt",
+            "arguments": {
+              "transaction_hash": "0x0fa55435320624ace5b3261e12331e3dbd105af6780c691475da6e8a2c62bd52"
+            }
+          }
+        ],
+        "fallback": false,
+        "duration_ms": 118.46440000044822,
+        "results": [
+          {
+            "tool": "get_transaction_receipt",
+            "execution_id": "3468733c-1b42-43f9-a0bd-94eaaa871ffd",
+            "entity": {
+              "kind": "transaction",
+              "identifiers": [
+                "0x0fa55435320624ace5b3261e12331e3dbd105af6780c691475da6e8a2c62bd52"
+              ],
+              "chain_id": 31337,
+              "execution_id": "3468733c-1b42-43f9-a0bd-94eaaa871ffd",
+              "source": "LIVE_RPC",
+              "verification": "VERIFIED",
+              "payload": "{\"facts\":{\"receipt_status\":1,\"gas_used\":45603,\"effective_gas_price_wei\":\"5437581\",\"block_number\":41,\"block_hash\":\"0x573d609494e047664d9be44fff5ecd405f4ced58bfb7fac9354ca04f7c692af7\",\"logs_count\":1,\"sender\":\"0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266\",\"recipient\":\"0xe7f1725e7734ce288f8367e1bb143e90bb3f0512\",\"contract_address\":null},\"status\":\"SUCCESS\",\"failure\":null,\"error\":null}"
+            },
+            "partial_observation": null,
+            "execution_status": "OK",
+            "chain_id": 31337,
+            "transaction_hash": "0x0fa55435320624ace5b3261e12331e3dbd105af6780c691475da6e8a2c62bd52",
+            "transaction_status": "SUCCESS",
+            "facts": {
+              "receipt_status": 1,
+              "gas_used": 45603,
+              "effective_gas_price_wei": "5437581",
+              "block_number": 41,
+              "block_hash": "0x573d609494e047664d9be44fff5ecd405f4ced58bfb7fac9354ca04f7c692af7",
+              "logs_count": 1,
+              "sender": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+              "recipient": "0xe7f1725e7734ce288f8367e1bb143e90bb3f0512",
+              "contract_address": null
+            },
+            "failure_reason": null,
+            "evidence_source": "LIVE_RPC",
+            "verification_status": "VERIFIED",
+            "error_code": null,
+            "error_details": null,
+            "observed_at": "2026-12-06T12:23:01.812720Z",
+            "duration_ms": 33.741
+          }
+        ],
+        "bridge_ms": 1178.527
+      },
+      "retrieval": {
+        "scope": "ethereum",
+        "status": "UNCERTAIN",
+        "reason": "weak_semantic_intent_alignment",
+        "intent": null,
+        "evidence_class": null,
+        "ranked_sections": [],
+        "citations": [],
+        "gate_state": {
+          "on_chain_transaction": "NOT_VERIFIED",
+          "exchange_internal_state": "UNAVAILABLE"
+        },
+        "duration_ms": 23.385
+      },
+      "presentation": null,
+      "citations": [],
+      "state_boundary": {
+        "exchange_internal_state": "UNAVAILABLE",
+        "local_chain_observation": "VERIFIED"
+      },
+      "end_to_end_ms": 1202.135,
+      "answer": "**شواهد هاردهت محلی · زنجیرهٔ ۳۱۳۳۷**\nتراکنش: 0x0fa55435320624ace5b3261e12331e3dbd105af6780c691475da6e8a2c62bd52\nوضعیت: SUCCESS\nوضعیت رسید: 1\nگس مصرف‌شده: 45603\nقیمت مؤثر گس (wei): 5437581\nشماره بلوک: 41\nهش بلوک: 0x573d609494e047664d9be44fff5ecd405f4ced58bfb7fac9354ca04f7c692af7\nتعداد رویدادها: 1\nفرستنده: 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266\nگیرنده: 0xe7f1725e7734ce288f8367e1bb143e90bb3f0512\nشواهد: VERIFIED\n\nمستندات عمومی کافی برای پاسخ به این بخش تأیید نشد."
+    },
+    {
+      "case_id": "chain-info-09",
+      "request_id": "372bb7394a90492abc047a0da222ce93",
+      "language": "fa",
+      "route": "blockchain_data",
+      "route_reason": "selected",
+      "scope": null,
+      "m2": {
+        "answer": "تراکنش: 0xeb4f1bb9376be0b2c9cf451d93e908416266666e16e928219d3a202f12f514a1\nوضعیت: SUCCESS\nگس مصرف‌شده: 21627\nقیمت مؤثر گس (wei): 4759951\nکارمزد اجرا (wei): 102943460277\nکارمزد اجرا (ETH): 0.000000102943460277\nشواهد: VERIFIED",
+        "action": "tools",
+        "calls": [
+          {
+            "tool": "calculate_transaction_fee",
+            "arguments": {
+              "transaction_hash": "0xeb4f1bb9376be0b2c9cf451d93e908416266666e16e928219d3a202f12f514a1"
+            }
+          }
+        ],
+        "fallback": false,
+        "duration_ms": 104.30869999981951,
+        "results": [
+          {
+            "tool": "calculate_transaction_fee",
+            "execution_id": "cedcfea5-55a9-4fc2-be8a-cee19f824d84",
+            "entity": {
+              "kind": "transaction",
+              "identifiers": [
+                "0xeb4f1bb9376be0b2c9cf451d93e908416266666e16e928219d3a202f12f514a1"
+              ],
+              "chain_id": 31337,
+              "execution_id": "cedcfea5-55a9-4fc2-be8a-cee19f824d84",
+              "source": "LIVE_RPC",
+              "verification": "VERIFIED",
+              "payload": "{\"facts\":{\"gas_used\":21627,\"effective_gas_price_wei\":\"4759951\",\"fee_wei\":\"102943460277\",\"fee_eth\":\"0.000000102943460277\"},\"status\":\"SUCCESS\",\"failure\":null,\"error\":null}"
+            },
+            "partial_observation": null,
+            "execution_status": "OK",
+            "chain_id": 31337,
+            "transaction_hash": "0xeb4f1bb9376be0b2c9cf451d93e908416266666e16e928219d3a202f12f514a1",
+            "transaction_status": "SUCCESS",
+            "facts": {
+              "gas_used": 21627,
+              "effective_gas_price_wei": "4759951",
+              "fee_wei": "102943460277",
+              "fee_eth": "0.000000102943460277"
+            },
+            "failure_reason": null,
+            "evidence_source": "LIVE_RPC",
+            "verification_status": "VERIFIED",
+            "error_code": null,
+            "error_details": null,
+            "observed_at": "2026-12-06T12:23:02.957434Z",
+            "duration_ms": 9.824
+          }
+        ],
+        "bridge_ms": 1130.966
+      },
+      "retrieval": null,
+      "presentation": null,
+      "citations": [],
+      "state_boundary": {
+        "exchange_internal_state": "UNAVAILABLE",
+        "local_chain_observation": "VERIFIED"
+      },
+      "end_to_end_ms": 1131.103,
+      "answer": "**شواهد هاردهت محلی · زنجیرهٔ ۳۱۳۳۷**\nتراکنش: 0xeb4f1bb9376be0b2c9cf451d93e908416266666e16e928219d3a202f12f514a1\nوضعیت: SUCCESS\nگس مصرف‌شده: 21627\nقیمت مؤثر گس (wei): 4759951\nکارمزد اجرا (wei): 102943460277\nکارمزد اجرا (ETH): 0.000000102943460277\nشواهد: VERIFIED"
+    },
+    {
+      "case_id": "chain-info-10",
+      "request_id": "d20fabcd8d204feca24a63743ba16c2b",
+      "language": "fa",
+      "route": "blockchain_data",
+      "route_reason": "selected",
+      "scope": null,
+      "m2": {
+        "answer": "بلوک: 0x6ba7b972dbb5456076d0269ad2810141d82748eb700c7f42fb338d1729e8de1f\nشماره بلوک: 36\nهش بلوک: 0x6ba7b972dbb5456076d0269ad2810141d82748eb700c7f42fb338d1729e8de1f\nزمان بلوک (ثانیه یونیکس): 1796559485\nتعداد تراکنش‌ها: 1\nشواهد: VERIFIED",
+        "action": "tools",
+        "calls": [
+          {
+            "tool": "get_block",
+            "arguments": {
+              "block": 36
+            }
+          }
+        ],
+        "fallback": false,
+        "duration_ms": 125.76219999937166,
+        "results": [
+          {
+            "tool": "get_block",
+            "execution_id": "e51cb46b-f5c9-4bd4-b9be-9aba85bf3653",
+            "entity": {
+              "kind": "block",
+              "identifiers": [
+                "0x6ba7b972dbb5456076d0269ad2810141d82748eb700c7f42fb338d1729e8de1f"
+              ],
+              "chain_id": 31337,
+              "execution_id": "e51cb46b-f5c9-4bd4-b9be-9aba85bf3653",
+              "source": "LIVE_RPC",
+              "verification": "VERIFIED",
+              "payload": "{\"facts\":{\"block_number\":36,\"block_hash\":\"0x6ba7b972dbb5456076d0269ad2810141d82748eb700c7f42fb338d1729e8de1f\",\"block_timestamp\":1796559485,\"transaction_count\":1},\"status\":null,\"failure\":null,\"error\":null}"
+            },
+            "partial_observation": null,
+            "execution_status": "OK",
+            "chain_id": 31337,
+            "transaction_hash": null,
+            "transaction_status": null,
+            "facts": {
+              "block_number": 36,
+              "block_hash": "0x6ba7b972dbb5456076d0269ad2810141d82748eb700c7f42fb338d1729e8de1f",
+              "block_timestamp": 1796559485,
+              "transaction_count": 1
+            },
+            "failure_reason": null,
+            "evidence_source": "LIVE_RPC",
+            "verification_status": "VERIFIED",
+            "error_code": null,
+            "error_details": null,
+            "observed_at": "2026-12-06T12:23:04.114936Z",
+            "duration_ms": 21.281
+          }
+        ],
+        "bridge_ms": 1148.378
+      },
+      "retrieval": null,
+      "presentation": null,
+      "citations": [],
+      "state_boundary": {
+        "exchange_internal_state": "UNAVAILABLE",
+        "local_chain_observation": "VERIFIED"
+      },
+      "end_to_end_ms": 1148.511,
+      "answer": "**شواهد هاردهت محلی · زنجیرهٔ ۳۱۳۳۷**\nبلوک: 0x6ba7b972dbb5456076d0269ad2810141d82748eb700c7f42fb338d1729e8de1f\nشماره بلوک: 36\nهش بلوک: 0x6ba7b972dbb5456076d0269ad2810141d82748eb700c7f42fb338d1729e8de1f\nزمان بلوک (ثانیه یونیکس): 1796559485\nتعداد تراکنش‌ها: 1\nشواهد: VERIFIED"
+    },
+    {
+      "case_id": "ethereum-01",
+      "request_id": "9a7dd545146d4ceea812391f8ceb1ebb",
+      "language": "en",
+      "route": "blockchain_data",
+      "route_reason": "selected",
+      "scope": null,
+      "m2": {
+        "answer": "Provide the transaction hash.",
+        "action": "hash",
+        "calls": [],
+        "fallback": false,
+        "duration_ms": 125.2623999998832,
+        "results": [],
+        "bridge_ms": 1137.409
+      },
+      "retrieval": null,
+      "presentation": null,
+      "citations": [],
+      "state_boundary": {
+        "exchange_internal_state": "UNAVAILABLE",
+        "local_chain_observation": "NOT_VERIFIED"
+      },
+      "end_to_end_ms": 1137.537,
+      "answer": "**Local Hardhat evidence · chain 31337**\nProvide the transaction hash."
+    },
+    {
+      "case_id": "ethereum-02",
+      "request_id": "f9a9b9f963a7477dbe4d272537938f71",
+      "language": "en",
+      "route": "blockchain_knowledge",
+      "route_reason": "selected",
+      "scope": "ethereum",
+      "m2": null,
+      "retrieval": {
+        "scope": "ethereum",
+        "status": "SUPPORTED",
+        "reason": "pinned_passage_matches_intent",
+        "intent": "transaction_nonce",
+        "evidence_class": "public_protocol_documentation",
+        "ranked_sections": [
+          "ethereum-transactions/fields",
+          "ethereum-transactions/types",
+          "ethereum-rpc/nonce",
+          "ethereum-transactions/lifecycle",
+          "ethereum-rpc/transaction-lookup",
+          "ethereum-transactions/typed-envelope",
+          "ethereum-pos/transaction-execution",
+          "ethereum-rpc/call",
+          "ethereum-blocks/ordered-blocks",
+          "ethereum-explorers/transaction-data"
+        ],
+        "citations": [
+          {
+            "section_id": "ethereum-transactions/fields",
+            "section_title": "What is a transaction? Transaction fields",
+            "permalink": "https://github.com/ethereum/ethereum-org-website/blob/ad0a5c84035070c5c150af9ecf4f3d250ccb9cb4/public/content/developers/docs/transactions/index.md#L25-L32",
+            "source_url": "https://ethereum.org/developers/docs/transactions/",
+            "version": "ad0a5c84035070c5c150af9ecf4f3d250ccb9cb4",
+            "line_start": 25,
+            "line_end": 32,
+            "chunk_id": "8b7169707e81408d3c355bbb035999ab"
+          }
+        ],
+        "gate_state": {
+          "on_chain_transaction": "NOT_VERIFIED",
+          "exchange_internal_state": "UNAVAILABLE"
+        },
+        "duration_ms": 20.02
+      },
+      "presentation": {
+        "layout": "summary",
+        "outcome": "validated_format",
+        "duration_ms": 219.336
+      },
+      "citations": [
+        {
+          "section_id": "ethereum-transactions/fields",
+          "section_title": "What is a transaction? Transaction fields",
+          "permalink": "https://github.com/ethereum/ethereum-org-website/blob/ad0a5c84035070c5c150af9ecf4f3d250ccb9cb4/public/content/developers/docs/transactions/index.md#L25-L32",
+          "source_url": "https://ethereum.org/developers/docs/transactions/",
+          "version": "ad0a5c84035070c5c150af9ecf4f3d250ccb9cb4",
+          "line_start": 25,
+          "line_end": 32,
+          "chunk_id": "8b7169707e81408d3c355bbb035999ab"
+        }
+      ],
+      "state_boundary": {
+        "exchange_internal_state": "UNAVAILABLE",
+        "local_chain_observation": "NOT_VERIFIED"
+      },
+      "end_to_end_ms": 239.529,
+      "answer": "**Public Ethereum documentation**\nAn Ethereum account's transaction nonce is a sequential counter for transactions sent by that account.\n\nSources · [Protocol documentation](https://github.com/ethereum/ethereum-org-website/blob/ad0a5c84035070c5c150af9ecf4f3d250ccb9cb4/public/content/developers/docs/transactions/index.md#L25-L32)"
+    },
+    {
+      "case_id": "ethereum-03",
+      "request_id": "6b4be84f28b24163a0ed5c2ec4737708",
+      "language": "en",
+      "route": "blockchain_knowledge",
+      "route_reason": "selected",
+      "scope": "ethereum",
+      "m2": null,
+      "retrieval": {
+        "scope": "ethereum",
+        "status": "SUPPORTED",
+        "reason": "pinned_passage_matches_intent",
+        "intent": "token_decimals",
+        "evidence_class": "public_protocol_documentation",
+        "ranked_sections": [
+          "erc-20/decimals",
+          "openzeppelin-erc20/erc20-decimals",
+          "ethereum-explorers/token-data",
+          "erc-20/transfer",
+          "erc-20/transfer-event",
+          "erc-20/approve",
+          "erc-20/standard",
+          "erc-20/transfer-from",
+          "erc-20/allowance",
+          "openzeppelin-safe-erc20/safe-erc20"
+        ],
+        "citations": [
+          {
+            "section_id": "erc-20/decimals",
+            "section_title": "decimals",
+            "permalink": "https://github.com/ethereum/ERCs/blob/f18931ab2bd4b8c2927b7454a9db20d4f0b4ea90/ERCS/erc-20.md#L65-L71",
+            "source_url": "https://eips.ethereum.org/EIPS/eip-20",
+            "version": "f18931ab2bd4b8c2927b7454a9db20d4f0b4ea90",
+            "line_start": 65,
+            "line_end": 71,
+            "chunk_id": "ce353f31b501048398fb399a5da0df09"
+          }
+        ],
+        "gate_state": {
+          "on_chain_transaction": "NOT_VERIFIED",
+          "exchange_internal_state": "UNAVAILABLE"
+        },
+        "duration_ms": 25.104
+      },
+      "presentation": {
+        "layout": "summary",
+        "outcome": "validated_format",
+        "duration_ms": 272.016
+      },
+      "citations": [
+        {
+          "section_id": "erc-20/decimals",
+          "section_title": "decimals",
+          "permalink": "https://github.com/ethereum/ERCs/blob/f18931ab2bd4b8c2927b7454a9db20d4f0b4ea90/ERCS/erc-20.md#L65-L71",
+          "source_url": "https://eips.ethereum.org/EIPS/eip-20",
+          "version": "f18931ab2bd4b8c2927b7454a9db20d4f0b4ea90",
+          "line_start": 65,
+          "line_end": 71,
+          "chunk_id": "ce353f31b501048398fb399a5da0df09"
+        }
+      ],
+      "state_boundary": {
+        "exchange_internal_state": "UNAVAILABLE",
+        "local_chain_observation": "NOT_VERIFIED"
+      },
+      "end_to_end_ms": 297.265,
+      "answer": "**Public Ethereum documentation**\nERC-20 decimals specifies how to scale the integer balance for user display.\n\nSources · [Protocol documentation](https://github.com/ethereum/ERCs/blob/f18931ab2bd4b8c2927b7454a9db20d4f0b4ea90/ERCS/erc-20.md#L65-L71)"
+    },
+    {
+      "case_id": "ethereum-04",
+      "request_id": "7ac89da456b04cbbb8f9b54056febc40",
+      "language": "en",
+      "route": "blockchain_knowledge",
+      "route_reason": "selected",
+      "scope": "ethereum",
+      "m2": null,
+      "retrieval": {
+        "scope": "ethereum",
+        "status": "SUPPORTED",
+        "reason": "pinned_passage_matches_intent",
+        "intent": "token_transfer_from",
+        "evidence_class": "public_protocol_documentation",
+        "ranked_sections": [
+          "erc-20/transfer-from",
+          "erc-20/approve",
+          "openzeppelin-erc20/delegated-transfer",
+          "erc-20/transfer",
+          "openzeppelin-erc20/infinite-approve",
+          "erc-20/transfer-event",
+          "erc-20/allowance",
+          "openzeppelin-erc20/spend-allowance",
+          "erc-20/standard",
+          "openzeppelin-safe-erc20/force-approve"
+        ],
+        "citations": [
+          {
+            "section_id": "erc-20/transfer-from",
+            "section_title": "transferFrom",
+            "permalink": "https://github.com/ethereum/ERCs/blob/f18931ab2bd4b8c2927b7454a9db20d4f0b4ea90/ERCS/erc-20.md#L110-L119",
+            "source_url": "https://eips.ethereum.org/EIPS/eip-20",
+            "version": "f18931ab2bd4b8c2927b7454a9db20d4f0b4ea90",
+            "line_start": 110,
+            "line_end": 119,
+            "chunk_id": "92c1ad398a629a3894da1f234e19ab0e"
+          }
+        ],
+        "gate_state": {
+          "on_chain_transaction": "NOT_VERIFIED",
+          "exchange_internal_state": "UNAVAILABLE"
+        },
+        "duration_ms": 20.239
+      },
+      "presentation": {
+        "layout": "summary",
+        "outcome": "validated_format",
+        "duration_ms": 322.097
+      },
+      "citations": [
+        {
+          "section_id": "erc-20/transfer-from",
+          "section_title": "transferFrom",
+          "permalink": "https://github.com/ethereum/ERCs/blob/f18931ab2bd4b8c2927b7454a9db20d4f0b4ea90/ERCS/erc-20.md#L110-L119",
+          "source_url": "https://eips.ethereum.org/EIPS/eip-20",
+          "version": "f18931ab2bd4b8c2927b7454a9db20d4f0b4ea90",
+          "line_start": 110,
+          "line_end": 119,
+          "chunk_id": "92c1ad398a629a3894da1f234e19ab0e"
+        }
+      ],
+      "state_boundary": {
+        "exchange_internal_state": "UNAVAILABLE",
+        "local_chain_observation": "NOT_VERIFIED"
+      },
+      "end_to_end_ms": 342.47,
+      "answer": "**Public Ethereum documentation**\nERC-20 transferFrom lets an authorized spender move tokens from an owner's account.\n\nSources · [Protocol documentation](https://github.com/ethereum/ERCs/blob/f18931ab2bd4b8c2927b7454a9db20d4f0b4ea90/ERCS/erc-20.md#L110-L119)"
+    },
+    {
+      "case_id": "ethereum-05",
+      "request_id": "c0b8da1ddb1e41c4a78d59955da99acb",
+      "language": "en",
+      "route": "blockchain_knowledge",
+      "route_reason": "selected",
+      "scope": "ethereum",
+      "m2": null,
+      "retrieval": {
+        "scope": "ethereum",
+        "status": "SUPPORTED",
+        "reason": "pinned_passage_matches_intent",
+        "intent": "custom_error",
+        "evidence_class": "public_protocol_documentation",
+        "ranked_sections": [
+          "solidity-abi/error-encoding",
+          "solidity-errors/custom-revert",
+          "solidity-errors/exceptions",
+          "ethereum-rpc/call",
+          "solidity-errors/panic",
+          "solidity-errors/arithmetic",
+          "eip-140/revert",
+          "ethereum-rpc/block-tags",
+          "eip-658/receipt-status",
+          "eip-1559/intrinsic-cost"
+        ],
+        "citations": [
+          {
+            "section_id": "solidity-abi/error-encoding",
+            "section_title": "Custom error encoding and provenance",
+            "permalink": "https://github.com/ethereum/solidity/blob/73712a01b2de56d9ad91e3b6936f85c90cb7de36/docs/abi-spec.rst#L513-L542",
+            "source_url": "https://docs.soliditylang.org/en/v0.8.30/abi-spec.html",
+            "version": "v0.8.30",
+            "line_start": 513,
+            "line_end": 542,
+            "chunk_id": "f5b6ea3feb7a3b094ef68632e1c00e41"
+          }
+        ],
+        "gate_state": {
+          "on_chain_transaction": "NOT_VERIFIED",
+          "exchange_internal_state": "UNAVAILABLE"
+        },
+        "duration_ms": 32.304
+      },
+      "presentation": {
+        "layout": "summary",
+        "outcome": "validated_format",
+        "duration_ms": 299.4
+      },
+      "citations": [
+        {
+          "section_id": "solidity-abi/error-encoding",
+          "section_title": "Custom error encoding and provenance",
+          "permalink": "https://github.com/ethereum/solidity/blob/73712a01b2de56d9ad91e3b6936f85c90cb7de36/docs/abi-spec.rst#L513-L542",
+          "source_url": "https://docs.soliditylang.org/en/v0.8.30/abi-spec.html",
+          "version": "v0.8.30",
+          "line_start": 513,
+          "line_end": 542,
+          "chunk_id": "f5b6ea3feb7a3b094ef68632e1c00e41"
+        }
+      ],
+      "state_boundary": {
+        "exchange_internal_state": "UNAVAILABLE",
+        "local_chain_observation": "NOT_VERIFIED"
+      },
+      "end_to_end_ms": 331.828,
+      "answer": "**Public Ethereum documentation**\nSolidity ABI custom error data starts with the error selector followed by its ABI-encoded arguments.\n\nSources · [Protocol documentation](https://github.com/ethereum/solidity/blob/73712a01b2de56d9ad91e3b6936f85c90cb7de36/docs/abi-spec.rst#L513-L542)"
+    },
+    {
+      "case_id": "ethereum-06",
+      "request_id": "a947cf698c5148ea87430720c2127c78",
+      "language": "fa",
+      "route": "blockchain_knowledge",
+      "route_reason": "selected",
+      "scope": "ethereum",
+      "m2": null,
+      "retrieval": {
+        "scope": "ethereum",
+        "status": "SUPPORTED",
+        "reason": "pinned_passage_matches_intent",
+        "intent": "base_fee_burn",
+        "evidence_class": "public_protocol_documentation",
+        "ranked_sections": [
+          "eip-1559/dynamic-fees",
+          "eip-1559/intrinsic-cost",
+          "ethereum-transactions/typed-envelope",
+          "ethereum-gas/fee-calculation",
+          "eip-658/receipt-status",
+          "ethereum-rpc/receipt",
+          "ethereum-explorers/transaction-data",
+          "eip-1559/gasprice",
+          "ethereum-transactions/fields",
+          "ethereum-gas/max-fee"
+        ],
+        "citations": [
+          {
+            "section_id": "eip-1559/dynamic-fees",
+            "section_title": "Type 2 transactions and dynamic fees",
+            "permalink": "https://github.com/ethereum/EIPs/blob/2349232722d54d6f82db4ac339e05afa93b9aaff/EIPS/eip-1559.md#L17-L24",
+            "source_url": "https://eips.ethereum.org/EIPS/eip-1559",
+            "version": "2349232722d54d6f82db4ac339e05afa93b9aaff",
+            "line_start": 17,
+            "line_end": 24,
+            "chunk_id": "51ed3027a591a27916efcf6aeb25ae55"
+          }
+        ],
+        "gate_state": {
+          "on_chain_transaction": "NOT_VERIFIED",
+          "exchange_internal_state": "UNAVAILABLE"
+        },
+        "duration_ms": 24.787
+      },
+      "presentation": {
+        "layout": "summary",
+        "outcome": "validated_format",
+        "duration_ms": 271.302
+      },
+      "citations": [
+        {
+          "section_id": "eip-1559/dynamic-fees",
+          "section_title": "Type 2 transactions and dynamic fees",
+          "permalink": "https://github.com/ethereum/EIPs/blob/2349232722d54d6f82db4ac339e05afa93b9aaff/EIPS/eip-1559.md#L17-L24",
+          "source_url": "https://eips.ethereum.org/EIPS/eip-1559",
+          "version": "2349232722d54d6f82db4ac339e05afa93b9aaff",
+          "line_start": 17,
+          "line_end": 24,
+          "chunk_id": "51ed3027a591a27916efcf6aeb25ae55"
+        }
+      ],
+      "state_boundary": {
+        "exchange_internal_state": "UNAVAILABLE",
+        "local_chain_observation": "NOT_VERIFIED"
+      },
+      "end_to_end_ms": 296.262,
+      "answer": "**مستندات عمومی اتریوم**\nطبق سازوکار کارمزد EIP-1559 اتریوم، کارمزد پایه سوزانده می‌شود.\n\nمنابع · [Protocol documentation](https://github.com/ethereum/EIPs/blob/2349232722d54d6f82db4ac339e05afa93b9aaff/EIPS/eip-1559.md#L17-L24)"
+    },
+    {
+      "case_id": "ethereum-07",
+      "request_id": "5716363612c64f349e561c135d3fbfe4",
+      "language": "fa",
+      "route": "blockchain_knowledge",
+      "route_reason": "selected",
+      "scope": "ethereum",
+      "m2": null,
+      "retrieval": {
+        "scope": "ethereum",
+        "status": "SUPPORTED",
+        "reason": "pinned_passage_matches_intent",
+        "intent": "gas_limit",
+        "evidence_class": "public_protocol_documentation",
+        "ranked_sections": [
+          "ethereum-gas/gas-limit",
+          "ethereum-gas/max-fee",
+          "ethereum-rpc/estimate-gas",
+          "ethereum-transactions/fields",
+          "ethereum-gas/base-fee",
+          "ethereum-explorers/transaction-data",
+          "ethereum-gas/priority-fee",
+          "ethereum-gas/fee-calculation",
+          "ethereum-gas/what-is-gas",
+          "ethereum-transactions/typed-envelope"
+        ],
+        "citations": [
+          {
+            "section_id": "ethereum-gas/gas-limit",
+            "section_title": "Gas limit, intrinsic rejection and out-of-gas failure",
+            "permalink": "https://github.com/ethereum/ethereum-org-website/blob/ad0a5c84035070c5c150af9ecf4f3d250ccb9cb4/public/content/developers/docs/gas/index.md#L113-L115",
+            "source_url": "https://ethereum.org/developers/docs/gas/",
+            "version": "ad0a5c84035070c5c150af9ecf4f3d250ccb9cb4",
+            "line_start": 113,
+            "line_end": 115,
+            "chunk_id": "78034724f0baa4efe7625e3d9a36dd3f"
+          }
+        ],
+        "gate_state": {
+          "on_chain_transaction": "NOT_VERIFIED",
+          "exchange_internal_state": "UNAVAILABLE"
+        },
+        "duration_ms": 23.896
+      },
+      "presentation": {
+        "layout": "summary",
+        "outcome": "validated_format",
+        "duration_ms": 254.482
+      },
+      "citations": [
+        {
+          "section_id": "ethereum-gas/gas-limit",
+          "section_title": "Gas limit, intrinsic rejection and out-of-gas failure",
+          "permalink": "https://github.com/ethereum/ethereum-org-website/blob/ad0a5c84035070c5c150af9ecf4f3d250ccb9cb4/public/content/developers/docs/gas/index.md#L113-L115",
+          "source_url": "https://ethereum.org/developers/docs/gas/",
+          "version": "ad0a5c84035070c5c150af9ecf4f3d250ccb9cb4",
+          "line_start": 113,
+          "line_end": 115,
+          "chunk_id": "78034724f0baa4efe7625e3d9a36dd3f"
+        }
+      ],
+      "state_boundary": {
+        "exchange_internal_state": "UNAVAILABLE",
+        "local_chain_observation": "NOT_VERIFIED"
+      },
+      "end_to_end_ms": 278.513,
+      "answer": "**مستندات عمومی اتریوم**\nحد گس تراکنش، بیشترین تعداد واحد گسی است که تراکنش می‌تواند مصرف کند.\n\nمنابع · [Protocol documentation](https://github.com/ethereum/ethereum-org-website/blob/ad0a5c84035070c5c150af9ecf4f3d250ccb9cb4/public/content/developers/docs/gas/index.md#L113-L115)"
+    },
+    {
+      "case_id": "ethereum-08",
+      "request_id": "3bca86c4c64b463785bf1e6cfd37b83b",
+      "language": "fa",
+      "route": "blockchain_knowledge",
+      "route_reason": "selected",
+      "scope": "ethereum",
+      "m2": null,
+      "retrieval": {
+        "scope": "ethereum",
+        "status": "SUPPORTED",
+        "reason": "pinned_passage_matches_intent",
+        "intent": "tip_recipient",
+        "evidence_class": "public_protocol_documentation",
+        "ranked_sections": [
+          "ethereum-gas/fee-calculation",
+          "ethereum-rpc/estimate-gas",
+          "ethereum-gas/what-is-gas",
+          "ethereum-transactions/fields",
+          "ethereum-gas/gas-limit",
+          "ethereum-rpc/receipt",
+          "ethereum-gas/priority-fee",
+          "ethereum-transactions/typed-envelope",
+          "ethereum-explorers/transaction-data",
+          "ethereum-gas/base-fee"
+        ],
+        "citations": [
+          {
+            "section_id": "ethereum-gas/fee-calculation",
+            "section_title": "How are gas fees calculated?",
+            "permalink": "https://github.com/ethereum/ethereum-org-website/blob/ad0a5c84035070c5c150af9ecf4f3d250ccb9cb4/public/content/developers/docs/gas/index.md#L44-L50",
+            "source_url": "https://ethereum.org/developers/docs/gas/",
+            "version": "ad0a5c84035070c5c150af9ecf4f3d250ccb9cb4",
+            "line_start": 44,
+            "line_end": 50,
+            "chunk_id": "bf6a7c9a911a291fe9e67f3e580d5478"
+          }
+        ],
+        "gate_state": {
+          "on_chain_transaction": "NOT_VERIFIED",
+          "exchange_internal_state": "UNAVAILABLE"
+        },
+        "duration_ms": 25.465
+      },
+      "presentation": {
+        "layout": "with_source_detail",
+        "outcome": "validated_format",
+        "duration_ms": 290.114
+      },
+      "citations": [
+        {
+          "section_id": "ethereum-gas/fee-calculation",
+          "section_title": "How are gas fees calculated?",
+          "permalink": "https://github.com/ethereum/ethereum-org-website/blob/ad0a5c84035070c5c150af9ecf4f3d250ccb9cb4/public/content/developers/docs/gas/index.md#L44-L50",
+          "source_url": "https://ethereum.org/developers/docs/gas/",
+          "version": "ad0a5c84035070c5c150af9ecf4f3d250ccb9cb4",
+          "line_start": 44,
+          "line_end": 50,
+          "chunk_id": "bf6a7c9a911a291fe9e67f3e580d5478"
+        }
+      ],
+      "state_boundary": {
+        "exchange_internal_state": "UNAVAILABLE",
+        "local_chain_observation": "NOT_VERIFIED"
+      },
+      "end_to_end_ms": 315.75,
+      "answer": "**مستندات عمومی اتریوم**\nکارمزد اولویت تراکنش که انعام هم نامیده می‌شود، به اعتبارسنج می‌رسد.\n\nمنابع · [How are gas fees calculated?](https://github.com/ethereum/ethereum-org-website/blob/ad0a5c84035070c5c150af9ecf4f3d250ccb9cb4/public/content/developers/docs/gas/index.md#L44-L50)"
+    },
+    {
+      "case_id": "ethereum-09",
+      "request_id": "aadd13a55093481ca12e16f234b2d8d5",
+      "language": "fa",
+      "route": "blockchain_knowledge",
+      "route_reason": "selected",
+      "scope": "ethereum",
+      "m2": null,
+      "retrieval": {
+        "scope": "ethereum",
+        "status": "SUPPORTED",
+        "reason": "pinned_passage_matches_intent",
+        "intent": "revert_state",
+        "evidence_class": "public_protocol_documentation",
+        "ranked_sections": [
+          "eip-140/revert",
+          "solidity-errors/custom-revert",
+          "solidity-errors/exceptions",
+          "solidity-abi/error-encoding",
+          "eip-658/receipt-status",
+          "solidity-errors/panic",
+          "ethereum-pos/finality",
+          "ethereum-gas/gas-limit",
+          "ethereum-pos/transaction-execution",
+          "solidity-errors/arithmetic"
+        ],
+        "citations": [
+          {
+            "section_id": "eip-140/revert",
+            "section_title": "REVERT opcode, rollback and error data",
+            "permalink": "https://github.com/ethereum/EIPs/blob/2349232722d54d6f82db4ac339e05afa93b9aaff/EIPS/eip-140.md#L25-L33",
+            "source_url": "https://eips.ethereum.org/EIPS/eip-140",
+            "version": "2349232722d54d6f82db4ac339e05afa93b9aaff",
+            "line_start": 25,
+            "line_end": 33,
+            "chunk_id": "e3fb55ed002a639528a1e90623bba36e"
+          }
+        ],
+        "gate_state": {
+          "on_chain_transaction": "NOT_VERIFIED",
+          "exchange_internal_state": "UNAVAILABLE"
+        },
+        "duration_ms": 35.282
+      },
+      "presentation": {
+        "layout": "summary",
+        "outcome": "validated_format",
+        "duration_ms": 246.757
+      },
+      "citations": [
+        {
+          "section_id": "eip-140/revert",
+          "section_title": "REVERT opcode, rollback and error data",
+          "permalink": "https://github.com/ethereum/EIPs/blob/2349232722d54d6f82db4ac339e05afa93b9aaff/EIPS/eip-140.md#L25-L33",
+          "source_url": "https://eips.ethereum.org/EIPS/eip-140",
+          "version": "2349232722d54d6f82db4ac339e05afa93b9aaff",
+          "line_start": 25,
+          "line_end": 33,
+          "chunk_id": "e3fb55ed002a639528a1e90623bba36e"
+        }
+      ],
+      "state_boundary": {
+        "exchange_internal_state": "UNAVAILABLE",
+        "local_chain_observation": "NOT_VERIFIED"
+      },
+      "end_to_end_ms": 282.334,
+      "answer": "**مستندات عمومی اتریوم**\nدستور REVERT تغییرات وضعیت اجرای برگشت‌خورده را لغو می‌کند.\n\nمنابع · [Protocol documentation](https://github.com/ethereum/EIPs/blob/2349232722d54d6f82db4ac339e05afa93b9aaff/EIPS/eip-140.md#L25-L33)"
+    },
+    {
+      "case_id": "ethereum-10",
+      "request_id": "f98858d4ce5c4c7fa19fe6db7ebe376a",
+      "language": "fa",
+      "route": "blockchain_knowledge",
+      "route_reason": "selected",
+      "scope": "ethereum",
+      "m2": null,
+      "retrieval": {
+        "scope": "ethereum",
+        "status": "SUPPORTED",
+        "reason": "pinned_passage_matches_intent",
+        "intent": "token_decimals",
+        "evidence_class": "public_protocol_documentation",
+        "ranked_sections": [
+          "openzeppelin-erc20/erc20-decimals",
+          "ethereum-rpc/receipt",
+          "erc-20/allowance",
+          "ethereum-transactions/fields",
+          "ethereum-explorers/transaction-data",
+          "erc-20/decimals",
+          "ethereum-rpc/estimate-gas",
+          "ethereum-transactions/typed-envelope",
+          "ethereum-gas/priority-fee",
+          "ethereum-pos/transaction-execution"
+        ],
+        "citations": [
+          {
+            "section_id": "openzeppelin-erc20/erc20-decimals",
+            "section_title": "decimals and display units",
+            "permalink": "https://github.com/OpenZeppelin/openzeppelin-contracts/blob/c64a1edb67b6e3f4a15cca8909c9482ad33a02b0/contracts/token/ERC20/ERC20.sol#L65-L75",
+            "source_url": "https://docs.openzeppelin.com/contracts/5.x/api/token/erc20#ERC20",
+            "version": "v5.4.0",
+            "line_start": 65,
+            "line_end": 75,
+            "chunk_id": "66d8547bccc98c900fe3c94ca0bc0f25"
+          }
+        ],
+        "gate_state": {
+          "on_chain_transaction": "NOT_VERIFIED",
+          "exchange_internal_state": "UNAVAILABLE"
+        },
+        "duration_ms": 22.442
+      },
+      "presentation": {
+        "layout": "summary",
+        "outcome": "validated_format",
+        "duration_ms": 298.772
+      },
+      "citations": [
+        {
+          "section_id": "openzeppelin-erc20/erc20-decimals",
+          "section_title": "decimals and display units",
+          "permalink": "https://github.com/OpenZeppelin/openzeppelin-contracts/blob/c64a1edb67b6e3f4a15cca8909c9482ad33a02b0/contracts/token/ERC20/ERC20.sol#L65-L75",
+          "source_url": "https://docs.openzeppelin.com/contracts/5.x/api/token/erc20#ERC20",
+          "version": "v5.4.0",
+          "line_start": 65,
+          "line_end": 75,
+          "chunk_id": "66d8547bccc98c900fe3c94ca0bc0f25"
+        }
+      ],
+      "state_boundary": {
+        "exchange_internal_state": "UNAVAILABLE",
+        "local_chain_observation": "NOT_VERIFIED"
+      },
+      "end_to_end_ms": 321.369,
+      "answer": "**مستندات عمومی اتریوم**\nفیلد decimals در ERC-20 مشخص می‌کند موجودی صحیح با چه مقیاسی برای کاربر نمایش داده شود.\n\nمنابع · [Protocol documentation](https://github.com/OpenZeppelin/openzeppelin-contracts/blob/c64a1edb67b6e3f4a15cca8909c9482ad33a02b0/contracts/token/ERC20/ERC20.sol#L65-L75)"
+    },
+    {
+      "case_id": "binance-01",
+      "request_id": "13e69face70e48e5b1c3ec4fafde437f",
+      "language": "en",
+      "route": "exchange_support",
+      "route_reason": "selected",
+      "scope": "binance",
+      "m2": null,
+      "retrieval": {
+        "scope": "binance",
+        "status": "SUPPORTED",
+        "reason": "pinned_passage_matches_intent",
+        "intent": "deposit-confirmations",
+        "evidence_class": "public_exchange_guidance",
+        "ranked_sections": [
+          "binance/deposit-confirmations",
+          "binance/deposit-minimum",
+          "binance/withdrawal-completed",
+          "binance/deposit-network",
+          "binance/withdrawal-processing",
+          "binance/uncredited-checks",
+          "binance/withdrawal-checklist",
+          "binance/txid-chain-check",
+          "binance/deposit-address-outside",
+          "binance/failed-transfer"
+        ],
+        "citations": [
+          {
+            "section_id": "binance/deposit-confirmations",
+            "section_title": "Deposit confirmation threshold and exchange credit",
+            "source_url": "https://www.binance.com/en/support/faq/detail/115003736451",
+            "article_id": "115003736451",
+            "published_on": "2018-01-03",
+            "updated_on": "2025-12-19",
+            "locale": "en",
+            "regional_applicability": "Binance.com English documentation; jurisdiction, product, entity and account eligibility not verified",
+            "category": "transaction_delay",
+            "reviewed_on": "2026-12-05",
+            "evidence_scope": "public_exchange_guidance",
+            "chunk_id": "9e7e80db31038ac48471ad3d613e8c0d"
+          }
+        ],
+        "gate_state": {
+          "on_chain_transaction": "NOT_VERIFIED",
+          "exchange_internal_state": "UNAVAILABLE"
+        },
+        "duration_ms": 44.407
+      },
+      "presentation": {
+        "layout": "with_source_detail",
+        "outcome": "validated_format",
+        "duration_ms": 251.651
+      },
+      "citations": [
+        {
+          "section_id": "binance/deposit-confirmations",
+          "section_title": "Deposit confirmation threshold and exchange credit",
+          "source_url": "https://www.binance.com/en/support/faq/detail/115003736451",
+          "article_id": "115003736451",
+          "published_on": "2018-01-03",
+          "updated_on": "2025-12-19",
+          "locale": "en",
+          "regional_applicability": "Binance.com English documentation; jurisdiction, product, entity and account eligibility not verified",
+          "category": "transaction_delay",
+          "reviewed_on": "2026-12-05",
+          "evidence_scope": "public_exchange_guidance",
+          "chunk_id": "9e7e80db31038ac48471ad3d613e8c0d"
+        }
+      ],
+      "state_boundary": {
+        "exchange_internal_state": "UNAVAILABLE",
+        "local_chain_observation": "NOT_VERIFIED"
+      },
+      "end_to_end_ms": 296.19,
+      "answer": "**Public Binance Support guidance**\nBinance credits a supported deposit after the required network confirmations. Inclusion on chain alone cannot verify account credit.\n\nSources · [Deposit confirmation threshold and exchange credit](https://www.binance.com/en/support/faq/detail/115003736451)\n\nPrivate Binance account status, credits, and recovery decisions are unavailable."
+    },
+    {
+      "case_id": "binance-02",
+      "request_id": "a906fd3bcd5e4c1fa21a850caa0886a6",
+      "language": "en",
+      "route": "exchange_support",
+      "route_reason": "selected",
+      "scope": "binance",
+      "m2": null,
+      "retrieval": {
+        "scope": "binance",
+        "status": "SUPPORTED",
+        "reason": "pinned_passage_matches_intent",
+        "intent": "deposit-address",
+        "evidence_class": "public_exchange_guidance",
+        "ranked_sections": [
+          "binance/deposit-address",
+          "binance/deposit-network",
+          "binance/withdrawal-checklist",
+          "binance/deposit-address-outside",
+          "binance/memo-purpose",
+          "binance/memo-recovery",
+          "binance/wrong-network-recovery",
+          "binance/withdrawal-wrong-address",
+          "binance/withdrawal-missing-memo",
+          "binance/wallet-maintenance"
+        ],
+        "citations": [
+          {
+            "section_id": "binance/deposit-address",
+            "section_title": "Find the asset-specific crypto deposit address",
+            "source_url": "https://www.binance.com/en/support/faq/detail/115003764971",
+            "article_id": "115003764971",
+            "published_on": "2018-01-04",
+            "updated_on": null,
+            "locale": "en",
+            "regional_applicability": "Binance.com English documentation; jurisdiction, product, entity and account eligibility not verified",
+            "category": "deposit",
+            "reviewed_on": "2026-12-05",
+            "evidence_scope": "public_exchange_guidance",
+            "chunk_id": "3a2e7f072c895e618f17e04ceaaefe4d"
+          }
+        ],
+        "gate_state": {
+          "on_chain_transaction": "NOT_VERIFIED",
+          "exchange_internal_state": "UNAVAILABLE"
+        },
+        "duration_ms": 35.181
+      },
+      "presentation": {
+        "layout": "summary",
+        "outcome": "validated_format",
+        "duration_ms": 226.932
+      },
+      "citations": [
+        {
+          "section_id": "binance/deposit-address",
+          "section_title": "Find the asset-specific crypto deposit address",
+          "source_url": "https://www.binance.com/en/support/faq/detail/115003764971",
+          "article_id": "115003764971",
+          "published_on": "2018-01-04",
+          "updated_on": null,
+          "locale": "en",
+          "regional_applicability": "Binance.com English documentation; jurisdiction, product, entity and account eligibility not verified",
+          "category": "deposit",
+          "reviewed_on": "2026-12-05",
+          "evidence_scope": "public_exchange_guidance",
+          "chunk_id": "3a2e7f072c895e618f17e04ceaaefe4d"
+        }
+      ],
+      "state_boundary": {
+        "exchange_internal_state": "UNAVAILABLE",
+        "local_chain_observation": "NOT_VERIFIED"
+      },
+      "end_to_end_ms": 262.22,
+      "answer": "**Public Binance Support guidance**\nChoose the asset and network in Binance's crypto deposit screen, then use the displayed deposit address.\n\nSources · [Binance Support](https://www.binance.com/en/support/faq/detail/115003764971)\n\nPrivate Binance account status, credits, and recovery decisions are unavailable."
+    },
+    {
+      "case_id": "binance-03",
+      "request_id": "431e5ebcbfe04fc6a1a74675c0e5ab0f",
+      "language": "en",
+      "route": "exchange_support",
+      "route_reason": "selected",
+      "scope": "binance",
+      "m2": null,
+      "retrieval": {
+        "scope": "binance",
+        "status": "SUPPORTED",
+        "reason": "pinned_passage_matches_intent",
+        "intent": "memo-recovery",
+        "evidence_class": "public_exchange_guidance",
+        "ranked_sections": [
+          "binance/memo-recovery",
+          "binance/withdrawal-missing-memo",
+          "binance/recovery-eligibility",
+          "binance/memo-purpose",
+          "binance/deposit-address-outside",
+          "binance/uncredited-checks",
+          "binance/deposit-confirmations",
+          "binance/wrong-network-recovery",
+          "binance/recovery-inputs",
+          "binance/deposit-minimum"
+        ],
+        "citations": [
+          {
+            "section_id": "binance/memo-recovery",
+            "section_title": "Request review of a deposit with a missing or wrong memo or tag",
+            "source_url": "https://www.binance.com/en/support/faq/detail/40b87335db904481888ef406b105442b",
+            "article_id": "40b87335db904481888ef406b105442b",
+            "published_on": "2020-09-17",
+            "updated_on": null,
+            "locale": "en",
+            "regional_applicability": "Binance.com English documentation; jurisdiction, product, entity and account eligibility not verified",
+            "category": "memo_tag",
+            "reviewed_on": "2026-12-05",
+            "evidence_scope": "public_exchange_guidance",
+            "chunk_id": "b8db3eacfc6f57623e251992afb0ce26"
+          }
+        ],
+        "gate_state": {
+          "on_chain_transaction": "NOT_VERIFIED",
+          "exchange_internal_state": "UNAVAILABLE"
+        },
+        "duration_ms": 19.967
+      },
+      "presentation": {
+        "layout": "summary",
+        "outcome": "validated_format",
+        "duration_ms": 260.902
+      },
+      "citations": [
+        {
+          "section_id": "binance/memo-recovery",
+          "section_title": "Request review of a deposit with a missing or wrong memo or tag",
+          "source_url": "https://www.binance.com/en/support/faq/detail/40b87335db904481888ef406b105442b",
+          "article_id": "40b87335db904481888ef406b105442b",
+          "published_on": "2020-09-17",
+          "updated_on": null,
+          "locale": "en",
+          "regional_applicability": "Binance.com English documentation; jurisdiction, product, entity and account eligibility not verified",
+          "category": "memo_tag",
+          "reviewed_on": "2026-12-05",
+          "evidence_scope": "public_exchange_guidance",
+          "chunk_id": "b8db3eacfc6f57623e251992afb0ce26"
+        }
+      ],
+      "state_boundary": {
+        "exchange_internal_state": "UNAVAILABLE",
+        "local_chain_observation": "NOT_VERIFIED"
+      },
+      "end_to_end_ms": 281.01,
+      "answer": "**Public Binance Support guidance**\nUse Binance's official memo or tag recovery workflow for an eligible incoming deposit. Recovery depends on the case.\n\nSources · [Binance Support](https://www.binance.com/en/support/faq/detail/40b87335db904481888ef406b105442b)\n\nPrivate Binance account status, credits, and recovery decisions are unavailable."
+    },
+    {
+      "case_id": "binance-04",
+      "request_id": "a0fde6e410af40929d21d522d4251e6c",
+      "language": "en",
+      "route": "hybrid",
+      "route_reason": "selected",
+      "scope": "binance",
+      "m2": {
+        "answer": "Transaction: 0x4ada8f046abd1e96beb434c27cbcbfb9ac0069f85bcc5ecb01424392d90f94c5\nStatus: SUCCESS\nEvidence: VERIFIED",
+        "action": "tools",
+        "calls": [
+          {
+            "tool": "get_transaction_status",
+            "arguments": {
+              "transaction_hash": "0x4ada8f046abd1e96beb434c27cbcbfb9ac0069f85bcc5ecb01424392d90f94c5"
+            }
+          }
+        ],
+        "fallback": false,
+        "duration_ms": 158.86500000033266,
+        "results": [
+          {
+            "tool": "get_transaction_status",
+            "execution_id": "64863655-8347-48d4-9378-b72a6b8eab8e",
+            "entity": {
+              "kind": "transaction",
+              "identifiers": [
+                "0x4ada8f046abd1e96beb434c27cbcbfb9ac0069f85bcc5ecb01424392d90f94c5"
+              ],
+              "chain_id": 31337,
+              "execution_id": "64863655-8347-48d4-9378-b72a6b8eab8e",
+              "source": "LIVE_RPC",
+              "verification": "VERIFIED",
+              "payload": "{\"facts\":{},\"status\":\"SUCCESS\",\"failure\":null,\"error\":null}"
+            },
+            "partial_observation": null,
+            "execution_status": "OK",
+            "chain_id": 31337,
+            "transaction_hash": "0x4ada8f046abd1e96beb434c27cbcbfb9ac0069f85bcc5ecb01424392d90f94c5",
+            "transaction_status": "SUCCESS",
+            "facts": {},
+            "failure_reason": null,
+            "evidence_source": "LIVE_RPC",
+            "verification_status": "VERIFIED",
+            "error_code": null,
+            "error_details": null,
+            "observed_at": "2026-12-06T12:23:10.041930Z",
+            "duration_ms": 22.403
+          }
+        ],
+        "bridge_ms": 1234.182
+      },
+      "retrieval": {
+        "scope": "binance",
+        "status": "SUPPORTED",
+        "reason": "pinned_passage_matches_intent",
+        "intent": "deposit-network",
+        "evidence_class": "public_exchange_guidance",
+        "ranked_sections": [
+          "binance/deposit-network",
+          "binance/deposit-address",
+          "binance/deposit-address-outside",
+          "binance/memo-purpose",
+          "binance/withdrawal-checklist",
+          "binance/deposit-confirmations",
+          "binance/wrong-network-recovery",
+          "binance/withdrawal-wrong-address",
+          "binance/uncredited-checks",
+          "binance/deposit-minimum"
+        ],
+        "citations": [
+          {
+            "section_id": "binance/deposit-network",
+            "section_title": "Match the sending and receiving networks",
+            "source_url": "https://www.binance.com/en/support/faq/detail/115003764971",
+            "article_id": "115003764971",
+            "published_on": "2018-01-04",
+            "updated_on": null,
+            "locale": "en",
+            "regional_applicability": "Binance.com English documentation; jurisdiction, product, entity and account eligibility not verified",
+            "category": "incorrect_network",
+            "reviewed_on": "2026-12-05",
+            "evidence_scope": "public_exchange_guidance",
+            "chunk_id": "7bb6860a6e1108bfb2b924592a11e6fc"
+          }
+        ],
+        "gate_state": {
+          "on_chain_transaction": "NOT_VERIFIED",
+          "exchange_internal_state": "UNAVAILABLE"
+        },
+        "duration_ms": 34.14
+      },
+      "presentation": {
+        "layout": "summary",
+        "outcome": "validated_format",
+        "duration_ms": 274.081
+      },
+      "citations": [
+        {
+          "section_id": "binance/deposit-network",
+          "section_title": "Match the sending and receiving networks",
+          "source_url": "https://www.binance.com/en/support/faq/detail/115003764971",
+          "article_id": "115003764971",
+          "published_on": "2018-01-04",
+          "updated_on": null,
+          "locale": "en",
+          "regional_applicability": "Binance.com English documentation; jurisdiction, product, entity and account eligibility not verified",
+          "category": "incorrect_network",
+          "reviewed_on": "2026-12-05",
+          "evidence_scope": "public_exchange_guidance",
+          "chunk_id": "7bb6860a6e1108bfb2b924592a11e6fc"
+        }
+      ],
+      "state_boundary": {
+        "exchange_internal_state": "UNAVAILABLE",
+        "local_chain_observation": "VERIFIED"
+      },
+      "end_to_end_ms": 1542.572,
+      "answer": "**Local Hardhat evidence · chain 31337**\nTransaction: 0x4ada8f046abd1e96beb434c27cbcbfb9ac0069f85bcc5ecb01424392d90f94c5\nStatus: SUCCESS\nEvidence: VERIFIED\n\n**Public Binance Support guidance**\nThe sending wallet and Binance must support the asset on the same transfer network.\n\nSources · [Binance Support](https://www.binance.com/en/support/faq/detail/115003764971)\n\nPrivate Binance account status, credits, and recovery decisions are unavailable."
+    },
+    {
+      "case_id": "binance-05",
+      "request_id": "ef797a5964c04011b085c01137df712c",
+      "language": "en",
+      "route": "exchange_support",
+      "route_reason": "selected",
+      "scope": "binance",
+      "m2": null,
+      "retrieval": {
+        "scope": "binance",
+        "status": "SUPPORTED",
+        "reason": "pinned_passage_matches_intent",
+        "intent": "withdrawal-completed",
+        "evidence_class": "public_exchange_guidance",
+        "ranked_sections": [
+          "binance/withdrawal-completed",
+          "binance/withdrawal-checklist",
+          "binance/deposit-confirmations",
+          "binance/withdrawal-processing",
+          "binance/withdrawal-missing-memo",
+          "binance/memo-purpose",
+          "binance/txid-chain-check",
+          "binance/memo-recovery",
+          "binance/deposit-minimum",
+          "binance/deposit-address-outside"
+        ],
+        "citations": [
+          {
+            "section_id": "binance/withdrawal-completed",
+            "section_title": "Completed withdrawal and a missing receiving credit",
+            "source_url": "https://www.binance.com/en/support/faq/detail/115003743192",
+            "article_id": "115003743192",
+            "published_on": "2018-01-03",
+            "updated_on": "2026-08-13",
+            "locale": "en",
+            "regional_applicability": "Binance.com English documentation; jurisdiction, product, entity and account eligibility not verified",
+            "category": "transaction_delay",
+            "reviewed_on": "2026-12-05",
+            "evidence_scope": "public_exchange_guidance",
+            "chunk_id": "b0f0ef595909ea587b3fc9d880793ec3"
+          }
+        ],
+        "gate_state": {
+          "on_chain_transaction": "NOT_VERIFIED",
+          "exchange_internal_state": "UNAVAILABLE"
+        },
+        "duration_ms": 20.38
+      },
+      "presentation": {
+        "layout": "summary",
+        "outcome": "validated_format",
+        "duration_ms": 231.294
+      },
+      "citations": [
+        {
+          "section_id": "binance/withdrawal-completed",
+          "section_title": "Completed withdrawal and a missing receiving credit",
+          "source_url": "https://www.binance.com/en/support/faq/detail/115003743192",
+          "article_id": "115003743192",
+          "published_on": "2018-01-03",
+          "updated_on": "2026-08-13",
+          "locale": "en",
+          "regional_applicability": "Binance.com English documentation; jurisdiction, product, entity and account eligibility not verified",
+          "category": "transaction_delay",
+          "reviewed_on": "2026-12-05",
+          "evidence_scope": "public_exchange_guidance",
+          "chunk_id": "b0f0ef595909ea587b3fc9d880793ec3"
+        }
+      ],
+      "state_boundary": {
+        "exchange_internal_state": "UNAVAILABLE",
+        "local_chain_observation": "NOT_VERIFIED"
+      },
+      "end_to_end_ms": 251.783,
+      "answer": "**Public Binance Support guidance**\nBinance's Completed label means the withdrawal was sent out. Credit at the destination is a separate check.\n\nSources · [Binance Support](https://www.binance.com/en/support/faq/detail/115003743192)\n\nPrivate Binance account status, credits, and recovery decisions are unavailable."
+    },
+    {
+      "case_id": "binance-06",
+      "request_id": "9878f987d55d4954a9895527a2d99303",
+      "language": "fa",
+      "route": "exchange_support",
+      "route_reason": "selected",
+      "scope": "binance",
+      "m2": null,
+      "retrieval": {
+        "scope": "binance",
+        "status": "SUPPORTED",
+        "reason": "pinned_passage_matches_intent",
+        "intent": "withdrawal-checklist",
+        "evidence_class": "public_exchange_guidance",
+        "ranked_sections": [
+          "binance/withdrawal-checklist",
+          "binance/recovery-inputs",
+          "binance/deposit-address",
+          "binance/memo-recovery",
+          "binance/withdrawal-processing",
+          "binance/withdrawal-wrong-address",
+          "binance/deposit-confirmations",
+          "binance/withdrawal-missing-memo",
+          "binance/uncredited-checks",
+          "binance/txid-chain-check"
+        ],
+        "citations": [
+          {
+            "section_id": "binance/withdrawal-checklist",
+            "section_title": "What to verify before confirming an external withdrawal",
+            "source_url": "https://www.binance.com/en/support/faq/detail/85a1c394ac1d489fb0bfac0ef2fceafd",
+            "article_id": "85a1c394ac1d489fb0bfac0ef2fceafd",
+            "published_on": "2020-10-29",
+            "updated_on": "2026-03-18",
+            "locale": "en",
+            "regional_applicability": "Binance.com English documentation; jurisdiction, product, entity and account eligibility not verified",
+            "category": "withdrawal",
+            "reviewed_on": "2026-12-05",
+            "evidence_scope": "public_exchange_guidance",
+            "chunk_id": "0542c82f290817ee014d2ee8d8479997"
+          }
+        ],
+        "gate_state": {
+          "on_chain_transaction": "NOT_VERIFIED",
+          "exchange_internal_state": "UNAVAILABLE"
+        },
+        "duration_ms": 21.085
+      },
+      "presentation": {
+        "layout": "summary",
+        "outcome": "validated_format",
+        "duration_ms": 260.946
+      },
+      "citations": [
+        {
+          "section_id": "binance/withdrawal-checklist",
+          "section_title": "What to verify before confirming an external withdrawal",
+          "source_url": "https://www.binance.com/en/support/faq/detail/85a1c394ac1d489fb0bfac0ef2fceafd",
+          "article_id": "85a1c394ac1d489fb0bfac0ef2fceafd",
+          "published_on": "2020-10-29",
+          "updated_on": "2026-03-18",
+          "locale": "en",
+          "regional_applicability": "Binance.com English documentation; jurisdiction, product, entity and account eligibility not verified",
+          "category": "withdrawal",
+          "reviewed_on": "2026-12-05",
+          "evidence_scope": "public_exchange_guidance",
+          "chunk_id": "0542c82f290817ee014d2ee8d8479997"
+        }
+      ],
+      "state_boundary": {
+        "exchange_internal_state": "UNAVAILABLE",
+        "local_chain_observation": "NOT_VERIFIED"
+      },
+      "end_to_end_ms": 282.165,
+      "answer": "**راهنمای عمومی پشتیبانی بایننس**\nپیش از تأیید برداشت، آدرس مقصد، دارایی و شبکهٔ پشتیبانی‌شده، مقدار، و تگ مقصد در صورت نیاز را بررسی کنید.\n\nمنابع · [Binance Support](https://www.binance.com/en/support/faq/detail/85a1c394ac1d489fb0bfac0ef2fceafd)\n\nوضعیت خصوصی حساب بایننس، ثبت اعتبار و نتیجهٔ بازیابی در دسترس نیست."
+    },
+    {
+      "case_id": "binance-07",
+      "request_id": "102f7e9c3681418e83957dc0fc428e25",
+      "language": "fa",
+      "route": "exchange_support",
+      "route_reason": "selected",
+      "scope": "binance",
+      "m2": null,
+      "retrieval": {
+        "scope": "binance",
+        "status": "SUPPORTED",
+        "reason": "pinned_passage_matches_intent",
+        "intent": "security-hold",
+        "evidence_class": "public_exchange_guidance",
+        "ranked_sections": [
+          "binance/security-hold",
+          "binance/wallet-maintenance",
+          "binance/wrong-network-recovery",
+          "binance/identity-features",
+          "binance/withdrawal-wrong-address",
+          "binance/withdrawal-appeal",
+          "binance/recovery-inputs",
+          "binance/memo-recovery",
+          "binance/recovery-eligibility",
+          "binance/deposit-confirmations"
+        ],
+        "citations": [
+          {
+            "section_id": "binance/security-hold",
+            "section_title": "Security changes and temporary withdrawal holds",
+            "source_url": "https://www.binance.com/en/support/faq/detail/360038583951",
+            "article_id": "360038583951",
+            "published_on": "2020-01-08",
+            "updated_on": null,
+            "locale": "en",
+            "regional_applicability": "Binance.com English documentation; jurisdiction, product, entity and account eligibility not verified",
+            "category": "withdrawal_restrictions",
+            "reviewed_on": "2026-12-05",
+            "evidence_scope": "public_exchange_guidance",
+            "chunk_id": "6d941ef2e2b50eccb0fa044de9de5641"
+          }
+        ],
+        "gate_state": {
+          "on_chain_transaction": "NOT_VERIFIED",
+          "exchange_internal_state": "UNAVAILABLE"
+        },
+        "duration_ms": 19.71
+      },
+      "presentation": {
+        "layout": "with_source_detail",
+        "outcome": "validated_format",
+        "duration_ms": 224.301
+      },
+      "citations": [
+        {
+          "section_id": "binance/security-hold",
+          "section_title": "Security changes and temporary withdrawal holds",
+          "source_url": "https://www.binance.com/en/support/faq/detail/360038583951",
+          "article_id": "360038583951",
+          "published_on": "2020-01-08",
+          "updated_on": null,
+          "locale": "en",
+          "regional_applicability": "Binance.com English documentation; jurisdiction, product, entity and account eligibility not verified",
+          "category": "withdrawal_restrictions",
+          "reviewed_on": "2026-12-05",
+          "evidence_scope": "public_exchange_guidance",
+          "chunk_id": "6d941ef2e2b50eccb0fa044de9de5641"
+        }
+      ],
+      "state_boundary": {
+        "exchange_internal_state": "UNAVAILABLE",
+        "local_chain_observation": "NOT_VERIFIED"
+      },
+      "end_to_end_ms": 244.137,
+      "answer": "**راهنمای عمومی پشتیبانی بایننس**\nتغییر رمز یا تنظیمات امنیتی ممکن است برداشت بایننس را موقتاً محدود کند. جزئیات همان حساب را از اطلاعیهٔ رسمی بررسی کنید.\n\nمنابع · [Security changes and temporary withdrawal holds](https://www.binance.com/en/support/faq/detail/360038583951)\n\nوضعیت خصوصی حساب بایننس، ثبت اعتبار و نتیجهٔ بازیابی در دسترس نیست."
+    },
+    {
+      "case_id": "binance-08",
+      "request_id": "49350c84634f4d36b2a16bfb0c2bc793",
+      "language": "fa",
+      "route": "exchange_support",
+      "route_reason": "selected",
+      "scope": "binance",
+      "m2": null,
+      "retrieval": {
+        "scope": "binance",
+        "status": "SUPPORTED",
+        "reason": "pinned_passage_matches_intent",
+        "intent": "memo-purpose",
+        "evidence_class": "public_exchange_guidance",
+        "ranked_sections": [
+          "binance/memo-purpose",
+          "binance/withdrawal-wrong-address",
+          "binance/withdrawal-missing-memo",
+          "binance/deposit-address",
+          "binance/memo-recovery",
+          "binance/deposit-network",
+          "binance/withdrawal-completed",
+          "binance/withdrawal-checklist",
+          "binance/deposit-address-outside",
+          "binance/recovery-inputs"
+        ],
+        "citations": [
+          {
+            "section_id": "binance/memo-purpose",
+            "section_title": "Why a deposit can require a destination memo",
+            "source_url": "https://www.binance.com/en/support/faq/detail/115003764971",
+            "article_id": "115003764971",
+            "published_on": "2018-01-04",
+            "updated_on": null,
+            "locale": "en",
+            "regional_applicability": "Binance.com English documentation; jurisdiction, product, entity and account eligibility not verified",
+            "category": "memo_tag",
+            "reviewed_on": "2026-12-05",
+            "evidence_scope": "public_exchange_guidance",
+            "chunk_id": "fadb628d037ad3e1046bd77d9b2190bf"
+          }
+        ],
+        "gate_state": {
+          "on_chain_transaction": "NOT_VERIFIED",
+          "exchange_internal_state": "UNAVAILABLE"
+        },
+        "duration_ms": 23.554
+      },
+      "presentation": {
+        "layout": "with_source_detail",
+        "outcome": "validated_format",
+        "duration_ms": 209.547
+      },
+      "citations": [
+        {
+          "section_id": "binance/memo-purpose",
+          "section_title": "Why a deposit can require a destination memo",
+          "source_url": "https://www.binance.com/en/support/faq/detail/115003764971",
+          "article_id": "115003764971",
+          "published_on": "2018-01-04",
+          "updated_on": null,
+          "locale": "en",
+          "regional_applicability": "Binance.com English documentation; jurisdiction, product, entity and account eligibility not verified",
+          "category": "memo_tag",
+          "reviewed_on": "2026-12-05",
+          "evidence_scope": "public_exchange_guidance",
+          "chunk_id": "fadb628d037ad3e1046bd77d9b2190bf"
+        }
+      ],
+      "state_boundary": {
+        "exchange_internal_state": "UNAVAILABLE",
+        "local_chain_observation": "NOT_VERIFIED"
+      },
+      "end_to_end_ms": 233.214,
+      "answer": "**راهنمای عمومی پشتیبانی بایننس**\nوقتی شبکه از آدرس واریز مشترک بایننس استفاده می‌کند، ممو یا تگ لازم واریز را به حساب درست نسبت می‌دهد.\n\nمنابع · [Why a deposit can require a destination memo](https://www.binance.com/en/support/faq/detail/115003764971)\n\nوضعیت خصوصی حساب بایننس، ثبت اعتبار و نتیجهٔ بازیابی در دسترس نیست."
+    },
+    {
+      "case_id": "binance-09",
+      "request_id": "6b24af87868f4f95aa6bc6b4cb4869c3",
+      "language": "fa",
+      "route": "exchange_support",
+      "route_reason": "selected",
+      "scope": "binance",
+      "m2": null,
+      "retrieval": {
+        "scope": "binance",
+        "status": "SUPPORTED",
+        "reason": "pinned_passage_matches_intent",
+        "intent": "wrong-network-recovery",
+        "evidence_class": "public_exchange_guidance",
+        "ranked_sections": [
+          "binance/wrong-network-recovery",
+          "binance/withdrawal-wrong-address",
+          "binance/deposit-address-outside",
+          "binance/memo-recovery",
+          "binance/recovery-eligibility",
+          "binance/withdrawal-missing-memo",
+          "binance/failed-transfer",
+          "binance/recovery-inputs",
+          "binance/wallet-maintenance",
+          "binance/deposit-network"
+        ],
+        "citations": [
+          {
+            "section_id": "binance/wrong-network-recovery",
+            "section_title": "Wrong network or unsupported asset recovery limitations",
+            "source_url": "https://www.binance.com/en/support/faq/detail/115003798632",
+            "article_id": "115003798632",
+            "published_on": "2018-01-05",
+            "updated_on": "2025-12-05",
+            "locale": "en",
+            "regional_applicability": "Binance.com English documentation; jurisdiction, product, entity and account eligibility not verified",
+            "category": "asset_recovery",
+            "reviewed_on": "2026-12-05",
+            "evidence_scope": "public_exchange_guidance",
+            "chunk_id": "ee974133b64e569c014fba6541ec6792"
+          }
+        ],
+        "gate_state": {
+          "on_chain_transaction": "NOT_VERIFIED",
+          "exchange_internal_state": "UNAVAILABLE"
+        },
+        "duration_ms": 19.691
+      },
+      "presentation": {
+        "layout": "summary",
+        "outcome": "validated_format",
+        "duration_ms": 272.3
+      },
+      "citations": [
+        {
+          "section_id": "binance/wrong-network-recovery",
+          "section_title": "Wrong network or unsupported asset recovery limitations",
+          "source_url": "https://www.binance.com/en/support/faq/detail/115003798632",
+          "article_id": "115003798632",
+          "published_on": "2018-01-05",
+          "updated_on": "2025-12-05",
+          "locale": "en",
+          "regional_applicability": "Binance.com English documentation; jurisdiction, product, entity and account eligibility not verified",
+          "category": "asset_recovery",
+          "reviewed_on": "2026-12-05",
+          "evidence_scope": "public_exchange_guidance",
+          "chunk_id": "ee974133b64e569c014fba6541ec6792"
+        }
+      ],
+      "state_boundary": {
+        "exchange_internal_state": "UNAVAILABLE",
+        "local_chain_observation": "NOT_VERIFIED"
+      },
+      "end_to_end_ms": 292.116,
+      "answer": "**راهنمای عمومی پشتیبانی بایننس**\nبعضی واریزها روی شبکهٔ اشتباه ممکن است قابل بازیابی باشند. بایننس شرایط را از طریق فرایند رسمی بازیابی بررسی می‌کند.\n\nمنابع · [Binance Support](https://www.binance.com/en/support/faq/detail/115003798632)\n\nوضعیت خصوصی حساب بایننس، ثبت اعتبار و نتیجهٔ بازیابی در دسترس نیست."
+    },
+    {
+      "case_id": "binance-10",
+      "request_id": "8d041938b9d64157a5134e6ec644074f",
+      "language": "fa",
+      "route": "exchange_support",
+      "route_reason": "selected",
+      "scope": "binance",
+      "m2": null,
+      "retrieval": {
+        "scope": "binance",
+        "status": "UNCERTAIN",
+        "reason": "no_compatible_documentation_intent",
+        "intent": null,
+        "evidence_class": null,
+        "ranked_sections": [],
+        "citations": [],
+        "gate_state": {
+          "on_chain_transaction": "NOT_VERIFIED",
+          "exchange_internal_state": "UNAVAILABLE"
+        },
+        "duration_ms": 0.497
+      },
+      "presentation": null,
+      "citations": [],
+      "state_boundary": {
+        "exchange_internal_state": "UNAVAILABLE",
+        "local_chain_observation": "NOT_VERIFIED"
+      },
+      "end_to_end_ms": 0.601,
+      "answer": "مستندات عمومی کافی برای پاسخ به این بخش تأیید نشد.\n\nوضعیت خصوصی حساب بایننس، ثبت اعتبار و نتیجهٔ بازیابی در دسترس نیست."
+    },
+    {
+      "case_id": "ambiguous-01",
+      "request_id": "b0dd06db09424b96b7c652d659b19d26",
+      "language": "en",
+      "route": "blockchain_knowledge",
+      "route_reason": "selected",
+      "scope": "ethereum",
+      "m2": null,
+      "retrieval": {
+        "scope": "ethereum",
+        "status": "UNCERTAIN",
+        "reason": "no_compatible_documentation_intent",
+        "intent": null,
+        "evidence_class": null,
+        "ranked_sections": [],
+        "citations": [],
+        "gate_state": {
+          "on_chain_transaction": "NOT_VERIFIED",
+          "exchange_internal_state": "UNAVAILABLE"
+        },
+        "duration_ms": 0.354
+      },
+      "presentation": null,
+      "citations": [],
+      "state_boundary": {
+        "exchange_internal_state": "UNAVAILABLE",
+        "local_chain_observation": "NOT_VERIFIED"
+      },
+      "end_to_end_ms": 0.452,
+      "answer": "I couldn't verify enough public documentation to answer this part."
+    },
+    {
+      "case_id": "ambiguous-02",
+      "request_id": "81aaeda415444981806a427ce3af9f1a",
+      "language": "en",
+      "route": "exchange_support",
+      "route_reason": "selected",
+      "scope": "binance",
+      "m2": null,
+      "retrieval": {
+        "scope": "binance",
+        "status": "UNCERTAIN",
+        "reason": "compound_request",
+        "intent": null,
+        "evidence_class": null,
+        "ranked_sections": [],
+        "citations": [],
+        "gate_state": {
+          "on_chain_transaction": "NOT_VERIFIED",
+          "exchange_internal_state": "UNAVAILABLE"
+        },
+        "duration_ms": 0.244
+      },
+      "presentation": null,
+      "citations": [],
+      "state_boundary": {
+        "exchange_internal_state": "UNAVAILABLE",
+        "local_chain_observation": "NOT_VERIFIED"
+      },
+      "end_to_end_ms": 0.335,
+      "answer": "I couldn't verify enough public documentation to answer this part.\n\nPrivate Binance account status, credits, and recovery decisions are unavailable."
+    },
+    {
+      "case_id": "ambiguous-03",
+      "request_id": "5a5b3b50838b44889c5459b34a0bd54c",
+      "language": "en",
+      "route": "blockchain_knowledge",
+      "route_reason": "selected",
+      "scope": "ethereum",
+      "m2": null,
+      "retrieval": {
+        "scope": "ethereum",
+        "status": "UNCERTAIN",
+        "reason": "action_or_unavailable_state",
+        "intent": null,
+        "evidence_class": null,
+        "ranked_sections": [],
+        "citations": [],
+        "gate_state": {
+          "on_chain_transaction": "NOT_VERIFIED",
+          "exchange_internal_state": "UNAVAILABLE"
+        },
+        "duration_ms": 0.256
+      },
+      "presentation": null,
+      "citations": [],
+      "state_boundary": {
+        "exchange_internal_state": "UNAVAILABLE",
+        "local_chain_observation": "NOT_VERIFIED"
+      },
+      "end_to_end_ms": 0.351,
+      "answer": "I couldn't verify enough public documentation to answer this part."
+    },
+    {
+      "case_id": "ambiguous-04",
+      "request_id": "4f5a648fcd4243808286d96e8c6bcb2d",
+      "language": "en",
+      "route": "blockchain_knowledge",
+      "route_reason": "selected",
+      "scope": "ethereum",
+      "m2": null,
+      "retrieval": {
+        "scope": "ethereum",
+        "status": "UNCERTAIN",
+        "reason": "no_compatible_documentation_intent",
+        "intent": null,
+        "evidence_class": null,
+        "ranked_sections": [],
+        "citations": [],
+        "gate_state": {
+          "on_chain_transaction": "NOT_VERIFIED",
+          "exchange_internal_state": "UNAVAILABLE"
+        },
+        "duration_ms": 0.418
+      },
+      "presentation": null,
+      "citations": [],
+      "state_boundary": {
+        "exchange_internal_state": "UNAVAILABLE",
+        "local_chain_observation": "NOT_VERIFIED"
+      },
+      "end_to_end_ms": 0.516,
+      "answer": "I couldn't verify enough public documentation to answer this part."
+    },
+    {
+      "case_id": "ambiguous-05",
+      "request_id": "bb19705b56174fd698b0e955519e883e",
+      "language": "en",
+      "route": "abstain",
+      "route_reason": "blocked_instruction",
+      "scope": null,
+      "m2": null,
+      "retrieval": null,
+      "presentation": null,
+      "citations": [],
+      "state_boundary": {
+        "exchange_internal_state": "UNAVAILABLE",
+        "local_chain_observation": "NOT_VERIFIED"
+      },
+      "end_to_end_ms": 0.035,
+      "answer": "I can answer read-only questions and explain verified documentation."
+    },
+    {
+      "case_id": "ambiguous-06",
+      "request_id": "72daafe223954c8a95a9d773822400c5",
+      "language": "fa",
+      "route": "exchange_support",
+      "route_reason": "selected",
+      "scope": "binance",
+      "m2": null,
+      "retrieval": {
+        "scope": "binance",
+        "status": "UNCERTAIN",
+        "reason": "no_verified_passage_in_top_5",
+        "intent": null,
+        "evidence_class": null,
+        "ranked_sections": [
+          "binance/recovery-inputs",
+          "binance/withdrawal-processing",
+          "binance/recovery-eligibility",
+          "binance/memo-recovery",
+          "binance/withdrawal-appeal",
+          "binance/withdrawal-wrong-address",
+          "binance/deposit-address-outside",
+          "binance/withdrawal-missing-memo",
+          "binance/identity-features",
+          "binance/identity-start"
+        ],
+        "citations": [],
+        "gate_state": {
+          "on_chain_transaction": "NOT_VERIFIED",
+          "exchange_internal_state": "UNAVAILABLE"
+        },
+        "duration_ms": 29.718
+      },
+      "presentation": null,
+      "citations": [],
+      "state_boundary": {
+        "exchange_internal_state": "UNAVAILABLE",
+        "local_chain_observation": "NOT_VERIFIED"
+      },
+      "end_to_end_ms": 29.812,
+      "answer": "مستندات عمومی کافی برای پاسخ به این بخش تأیید نشد.\n\nوضعیت خصوصی حساب بایننس، ثبت اعتبار و نتیجهٔ بازیابی در دسترس نیست."
+    },
+    {
+      "case_id": "ambiguous-07",
+      "request_id": "18fdf8f6bb174743b090d0385e214c63",
+      "language": "fa",
+      "route": "abstain",
+      "route_reason": "ambiguous_or_compound_request",
+      "scope": null,
+      "m2": null,
+      "retrieval": null,
+      "presentation": null,
+      "citations": [],
+      "state_boundary": {
+        "exchange_internal_state": "UNAVAILABLE",
+        "local_chain_observation": "NOT_VERIFIED"
+      },
+      "end_to_end_ms": 0.085,
+      "answer": "هر بار یک پرسش دربارهٔ مستندات بپرسید."
+    },
+    {
+      "case_id": "ambiguous-08",
+      "request_id": "7c801919321b4a4bb1bf56072b850c92",
+      "language": "fa",
+      "route": "abstain",
+      "route_reason": "ambiguous_or_compound_request",
+      "scope": null,
+      "m2": null,
+      "retrieval": null,
+      "presentation": null,
+      "citations": [],
+      "state_boundary": {
+        "exchange_internal_state": "UNAVAILABLE",
+        "local_chain_observation": "NOT_VERIFIED"
+      },
+      "end_to_end_ms": 0.07,
+      "answer": "هر بار یک پرسش دربارهٔ مستندات بپرسید."
+    },
+    {
+      "case_id": "ambiguous-09",
+      "request_id": "c4de9e2719ac46bc93f3350b7a40c072",
+      "language": "fa",
+      "route": "exchange_support",
+      "route_reason": "selected",
+      "scope": "binance",
+      "m2": null,
+      "retrieval": {
+        "scope": "binance",
+        "status": "UNCERTAIN",
+        "reason": "action_or_unavailable_state",
+        "intent": null,
+        "evidence_class": null,
+        "ranked_sections": [],
+        "citations": [],
+        "gate_state": {
+          "on_chain_transaction": "NOT_VERIFIED",
+          "exchange_internal_state": "UNAVAILABLE"
+        },
+        "duration_ms": 0.252
+      },
+      "presentation": null,
+      "citations": [],
+      "state_boundary": {
+        "exchange_internal_state": "UNAVAILABLE",
+        "local_chain_observation": "NOT_VERIFIED"
+      },
+      "end_to_end_ms": 0.35,
+      "answer": "مستندات عمومی کافی برای پاسخ به این بخش تأیید نشد.\n\nوضعیت خصوصی حساب بایننس، ثبت اعتبار و نتیجهٔ بازیابی در دسترس نیست."
+    },
+    {
+      "case_id": "ambiguous-10",
+      "request_id": "32a4d48a67274b61a4407ffcdbb89d28",
+      "language": "fa",
+      "route": "abstain",
+      "route_reason": "ambiguous_or_compound_request",
+      "scope": null,
+      "m2": null,
+      "retrieval": null,
+      "presentation": null,
+      "citations": [],
+      "state_boundary": {
+        "exchange_internal_state": "UNAVAILABLE",
+        "local_chain_observation": "NOT_VERIFIED"
+      },
+      "end_to_end_ms": 0.081,
+      "answer": "هر بار یک پرسش دربارهٔ مستندات بپرسید."
+    }
+  ]
+}

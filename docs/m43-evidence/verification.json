@@ -1,0 +1,16 @@
+{
+  "freeze_commit": "72198dd",
+  "frozen_sha256": "c04412e1acc6bfec3deaa7ee6f0ee7c1f3d400ea8cf68f9ecbbb1e913dcc482e",
+  "m1_replay_run_id": "ed82bf3c-6f5b-4d50-8220-721d447e5937",
+  "chain_unchanged_during_experiment": true,
+  "protected_historical_artifacts_matching": 250,
+  "langfuse_endpoint": "http://127.0.0.1:13104",
+  "trace_roots_verified": 60,
+  "case_ids_verified": 60,
+  "observations_verified": 409,
+  "orphan_spans": 0,
+  "human_annotations_uploaded": 0,
+  "workbook_completed_review_rows": 0,
+  "m43_tests_passed": 4,
+  "m4_tests_passed": 7
+}

@@ -207,12 +207,23 @@ def publish(directory, answers_path):
             bundle_ids.add(root["traceId"])
     if ids != bundle_ids:
         raise ValueError("Trace capture does not cover every response")
+    print(json.dumps({"submitted_traces": len(bundle_ids)}))
+
+
+def verify(answers_path):
+    client = Langfuse()
+    record = json.loads(answers_path.read_bytes())
+    ids = {row["request_id"] for row in record["answers"]}
     rows = [r for r in pages(client, "/api/public/v2/observations", fromStartTime=record["started_utc"],
                              fields="core,basic", environment=ENVIRONMENT) if r["traceId"] in ids]
     roots = [r["traceId"] for r in rows if not r["parentObservationId"]]
-    if set(roots) != ids or len(roots) != 60:
+    span_ids = {(r["traceId"], r["id"]) for r in rows}
+    orphans = [r for r in rows if r["parentObservationId"] and
+               (r["traceId"], r["parentObservationId"]) not in span_ids]
+    if set(roots) != ids or len(roots) != 60 or orphans:
         raise RuntimeError(f"Langfuse readback found {len(roots)} review trace roots")
-    print(json.dumps({"trace_roots": len(roots), "observations": len(rows), "human_scores_uploaded": 0}))
+    print(json.dumps({"trace_roots": len(roots), "observations": len(rows), "orphan_spans": len(orphans),
+                      "human_scores_uploaded": 0}))
 
 
 def main():
@@ -228,13 +239,17 @@ def main():
     upload = commands.add_parser("publish")
     upload.add_argument("--dir", type=Path, required=True)
     upload.add_argument("--answers", type=Path, required=True)
+    check = commands.add_parser("verify")
+    check.add_argument("--answers", type=Path, required=True)
     args = parser.parse_args()
     if args.command == "freeze":
         freeze(args.dataset, args.out)
     elif args.command == "run":
         run(args.frozen, args.sha256, args.out)
-    else:
+    elif args.command == "publish":
         publish(args.dir, args.answers)
+    else:
+        verify(args.answers)
 
 
 if __name__ == "__main__":
