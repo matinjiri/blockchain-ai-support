@@ -30,10 +30,11 @@ class Evidence:
 
 
 class EvidenceBoundary:
-    def __init__(self, gate, corpora):
+    def __init__(self, gate, corpora, *, catalog=INTENTS, guidance=GUIDANCE):
         self.gate = gate
         self.runner = DeadlineRunner()
-        self.catalog = {scope: {i.name: i for i in intents} for scope, intents in INTENTS.items()}
+        self.catalog = {scope: {i.name: i for i in intents} for scope, intents in catalog.items()}
+        self.guidance = guidance
         self.citations = {}
         self.sections = {}
         self.witnesses = {}
@@ -46,7 +47,7 @@ class EvidenceBoundary:
                     citation = public_metadata(citation)
                 self.citations[scope][chunk.id] = (citation, chunk.text)
             self.sections[scope] = {c.metadata["section_id"] for c in chunks.values()}
-            for intent in INTENTS[scope]:
+            for intent in catalog[scope]:
                 self.witnesses[scope, intent.name] = tuple(
                     match_witnesses(chunks, group) for group in (intent.witnesses, intent.secondary) if group
                 )
@@ -68,7 +69,7 @@ class EvidenceBoundary:
             return invalid if citations else Evidence(scope, status, raw["reason"], ranked_sections=tuple(ranked))
         name = raw.get("intent")
         if (status != "SUPPORTED" or raw["reason"] != "pinned_passage_matches_intent"
-                or not isinstance(name, str) or name not in GUIDANCE[scope]
+                or not isinstance(name, str) or name not in self.guidance[scope] or name not in self.catalog[scope]
                 or raw.get("verified_state") != STATE_BOUNDARY or abstention(question, scope)):
             return invalid
         intent = self.catalog[scope][name]

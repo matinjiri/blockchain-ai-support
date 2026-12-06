@@ -176,4 +176,7 @@ def instrument(app, python, exporter=None):
         gate.runner = TracedRunner()
         gate.embedder = ObservedEmbed(gate.embedder)
         gate.corpora = {scope: ObservedReader(scope, reader) for scope, reader in gate.corpora.items()}
+        if gate.intent_readers:
+            gate.intent_readers = {(scope, name): ObservedReader(scope, reader)
+                                   for (scope, name), reader in gate.intent_readers.items()}
     return ObservedApplication(app, exporter)

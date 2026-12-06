@@ -6,6 +6,13 @@ from .sufficiency import canonical
 CONCEPTS = {
     "receipt": r"receipt|رسید",
     "transaction": r"transaction|transfer|تراکنش|انتقال",
+    "erc721": r"\berc[\s\-‐‑–—]?721\b|(?:ای آر سی|ار سی)\s*[- ]?721\b",
+    "explain_standard": r"\b(?:what (?:is|does)|explain|define|definition|meaning|stand for)\b|چیست|چیه|یعنی|چه معن|چه کار|توضیح|تعریف",
+    "native_eth": r"\b(?:eth|ether|ethereum)\b|(?<!\w)(?:اتریوم|اتر|ایتریوم)(?!\w)",
+    "transfer_action": r"\b(?:send(?:ing)?|transfer(?:ring)?|mov(?:e|ing))\b|انتقال|ارسال|فرست|منتقل|جا ?به ?جا|جابجا",
+    "how_to": r"\b(?:how (?:to|do i|can i|should i|would i|does (?:one|someone)|can (?:we|one|someone))|"
+              r"(?:what|which) (?:are the |are |is the )?(?:steps|process)|walk me through|instructions (?:for|to)|steps (?:for|to)|explain how)\b"
+              r"|چ(?:ه ?جور[یی]?|جوری|طور[ی]?|گونه)|(?:مراحل|روش|راه)\s*(?:ی |ِ )?(?:انتقال|ارسال|فرستادن|جابه جایی)",
     "status_value": r"\b(?:zero|one|0x[01]|[01]|صفر|یک)\b",
     "meaning": r"what (?:does|is|do|means)|wh(?:at|ich).{0,55}(?:mean|tell|indicate|cap|limit|represent|count|do)|meaning|define|spell out|indicator|stands? for|\bdefinition\b|یعنی|چیه|چیست|چه معن|چه چیزی|چه جور|چه کار|چه مفهومی|چه چیزی را|چه جوری|چی (?:رو|را|می)|چه (?:چیزی|کاربرد|نقش|حدی|مقدار)|نشونه|نشانه",
     "pending": r"pending|unconfirmed|unmined|awaiting (?:mining|inclusion)|waits? (?:for|to)|before (?:inclusion|mining)|not (?:yet )?(?:includ|mined)|معلق|پندینگ|در انتظار|صف|کانفرم نشده|تایید نشده|هنوز.{0,28}(?:نرفته|نخورده|نشده|نیامده|نیومده|قرار نگرفته)|قبل از (?:ماین|ورود)",
@@ -82,6 +89,9 @@ CONCEPTS = {
     "incomplete": r"incomplete|(?:not|haven't) complet|missing|unverified|ناقص|تکمیل.{0,8}نشده|انجام.{0,8}نشده",
 }
 CUES = {key: re.compile(value) for key, value in CONCEPTS.items()}
+OTHER_ASSET = re.compile(r"\b(?:erc[ -]?\d+|tokens?|nfts?|bridge|bridging|weth|stablecoins?)\b|بریج|پل زدن|توکن|ان اف تی")
+NFT_SPECIFIC = re.compile(r"\b(?:my nft|worth|price|floor price|ownerof|balanceof|mine|mint|deploy)\b"
+                          r"|ان اف تی من|قیمت|ارزش.{0,10}(?:تومان|دلار)|مینت|ضرب توکن|دیپلوی")
 
 IRRELEVANT = re.compile(
     r"\b(?:weather|sql|postgres(?:ql)?|photosynthesis|sourdough|traff?ic forecast|tomato|halving|git rebase)\b"
@@ -122,7 +132,12 @@ FALSE_PREMISE = re.compile(
 
 
 def concepts(question):
-    return {key for key, cue in CUES.items() if cue.search(question)}
+    features = {key for key, cue in CUES.items() if cue.search(question)}
+    if "native_eth" in features and OTHER_ASSET.search(question):
+        features.discard("native_eth")
+    if "erc721" in features and NFT_SPECIFIC.search(question):
+        features.discard("explain_standard")
+    return features
 
 
 def abstention(query, scope):

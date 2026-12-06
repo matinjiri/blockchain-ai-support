@@ -9,6 +9,7 @@ from uuid import uuid4
 from m2_agent.context import language
 
 from .evidence import Evidence
+from .guidance import GUIDANCE
 from .presentation import PRIVATE_NOTICE, choose_format, render
 from .routing import route
 
@@ -27,6 +28,7 @@ MESSAGES = {
 }
 LOCAL_HEADING = ("Local Hardhat evidence · chain 31337", "شواهد هاردهت محلی · زنجیرهٔ ۳۱۳۳۷")
 TOOL_UNAVAILABLE = ("The local M2 lookup is unavailable.", "جست‌وجوی محلی M2 در دسترس نیست.")
+GREETING = ("Hello! How can I help with your blockchain question?", "سلام! چطور می‌تونم در مورد بلاکچین کمکتون کنم؟")
 
 
 def elapsed(started):
@@ -47,11 +49,13 @@ class JsonlTrace:
 
 
 class Application:
-    def __init__(self, m2, evidence, model, trace=None):
+    def __init__(self, m2, evidence, model, trace=None, *, router=route, guidance=GUIDANCE):
         self.m2 = m2
         self.evidence = evidence
         self.model = model
         self.trace = trace
+        self.router = router
+        self.guidance = guidance
         self.observe = lambda *_: nullcontext({})
 
     def ask(self, question):
@@ -59,7 +63,7 @@ class Application:
         lang = language(question)
         locale = int(lang == "fa")
         with self.observe("routing", "chain") as routing:
-            plan = route(question)
+            plan = self.router(question)
             routing.update(route=plan.route, reason=plan.reason, scope=plan.scope, language=lang)
         report = {"request_id": uuid4().hex, "language": lang, "route": plan.route,
                   "route_reason": plan.reason, "scope": plan.scope,
@@ -69,6 +73,8 @@ class Application:
         text = []
         if plan.route == "abstain":
             text.append(MESSAGES[plan.reason][locale])
+        elif plan.route == "greeting":
+            text.append(GREETING[locale])
 
         # A tool call only receives a user-authored data clause from the prevalidated plan.
         if plan.tool_query is not None:
@@ -105,7 +111,7 @@ class Application:
                                           "duration_ms": elapsed(presentation_started)}
                 report["citations"] = list(evidence.citations)
             with self.observe("render.documentation", "chain"):
-                text.append(render(evidence, lang, layout))
+                text.append(render(evidence, lang, layout, guidance=self.guidance))
 
         if plan.scope == "binance":
             text.append(PRIVATE_NOTICE[locale])

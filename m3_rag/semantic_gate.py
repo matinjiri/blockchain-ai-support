@@ -30,21 +30,21 @@ MIN_INTENT_ALIGNMENT = 0.45
 _context_deadline = ContextVar("m3_request_deadline", default=None)
 
 
-def intent_snapshot():
-    return [[scope, intent.name, intent.description] for scope, entries in INTENTS.items() for intent in entries]
+def intent_snapshot(catalog=INTENTS):
+    return [[scope, intent.name, intent.description] for scope, entries in catalog.items() for intent in entries]
 
 
-def prototype_digest():
-    return hashlib.sha256(json.dumps(intent_snapshot(), ensure_ascii=False).encode()).hexdigest()
+def prototype_digest(catalog=INTENTS):
+    return hashlib.sha256(json.dumps(intent_snapshot(catalog), ensure_ascii=False).encode()).hexdigest()
 
 
-def prepare(root, embedder):
-    spec = intent_snapshot()
+def prepare(root, embedder, *, catalog=INTENTS):
+    spec = intent_snapshot(catalog)
     vectors = []
     for start in range(0, len(spec), 16):
         batch, _ = embedder.embed([description for _, _, description in spec[start:start + 16]])
         vectors.extend(batch)
-    cache = {"digest": DIGEST, "prototypes": prototype_digest(), "vectors": vectors}
+    cache = {"digest": DIGEST, "prototypes": prototype_digest(catalog), "vectors": vectors}
     root.mkdir(exist_ok=True, parents=True)
     with NamedTemporaryFile(mode="w", encoding="utf-8", dir=root, delete=False) as file:
         staging = Path(file.name)
@@ -111,11 +111,11 @@ def match_witnesses(chunks, witnesses):
             and all(fragment in canonical(chunk.text) for fragment in fragments)}
 
 
-def read_prototypes(root):
+def read_prototypes(root, *, catalog=INTENTS):
     cache = json.loads((root / PROTOTYPES).read_bytes())
-    if cache["digest"] != DIGEST or cache["prototypes"] != prototype_digest():
+    if cache["digest"] != DIGEST or cache["prototypes"] != prototype_digest(catalog):
         raise ValueError("Intent vector cache differs from the pinned model or catalog. Run prepare.")
-    signatures = intent_snapshot()
+    signatures = intent_snapshot(catalog)
     matrix = np.asarray(cache["vectors"], dtype=np.float64)
     if (matrix.shape != (len(signatures), DIMENSIONS) or not np.isfinite(matrix).all()
             or np.any(np.abs(np.sum(matrix * matrix, axis=1) - 1.0) > 0.005)):
@@ -132,24 +132,32 @@ def present(scope, status, reason, intent=None, citations=()):
 
 
 class SemanticGate:
-    def __init__(self, corpora, prototypes, embedder, runner=None):
+    catalog = INTENTS
+    intent_readers = None
+
+    def __init__(self, corpora, prototypes, embedder, runner=None, *, catalog=INTENTS, intent_readers=None):
         self.corpora = corpora
         self.prototypes = prototypes
         self.embedder = embedder
+        self.catalog = catalog
+        self.intent_readers = intent_readers or {}
         self.runner = runner if runner is not None else DeadlineRunner()
         self.witnesses = {}
-        for scope, entries in INTENTS.items():
-            chunks = corpora[scope].chunks
+        for scope, entries in self.catalog.items():
             for intent in entries:
                 if set(intent.concepts) - CUES.keys():
                     raise ValueError(f"Unknown concept in {intent.name}")
                 requirements = [intent.witnesses]
                 if intent.secondary:
                     requirements.append(intent.secondary)
-                allowed = [match_witnesses(chunks, group) for group in requirements]
+                reader = self.reader_for(scope, intent.name)
+                allowed = [match_witnesses(reader.chunks, group) for group in requirements]
                 if not all(allowed):
                     raise ValueError(f"No pinned witness for {scope}/{intent.name}")
                 self.witnesses[scope, intent.name] = allowed
+
+    def reader_for(self, scope, name):
+        return (self.intent_readers or {}).get((scope, name), self.corpora[scope])
 
     def _lookup(self, query, scope, candidates, deadline):
         vector = self.embedder.embed_until(query, deadline)
@@ -163,7 +171,7 @@ class SemanticGate:
                 and ranked_intents[0][0] - ranked_intents[1][0] < AMBIGUITY_MARGIN):
             return present(scope, "UNCERTAIN", "ambiguous_semantic_intent"), None
         intent = ranked_intents[0][1]
-        grouped = self.corpora[scope].search(vector)
+        grouped = self.reader_for(scope, intent.name).search(vector)
         remaining(deadline)
         top = [chunk for section in list(grouped.values())[:5] for chunk in section]
         citations = []
@@ -192,7 +200,7 @@ class SemanticGate:
             result = present(scope, *early)
         else:
             features = concepts(canonical(query))
-            candidates = [intent for intent in INTENTS[scope] if set(intent.concepts) <= features]
+            candidates = [intent for intent in self.catalog[scope] if set(intent.concepts) <= features]
             if not candidates:
                 result = present(scope, "UNCERTAIN", "no_compatible_documentation_intent")
             else:

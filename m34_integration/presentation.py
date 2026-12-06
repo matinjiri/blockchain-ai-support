@@ -58,13 +58,13 @@ def markdown_label(label):
     return label.replace("\r", " ").replace("\n", " ")
 
 
-def render(evidence, lang, layout="summary"):
+def render(evidence, lang, layout="summary", *, guidance=GUIDANCE):
     locale = int(lang == "fa")
     if evidence.status != "SUPPORTED":
         wording = {"retrieval_busy": BUSY, "retrieval_deadline_exceeded": DEADLINE}.get(
             evidence.reason, OUTSIDE if evidence.status == "OUT_OF_SCOPE" else UNCERTAIN)
         return wording[locale]
-    section = GUIDANCE[evidence.scope][evidence.intent][locale]
+    section = guidance[evidence.scope][evidence.intent][locale]
     citations = []
     for ref in evidence.citations:
         title = ref["section_title"] if layout == "with_source_detail" else (

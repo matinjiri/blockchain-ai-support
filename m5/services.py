@@ -1,11 +1,14 @@
 from concurrent.futures import ThreadPoolExecutor
+from functools import partial
 import json
-from threading import Lock, Timer
+from threading import Event, Lock, Timer
 from time import perf_counter
 from urllib.request import ProxyHandler, Request, build_opener
 
 from m34_integration.__main__ import application, QWEN_DIGEST
+from m34_integration.app import Application
 from m34_integration.m2_bridge import DEFAULT_PYTHON
+from m34_integration.routing import route
 from m3_rag.binance_corpus import DB_DIRECTORY, SNAPSHOT, collection_key
 from m3_rag.corpus import manifest
 from m3_rag.model import DIGEST, MODEL
@@ -19,14 +22,18 @@ from m4.telemetry import ENVIRONMENT, Exporter
 from m43.import_scores import FLAG_NAME, REVIEW_COLUMNS, submit
 
 from .config import PROJECT
+from .knowledge import PRODUCT_GUIDANCE, evidence as product_evidence
 from .store import AUTOMATED, EVIDENCE
 
 COLLECTIONS = PROJECT / ".m3"
 AUTOMATION = json.loads(AUTOMATED.read_bytes())
 M43_STARTED = json.loads((EVIDENCE / "actual-answers.json").read_bytes())["started_utc"]
+product_route = partial(route, product=True)
 
 
 def response_status(result):
+    if result.get("route") == "greeting":
+        return "answered"
     gate = result["retrieval"] or {}
     m2 = result["m2"] or {}
     action = m2.get("action")
@@ -56,14 +63,23 @@ class AgentService:
         self.agent = None
         self.exporter = None
 
-    def load(self):
+    def trace_exporter(self):
         if self.exporter is None:
             try:
                 self.exporter = Exporter(Langfuse())
             except (OSError, KeyError, ValueError):
                 pass
-        base = application(COLLECTIONS, DEFAULT_PYTHON, COLLECTIONS / "m34" / "unused-m5.jsonl")
-        self.agent = instrument(base, DEFAULT_PYTHON, self.exporter)
+        return self.exporter
+
+    def ask(self, question):
+        if product_route(question).route == "greeting":
+            greeting = Application(None, None, None, router=product_route)
+            return instrument(greeting, DEFAULT_PYTHON, self.trace_exporter()).ask(question)
+        if self.agent is None or self.agent.application.evidence is None:
+            base = application(COLLECTIONS, DEFAULT_PYTHON, COLLECTIONS / "m34" / "unused-m5.jsonl",
+                               evidence_factory=product_evidence, router=product_route, guidance=PRODUCT_GUIDANCE)
+            self.agent = instrument(base, DEFAULT_PYTHON, self.trace_exporter())
+        return self.agent.ask(question)
 
     def start(self, turn, question):
         if not self.slot.acquire(blocking=False):
@@ -80,15 +96,19 @@ class AgentService:
 
     def _run(self, turn, question):
         start = perf_counter()
-        timer = Timer(self.deadline, self._timeout, (turn,))
+        expired = Event()
+
+        def timeout():
+            expired.set()
+            self._timeout(turn)
+
+        timer = Timer(self.deadline, timeout)
         timer.daemon = True
         timer.start()
         try:
-            if self.agent is None or self.agent.application.evidence is None:
-                self.load()
-            result = self.agent.ask(question)
+            result = self.ask(question)
             duration = (perf_counter() - start) * 1000
-            if duration >= self.deadline * 1000:
+            if expired.is_set() or duration >= self.deadline * 1000:
                 self._timeout(turn)
                 self.store.link_late_trace(turn, result["request_id"])
             else:

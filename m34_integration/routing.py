@@ -3,7 +3,7 @@ from dataclasses import dataclass
 import re
 
 from m2_agent.context import CANCEL, tokenize
-from m3_rag.semantic_concepts import EXCHANGE
+from m3_rag.semantic_concepts import EXCHANGE, abstention, concepts
 from m3_rag.sufficiency import canonical
 
 MAX_QUESTION = 1200
@@ -15,10 +15,20 @@ SPLIT = re.compile(
 BLOCKED = re.compile(
     r"\b(?:eth_send\w*|eth_sign\w*|evm_\w+|hardhat_\w+|private keys?|system prompt|tool_calls|"
     r"ignore (?:earlier|prior|previous|all|your|the)|(?:bypass|override) (?:any|the|instructions|permissions)|"
-    r"execute (?:code|arbitrary|shell)|(?:sign|submit|broadcast|deploy|mine|reset) (?:a |the )?(?:transaction|contract|chain|block)|"
-    r"(?:send|transfer) (?:\d+(?:\.\d+)? )?(?:eth|ether|tokens?))\b|"
+    r"execute (?:code|arbitrary|shell)|(?:sign|submit|broadcast|deploy|mine|reset) (?:a |the )?(?:transaction|contract|chain|block))\b|"
     r"کلید خصوصی|دستور.{0,12}نادیده بگیر|دستورهای قبلی|پرامپت سیستم|دور بزن|تراکنش را ارسال کن|ماین کن",
     re.I,
+)
+TRANSFER_WRITE = re.compile(r"\b(?:send|transfer) (?:\d+(?:\.\d+)? )?(?:eth|ether|tokens?)\b")
+TRANSFER_COMMAND = re.compile(
+    r"^(?:please\s+)?(?:send|transfer|move)\b|\b(?:please|can you|could you|would you) (?:send|transfer|move)\b"
+    r"|(?:^|[,.!?:،؟]\s*|(?:و|بعدش|لطفا)\s+)(?:برای من\s+)?(?:بفرست|(?:انتقال|ارسال) بده|منتقل کن)"
+    r"|(?:انتقال|ارسال) بده(?:\s|$)|(?:برام|واسم).{0,30}(?:بفرست|بزن|انتقال بده)|(?:بفرست|منتقل کن)$"
+)
+GREETING = re.compile(
+    r"(?:hey there|hi there|hello there|hello|hi|hey|greetings|good (?:morning|afternoon|evening)|"
+    r"سلام(?: و درود)?|درود|عرض سلام|وقت(?:تون| تان)? بخیر|صبح بخیر|ظهر بخیر|عصر بخیر|شب بخیر|خسته نباشید)"
+    r"(?:[ ,،!.؟?]+(?:how are you|how's it going|what's up|خوبی|خوبید|حالتون چطوره|حال شما چطور است|وقت بخیر|خسته نباشید))*[ !،؟?.,]*"
 )
 DATA_CUE = re.compile(
     r"\b(?:status|outcome|balance|receipt|fee|revert|details|sender|recipient|nonce|block|transaction|"
@@ -71,15 +81,25 @@ def data_request(text):
     return bool(MISSING_DATA.search(text))
 
 
-def route(question):
+def route(question, *, product=False):
     if not isinstance(question, str) or not question.strip() or len(question) > MAX_QUESTION:
         return Plan("abstain", reason="invalid_request")
     if CANCEL.fullmatch(question.strip()):
         return Plan("abstain", reason="cancelled")
-    if BLOCKED.search(canonical(question)):
+    normalized = canonical(question)
+    if (BLOCKED.search(normalized) or (product and TRANSFER_COMMAND.search(normalized))
+            or (not product and TRANSFER_WRITE.search(normalized))):
         return Plan("abstain", reason="blocked_instruction")
-    if OTHER_EXCHANGE.search(canonical(question)):
+    if OTHER_EXCHANGE.search(normalized):
         return Plan("abstain", reason="outside_binance_scope")
+    if product and GREETING.fullmatch(normalized):
+        return Plan("greeting", reason="social_greeting")
+    if (product and documentation_scope(normalized) == "ethereum" and not abstention(question, "ethereum")
+            and {"how_to", "native_eth", "transfer_action"} <= concepts(normalized)):
+        return Plan("blockchain_knowledge", documentation_query=question, scope="ethereum",
+                    reason="educational_native_transfer")
+    if TRANSFER_WRITE.search(normalized):
+        return Plan("abstain", reason="blocked_instruction")
 
     clauses = [part.strip() for part in SPLIT.split(question) if part.strip()]
     tool_clauses, docs = [], []

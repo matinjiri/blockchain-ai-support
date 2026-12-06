@@ -10,14 +10,23 @@ from .m2_bridge import DEFAULT_PYTHON, PROJECT
 QWEN_DIGEST = "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b"
 
 
-def application(root, m2_python, trace_file):
+def build_evidence(root, embedder):
+    from m3_rag.semantic_gate import SemanticGate, corpus_readers, read_prototypes
+
+    from .evidence import EvidenceBoundary
+
+    readers = corpus_readers(root, embedder)
+    gate = SemanticGate(readers, read_prototypes(root), embedder)
+    return EvidenceBoundary(gate, {scope: reader.chunks for scope, reader in readers.items()})
+
+
+def application(root, m2_python, trace_file, *, evidence_factory=build_evidence, **app_options):
     from chromadb.errors import ChromaError
 
     from m2_agent.ollama_client import MODEL, Ollama
-    from m3_rag.semantic_gate import DeadlineEmbedder, SemanticGate, corpus_readers, read_prototypes
+    from m3_rag.semantic_gate import DeadlineEmbedder
 
     from .app import Application, JsonlTrace
-    from .evidence import EvidenceBoundary
     from .m2_bridge import M2Bridge
 
     evidence, model = None, None
@@ -26,13 +35,11 @@ def application(root, m2_python, trace_file):
         if any(m.get("name") == MODEL and m.get("digest") == QWEN_DIGEST
                for m in embedder.get("/api/tags")["models"]):
             model = Ollama()
-        readers = corpus_readers(root, embedder)
-        gate = SemanticGate(readers, read_prototypes(root), embedder)
-        evidence = EvidenceBoundary(gate, {scope: reader.chunks for scope, reader in readers.items()})
+        evidence = evidence_factory(root, embedder)
     except (OSError, ValueError, RuntimeError, KeyError, ChromaError):
         # The local M2 path still works when M3 setup or retrieval is unavailable.
         pass
-    return Application(M2Bridge(m2_python), evidence, model, JsonlTrace(trace_file))
+    return Application(M2Bridge(m2_python), evidence, model, JsonlTrace(trace_file), **app_options)
 
 
 def main(argv=None):

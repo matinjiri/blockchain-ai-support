@@ -19,8 +19,11 @@ $m5Python = './.tools/m3-venv/Scripts/python.exe'
 docker compose --env-file .m5/.env -f m5/compose.yml up -d --wait
 uv pip install --target .m5/python --no-deps -r m5/requirements.txt
 $env:PYTHONPATH = (Resolve-Path .m5/python).Path
+& $m5Python -B -X utf8 -m m5.knowledge
 & $m5Python -B -X utf8 -m uvicorn m5.api:app --host 127.0.0.1 --port 18085
 ```
+
+`m5.knowledge` prepares the pinned ERC-721 and wallet-transfer sources and seals a separate product index under `.m5/ethereum-knowledge`. The source fetch is a setup step. If these artifacts are missing or invalid at runtime, M5 can still use the original Ethereum and Binance knowledge. [Product-testing investigation and verification](M5_PRODUCT_TESTING.md)
 
 In a second terminal, build and start the frontend.
 
