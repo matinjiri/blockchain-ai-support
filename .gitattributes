@@ -3,3 +3,6 @@ output/** -text
 package-lock.json -text
 m43/questions.json -text
 docs/m43-evidence/expected-evidence.json -text
+docs/m4-evidence/traces.jsonl -text
+docs/m43-evidence/traces.jsonl -text
+scripts/serve-m1-baseline.mjs -text

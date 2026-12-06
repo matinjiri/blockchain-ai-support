@@ -1,0 +1,24 @@
+{
+  "endpoint": "http://127.0.0.1:8545",
+  "runId": "f5711dc9-fa96-47bf-84c8-5f33ca646548",
+  "outcomes": {
+    "SUCCESS": 100,
+    "FAILED": 100,
+    "PENDING": 20,
+    "REJECTED": 20
+  },
+  "checksByTool": {
+    "get_transaction_status": 220,
+    "get_transaction": 220,
+    "get_transaction_receipt": 220,
+    "calculate_transaction_fee": 200,
+    "analyze_transaction_failure": 100,
+    "get_rejected_attempt": 20,
+    "get_balance": 1,
+    "get_token_balance": 1,
+    "get_block": 2
+  },
+  "checksPassed": 984,
+  "chainUnchanged": true,
+  "datasetSha256": "7330e54bd2308b0fa30fd4dc06365ad0ade52f928c40be76323e103b03c903b8"
+}

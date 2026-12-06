@@ -62,6 +62,14 @@ All seven findings are resolved. The final isolated suite recorded 34 tests pass
 
 See the [remediation report](M1_REMEDIATION_REPORT.md), [final audit and acceptance checklist](M1_FINAL_AUDIT.md), and [machine-readable evidence](../output/m1-remediation/acceptance-summary.json).
 
+### Local operational baseline, 2026-12-05
+
+Run `f5711dc9-fa96-47bf-84c8-5f33ca646548` is available on `http://127.0.0.1:8545` through a read-only loopback relay. The existing M1 generator populated the owned Hardhat backend on port 8546. The verifier independently confirmed chain ID 31337, height 202, 202 mined transactions including the two deployments, and 20 live pending transactions. The dataset contains 100 successful, 100 failed, 20 pending, and 20 correlated rejected scenarios, plus two lookup observations. Both contracts have deployed bytecode and successful deployment receipts.
+
+All nine Python tools passed 984 checks against the new baseline, including 200 fee calculations, 100 trace-derived reasons, and 20 new rejection records looked up by run and request ID. The main agent passed four English and Persian smoke cases with the same Qwen2.5:3b digest. The Node and Python suites passed 34 and 24 tests respectively. The historical datasets and reports were preserved. M2 approval remains pending before M3.
+
+[New dataset](../output/m1-local-baseline-2026-12-05/dataset.json) · [Deployment metadata](../output/m1-local-baseline-2026-12-05/deployments.json) · [Independent verification](../output/m1-local-baseline-2026-12-05/independent-verification-8545.json) · [Python tool results](../output/m1-local-baseline-2026-12-05/python-tool-verification.json) · [Agent smoke results](../output/m1-local-baseline-2026-12-05/agent-smoke.json)
+
 ## M2 AI agent core
 
 **PAUSED WITH KNOWN LIMITATIONS.** Formal architect approval is pending. M2 delivers the English/Persian CLI, the bounded qwen2.5:3b coordinator, and nine read-only Python tools through Web3.py. The intent-driven experiment retains V3 as the measured fallback and records V4 as a limited checkpoint candidate. [M2 checkpoint](M2_CHECKPOINT.md)
@@ -101,3 +109,7 @@ See the [remediation report](M2_REMEDIATION_REPORT.md), [final audit](M2_FINAL_A
 **M5.1–M5.3 complete and awaiting local product testing. Production remains NO-GO.** The bilingual customer chat and authenticated admin dashboard use the existing single-turn experimental agent, a dedicated PostgreSQL database, and live Langfuse reads. Browser verification covered English and Persian chat, hybrid evidence, persistence, the trace tree, and database outage recovery. The isolated review test verified five Langfuse annotations with deduplication. All 60 genuine M4.3 cases remain unscored. The protected M1 chain matched its frozen anchor, and the 250 checked historical artifacts matched their recorded hashes. [Runbook, screenshots, and verification](M5_PRODUCT_INTERFACE.md)
 
 **M5 product testing follow-up verified locally. Production remains NO-GO.** The greeting route uses no model or retrieval. ERC-721 definitions and native ETH wallet guidance now require verified pinned citations. All 17 serial product checks matched PostgreSQL and Langfuse, including five abstentions and the three original Persian requests. [Root causes, behavior, and acceptance evidence](M5_PRODUCT_TESTING.md)
+
+## Migration checkpoint
+
+The December 6, 2026 checkpoint archives the M1 operational and M4.3 replay fixtures, the existing relay launcher, the evaluation trace exports, and the product-testing findings. The live chain and the two original logical index fingerprints matched their recorded evidence. PostgreSQL and Langfuse require private volume backups for full state restoration. The proposed Agent redesign is documented for review after migration. Implementation has not started. **Production remains NO-GO.** [Migration guide](MIGRATION.md) · [Checkpoint evidence](migration-evidence/checkpoint.json) · [Proposed redesign](AGENT_REDESIGN_PLAN.md)

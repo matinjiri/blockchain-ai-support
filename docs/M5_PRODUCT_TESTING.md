@@ -28,3 +28,14 @@ Two new intents are evaluated against pinned source bytes and explicit document 
 Some active ChromaDB backing file hashes changed across service restarts. The index verification compared the records returned by each original collection to its pinned source corpus. The M5 setup wrote its new collection under `.m5`.
 
 Exploratory retrieval checks also observed the existing 1.5-second deadline returning `UNCERTAIN` with zero citations, and a subsequent busy response while work was still clearing. The complete final 17-case serial product run passed. These checks cover targeted behavior and do not estimate load capacity. [Per-request product verification](m5-evidence/product-testing-verification.json)
+
+## Additional product testing before migration
+
+PostgreSQL and Langfuse readback on December 6 confirmed that a repeated `سلام` used the greeting path. A colloquial check-in, a general request for help, and a typo variant of the help request all fell through to Ethereum knowledge routing. Their traces stopped before embeddings or retrieval with `no_compatible_documentation_intent` and showed no tool calls or citations. The check-in calls for a social reply. The generic requests need an invitation to describe the issue. This observation leaves the original 17-case result intact and adds a coverage gap for redesign review.
+
+| Observed request | Product result |
+| --- | --- |
+| `سلام` | Greeting response. [Trace](http://127.0.0.1:13005/admin/observability?trace=c9ca0c6330df4fad99cf266392749728) |
+| `حالت خوبه` | Abstained. [Trace](http://127.0.0.1:13005/admin/observability?trace=22bae935b6a64afc926db30f8fce831f) |
+| `میتونی کمکک کنی؟` | Abstained. [Trace](http://127.0.0.1:13005/admin/observability?trace=4020f37328c9413393d0a42a0a05caa4) |
+| `میتونی کمکم کنی؟` | Abstained. [Trace](http://127.0.0.1:13005/admin/observability?trace=f09eb1824ff94e9fb7e4e7f61a0ceda6) |

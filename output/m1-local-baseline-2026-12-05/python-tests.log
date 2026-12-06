@@ -1,0 +1,29 @@
+test_composition_with_unsupported_addition_uses_fallback (test_core.AgentTest.test_composition_with_unsupported_addition_uses_fallback) ... ok
+test_injection_and_invented_hash (test_core.AgentTest.test_injection_and_invented_hash) ... ok
+test_non_integer_and_negative_blocks_do_not_reach_rpc (test_core.AgentTest.test_non_integer_and_negative_blocks_do_not_reach_rpc) ... ok
+test_reference_and_missing_followup (test_core.AgentTest.test_reference_and_missing_followup) ... ok
+test_classification (test_core.ToolsTest.test_classification) ... ok
+test_exact_units (test_core.ToolsTest.test_exact_units) ... ok
+test_gas_used_alone_does_not_prove_failure_cause (test_core.ToolsTest.test_gas_used_alone_does_not_prove_failure_cause) ... ok
+test_invalid_inputs_never_execute_rpc (test_core.ToolsTest.test_invalid_inputs_never_execute_rpc) ... ok
+test_rejection_without_run_never_creates_hash (test_core.ToolsTest.test_rejection_without_run_never_creates_hash) ... ok
+test_rpc_allowlist_and_endpoint (test_core.ToolsTest.test_rpc_allowlist_and_endpoint) ... ok
+test_transport_failure_is_rpc_error (test_core.ToolsTest.test_transport_failure_is_rpc_error) ... ok
+test_wrong_chain_stops_lookup (test_core.ToolsTest.test_wrong_chain_stops_lookup) ... ok
+test_bound_failure_reasons_stay_with_transactions (test_remediation.Regressions.test_bound_failure_reasons_stay_with_transactions) ... ok
+test_duplicate_block_hashes_and_unexpected_exception (test_remediation.Regressions.test_duplicate_block_hashes_and_unexpected_exception) ... ok
+test_entity_permutation_counterexample (test_remediation.Regressions.test_entity_permutation_counterexample) ... ok
+test_explicit_fee_corrects_valid_but_incompatible_proposal (test_remediation.Regressions.test_explicit_fee_corrects_valid_but_incompatible_proposal) ... ok
+test_historical_sources_have_correct_provenance (test_remediation.Regressions.test_historical_sources_have_correct_provenance) ... ok
+test_missing_artifact_is_explicit (test_remediation.Regressions.test_missing_artifact_is_explicit) ... ok
+test_read_only_transport_preserves_partial_receipt_failure (test_remediation.Regressions.test_read_only_transport_preserves_partial_receipt_failure) ... ok
+test_refusal_and_corrections_clear_stale_context (test_remediation.Regressions.test_refusal_and_corrections_clear_stale_context) ... ok
+test_shared_validator_rejects_impossible_receipt_and_preserves_observation (test_remediation.Regressions.test_shared_validator_rejects_impossible_receipt_and_preserves_observation) ... ok
+test_transport_rejects_wrong_json_rpc_id (test_remediation.Regressions.test_transport_rejects_wrong_json_rpc_id) ... ok
+test_verifies_type_prices_chain_and_numerical_fields (test_remediation.Regressions.test_verifies_type_prices_chain_and_numerical_fields) ... ok
+test_wallet_token_failed_and_malicious_payload_binding (test_remediation.Regressions.test_wallet_token_failed_and_malicious_payload_binding) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 0.100s
+
+OK

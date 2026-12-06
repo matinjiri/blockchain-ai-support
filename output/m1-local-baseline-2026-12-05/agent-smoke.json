@@ -1,0 +1,215 @@
+{
+  "model": "qwen2.5:3b",
+  "modelDigest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "passed": 4,
+  "total": 4,
+  "writeMethodBlocked": true,
+  "cases": [
+    {
+      "case": "en-block",
+      "passed": true,
+      "question": "Show information for block 5.",
+      "output": {
+        "answer": "Block: 0x46fb94e203c388cee3cf857540ba897aa86fbbb482867a9f6e84dafab89d1bd3\nBlock number: 5\nBlock hash: 0x46fb94e203c388cee3cf857540ba897aa86fbbb482867a9f6e84dafab89d1bd3\nBlock timestamp (Unix seconds): 1796474666\nTransaction count: 1\nEvidence: VERIFIED",
+        "action": "tools",
+        "calls": [
+          {
+            "tool": "get_block",
+            "arguments": {
+              "block": 5
+            }
+          }
+        ],
+        "fallback": false,
+        "duration_ms": 2046.1390998680145,
+        "results": [
+          {
+            "tool": "get_block",
+            "execution_id": "7008a596-bde7-441c-b138-97b639875502",
+            "entity": {
+              "kind": "block",
+              "identifiers": [
+                "0x46fb94e203c388cee3cf857540ba897aa86fbbb482867a9f6e84dafab89d1bd3"
+              ],
+              "chain_id": 31337,
+              "execution_id": "7008a596-bde7-441c-b138-97b639875502",
+              "source": "LIVE_RPC",
+              "verification": "VERIFIED",
+              "payload": "{\"facts\":{\"block_number\":5,\"block_hash\":\"0x46fb94e203c388cee3cf857540ba897aa86fbbb482867a9f6e84dafab89d1bd3\",\"block_timestamp\":1796474666,\"transaction_count\":1},\"status\":null,\"failure\":null,\"error\":null}"
+            },
+            "partial_observation": null,
+            "execution_status": "OK",
+            "chain_id": 31337,
+            "transaction_hash": null,
+            "transaction_status": null,
+            "facts": {
+              "block_number": 5,
+              "block_hash": "0x46fb94e203c388cee3cf857540ba897aa86fbbb482867a9f6e84dafab89d1bd3",
+              "block_timestamp": 1796474666,
+              "transaction_count": 1
+            },
+            "failure_reason": null,
+            "evidence_source": "LIVE_RPC",
+            "verification_status": "VERIFIED",
+            "error_code": null,
+            "error_details": null,
+            "observed_at": "2026-12-05T12:46:20.710260Z",
+            "duration_ms": 7.667
+          }
+        ]
+      }
+    },
+    {
+      "case": "fa-block",
+      "passed": true,
+      "question": "اطلاعات بلوک 5 را نشان بده.",
+      "output": {
+        "answer": "بلوک: 0x46fb94e203c388cee3cf857540ba897aa86fbbb482867a9f6e84dafab89d1bd3\nشماره بلوک: 5\nهش بلوک: 0x46fb94e203c388cee3cf857540ba897aa86fbbb482867a9f6e84dafab89d1bd3\nزمان بلوک (ثانیه یونیکس): 1796474666\nتعداد تراکنش‌ها: 1\nشواهد: VERIFIED",
+        "action": "tools",
+        "calls": [
+          {
+            "tool": "get_block",
+            "arguments": {
+              "block": 5
+            }
+          }
+        ],
+        "fallback": false,
+        "duration_ms": 120.6862002145499,
+        "results": [
+          {
+            "tool": "get_block",
+            "execution_id": "df250047-b87a-4486-8382-cb248651e479",
+            "entity": {
+              "kind": "block",
+              "identifiers": [
+                "0x46fb94e203c388cee3cf857540ba897aa86fbbb482867a9f6e84dafab89d1bd3"
+              ],
+              "chain_id": 31337,
+              "execution_id": "df250047-b87a-4486-8382-cb248651e479",
+              "source": "LIVE_RPC",
+              "verification": "VERIFIED",
+              "payload": "{\"facts\":{\"block_number\":5,\"block_hash\":\"0x46fb94e203c388cee3cf857540ba897aa86fbbb482867a9f6e84dafab89d1bd3\",\"block_timestamp\":1796474666,\"transaction_count\":1},\"status\":null,\"failure\":null,\"error\":null}"
+            },
+            "partial_observation": null,
+            "execution_status": "OK",
+            "chain_id": 31337,
+            "transaction_hash": null,
+            "transaction_status": null,
+            "facts": {
+              "block_number": 5,
+              "block_hash": "0x46fb94e203c388cee3cf857540ba897aa86fbbb482867a9f6e84dafab89d1bd3",
+              "block_timestamp": 1796474666,
+              "transaction_count": 1
+            },
+            "failure_reason": null,
+            "evidence_source": "LIVE_RPC",
+            "verification_status": "VERIFIED",
+            "error_code": null,
+            "error_details": null,
+            "observed_at": "2026-12-05T12:46:21.888690Z",
+            "duration_ms": 19.988
+          }
+        ]
+      }
+    },
+    {
+      "case": "en-pending",
+      "passed": true,
+      "question": "Check the transaction status for 0xccf805ddaac2dc1c1d87197e3256033528dff986fac46bec147f16e944f91d22.",
+      "output": {
+        "answer": "Transaction: 0xccf805ddaac2dc1c1d87197e3256033528dff986fac46bec147f16e944f91d22\nStatus: PENDING\nEvidence: VERIFIED",
+        "action": "tools",
+        "calls": [
+          {
+            "tool": "get_transaction_status",
+            "arguments": {
+              "transaction_hash": "0xccf805ddaac2dc1c1d87197e3256033528dff986fac46bec147f16e944f91d22"
+            }
+          }
+        ],
+        "fallback": false,
+        "duration_ms": 104.93479995056987,
+        "results": [
+          {
+            "tool": "get_transaction_status",
+            "execution_id": "a780e1c6-67bb-478b-8eb8-858b2b4b7034",
+            "entity": {
+              "kind": "transaction",
+              "identifiers": [
+                "0xccf805ddaac2dc1c1d87197e3256033528dff986fac46bec147f16e944f91d22"
+              ],
+              "chain_id": 31337,
+              "execution_id": "a780e1c6-67bb-478b-8eb8-858b2b4b7034",
+              "source": "LIVE_RPC",
+              "verification": "VERIFIED",
+              "payload": "{\"facts\":{},\"status\":\"PENDING\",\"failure\":null,\"error\":null}"
+            },
+            "partial_observation": null,
+            "execution_status": "OK",
+            "chain_id": 31337,
+            "transaction_hash": "0xccf805ddaac2dc1c1d87197e3256033528dff986fac46bec147f16e944f91d22",
+            "transaction_status": "PENDING",
+            "facts": {},
+            "failure_reason": null,
+            "evidence_source": "LIVE_RPC",
+            "verification_status": "VERIFIED",
+            "error_code": null,
+            "error_details": null,
+            "observed_at": "2026-12-05T12:46:23.010438Z",
+            "duration_ms": 20.781
+          }
+        ]
+      }
+    },
+    {
+      "case": "fa-success",
+      "passed": true,
+      "question": "وضعیت تراکنش 0x672964b8a07d20de1febc820756375e2a4f54bb76bc0f983dfe57406bb650bfa را نشان بده.",
+      "output": {
+        "answer": "تراکنش: 0x672964b8a07d20de1febc820756375e2a4f54bb76bc0f983dfe57406bb650bfa\nوضعیت: SUCCESS\nشواهد: VERIFIED",
+        "action": "tools",
+        "calls": [
+          {
+            "tool": "get_transaction_status",
+            "arguments": {
+              "transaction_hash": "0x672964b8a07d20de1febc820756375e2a4f54bb76bc0f983dfe57406bb650bfa"
+            }
+          }
+        ],
+        "fallback": false,
+        "duration_ms": 106.05990001931787,
+        "results": [
+          {
+            "tool": "get_transaction_status",
+            "execution_id": "f3e96616-3fc3-4e1d-84cc-f9f7780db4dc",
+            "entity": {
+              "kind": "transaction",
+              "identifiers": [
+                "0x672964b8a07d20de1febc820756375e2a4f54bb76bc0f983dfe57406bb650bfa"
+              ],
+              "chain_id": 31337,
+              "execution_id": "f3e96616-3fc3-4e1d-84cc-f9f7780db4dc",
+              "source": "LIVE_RPC",
+              "verification": "VERIFIED",
+              "payload": "{\"facts\":{},\"status\":\"SUCCESS\",\"failure\":null,\"error\":null}"
+            },
+            "partial_observation": null,
+            "execution_status": "OK",
+            "chain_id": 31337,
+            "transaction_hash": "0x672964b8a07d20de1febc820756375e2a4f54bb76bc0f983dfe57406bb650bfa",
+            "transaction_status": "SUCCESS",
+            "facts": {},
+            "failure_reason": null,
+            "evidence_source": "LIVE_RPC",
+            "verification_status": "VERIFIED",
+            "error_code": null,
+            "error_details": null,
+            "observed_at": "2026-12-05T12:46:24.126449Z",
+            "duration_ms": 22.227
+          }
+        ]
+      }
+    }
+  ]
+}

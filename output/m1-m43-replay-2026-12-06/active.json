@@ -1,0 +1,16 @@
+{
+  "runId": "ed82bf3c-6f5b-4d50-8220-721d447e5937",
+  "sha256": "db1a3d324a8899a746ff52d84432d0c9dd902f60cdd7f98dbc99ba81eaac873c",
+  "endpoint": "http://127.0.0.1:8545",
+  "backend": {
+    "endpoint": "http://127.0.0.1:8546",
+    "pid": 7236,
+    "chainId": 31337,
+    "client": "HardhatNetwork/3.0.15/@nomicfoundation/edr/0.3.8"
+  },
+  "supervisorPid": 13524,
+  "height": 202,
+  "latestBlockHash": "0x87d053d40e9e417fe5d84b2aa1169902e66dae99003253e90a1bb535b503d082",
+  "pending": 20,
+  "verifiedAt": "2026-12-06T12:18:02.028Z"
+}

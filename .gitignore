@@ -45,3 +45,11 @@ hardhat-error.log
 .next/
 *.tsbuildinfo
 /m5/web/next-env.d.ts
+/.tools/
+/RESTORATION_REPORT.txt
+/output/restoration-2026-12-05/
+/output/m1-local-baseline-2026-12-05/promote.request
+!/output/m1-local-baseline-2026-12-05/agent-smoke.log
+!/output/m1-local-baseline-2026-12-05/node-tests.log
+!/output/m1-local-baseline-2026-12-05/python-tests.log
+!/output/m1-local-baseline-2026-12-05/python-tool-verification.log

@@ -1,0 +1,25 @@
+{
+  "verified": {
+    "SUCCESS": 100,
+    "FAILED": 100,
+    "PENDING": 20,
+    "REJECTED": 20
+  },
+  "minedIncludingDeployments": 202,
+  "lookupChecks": [
+    "NOT_FOUND",
+    "RPC_ERROR"
+  ],
+  "failureReasons": {
+    "ERC20InsufficientAllowance": 15,
+    "ERC20InsufficientBalance": 15,
+    "Unauthorized": 14,
+    "InvalidInput": 14,
+    "Error": 14,
+    "ScenarioError": 14,
+    "OUT_OF_GAS": 14
+  },
+  "correlatedRejections": 20,
+  "historicalRejections": 0,
+  "latestBlock": 202
+}

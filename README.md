@@ -92,3 +92,7 @@ The [M4 runbook](docs/M4_EVALUATION_OBSERVABILITY.md) covers the loopback Docker
 ## M5 local product interface
 
 The [M5 runbook and browser evidence](docs/M5_PRODUCT_INTERFACE.md) cover the bilingual customer chat, the authenticated admin dashboard, the dedicated product database, and the human review workflow. Both panels are for local product testing.
+
+## Migration checkpoint
+
+Use the [Windows migration and restoration guide](docs/MIGRATION.md) to move the local runtime and verify the restored evidence. The [Agent redesign plan](docs/AGENT_REDESIGN_PLAN.md) records the proposed follow-up for review after migration.

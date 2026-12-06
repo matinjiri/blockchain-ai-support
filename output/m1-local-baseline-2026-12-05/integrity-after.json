@@ -1,0 +1,19 @@
+{
+  "trackedFilesChecked": 338,
+  "trackedChanges": [
+    "docs/PROJECT_STATUS.md",
+    "m2_agent/rejection_sources.json"
+  ],
+  "historicalEvidenceIntact": true,
+  "chainUnchangedAfterToolAndSmokeChecks": true,
+  "chainId": 31337,
+  "height": 202,
+  "blockCountIncludingGenesis": 203,
+  "latestBlockHash": "0x0b07dff11727345edbae8477ba6017df2f44c3a4c43a43b372cb0480062df2d7",
+  "mined": 202,
+  "pending": 20,
+  "runId": "f5711dc9-fa96-47bf-84c8-5f33ca646548",
+  "datasetSha256": "7330e54bd2308b0fa30fd4dc06365ad0ade52f928c40be76323e103b03c903b8",
+  "endpoint": "http://127.0.0.1:8545",
+  "backendEndpoint": "http://127.0.0.1:8546"
+}

@@ -1,0 +1,113 @@
+{
+  "checkpoint_date_local": "2026-12-06",
+  "observed_utc": "2026-12-06T13:47:18+00:00",
+  "application_baseline": "3742f744804a1fb8747d7ef22af2ffcfa7b128dd",
+  "production_status": "NO-GO",
+  "services": {
+    "FastAPI": true,
+    "PostgreSQL": true,
+    "Ollama": true,
+    "ChromaDB": true,
+    "Hardhat RPC": true,
+    "Langfuse": true
+  },
+  "m1": {
+    "chain_id": 31337,
+    "height": 202,
+    "head_hash": "0x87d053d40e9e417fe5d84b2aa1169902e66dae99003253e90a1bb535b503d082",
+    "pending_transactions": 20,
+    "fixtures": {
+      "operational_2026_12_05": {
+        "path": "output/m1-local-baseline-2026-12-05/dataset.json",
+        "run_id": "f5711dc9-fa96-47bf-84c8-5f33ca646548",
+        "sha256": "7330e54bd2308b0fa30fd4dc06365ad0ade52f928c40be76323e103b03c903b8",
+        "outcomes": {
+          "SUCCESS": 100,
+          "FAILED": 100,
+          "PENDING": 20,
+          "REJECTED": 20
+        }
+      },
+      "m43_replay_2026_12_06": {
+        "path": "output/m1-m43-replay-2026-12-06/dataset.json",
+        "run_id": "ed82bf3c-6f5b-4d50-8220-721d447e5937",
+        "sha256": "db1a3d324a8899a746ff52d84432d0c9dd902f60cdd7f98dbc99ba81eaac873c",
+        "outcomes": {
+          "SUCCESS": 100,
+          "FAILED": 100,
+          "PENDING": 20,
+          "REJECTED": 20
+        }
+      }
+    },
+    "matched_replay_scenarios": 240,
+    "matched_deployments": 2
+  },
+  "indexes": {
+    "ethereum": {
+      "collection": "m3-d57890f9a895c12dbcc34ae1",
+      "chunks": 86,
+      "logical_sha256": "7349e2821592021b6990a0b8f632bd6a4eaba49ece4878060747ab4ebb8fd0dd"
+    },
+    "binance": {
+      "collection": "m3-1f105abd6e5a3caef45be203",
+      "chunks": 24,
+      "logical_sha256": "36e5f02843e778193fbacb5b17fe4451725d7fae705af7ada395e50a8e00ce2c"
+    },
+    "m5_ethereum": {
+      "collection": "m3-205d35eabc9ffc44c2da6aac",
+      "chunks": 88,
+      "logical_sha256": "3bd55df6f02348c5ed3d22660f1886db96ef3ba7fe57ac68f9b922e1f2e9c9a2"
+    }
+  },
+  "ollama_model_digests": {
+    "bge-m3:567m-fp16": "7907646426070047a77226ac3e684fbbe8410524f7b4a74d02837e43f2146bab",
+    "qwen2.5:3b": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b"
+  },
+  "m4": {
+    "archive": "docs/m4-evidence/traces.jsonl",
+    "sha256": "a4d2f24cae58e47c03fb53d295039d792329b95a895a4e538ed91f2e573aa1e6",
+    "trace_roots": 48,
+    "observations": 329,
+    "verified_dataset_items": 48,
+    "verified_scores": 275
+  },
+  "m43": {
+    "archive": "docs/m43-evidence/traces.jsonl",
+    "sha256": "d3384b54269008616a20b294a11e5f7930662dc3f300fa1da53116e27aa3bc7c",
+    "trace_roots": 60,
+    "observations": 409,
+    "genuine_human_annotations": 0
+  },
+  "m5": {
+    "conversations": 45,
+    "turns": 51,
+    "review_cases": 60,
+    "reviews": 0
+  },
+  "tests": {
+    "python_unittests": 72,
+    "m1_node_evidence_tests": 19,
+    "frontend_type_check": "passed",
+    "correlated_rejection_records_verified": 60,
+    "live_m1_read_only_verification": "passed"
+  },
+  "additional_product_tests": {
+    "greeting_responses": 1,
+    "unhandled_social_or_clarification_requests": 3,
+    "gate_reason": "no_compatible_documentation_intent",
+    "finding_report": "../M5_PRODUCT_TESTING.md"
+  },
+  "preservation": {
+    "matching_historical_artifacts": 250,
+    "tracked_historical_artifacts": 247,
+    "local_only_diagnostics": [
+      "output/m1-local-baseline-2026-12-05/promote.request",
+      "output/m1-local-baseline-2026-12-05/supervisor-error.log",
+      "output/m1-local-baseline-2026-12-05/supervisor.log"
+    ],
+    "checksum_inventory": "protected-output-sha256.json"
+  },
+  "volume_archive_method_tested_in_scratch_container": true,
+  "private_volume_backups_created": false
+}
