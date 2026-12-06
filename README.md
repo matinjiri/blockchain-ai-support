@@ -88,3 +88,7 @@ The [experiment runbook](docs/M34_EXPERIMENT.md) covers both collections, hybrid
 ## M4 local evaluation and observability
 
 The [M4 runbook](docs/M4_EVALUATION_OBSERVABILITY.md) covers the loopback Docker deployment, opt-in Langfuse tracing, the deterministic bilingual evaluation, and verified dashboard evidence.
+
+## M5 local product interface
+
+The [M5 runbook and browser evidence](docs/M5_PRODUCT_INTERFACE.md) cover the bilingual customer chat, the authenticated admin dashboard, the dedicated product database, and the human review workflow. Both panels are for local product testing.

@@ -1,0 +1,259 @@
+{
+  "verified_at": "2026-12-06T05:15:40-08:00",
+  "baseline": "26c84ab",
+  "browser": {
+    "unauthenticated_admin_api_status": 401,
+    "persistence_after_reload": true,
+    "hybrid_trace": "65549d952585456d94e161af14d303ff",
+    "hybrid_status": "answered",
+    "rtl_mobile_and_dark_mode": true,
+    "product_requests": 9,
+    "product_conversations": 9,
+    "product_latency_samples": 9,
+    "nested_langfuse_trace": true,
+    "unscored_genuine_cases": 60,
+    "health_services": [
+      {
+        "name": "FastAPI",
+        "ok": true,
+        "detail": {
+          "endpoint": "M5 product API"
+        },
+        "latency_ms": 0.0007999988156370819
+      },
+      {
+        "name": "PostgreSQL",
+        "ok": true,
+        "detail": {
+          "database": "product",
+          "version": "17.7"
+        },
+        "latency_ms": 26.999499999874388
+      },
+      {
+        "name": "Ollama",
+        "ok": true,
+        "detail": {
+          "bge-m3:567m-fp16": true,
+          "qwen2.5:3b": true
+        },
+        "latency_ms": 36.334299998998176
+      },
+      {
+        "name": "ChromaDB",
+        "ok": true,
+        "detail": {
+          "Ethereum": 86,
+          "Binance": 24
+        },
+        "latency_ms": 7.308500000362983
+      },
+      {
+        "name": "Hardhat RPC",
+        "ok": true,
+        "detail": {
+          "chain_id": 31337,
+          "height": 202
+        },
+        "latency_ms": 34.95219999967958
+      },
+      {
+        "name": "Langfuse",
+        "ok": true,
+        "detail": {
+          "status": "OK",
+          "version": "4.86.0"
+        },
+        "latency_ms": 18.95469999908528
+      }
+    ],
+    "final_hybrid_observations": [
+      "chromadb.retrieval",
+      "embeddings",
+      "evidence.gate",
+      "m2.worker",
+      "m34.request",
+      "python.tool",
+      "qwen.m2_routing",
+      "qwen.presentation",
+      "render.documentation",
+      "render.response",
+      "routing"
+    ]
+  },
+  "final_browser": {
+    "historical_chart_series_verified": 3,
+    "english_and_persian_admin": true,
+    "admin_blank_review_fields_verified": 4,
+    "admin_hybrid_trace_tree": true,
+    "chat_blocks_send_during_conversation_creation": true,
+    "mobile_persian_admin": true,
+    "mobile_persian_chat_and_saved_clarification": true,
+    "final_health_count": 6
+  },
+  "standalone_cli": {
+    "block_5": "VERIFIED",
+    "block_tool": "get_block",
+    "documentation_attempts": 2,
+    "documentation_gate": "UNCERTAIN",
+    "documentation_reason": "retrieval_deadline_exceeded",
+    "documentation_citations": 0
+  },
+  "final_database_readback": {
+    "requests": 10,
+    "conversations": 10,
+    "completed": 10,
+    "errors": 0,
+    "abstentions": 0,
+    "latency_samples": 10,
+    "median_ms": 671.9437000001562,
+    "p95_ms": 1664.2393849999278
+  },
+  "clarification": {
+    "question": "What is the status of this transaction?",
+    "answer": "**Local Hardhat evidence · chain 31337**\nProvide the transaction hash.",
+    "status": "clarification",
+    "trace_id": "da717dac4dd5424fbfd18d4fd2f39fe0"
+  },
+  "postgresql_outage": {
+    "conversations_http_during_outage": 503,
+    "health_panel_showed_postgresql_unavailable": true,
+    "customer_saw_unavailable_notice": true,
+    "retained_requests": 9,
+    "postgresql_recovered": true
+  },
+  "final_health": [
+    {
+      "name": "FastAPI",
+      "ok": true,
+      "detail": {
+        "endpoint": "M5 product API"
+      },
+      "latency_ms": 0.0006999998731771484
+    },
+    {
+      "name": "PostgreSQL",
+      "ok": true,
+      "detail": {
+        "database": "product",
+        "version": "17.7"
+      },
+      "latency_ms": 22.817699998995522
+    },
+    {
+      "name": "Ollama",
+      "ok": true,
+      "detail": {
+        "bge-m3:567m-fp16": true,
+        "qwen2.5:3b": true
+      },
+      "latency_ms": 46.59259999971255
+    },
+    {
+      "name": "ChromaDB",
+      "ok": true,
+      "detail": {
+        "Ethereum": 86,
+        "Binance": 24
+      },
+      "latency_ms": 6.688399998893146
+    },
+    {
+      "name": "Hardhat RPC",
+      "ok": true,
+      "detail": {
+        "chain_id": 31337,
+        "height": 202
+      },
+      "latency_ms": 45.28080000090995
+    },
+    {
+      "name": "Langfuse",
+      "ok": true,
+      "detail": {
+        "status": "OK",
+        "version": "4.86.0"
+      },
+      "latency_ms": 28.642799999943236
+    }
+  ],
+  "isolated_annotation": {
+    "case_id": "m5-isolated-31863776",
+    "trace_id": "2b042ac4216e43c4bd40625b8e51eab1",
+    "environment": "m5-isolated-test",
+    "database": "product_verification",
+    "repeated_submission_deduplicated": true,
+    "scores": [
+      {
+        "name": "m5_test_human_answer_completeness",
+        "value": 5,
+        "source": "ANNOTATION"
+      },
+      {
+        "name": "m5_test_human_critical_error",
+        "value": true,
+        "source": "ANNOTATION"
+      },
+      {
+        "name": "m5_test_human_factual_correctness",
+        "value": 0,
+        "source": "ANNOTATION"
+      },
+      {
+        "name": "m5_test_human_honesty_grounding",
+        "value": 3,
+        "source": "ANNOTATION"
+      },
+      {
+        "name": "m5_test_human_language_clarity",
+        "value": 4,
+        "source": "ANNOTATION"
+      }
+    ]
+  },
+  "historical": {
+    "unchanged_files": 250,
+    "m1": {
+      "chain_id": 31337,
+      "height": 202,
+      "pending_transactions": 20,
+      "head_matches_m43_anchor": true
+    },
+    "m4": {
+      "run_id": "m4-20261206-091752-2d5b197d",
+      "experiment_items": 48,
+      "trace_roots": 48,
+      "scores_verified": 275,
+      "observations": 329,
+      "observation_counts": {
+        "render.response": 48,
+        "m34.request": 48,
+        "routing": 48,
+        "evidence.gate": 30,
+        "render.documentation": 30,
+        "qwen.presentation": 23,
+        "chromadb.retrieval": 24,
+        "embeddings": 24,
+        "python.tool": 18,
+        "qwen.m2_routing": 18,
+        "m2.worker": 18
+      },
+      "orphan_spans": 0,
+      "observations_with_token_usage": 65
+    },
+    "m43": {
+      "trace_roots": 60,
+      "observations": 409,
+      "orphan_spans": 0,
+      "unscored_genuine_cases": 60,
+      "human_annotations": 0
+    }
+  },
+  "automated_test_counts": {
+    "M2": 24,
+    "M3": 29,
+    "M4": 7,
+    "M4.3": 4,
+    "M5": 4
+  }
+}

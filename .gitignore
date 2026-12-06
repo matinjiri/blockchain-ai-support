@@ -41,3 +41,7 @@ hardhat.log
 hardhat-error.log
 /.m3/
 /.m4/
+/.m5/
+.next/
+*.tsbuildinfo
+/m5/web/next-env.d.ts
