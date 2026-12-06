@@ -74,3 +74,13 @@ try { & $python -X utf8 test_tools.py } finally { Pop-Location }
 The M0 script writes its rerun output to the selected working directory. Use the copy shown above to protect the original M0 results. The live tests read M1 and M0 evidence in place and write M2 reports under `output/m2/`. See the [implementation report](docs/M2_IMPLEMENTATION_REPORT.md), [agent architecture](docs/M2_AGENT_ARCHITECTURE.md), and [test report](docs/M2_TEST_REPORT.md).
 
 The remediated agent renders each entity's verified facts directly in Python. See the [revised architecture](docs/M2_REVISED_ARCHITECTURE.md) and [final remediation audit](docs/M2_FINAL_AUDIT.md) for frozen and fresh evaluation evidence. M2 remains CHANGES_REQUIRED pending the binding and raw-model gates.
+
+## M3.4 local RAG experiment
+
+Use the existing M3 environment and the explicit feature flag from the project root.
+
+```powershell
+& ./.tools/m3-venv/Scripts/python.exe -B -X utf8 -m m34_integration --experimental-rag --json 'What does receipt status zero mean on Ethereum?'
+```
+
+The [experiment runbook](docs/M34_EXPERIMENT.md) covers both collections, hybrid requests, the original M2 fallback, and the remaining production readiness criteria.

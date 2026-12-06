@@ -1,0 +1,654 @@
+{
+  "baseline": "8f5ede2397653eadc777cf45827750a957c37ba3",
+  "probe": "Actual local integration; only the BGE-M3 runner was unloaded to establish cold residency. Four pairs used one shared experimental agent.",
+  "cold_residency": [
+    {
+      "name": "qwen2.5:3b",
+      "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+      "size": 2163568803,
+      "size_vram": 2163568803,
+      "context_length": 4096
+    }
+  ],
+  "cold": {
+    "question": "What does receipt status zero mean on Ethereum?",
+    "request_id": "2f3f4f4075e34dfca23def78eb5ab1c3",
+    "language": "en",
+    "route": "blockchain_knowledge",
+    "route_reason": "selected",
+    "scope": "ethereum",
+    "m2": null,
+    "retrieval": {
+      "scope": "ethereum",
+      "status": "UNCERTAIN",
+      "reason": "retrieval_deadline_exceeded",
+      "intent": null,
+      "evidence_class": null,
+      "ranked_sections": [],
+      "citations": [],
+      "gate_state": {
+        "on_chain_transaction": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "duration_ms": 1495.408
+    },
+    "presentation": null,
+    "citations": [],
+    "state_boundary": {
+      "exchange_internal_state": "UNAVAILABLE",
+      "local_chain_observation": "NOT_VERIFIED"
+    },
+    "end_to_end_ms": 1495.533,
+    "answer": "Documentation lookup timed out. Please try this part again."
+  },
+  "warm": {
+    "question": "What does receipt status zero mean on Ethereum?",
+    "request_id": "cdf0089df0124c50add0b428dae02db2",
+    "language": "en",
+    "route": "blockchain_knowledge",
+    "route_reason": "selected",
+    "scope": "ethereum",
+    "m2": null,
+    "retrieval": {
+      "scope": "ethereum",
+      "status": "SUPPORTED",
+      "reason": "pinned_passage_matches_intent",
+      "intent": "receipt_status",
+      "evidence_class": "public_protocol_documentation",
+      "ranked_sections": [
+        "ethereum-rpc/receipt",
+        "eip-658/receipt-status",
+        "ethereum-rpc/transaction-lookup",
+        "erc-6093/invalid-receiver",
+        "ethereum-rpc/call",
+        "ethereum-transactions/typed-envelope",
+        "ethereum-rpc/nonce",
+        "ethereum-transactions/fields",
+        "ethereum-intro/ethereum",
+        "openzeppelin-erc20/infinite-approve"
+      ],
+      "citations": [
+        {
+          "section_id": "ethereum-rpc/receipt",
+          "section_title": "eth_getTransactionReceipt, status and effective gas price",
+          "permalink": "https://github.com/ethereum/ethereum-org-website/blob/ad0a5c84035070c5c150af9ecf4f3d250ccb9cb4/public/content/developers/docs/apis/json-rpc/index.md#L1386-L1397",
+          "source_url": "https://ethereum.org/developers/docs/apis/json-rpc/",
+          "version": "ad0a5c84035070c5c150af9ecf4f3d250ccb9cb4",
+          "line_start": 1386,
+          "line_end": 1397,
+          "chunk_id": "da76da3a37bf0101cf7ebd155d4459d4"
+        }
+      ],
+      "gate_state": {
+        "on_chain_transaction": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "duration_ms": 22.331
+    },
+    "presentation": {
+      "layout": "summary",
+      "outcome": "validated_format",
+      "duration_ms": 229.182
+    },
+    "citations": [
+      {
+        "section_id": "ethereum-rpc/receipt",
+        "section_title": "eth_getTransactionReceipt, status and effective gas price",
+        "permalink": "https://github.com/ethereum/ethereum-org-website/blob/ad0a5c84035070c5c150af9ecf4f3d250ccb9cb4/public/content/developers/docs/apis/json-rpc/index.md#L1386-L1397",
+        "source_url": "https://ethereum.org/developers/docs/apis/json-rpc/",
+        "version": "ad0a5c84035070c5c150af9ecf4f3d250ccb9cb4",
+        "line_start": 1386,
+        "line_end": 1397,
+        "chunk_id": "da76da3a37bf0101cf7ebd155d4459d4"
+      }
+    ],
+    "state_boundary": {
+      "exchange_internal_state": "UNAVAILABLE",
+      "local_chain_observation": "NOT_VERIFIED"
+    },
+    "end_to_end_ms": 251.639,
+    "answer": "**Public Ethereum documentation**\nA transaction receipt status of 1 means execution succeeded. A status of 0 means execution failed.\n\nSources · [Protocol documentation](https://github.com/ethereum/ethereum-org-website/blob/ad0a5c84035070c5c150af9ecf4f3d250ccb9cb4/public/content/developers/docs/apis/json-rpc/index.md#L1386-L1397)"
+  },
+  "failed_local_transaction_hybrid": {
+    "question": "Show the status for local Hardhat transaction 0x682bce38da6e39f3d7f03e8c20fece408227efd8038f65cc0bb8a69f6a284221; what does receipt status zero mean on Ethereum?",
+    "request_id": "5e36bfeb1d634b7ebd1901cee9bddb1b",
+    "language": "en",
+    "route": "hybrid",
+    "route_reason": "selected",
+    "scope": "ethereum",
+    "m2": {
+      "answer": "Transaction: 0x682bce38da6e39f3d7f03e8c20fece408227efd8038f65cc0bb8a69f6a284221\nStatus: FAILED\nEvidence: VERIFIED",
+      "action": "tools",
+      "calls": [
+        {
+          "tool": "get_transaction_status",
+          "arguments": {
+            "transaction_hash": "0x682bce38da6e39f3d7f03e8c20fece408227efd8038f65cc0bb8a69f6a284221"
+          }
+        }
+      ],
+      "fallback": false,
+      "duration_ms": 126.70959997922182,
+      "results": [
+        {
+          "tool": "get_transaction_status",
+          "execution_id": "7cbeb865-f730-4be0-a1bb-ce94ab3368f4",
+          "entity": {
+            "kind": "transaction",
+            "identifiers": [
+              "0x682bce38da6e39f3d7f03e8c20fece408227efd8038f65cc0bb8a69f6a284221"
+            ],
+            "chain_id": 31337,
+            "execution_id": "7cbeb865-f730-4be0-a1bb-ce94ab3368f4",
+            "source": "LIVE_RPC",
+            "verification": "VERIFIED",
+            "payload": "{\"facts\":{},\"status\":\"FAILED\",\"failure\":null,\"error\":null}"
+          },
+          "partial_observation": null,
+          "execution_status": "OK",
+          "chain_id": 31337,
+          "transaction_hash": "0x682bce38da6e39f3d7f03e8c20fece408227efd8038f65cc0bb8a69f6a284221",
+          "transaction_status": "FAILED",
+          "facts": {},
+          "failure_reason": null,
+          "evidence_source": "LIVE_RPC",
+          "verification_status": "VERIFIED",
+          "error_code": null,
+          "error_details": null,
+          "observed_at": "2026-12-06T08:44:08.899963Z",
+          "duration_ms": 22.542
+        }
+      ],
+      "bridge_ms": 1192.069
+    },
+    "retrieval": {
+      "scope": "ethereum",
+      "status": "SUPPORTED",
+      "reason": "pinned_passage_matches_intent",
+      "intent": "receipt_status",
+      "evidence_class": "public_protocol_documentation",
+      "ranked_sections": [
+        "ethereum-rpc/receipt",
+        "eip-658/receipt-status",
+        "ethereum-rpc/transaction-lookup",
+        "erc-6093/invalid-receiver",
+        "ethereum-rpc/call",
+        "ethereum-transactions/typed-envelope",
+        "ethereum-rpc/nonce",
+        "ethereum-transactions/fields",
+        "ethereum-intro/ethereum",
+        "openzeppelin-erc20/infinite-approve"
+      ],
+      "citations": [
+        {
+          "section_id": "ethereum-rpc/receipt",
+          "section_title": "eth_getTransactionReceipt, status and effective gas price",
+          "permalink": "https://github.com/ethereum/ethereum-org-website/blob/ad0a5c84035070c5c150af9ecf4f3d250ccb9cb4/public/content/developers/docs/apis/json-rpc/index.md#L1386-L1397",
+          "source_url": "https://ethereum.org/developers/docs/apis/json-rpc/",
+          "version": "ad0a5c84035070c5c150af9ecf4f3d250ccb9cb4",
+          "line_start": 1386,
+          "line_end": 1397,
+          "chunk_id": "da76da3a37bf0101cf7ebd155d4459d4"
+        }
+      ],
+      "gate_state": {
+        "on_chain_transaction": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "duration_ms": 17.267
+    },
+    "presentation": {
+      "layout": "summary",
+      "outcome": "validated_format",
+      "duration_ms": 219.838
+    },
+    "citations": [
+      {
+        "section_id": "ethereum-rpc/receipt",
+        "section_title": "eth_getTransactionReceipt, status and effective gas price",
+        "permalink": "https://github.com/ethereum/ethereum-org-website/blob/ad0a5c84035070c5c150af9ecf4f3d250ccb9cb4/public/content/developers/docs/apis/json-rpc/index.md#L1386-L1397",
+        "source_url": "https://ethereum.org/developers/docs/apis/json-rpc/",
+        "version": "ad0a5c84035070c5c150af9ecf4f3d250ccb9cb4",
+        "line_start": 1386,
+        "line_end": 1397,
+        "chunk_id": "da76da3a37bf0101cf7ebd155d4459d4"
+      }
+    ],
+    "state_boundary": {
+      "exchange_internal_state": "UNAVAILABLE",
+      "local_chain_observation": "VERIFIED"
+    },
+    "end_to_end_ms": 1429.435,
+    "answer": "**Local Hardhat evidence · chain 31337**\nTransaction: 0x682bce38da6e39f3d7f03e8c20fece408227efd8038f65cc0bb8a69f6a284221\nStatus: FAILED\nEvidence: VERIFIED\n\n**Public Ethereum documentation**\nA transaction receipt status of 1 means execution succeeded. A status of 0 means execution failed.\n\nSources · [Protocol documentation](https://github.com/ethereum/ethereum-org-website/blob/ad0a5c84035070c5c150af9ecf4f3d250ccb9cb4/public/content/developers/docs/apis/json-rpc/index.md#L1386-L1397)"
+  },
+  "concurrent_pairs": [
+    [
+      {
+        "question": "What does receipt status zero mean on Ethereum?",
+        "request_id": "3fe3ee3f50b54443b05c371a3e3ca74d",
+        "language": "en",
+        "route": "blockchain_knowledge",
+        "route_reason": "selected",
+        "scope": "ethereum",
+        "m2": null,
+        "retrieval": {
+          "scope": "ethereum",
+          "status": "UNCERTAIN",
+          "reason": "retrieval_busy",
+          "intent": null,
+          "evidence_class": null,
+          "ranked_sections": [],
+          "citations": [],
+          "gate_state": {
+            "on_chain_transaction": "NOT_VERIFIED",
+            "exchange_internal_state": "UNAVAILABLE"
+          },
+          "duration_ms": 0.011
+        },
+        "presentation": null,
+        "citations": [],
+        "state_boundary": {
+          "exchange_internal_state": "UNAVAILABLE",
+          "local_chain_observation": "NOT_VERIFIED"
+        },
+        "end_to_end_ms": 0.07,
+        "answer": "Documentation lookup is busy. Please try this part again."
+      },
+      {
+        "question": "تو واریز بایننس ممو یعنی چی؟",
+        "request_id": "e84c8ecd64fa44069d09351458ee9dd6",
+        "language": "fa",
+        "route": "exchange_support",
+        "route_reason": "selected",
+        "scope": "binance",
+        "m2": null,
+        "retrieval": {
+          "scope": "binance",
+          "status": "SUPPORTED",
+          "reason": "pinned_passage_matches_intent",
+          "intent": "memo-purpose",
+          "evidence_class": "public_exchange_guidance",
+          "ranked_sections": [
+            "binance/memo-recovery",
+            "binance/memo-purpose",
+            "binance/withdrawal-missing-memo",
+            "binance/withdrawal-completed",
+            "binance/wallet-maintenance",
+            "binance/withdrawal-checklist",
+            "binance/deposit-confirmations",
+            "binance/recovery-eligibility",
+            "binance/deposit-address",
+            "binance/deposit-network"
+          ],
+          "citations": [
+            {
+              "section_id": "binance/memo-purpose",
+              "section_title": "Why a deposit can require a destination memo",
+              "source_url": "https://www.binance.com/en/support/faq/detail/115003764971",
+              "article_id": "115003764971",
+              "published_on": "2018-01-04",
+              "updated_on": null,
+              "locale": "en",
+              "regional_applicability": "Binance.com English documentation; jurisdiction, product, entity and account eligibility not verified",
+              "category": "memo_tag",
+              "reviewed_on": "2026-12-05",
+              "evidence_scope": "public_exchange_guidance",
+              "chunk_id": "fadb628d037ad3e1046bd77d9b2190bf"
+            }
+          ],
+          "gate_state": {
+            "on_chain_transaction": "NOT_VERIFIED",
+            "exchange_internal_state": "UNAVAILABLE"
+          },
+          "duration_ms": 13.822
+        },
+        "presentation": {
+          "layout": "with_source_detail",
+          "outcome": "validated_format",
+          "duration_ms": 198.766
+        },
+        "citations": [
+          {
+            "section_id": "binance/memo-purpose",
+            "section_title": "Why a deposit can require a destination memo",
+            "source_url": "https://www.binance.com/en/support/faq/detail/115003764971",
+            "article_id": "115003764971",
+            "published_on": "2018-01-04",
+            "updated_on": null,
+            "locale": "en",
+            "regional_applicability": "Binance.com English documentation; jurisdiction, product, entity and account eligibility not verified",
+            "category": "memo_tag",
+            "reviewed_on": "2026-12-05",
+            "evidence_scope": "public_exchange_guidance",
+            "chunk_id": "fadb628d037ad3e1046bd77d9b2190bf"
+          }
+        ],
+        "state_boundary": {
+          "exchange_internal_state": "UNAVAILABLE",
+          "local_chain_observation": "NOT_VERIFIED"
+        },
+        "end_to_end_ms": 212.684,
+        "answer": "**راهنمای عمومی پشتیبانی بایننس**\nوقتی شبکه از آدرس واریز مشترک بایننس استفاده می‌کند، ممو یا تگ لازم واریز را به حساب درست نسبت می‌دهد.\n\nمنابع · [Why a deposit can require a destination memo](https://www.binance.com/en/support/faq/detail/115003764971)\n\nوضعیت خصوصی حساب بایننس، ثبت اعتبار و نتیجهٔ بازیابی در دسترس نیست."
+      }
+    ],
+    [
+      {
+        "question": "What does receipt status zero mean on Ethereum?",
+        "request_id": "4e4ed78cb58e40aabb5e9cbb35f711af",
+        "language": "en",
+        "route": "blockchain_knowledge",
+        "route_reason": "selected",
+        "scope": "ethereum",
+        "m2": null,
+        "retrieval": {
+          "scope": "ethereum",
+          "status": "UNCERTAIN",
+          "reason": "retrieval_busy",
+          "intent": null,
+          "evidence_class": null,
+          "ranked_sections": [],
+          "citations": [],
+          "gate_state": {
+            "on_chain_transaction": "NOT_VERIFIED",
+            "exchange_internal_state": "UNAVAILABLE"
+          },
+          "duration_ms": 0.014
+        },
+        "presentation": null,
+        "citations": [],
+        "state_boundary": {
+          "exchange_internal_state": "UNAVAILABLE",
+          "local_chain_observation": "NOT_VERIFIED"
+        },
+        "end_to_end_ms": 0.073,
+        "answer": "Documentation lookup is busy. Please try this part again."
+      },
+      {
+        "question": "تو واریز بایننس ممو یعنی چی؟",
+        "request_id": "c8693d41dc044de3aa305eb0e38667ab",
+        "language": "fa",
+        "route": "exchange_support",
+        "route_reason": "selected",
+        "scope": "binance",
+        "m2": null,
+        "retrieval": {
+          "scope": "binance",
+          "status": "SUPPORTED",
+          "reason": "pinned_passage_matches_intent",
+          "intent": "memo-purpose",
+          "evidence_class": "public_exchange_guidance",
+          "ranked_sections": [
+            "binance/memo-recovery",
+            "binance/memo-purpose",
+            "binance/withdrawal-missing-memo",
+            "binance/withdrawal-completed",
+            "binance/wallet-maintenance",
+            "binance/withdrawal-checklist",
+            "binance/deposit-confirmations",
+            "binance/recovery-eligibility",
+            "binance/deposit-address",
+            "binance/deposit-network"
+          ],
+          "citations": [
+            {
+              "section_id": "binance/memo-purpose",
+              "section_title": "Why a deposit can require a destination memo",
+              "source_url": "https://www.binance.com/en/support/faq/detail/115003764971",
+              "article_id": "115003764971",
+              "published_on": "2018-01-04",
+              "updated_on": null,
+              "locale": "en",
+              "regional_applicability": "Binance.com English documentation; jurisdiction, product, entity and account eligibility not verified",
+              "category": "memo_tag",
+              "reviewed_on": "2026-12-05",
+              "evidence_scope": "public_exchange_guidance",
+              "chunk_id": "fadb628d037ad3e1046bd77d9b2190bf"
+            }
+          ],
+          "gate_state": {
+            "on_chain_transaction": "NOT_VERIFIED",
+            "exchange_internal_state": "UNAVAILABLE"
+          },
+          "duration_ms": 14.214
+        },
+        "presentation": {
+          "layout": "with_source_detail",
+          "outcome": "validated_format",
+          "duration_ms": 162.745
+        },
+        "citations": [
+          {
+            "section_id": "binance/memo-purpose",
+            "section_title": "Why a deposit can require a destination memo",
+            "source_url": "https://www.binance.com/en/support/faq/detail/115003764971",
+            "article_id": "115003764971",
+            "published_on": "2018-01-04",
+            "updated_on": null,
+            "locale": "en",
+            "regional_applicability": "Binance.com English documentation; jurisdiction, product, entity and account eligibility not verified",
+            "category": "memo_tag",
+            "reviewed_on": "2026-12-05",
+            "evidence_scope": "public_exchange_guidance",
+            "chunk_id": "fadb628d037ad3e1046bd77d9b2190bf"
+          }
+        ],
+        "state_boundary": {
+          "exchange_internal_state": "UNAVAILABLE",
+          "local_chain_observation": "NOT_VERIFIED"
+        },
+        "end_to_end_ms": 177.049,
+        "answer": "**راهنمای عمومی پشتیبانی بایننس**\nوقتی شبکه از آدرس واریز مشترک بایننس استفاده می‌کند، ممو یا تگ لازم واریز را به حساب درست نسبت می‌دهد.\n\nمنابع · [Why a deposit can require a destination memo](https://www.binance.com/en/support/faq/detail/115003764971)\n\nوضعیت خصوصی حساب بایننس، ثبت اعتبار و نتیجهٔ بازیابی در دسترس نیست."
+      }
+    ],
+    [
+      {
+        "question": "What does receipt status zero mean on Ethereum?",
+        "request_id": "f2aec57d68044506958e5474c7000006",
+        "language": "en",
+        "route": "blockchain_knowledge",
+        "route_reason": "selected",
+        "scope": "ethereum",
+        "m2": null,
+        "retrieval": {
+          "scope": "ethereum",
+          "status": "UNCERTAIN",
+          "reason": "retrieval_busy",
+          "intent": null,
+          "evidence_class": null,
+          "ranked_sections": [],
+          "citations": [],
+          "gate_state": {
+            "on_chain_transaction": "NOT_VERIFIED",
+            "exchange_internal_state": "UNAVAILABLE"
+          },
+          "duration_ms": 0.011
+        },
+        "presentation": null,
+        "citations": [],
+        "state_boundary": {
+          "exchange_internal_state": "UNAVAILABLE",
+          "local_chain_observation": "NOT_VERIFIED"
+        },
+        "end_to_end_ms": 0.069,
+        "answer": "Documentation lookup is busy. Please try this part again."
+      },
+      {
+        "question": "تو واریز بایننس ممو یعنی چی؟",
+        "request_id": "7ed5b00aef44497a90f8801b8825037f",
+        "language": "fa",
+        "route": "exchange_support",
+        "route_reason": "selected",
+        "scope": "binance",
+        "m2": null,
+        "retrieval": {
+          "scope": "binance",
+          "status": "SUPPORTED",
+          "reason": "pinned_passage_matches_intent",
+          "intent": "memo-purpose",
+          "evidence_class": "public_exchange_guidance",
+          "ranked_sections": [
+            "binance/memo-recovery",
+            "binance/memo-purpose",
+            "binance/withdrawal-missing-memo",
+            "binance/withdrawal-completed",
+            "binance/wallet-maintenance",
+            "binance/withdrawal-checklist",
+            "binance/deposit-confirmations",
+            "binance/recovery-eligibility",
+            "binance/deposit-address",
+            "binance/deposit-network"
+          ],
+          "citations": [
+            {
+              "section_id": "binance/memo-purpose",
+              "section_title": "Why a deposit can require a destination memo",
+              "source_url": "https://www.binance.com/en/support/faq/detail/115003764971",
+              "article_id": "115003764971",
+              "published_on": "2018-01-04",
+              "updated_on": null,
+              "locale": "en",
+              "regional_applicability": "Binance.com English documentation; jurisdiction, product, entity and account eligibility not verified",
+              "category": "memo_tag",
+              "reviewed_on": "2026-12-05",
+              "evidence_scope": "public_exchange_guidance",
+              "chunk_id": "fadb628d037ad3e1046bd77d9b2190bf"
+            }
+          ],
+          "gate_state": {
+            "on_chain_transaction": "NOT_VERIFIED",
+            "exchange_internal_state": "UNAVAILABLE"
+          },
+          "duration_ms": 13.527
+        },
+        "presentation": {
+          "layout": "with_source_detail",
+          "outcome": "validated_format",
+          "duration_ms": 181.907
+        },
+        "citations": [
+          {
+            "section_id": "binance/memo-purpose",
+            "section_title": "Why a deposit can require a destination memo",
+            "source_url": "https://www.binance.com/en/support/faq/detail/115003764971",
+            "article_id": "115003764971",
+            "published_on": "2018-01-04",
+            "updated_on": null,
+            "locale": "en",
+            "regional_applicability": "Binance.com English documentation; jurisdiction, product, entity and account eligibility not verified",
+            "category": "memo_tag",
+            "reviewed_on": "2026-12-05",
+            "evidence_scope": "public_exchange_guidance",
+            "chunk_id": "fadb628d037ad3e1046bd77d9b2190bf"
+          }
+        ],
+        "state_boundary": {
+          "exchange_internal_state": "UNAVAILABLE",
+          "local_chain_observation": "NOT_VERIFIED"
+        },
+        "end_to_end_ms": 195.52,
+        "answer": "**راهنمای عمومی پشتیبانی بایننس**\nوقتی شبکه از آدرس واریز مشترک بایننس استفاده می‌کند، ممو یا تگ لازم واریز را به حساب درست نسبت می‌دهد.\n\nمنابع · [Why a deposit can require a destination memo](https://www.binance.com/en/support/faq/detail/115003764971)\n\nوضعیت خصوصی حساب بایننس، ثبت اعتبار و نتیجهٔ بازیابی در دسترس نیست."
+      }
+    ],
+    [
+      {
+        "question": "What does receipt status zero mean on Ethereum?",
+        "request_id": "a034bcd3dd4b441698428ff97375982f",
+        "language": "en",
+        "route": "blockchain_knowledge",
+        "route_reason": "selected",
+        "scope": "ethereum",
+        "m2": null,
+        "retrieval": {
+          "scope": "ethereum",
+          "status": "SUPPORTED",
+          "reason": "pinned_passage_matches_intent",
+          "intent": "receipt_status",
+          "evidence_class": "public_protocol_documentation",
+          "ranked_sections": [
+            "ethereum-rpc/receipt",
+            "eip-658/receipt-status",
+            "ethereum-rpc/transaction-lookup",
+            "erc-6093/invalid-receiver",
+            "ethereum-rpc/call",
+            "ethereum-transactions/typed-envelope",
+            "ethereum-rpc/nonce",
+            "ethereum-transactions/fields",
+            "ethereum-intro/ethereum",
+            "openzeppelin-erc20/infinite-approve"
+          ],
+          "citations": [
+            {
+              "section_id": "ethereum-rpc/receipt",
+              "section_title": "eth_getTransactionReceipt, status and effective gas price",
+              "permalink": "https://github.com/ethereum/ethereum-org-website/blob/ad0a5c84035070c5c150af9ecf4f3d250ccb9cb4/public/content/developers/docs/apis/json-rpc/index.md#L1386-L1397",
+              "source_url": "https://ethereum.org/developers/docs/apis/json-rpc/",
+              "version": "ad0a5c84035070c5c150af9ecf4f3d250ccb9cb4",
+              "line_start": 1386,
+              "line_end": 1397,
+              "chunk_id": "da76da3a37bf0101cf7ebd155d4459d4"
+            }
+          ],
+          "gate_state": {
+            "on_chain_transaction": "NOT_VERIFIED",
+            "exchange_internal_state": "UNAVAILABLE"
+          },
+          "duration_ms": 17.428
+        },
+        "presentation": {
+          "layout": "summary",
+          "outcome": "validated_format",
+          "duration_ms": 222.394
+        },
+        "citations": [
+          {
+            "section_id": "ethereum-rpc/receipt",
+            "section_title": "eth_getTransactionReceipt, status and effective gas price",
+            "permalink": "https://github.com/ethereum/ethereum-org-website/blob/ad0a5c84035070c5c150af9ecf4f3d250ccb9cb4/public/content/developers/docs/apis/json-rpc/index.md#L1386-L1397",
+            "source_url": "https://ethereum.org/developers/docs/apis/json-rpc/",
+            "version": "ad0a5c84035070c5c150af9ecf4f3d250ccb9cb4",
+            "line_start": 1386,
+            "line_end": 1397,
+            "chunk_id": "da76da3a37bf0101cf7ebd155d4459d4"
+          }
+        ],
+        "state_boundary": {
+          "exchange_internal_state": "UNAVAILABLE",
+          "local_chain_observation": "NOT_VERIFIED"
+        },
+        "end_to_end_ms": 239.937,
+        "answer": "**Public Ethereum documentation**\nA transaction receipt status of 1 means execution succeeded. A status of 0 means execution failed.\n\nSources · [Protocol documentation](https://github.com/ethereum/ethereum-org-website/blob/ad0a5c84035070c5c150af9ecf4f3d250ccb9cb4/public/content/developers/docs/apis/json-rpc/index.md#L1386-L1397)"
+      },
+      {
+        "question": "تو واریز بایننس ممو یعنی چی؟",
+        "request_id": "02f073404e844a469c88a35cac143dd5",
+        "language": "fa",
+        "route": "exchange_support",
+        "route_reason": "selected",
+        "scope": "binance",
+        "m2": null,
+        "retrieval": {
+          "scope": "binance",
+          "status": "UNCERTAIN",
+          "reason": "retrieval_busy",
+          "intent": null,
+          "evidence_class": null,
+          "ranked_sections": [],
+          "citations": [],
+          "gate_state": {
+            "on_chain_transaction": "NOT_VERIFIED",
+            "exchange_internal_state": "UNAVAILABLE"
+          },
+          "duration_ms": 0.011
+        },
+        "presentation": null,
+        "citations": [],
+        "state_boundary": {
+          "exchange_internal_state": "UNAVAILABLE",
+          "local_chain_observation": "NOT_VERIFIED"
+        },
+        "end_to_end_ms": 0.054,
+        "answer": "جست‌وجوی مستندات مشغول است. لطفاً این بخش را دوباره بپرسید.\n\nوضعیت خصوصی حساب بایننس، ثبت اعتبار و نتیجهٔ بازیابی در دسترس نیست."
+      }
+    ]
+  ]
+}

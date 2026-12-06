@@ -1,0 +1,30 @@
+{
+  "baseline": "8f5ede2397653eadc777cf45827750a957c37ba3",
+  "m1": {
+    "chain_id": 31337,
+    "endpoint": "http://127.0.0.1:8545",
+    "block_before_and_after": 202,
+    "protected_files_matching": 250
+  },
+  "ethereum_index": {
+    "collection": "m3-d57890f9a895c12dbcc34ae1",
+    "chunks": 86,
+    "logical_sha256_before_and_after": "7349e2821592021b6990a0b8f632bd6a4eaba49ece4878060747ab4ebb8fd0dd"
+  },
+  "binance_index": {
+    "collection": "m3-1f105abd6e5a3caef45be203",
+    "chunks": 24,
+    "logical_sha256_before_and_after": "36e5f02843e778193fbacb5b17fe4451725d7fae705af7ada395e50a8e00ce2c",
+    "source_snapshot_sha256_before_and_after": "9dc6c92e06bb13daf8c95bf31012e2272282efc2ccc0c29bbdf95c135885cd15"
+  },
+  "ollama_model_digests": {
+    "bge-m3:567m-fp16": "7907646426070047a77226ac3e684fbbe8410524f7b4a74d02837e43f2146bab",
+    "qwen2.5:3b": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b"
+  },
+  "test_passes": {
+    "m2_existing": 24,
+    "m3_existing": 17,
+    "m34_integration": 12,
+    "live_smoke": 10
+  }
+}
