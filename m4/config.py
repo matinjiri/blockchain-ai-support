@@ -5,7 +5,7 @@ from secrets import token_hex
 PROJECT = Path(__file__).resolve().parents[1]
 RUNTIME = PROJECT / ".m4"
 ENV_FILE = RUNTIME / ".env"
-HOST = "http://127.0.0.1:3104"
+HOST = "http://127.0.0.1:13104"
 PROJECT_ID = "m4-blockchain"
 
 
@@ -24,6 +24,15 @@ def setup_env(path=ENV_FILE):
 
 def read_settings(path=ENV_FILE):
     return dict(line.split("=", 1) for line in path.read_text(encoding="utf-8").splitlines() if line.startswith("M4_"))
+
+
+def local_host(settings):
+    configured = settings.get("M4_PORT")
+    if configured is None:
+        return HOST
+    if not configured.isascii() or not configured.isdecimal() or not 1024 <= int(configured) <= 65535:
+        raise ValueError("M4_PORT must be a non-privileged TCP port")
+    return f"http://127.0.0.1:{int(configured)}"
 
 
 if __name__ == "__main__":

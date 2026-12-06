@@ -5,6 +5,7 @@ from time import perf_counter
 from unittest import TestCase
 from unittest.mock import Mock
 
+from m4.config import HOST, local_host
 from m4.instrument import ObservedApplication, public_result
 from m4.scoring import Oracle, OracleFact, evaluate
 from m4.telemetry import Exporter, TracedRunner, capture, span
@@ -12,6 +13,13 @@ from m34_integration.app import Application
 
 
 class ObservationTests(TestCase):
+    def test_dashboard_port_override_stays_on_loopback(self):
+        self.assertEqual(local_host({}), HOST)
+        self.assertEqual(local_host({"M4_PORT": "13105"}), "http://127.0.0.1:13105")
+        for port in ("65536", "127.0.0.1:3104", "https://example.test"):
+            with self.subTest(port=port), self.assertRaises(ValueError):
+                local_host({"M4_PORT": port})
+
     def test_deadline_worker_keeps_parent_and_reports_cutoff(self):
         release = Event()
         begun = Event()

@@ -4,7 +4,7 @@ import json
 from urllib.parse import urlencode
 from urllib.request import HTTPRedirectHandler, ProxyHandler, Request, build_opener
 
-from .config import ENV_FILE, HOST, read_settings
+from .config import ENV_FILE, local_host, read_settings
 
 
 class NoRedirect(HTTPRedirectHandler):
@@ -15,6 +15,7 @@ class NoRedirect(HTTPRedirectHandler):
 class Langfuse:
     def __init__(self, path=ENV_FILE):
         settings = read_settings(path)
+        self.host = local_host(settings)
         pair = f"{settings['M4_PUBLIC_KEY']}:{settings['M4_SECRET_KEY']}".encode()
         self.authorization = "Basic " + b64encode(pair).decode("ascii")
         self.opener = build_opener(ProxyHandler({}), NoRedirect())
@@ -22,7 +23,7 @@ class Langfuse:
     def call(self, endpoint, data=None, params=None, *, timeout=4):
         if not endpoint.startswith("/api/public/"):
             raise ValueError("Expected a Langfuse public API path")
-        url = HOST + endpoint
+        url = self.host + endpoint
         if params:
             url += "?" + urlencode(params)
         body = json.dumps(data, ensure_ascii=False).encode() if data is not None else None

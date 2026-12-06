@@ -1,6 +1,6 @@
 # M4.1 and M4.2 local experiment
 
-The M4 experiment is based on `9d0fb99`. Langfuse 4.86.0 is running at [the local dashboard](http://127.0.0.1:3104/project/m4-blockchain). Run `m4-20261206-091752-2d5b197d` contains 48 dataset items, 48 request traces, 329 observations and 275 verified scores. **Production remains NO-GO.**
+The M4 experiment is based on `9d0fb99`. Langfuse 4.86.0 is running at [the local dashboard](http://127.0.0.1:13104/project/m4-blockchain). Run `m4-20261206-091752-2d5b197d` contains 48 dataset items, 48 request traces, 329 observations and 275 verified scores. **Production remains NO-GO.**
 
 ## Setup on Windows
 
@@ -10,10 +10,12 @@ From the project root, start Docker Desktop and use the existing M3 Python envir
 $py = './.tools/m3-venv/Scripts/python.exe'
 & $py -B -X utf8 -m m4.config
 docker compose --env-file .m4/.env -f m4/compose.yml up -d --wait
-curl.exe --noproxy '*' -fsS http://127.0.0.1:3104/api/public/health
+curl.exe --noproxy '*' -fsS http://127.0.0.1:13104/api/public/health
 ```
 
 The setup generates project API keys, an administrator password and storage credentials in the ignored `.m4/.env` file. The local sign-in is `operator@m4.invalid` with `M4_ADMIN_PASSWORD` from that file. Initialization reuses existing credentials and Docker volumes. This machine pulled the Langfuse images via GHCR and ClickHouse via the public ECR Docker library after the initial registry returned HTTP 403. [Langfuse Compose deployment](https://langfuse.com/self-hosting/deployment/docker-compose) · [Headless initialization](https://langfuse.com/self-hosting/administration/headless-initialization)
+
+Windows reserved the original port 3104 after Docker restarted. The new default is 13104. If Windows reserves that port in the future, set `M4_PORT` to an available port in `.m4/.env` before restarting the Compose project. Compose and the Python client read the same setting. The existing run and its screenshots were preserved. After restart, the API again verified all 48 dataset items, 329 observations and 275 scores, and all seven M4 tests passed.
 
 Run the traced experimental CLI or replay the evaluation using a new run directory. The evaluation uses the active protected M1 evidence for local transaction identifiers.
 
