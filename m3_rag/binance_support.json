@@ -1,0 +1,317 @@
+{
+  "reviewed_on": "2026-12-05",
+  "publisher": "Binance Support",
+  "sources": [
+    {
+      "article_id": "115003764971",
+      "title": "Deposit setup",
+      "url": "https://www.binance.com/en/support/faq/detail/115003764971",
+      "published_on": "2018-01-04",
+      "updated_on": null,
+      "locale": "en",
+      "regional_applicability": "Binance.com English documentation; jurisdiction, product, entity and account eligibility not verified",
+      "notes": [
+        {
+          "id": "deposit-address",
+          "category": "deposit",
+          "title": "Find the asset-specific crypto deposit address",
+          "evidence_scope": "public_exchange_guidance",
+          "text": "In Binance's crypto deposit screen, choose the asset and network before copying the deposit address. Use the address shown for that selection. If Binance also displays a destination tag or memo, transfer that value to the sender's matching field."
+        },
+        {
+          "id": "deposit-network",
+          "category": "incorrect_network",
+          "title": "Match the sending and receiving networks",
+          "evidence_scope": "public_exchange_guidance",
+          "text": "A Binance deposit requires a supported asset and a matching transfer network at both ends. Two networks may display similar-looking addresses. Select the chain the sending wallet will actually use, and verify that Binance currently lists the same network for that asset."
+        },
+        {
+          "id": "memo-purpose",
+          "category": "memo_tag",
+          "title": "Why a deposit can require a destination memo",
+          "evidence_scope": "public_exchange_guidance",
+          "text": "Some Binance deposit networks use the destination memo or tag to direct a transfer at a shared address to a particular customer balance. Use the value displayed in the deposit instructions when a memo or tag is required. The receiving address alone is insufficient in that case."
+        }
+      ]
+    },
+    {
+      "article_id": "85a1c394ac1d489fb0bfac0ef2fceafd",
+      "title": "Crypto withdrawal setup",
+      "url": "https://www.binance.com/en/support/faq/detail/85a1c394ac1d489fb0bfac0ef2fceafd",
+      "published_on": "2020-10-29",
+      "updated_on": "2026-03-18",
+      "locale": "en",
+      "regional_applicability": "Binance.com English documentation; jurisdiction, product, entity and account eligibility not verified",
+      "notes": [
+        {
+          "id": "withdrawal-checklist",
+          "category": "withdrawal",
+          "title": "What to verify before confirming an external withdrawal",
+          "evidence_scope": "public_exchange_guidance",
+          "text": "In the Binance crypto withdrawal workflow, use the destination wallet's address and ensure that the receiving wallet accepts the asset on the selected network. Check the recipient, network, amount, and any destination information required by the receiving wallet before confirming. The displayed fee and amount are specific to the withdrawal setup."
+        }
+      ]
+    },
+    {
+      "article_id": "115003736451",
+      "title": "Uncredited crypto deposits",
+      "url": "https://www.binance.com/en/support/faq/detail/115003736451",
+      "published_on": "2018-01-03",
+      "updated_on": "2025-12-19",
+      "locale": "en",
+      "regional_applicability": "Binance.com English documentation; jurisdiction, product, entity and account eligibility not verified",
+      "notes": [
+        {
+          "id": "deposit-confirmations",
+          "category": "transaction_delay",
+          "title": "Deposit confirmation threshold and exchange credit",
+          "evidence_scope": "public_exchange_guidance",
+          "text": "Binance credits a supported deposit after the network confirmation requirement for that asset is met. Required confirmations can differ by asset. Blockchain inclusion by itself does not establish that the account has been credited, or that funds are available for withdrawal."
+        },
+        {
+          "id": "deposit-minimum",
+          "category": "missing_deposit",
+          "title": "Deposits below the minimum amount",
+          "evidence_scope": "public_exchange_guidance",
+          "text": "Check the supported asset's displayed minimum deposit before sending. A transfer below that minimum may appear on the blockchain while the Binance account remains uncredited."
+        },
+        {
+          "id": "uncredited-checks",
+          "category": "missing_deposit",
+          "title": "Checks when a deposit is missing",
+          "evidence_scope": "public_exchange_guidance",
+          "text": "Compare the sending transaction with Binance's deposit instructions. Review the asset, network, destination, any required memo, confirmations, and minimum deposit amount. An unsupported network or a wallet maintenance pause may explain a missing deposit. Private ledger status must be checked through Binance."
+        }
+      ]
+    },
+    {
+      "article_id": "115003798632",
+      "title": "Incorrect deposits",
+      "url": "https://www.binance.com/en/support/faq/detail/115003798632",
+      "published_on": "2018-01-05",
+      "updated_on": "2025-12-05",
+      "locale": "en",
+      "regional_applicability": "Binance.com English documentation; jurisdiction, product, entity and account eligibility not verified",
+      "notes": [
+        {
+          "id": "deposit-address-outside",
+          "category": "incorrect_address",
+          "title": "Incorrect deposit to an address Binance does not own",
+          "evidence_scope": "public_exchange_guidance",
+          "text": "Binance says it cannot help recover a deposit sent to an address outside its control. If the owner or receiving service is known, contact that party. A successful chain transfer does not tell you who controls the recipient address."
+        },
+        {
+          "id": "wrong-network-recovery",
+          "category": "asset_recovery",
+          "title": "Wrong network or unsupported asset recovery limitations",
+          "evidence_scope": "public_exchange_guidance",
+          "text": "A wrong-network or unsupported-asset deposit can be lost. Some combinations may have a recovery option in Binance, but the service decides eligibility. Use the official deposit recovery information and the applicable account workflow. Do not assume that a success receipt means the deposit will be recoverable."
+        }
+      ]
+    },
+    {
+      "article_id": "40b87335db904481888ef406b105442b",
+      "title": "Deposit memo and tag recovery",
+      "url": "https://www.binance.com/en/support/faq/detail/40b87335db904481888ef406b105442b",
+      "published_on": "2020-09-17",
+      "updated_on": null,
+      "locale": "en",
+      "regional_applicability": "Binance.com English documentation; jurisdiction, product, entity and account eligibility not verified",
+      "notes": [
+        {
+          "id": "memo-recovery",
+          "category": "memo_tag",
+          "title": "Request review of a deposit with a missing or wrong memo or tag",
+          "evidence_scope": "public_exchange_guidance",
+          "text": "Binance has a dedicated memo and tag recovery workflow for eligible inbound deposits. Open it through official Binance Support and use the exact on-chain deposit details requested there. If the asset, network or transaction does not qualify, success cannot be inferred. For an outgoing withdrawal, the receiving service handles a missing destination memo."
+        }
+      ]
+    },
+    {
+      "article_id": "4d1347b4d6d44564ba44ea785703a4fd",
+      "title": "Self-service deposit recovery",
+      "url": "https://www.binance.com/en/support/faq/detail/4d1347b4d6d44564ba44ea785703a4fd",
+      "published_on": "2021-05-26",
+      "updated_on": "2026-05-29",
+      "locale": "en",
+      "regional_applicability": "Binance.com English documentation; jurisdiction, product, entity and account eligibility not verified",
+      "notes": [
+        {
+          "id": "recovery-eligibility",
+          "category": "asset_recovery",
+          "title": "Conditions and limits for an inbound recovery request",
+          "evidence_scope": "public_exchange_guidance",
+          "text": "Self-service recovery is for an eligible deposit intended for the applicant's own Binance account. A pending, failed, or unfound chain transaction does not qualify under this guide. A confirmed successful deposit can be reviewed, but neither a submission nor a confirmed transfer guarantees recovery. Article estimates and fees depend on the case and can change."
+        },
+        {
+          "id": "recovery-inputs",
+          "category": "asset_recovery",
+          "title": "Facts to check before using the recovery form",
+          "evidence_scope": "public_exchange_guidance",
+          "text": "In the official Binance recovery form, compare the transaction ID, asset, network, receiving address and amount with the blockchain record. Wrong values can lead to rejection. Check the status of an existing submission in the official application records rather than assuming a fresh request is needed."
+        }
+      ]
+    },
+    {
+      "article_id": "115003743192",
+      "title": "Delayed withdrawals",
+      "url": "https://www.binance.com/en/support/faq/detail/115003743192",
+      "published_on": "2018-01-03",
+      "updated_on": "2026-08-13",
+      "locale": "en",
+      "regional_applicability": "Binance.com English documentation; jurisdiction, product, entity and account eligibility not verified",
+      "notes": [
+        {
+          "id": "withdrawal-processing",
+          "category": "transaction_delay",
+          "title": "Processing status and absence of a transaction ID",
+          "evidence_scope": "public_exchange_guidance",
+          "text": "A Binance withdrawal still marked Processing is in the sender's withdrawal workflow. Use the official withdrawal history to check whether there is a transaction ID. Without a verified public transaction reference, exchange status alone cannot establish what occurred on chain."
+        },
+        {
+          "id": "withdrawal-completed",
+          "category": "transaction_delay",
+          "title": "Completed withdrawal and a missing receiving credit",
+          "evidence_scope": "public_exchange_guidance",
+          "text": "Binance's Completed label indicates that the withdrawal was sent out. Check the TxID on the relevant network and provide it to the receiving wallet or service if the deposit is missing. Completion on the sending side does not verify a receiving account credit."
+        }
+      ]
+    },
+    {
+      "article_id": "a6f58adc6f5640f8af08aa70a55760f7",
+      "title": "Crypto transfer status checks",
+      "url": "https://www.binance.com/en/support/faq/detail/a6f58adc6f5640f8af08aa70a55760f7",
+      "published_on": "2021-11-17",
+      "updated_on": "2025-12-19",
+      "locale": "en",
+      "regional_applicability": "Binance.com English documentation; jurisdiction, product, entity and account eligibility not verified",
+      "notes": [
+        {
+          "id": "txid-chain-check",
+          "category": "transaction_delay",
+          "title": "Use a TxID to verify a public transfer result",
+          "evidence_scope": "public_chain_verification_guidance",
+          "text": "Look up the TxID on an explorer for the actual transfer network. Check the public execution result and confirmations there. A missing result or a failed execution should not be read as a completed deposit, and a successful execution does not expose a customer ledger."
+        },
+        {
+          "id": "failed-transfer",
+          "category": "failed_transfer",
+          "title": "Which party to contact after a failed transfer",
+          "evidence_scope": "public_exchange_guidance",
+          "text": "If an inbound transfer to Binance failed on chain, ask the sending wallet or sending service about the failed transaction. For a failed outgoing Binance withdrawal, use Binance's own Support channel. A failed transfer does not become an exchange deposit simply because its hash is visible."
+        }
+      ]
+    },
+    {
+      "article_id": "115003799892",
+      "title": "Withdrawal to an incorrect address",
+      "url": "https://www.binance.com/en/support/faq/detail/115003799892",
+      "published_on": "2018-01-05",
+      "updated_on": null,
+      "locale": "en",
+      "regional_applicability": "Binance.com English documentation; jurisdiction, product, entity and account eligibility not verified",
+      "notes": [
+        {
+          "id": "withdrawal-wrong-address",
+          "category": "incorrect_address",
+          "title": "Withdrawals sent to a different recipient",
+          "evidence_scope": "public_exchange_guidance",
+          "text": "Binance says it cannot identify the receiving owner for a withdrawal entered with the wrong destination. Contact the known address owner or the receiving service when identifiable. Do not promise that Binance can reverse the transfer."
+        },
+        {
+          "id": "withdrawal-missing-memo",
+          "category": "memo_tag",
+          "title": "Recipient-side assistance when an outgoing memo is absent",
+          "evidence_scope": "public_exchange_guidance",
+          "text": "If a Binance withdrawal was sent with a required destination memo or tag omitted, contact the receiving service with the withdrawal TxID. Binance's inbound memo recovery process is for deposits arriving at Binance, not an external receiving account."
+        }
+      ]
+    },
+    {
+      "article_id": "9d023829830a41a6b2782e69ef6fc053",
+      "title": "Wallet maintenance",
+      "url": "https://www.binance.com/en/support/faq/detail/9d023829830a41a6b2782e69ef6fc053",
+      "published_on": "2023-06-27",
+      "updated_on": null,
+      "locale": "en",
+      "regional_applicability": "Binance.com English documentation; jurisdiction, product, entity and account eligibility not verified",
+      "notes": [
+        {
+          "id": "wallet-maintenance",
+          "category": "withdrawal_restrictions",
+          "title": "Asset and network restrictions during wallet maintenance",
+          "evidence_scope": "public_exchange_guidance",
+          "text": "Binance can pause a particular wallet's deposits and withdrawals during maintenance. Check the official status or use the reminder offered by the interface. An alternative network is an option only if both endpoints currently support it for that asset. This guide cannot verify whether maintenance is active now."
+        }
+      ]
+    },
+    {
+      "article_id": "360038583951",
+      "title": "Reactivating account withdrawals",
+      "url": "https://www.binance.com/en/support/faq/detail/360038583951",
+      "published_on": "2020-01-08",
+      "updated_on": null,
+      "locale": "en",
+      "regional_applicability": "Binance.com English documentation; jurisdiction, product, entity and account eligibility not verified",
+      "notes": [
+        {
+          "id": "security-hold",
+          "category": "withdrawal_restrictions",
+          "title": "Security changes and temporary withdrawal holds",
+          "evidence_scope": "public_exchange_guidance",
+          "text": "An account security change such as a password update may trigger a temporary withdrawal hold. Follow the notice shown by Binance. General documentation does not reveal the restriction reason, exact expiry, or review outcome for an individual account."
+        },
+        {
+          "id": "withdrawal-appeal",
+          "category": "withdrawal_restrictions",
+          "title": "Official steps for an account withdrawal appeal",
+          "evidence_scope": "public_exchange_guidance",
+          "text": "Check the official in-app restriction notice for verification or appeal instructions. If no appeal control is offered, contact Binance Support through the official channel. The exchange decides whether a restriction can be appealed and whether to lift it."
+        }
+      ]
+    },
+    {
+      "article_id": "360027287111",
+      "title": "Personal identity verification",
+      "url": "https://www.binance.com/en/support/faq/detail/360027287111",
+      "published_on": "2019-04-23",
+      "updated_on": "2026-06-05",
+      "locale": "en",
+      "regional_applicability": "Binance.com English documentation; jurisdiction, product, entity and account eligibility not verified",
+      "notes": [
+        {
+          "id": "identity-start",
+          "category": "account_verification",
+          "title": "Start identity verification on the official Binance interface",
+          "evidence_scope": "public_exchange_guidance",
+          "text": "The account Identification area provides the verification workflow. The process asks for residence, document jurisdiction and type as applicable. Use the options displayed for that region. Only the authenticated official interface should receive identity documents."
+        },
+        {
+          "id": "identity-region",
+          "category": "account_verification",
+          "title": "Residence-dependent identity requirements",
+          "evidence_scope": "public_exchange_guidance",
+          "text": "Available verification methods and the level needed for specific features may depend on residence or payment channel. The general Binance.com article does not establish which requirements apply to a particular account or jurisdiction."
+        }
+      ]
+    },
+    {
+      "article_id": "f36339596002454a9eb2a2228b2695f7",
+      "title": "Identity verification and feature access",
+      "url": "https://www.binance.com/en/support/faq/detail/f36339596002454a9eb2a2228b2695f7",
+      "published_on": "2021-05-14",
+      "updated_on": "2026-04-02",
+      "locale": "en",
+      "regional_applicability": "Binance.com English documentation; jurisdiction, product, entity and account eligibility not verified",
+      "notes": [
+        {
+          "id": "identity-features",
+          "category": "account_verification",
+          "title": "Verification and access to account features",
+          "evidence_scope": "public_exchange_guidance",
+          "text": "Incomplete identity verification can restrict Binance account features, including deposit and withdrawal access. The Identification page and official Support provide the account's own status and any required next steps. Completion of verification does not rule out a separate security restriction."
+        }
+      ]
+    }
+  ]
+}

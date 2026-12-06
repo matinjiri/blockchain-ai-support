@@ -1,0 +1,14 @@
+{
+  "original_index_sha256": "7349e2821592021b6990a0b8f632bd6a4eaba49ece4878060747ab4ebb8fd0dd",
+  "original_gate_decisions_matched": 96,
+  "original_index_and_labels_unchanged": true,
+  "protected_m1_height": 202,
+  "protected_m1_block_hashes": 203,
+  "protected_m1_mined_hashes": 202,
+  "protected_m1_pending_hashes": 20,
+  "protected_historical_evidence_files": 250,
+  "binance_snapshot_sha256_lf": "9dc6c92e06bb13daf8c95bf31012e2272282efc2ccc0c29bbdf95c135885cd15",
+  "binance_official_articles": 13,
+  "binance_notes": 24,
+  "update_dates_not_shown": 5
+}

@@ -1,0 +1,19 @@
+{
+  "disk_bytes": 850084.0,
+  "initial": {
+    "collection": "m3-1f105abd6e5a3caef45be203",
+    "chunks": 24,
+    "embedded": 24,
+    "corpus": "binance_support",
+    "official_articles": 13,
+    "wall_seconds": 3.072761899791658
+  },
+  "reopen": {
+    "collection": "m3-1f105abd6e5a3caef45be203",
+    "chunks": 24,
+    "embedded": 0,
+    "corpus": "binance_support",
+    "official_articles": 13,
+    "wall_seconds": 0.24384169979020953
+  }
+}

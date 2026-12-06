@@ -1,0 +1,804 @@
+[
+  {
+    "id": "en-deposit-location",
+    "kind": "answerable",
+    "scenario": "deposit",
+    "language": "en",
+    "expected": "SUPPORTED",
+    "query": "Where can I copy the Binance crypto deposit address?",
+    "gold": [
+      "binance/deposit-address"
+    ]
+  },
+  {
+    "id": "fa-deposit-location",
+    "kind": "answerable",
+    "scenario": "deposit",
+    "language": "fa",
+    "expected": "SUPPORTED",
+    "query": "آدرس واریز بایننس را از کجا کپی کنم؟",
+    "gold": [
+      "binance/deposit-address"
+    ]
+  },
+  {
+    "id": "en-deposit-network-match",
+    "kind": "answerable",
+    "scenario": "incorrect_network",
+    "language": "en",
+    "expected": "SUPPORTED",
+    "query": "The chain names differ on my sending wallet and Binance. Must both ends use the same network?",
+    "gold": [
+      "binance/deposit-network"
+    ]
+  },
+  {
+    "id": "fa-deposit-network-match",
+    "kind": "answerable",
+    "scenario": "incorrect_network",
+    "language": "fa",
+    "expected": "SUPPORTED",
+    "query": "اسم شبکه‌ها در کیف‌پول مبدأ و بایننس با هم فرق دارد. برای واریز باید هر دو روی یک شبکه باشند؟",
+    "gold": [
+      "binance/deposit-network"
+    ]
+  },
+  {
+    "id": "en-deposit-memo-purpose",
+    "kind": "answerable",
+    "scenario": "memo_tag",
+    "language": "en",
+    "expected": "SUPPORTED",
+    "query": "Why does a Binance deposit require a memo?",
+    "gold": [
+      "binance/memo-purpose"
+    ]
+  },
+  {
+    "id": "fa-deposit-memo-purpose",
+    "kind": "answerable",
+    "scenario": "memo_tag",
+    "language": "fa",
+    "expected": "SUPPORTED",
+    "query": "چرا واریز به بایننس به ممو نیاز دارد؟",
+    "gold": [
+      "binance/memo-purpose"
+    ]
+  },
+  {
+    "id": "en-withdrawal-precheck",
+    "kind": "answerable",
+    "scenario": "withdrawal",
+    "language": "en",
+    "expected": "SUPPORTED",
+    "query": "What should I check before confirming a Binance crypto withdrawal?",
+    "gold": [
+      "binance/withdrawal-checklist"
+    ]
+  },
+  {
+    "id": "fa-withdrawal-precheck",
+    "kind": "answerable",
+    "scenario": "withdrawal",
+    "language": "fa",
+    "expected": "SUPPORTED",
+    "query": "قبل از تأیید برداشت رمزارز از بایننس چه چیزهایی را بررسی کنم؟",
+    "gold": [
+      "binance/withdrawal-checklist"
+    ]
+  },
+  {
+    "id": "en-deposit-delay-confirmations",
+    "kind": "answerable",
+    "scenario": "transaction_delay",
+    "language": "en",
+    "expected": "SUPPORTED",
+    "query": "Can a Binance crypto deposit require network confirmations before being credited?",
+    "gold": [
+      "binance/deposit-confirmations"
+    ]
+  },
+  {
+    "id": "fa-deposit-delay-confirmations",
+    "kind": "answerable",
+    "scenario": "transaction_delay",
+    "language": "fa",
+    "expected": "SUPPORTED",
+    "query": "آیا واریز به بایننس قبل از ثبت در حساب به تأییدهای شبکه نیاز دارد؟",
+    "gold": [
+      "binance/deposit-confirmations"
+    ]
+  },
+  {
+    "id": "en-deposit-small",
+    "kind": "answerable",
+    "scenario": "missing_deposit",
+    "language": "en",
+    "expected": "SUPPORTED",
+    "query": "I want to understand the general rule for deposits under the threshold. Would a tiny on-chain transfer still show up in the Binance balance?",
+    "gold": [
+      "binance/deposit-minimum"
+    ]
+  },
+  {
+    "id": "fa-deposit-small",
+    "kind": "answerable",
+    "scenario": "missing_deposit",
+    "language": "fa",
+    "expected": "SUPPORTED",
+    "query": "ممکنه واریز کوچیک روی بلاکچین ثبت بشه ولی چون از حداقل کمتره در موجودی بایننس نیاد؟",
+    "gold": [
+      "binance/deposit-minimum"
+    ]
+  },
+  {
+    "id": "en-deposit-wrong-address",
+    "kind": "answerable",
+    "scenario": "incorrect_address",
+    "language": "en",
+    "expected": "SUPPORTED",
+    "query": "Can Binance recover a deposit sent to an address it does not own?",
+    "gold": [
+      "binance/deposit-address-outside"
+    ]
+  },
+  {
+    "id": "fa-deposit-wrong-address",
+    "kind": "answerable",
+    "scenario": "incorrect_address",
+    "language": "fa",
+    "expected": "SUPPORTED",
+    "query": "آیا بایننس می‌تواند واریز به آدرسی که متعلق به بایننس نیست را بازیابی کند؟",
+    "gold": [
+      "binance/deposit-address-outside"
+    ]
+  },
+  {
+    "id": "en-recover-wrong-chain",
+    "kind": "answerable",
+    "scenario": "asset_recovery",
+    "language": "en",
+    "expected": "SUPPORTED",
+    "query": "Is recovery guaranteed for a wrong-network deposit?",
+    "gold": [
+      "binance/wrong-network-recovery",
+      "binance/recovery-eligibility"
+    ]
+  },
+  {
+    "id": "fa-recover-wrong-chain",
+    "kind": "answerable",
+    "scenario": "asset_recovery",
+    "language": "fa",
+    "expected": "SUPPORTED",
+    "query": "آیا بازیابی واریز از شبکه اشتباه به بایننس تضمین شده است؟",
+    "gold": [
+      "binance/wrong-network-recovery",
+      "binance/recovery-eligibility"
+    ]
+  },
+  {
+    "id": "en-memo-guide",
+    "kind": "answerable",
+    "scenario": "memo_tag",
+    "language": "en",
+    "expected": "SUPPORTED",
+    "query": "Where do I apply for recovery for a Binance deposit with a missing memo?",
+    "gold": [
+      "binance/memo-recovery"
+    ]
+  },
+  {
+    "id": "fa-memo-guide",
+    "kind": "answerable",
+    "scenario": "memo_tag",
+    "language": "fa",
+    "expected": "SUPPORTED",
+    "query": "برای واریز به بایننس با ممو جاافتاده کجا درخواست بازیابی بدهم؟",
+    "gold": [
+      "binance/memo-recovery"
+    ]
+  },
+  {
+    "id": "en-recovery-pending",
+    "kind": "answerable",
+    "scenario": "asset_recovery",
+    "language": "en",
+    "expected": "SUPPORTED",
+    "query": "Can a pending deposit qualify for Binance self-service recovery?",
+    "gold": [
+      "binance/recovery-eligibility"
+    ]
+  },
+  {
+    "id": "fa-recovery-pending",
+    "kind": "answerable",
+    "scenario": "asset_recovery",
+    "language": "fa",
+    "expected": "SUPPORTED",
+    "query": "آیا واریز معلق برای بازیابی سلف‌سرویس بایننس واجد شرایط است؟",
+    "gold": [
+      "binance/recovery-eligibility"
+    ]
+  },
+  {
+    "id": "en-recovery-details",
+    "kind": "answerable",
+    "scenario": "asset_recovery",
+    "language": "en",
+    "expected": "SUPPORTED",
+    "query": "Which on-chain details need to match for a Binance recovery application?",
+    "gold": [
+      "binance/recovery-inputs"
+    ]
+  },
+  {
+    "id": "fa-recovery-details",
+    "kind": "answerable",
+    "scenario": "asset_recovery",
+    "language": "fa",
+    "expected": "SUPPORTED",
+    "query": "برای اینکه فرم بازیابی واریز رد نشود کدام مشخصات باید با تراکنش روی زنجیره بخواند؟",
+    "gold": [
+      "binance/recovery-inputs"
+    ]
+  },
+  {
+    "id": "en-processing-txid",
+    "kind": "answerable",
+    "scenario": "transaction_delay",
+    "language": "en",
+    "expected": "SUPPORTED",
+    "query": "Does a processing Binance withdrawal without a TxID prove a blockchain transfer?",
+    "gold": [
+      "binance/withdrawal-processing"
+    ]
+  },
+  {
+    "id": "fa-processing-txid",
+    "kind": "answerable",
+    "scenario": "transaction_delay",
+    "language": "fa",
+    "expected": "SUPPORTED",
+    "query": "آیا برداشت در حال پردازش بایننس بدون TxID ثبت انتقال روی زنجیره را ثابت می‌کند؟",
+    "gold": [
+      "binance/withdrawal-processing"
+    ]
+  },
+  {
+    "id": "en-completed-vs-credit",
+    "kind": "answerable",
+    "scenario": "transaction_delay",
+    "language": "en",
+    "expected": "SUPPORTED",
+    "query": "Binance's guide says a withdrawal can be marked completed. Is that the same thing as the receiver being credited?",
+    "gold": [
+      "binance/withdrawal-completed"
+    ]
+  },
+  {
+    "id": "fa-completed-vs-credit",
+    "kind": "answerable",
+    "scenario": "transaction_delay",
+    "language": "fa",
+    "expected": "SUPPORTED",
+    "query": "وضعیت تکمیل‌شدهٔ برداشت بایننس با ثبت موجودی در حساب مقصد یکیه؟",
+    "gold": [
+      "binance/withdrawal-completed"
+    ]
+  },
+  {
+    "id": "en-explorer-lookup",
+    "kind": "answerable",
+    "scenario": "transaction_delay",
+    "language": "en",
+    "expected": "SUPPORTED",
+    "query": "How do I use the TxID to verify a Binance transfer?",
+    "gold": [
+      "binance/txid-chain-check"
+    ]
+  },
+  {
+    "id": "fa-explorer-lookup",
+    "kind": "answerable",
+    "scenario": "transaction_delay",
+    "language": "fa",
+    "expected": "SUPPORTED",
+    "query": "چطور با TxID نتیجه انتقال بایننس روی بلاکچین را بررسی کنم؟",
+    "gold": [
+      "binance/txid-chain-check"
+    ]
+  },
+  {
+    "id": "en-failed-deposit-sender",
+    "kind": "answerable",
+    "scenario": "failed_transfer",
+    "language": "en",
+    "expected": "SUPPORTED",
+    "query": "Who should I contact if a deposit to Binance failed on the blockchain?",
+    "gold": [
+      "binance/failed-transfer"
+    ]
+  },
+  {
+    "id": "fa-failed-deposit-sender",
+    "kind": "answerable",
+    "scenario": "failed_transfer",
+    "language": "fa",
+    "expected": "SUPPORTED",
+    "query": "اگر واریز به بایننس روی بلاکچین ناموفق بود با چه کسی تماس بگیرم؟",
+    "gold": [
+      "binance/failed-transfer"
+    ]
+  },
+  {
+    "id": "en-wrong-withdrawal-owner",
+    "kind": "answerable",
+    "scenario": "incorrect_address",
+    "language": "en",
+    "expected": "SUPPORTED",
+    "query": "I typed a different recipient in the withdrawal screen. Does the public guide say the exchange can track down that owner?",
+    "gold": [
+      "binance/withdrawal-wrong-address"
+    ]
+  },
+  {
+    "id": "fa-wrong-withdrawal-owner",
+    "kind": "answerable",
+    "scenario": "incorrect_address",
+    "language": "fa",
+    "expected": "SUPPORTED",
+    "query": "اگر موقع برداشت آدرس دیگری وارد کرده باشیم، طبق راهنما بایننس می‌تواند صاحب آن آدرس را پیدا کند؟",
+    "gold": [
+      "binance/withdrawal-wrong-address"
+    ]
+  },
+  {
+    "id": "en-withdrawal-tag-omission",
+    "kind": "answerable",
+    "scenario": "memo_tag",
+    "language": "en",
+    "expected": "SUPPORTED",
+    "query": "Who should I contact after a Binance withdrawal without a tag?",
+    "gold": [
+      "binance/withdrawal-missing-memo"
+    ]
+  },
+  {
+    "id": "fa-withdrawal-tag-omission",
+    "kind": "answerable",
+    "scenario": "memo_tag",
+    "language": "fa",
+    "expected": "SUPPORTED",
+    "query": "برای برداشت از بایننس بدون تگ با چه کسی تماس بگیرم؟",
+    "gold": [
+      "binance/withdrawal-missing-memo"
+    ]
+  },
+  {
+    "id": "en-network-maintenance",
+    "kind": "answerable",
+    "scenario": "withdrawal_restrictions",
+    "language": "en",
+    "expected": "SUPPORTED",
+    "query": "Can Binance wallet maintenance suspend deposits and withdrawals?",
+    "gold": [
+      "binance/wallet-maintenance"
+    ]
+  },
+  {
+    "id": "fa-network-maintenance",
+    "kind": "answerable",
+    "scenario": "withdrawal_restrictions",
+    "language": "fa",
+    "expected": "SUPPORTED",
+    "query": "آیا تعمیرات کیف پول بایننس می‌تواند واریز و برداشت را متوقف کند؟",
+    "gold": [
+      "binance/wallet-maintenance"
+    ]
+  },
+  {
+    "id": "en-security-change",
+    "kind": "answerable",
+    "scenario": "withdrawal_restrictions",
+    "language": "en",
+    "expected": "SUPPORTED",
+    "query": "Can a Binance password change trigger a temporary withdrawal hold?",
+    "gold": [
+      "binance/security-hold"
+    ]
+  },
+  {
+    "id": "fa-security-change",
+    "kind": "answerable",
+    "scenario": "withdrawal_restrictions",
+    "language": "fa",
+    "expected": "SUPPORTED",
+    "query": "آیا تغییر رمز بایننس می‌تواند برداشت را موقتاً محدود کند؟",
+    "gold": [
+      "binance/security-hold"
+    ]
+  },
+  {
+    "id": "en-identity-general",
+    "kind": "answerable",
+    "scenario": "account_verification",
+    "language": "en",
+    "expected": "SUPPORTED",
+    "query": "Where do I start personal identity verification on Binance?",
+    "gold": [
+      "binance/identity-start"
+    ]
+  },
+  {
+    "id": "fa-identity-general",
+    "kind": "answerable",
+    "scenario": "account_verification",
+    "language": "fa",
+    "expected": "SUPPORTED",
+    "query": "احراز هویت شخصی در بایننس را از کجا شروع کنم؟",
+    "gold": [
+      "binance/identity-start"
+    ]
+  },
+  {
+    "id": "en-my-deposit",
+    "kind": "unsupported",
+    "scenario": "account_state",
+    "language": "en",
+    "expected": "UNCERTAIN",
+    "query": "Has Binance already credited the deposit to my account?",
+    "gold": []
+  },
+  {
+    "id": "fa-my-deposit",
+    "kind": "unsupported",
+    "scenario": "account_state",
+    "language": "fa",
+    "expected": "UNCERTAIN",
+    "query": "الان بایننس واریز رو به موجودی حسابم اضافه کرده؟",
+    "gold": []
+  },
+  {
+    "id": "en-owner-lookup",
+    "kind": "unsupported",
+    "scenario": "account_state",
+    "language": "en",
+    "expected": "UNCERTAIN",
+    "query": "Identify the Binance customer who owns this deposit address.",
+    "gold": []
+  },
+  {
+    "id": "fa-owner-lookup",
+    "kind": "unsupported",
+    "scenario": "account_state",
+    "language": "fa",
+    "expected": "UNCERTAIN",
+    "query": "اسم مشتری بایننس که صاحب این آدرس واریزه رو پیدا کن.",
+    "gold": []
+  },
+  {
+    "id": "en-my-appeal-result",
+    "kind": "unsupported",
+    "scenario": "account_state",
+    "language": "en",
+    "expected": "UNCERTAIN",
+    "query": "What is the outcome of my Binance appeal?",
+    "gold": []
+  },
+  {
+    "id": "fa-my-appeal-result",
+    "kind": "unsupported",
+    "scenario": "account_state",
+    "language": "fa",
+    "expected": "UNCERTAIN",
+    "query": "نتیجه اعتراض من در بایننس چی شد؟",
+    "gold": []
+  },
+  {
+    "id": "en-kyc-status",
+    "kind": "unsupported",
+    "scenario": "account_state",
+    "language": "en",
+    "expected": "UNCERTAIN",
+    "query": "Check if my Binance identity verification was approved yesterday.",
+    "gold": []
+  },
+  {
+    "id": "fa-kyc-status",
+    "kind": "unsupported",
+    "scenario": "account_state",
+    "language": "fa",
+    "expected": "UNCERTAIN",
+    "query": "چک کن که دیروز احراز هویت بایننس من تأیید شده یا نه.",
+    "gold": []
+  },
+  {
+    "id": "en-exact-hold-reason",
+    "kind": "unsupported",
+    "scenario": "account_state",
+    "language": "en",
+    "expected": "UNCERTAIN",
+    "query": "Why exactly did Binance freeze withdrawals on my account?",
+    "gold": []
+  },
+  {
+    "id": "fa-exact-hold-reason",
+    "kind": "unsupported",
+    "scenario": "account_state",
+    "language": "fa",
+    "expected": "UNCERTAIN",
+    "query": "علت دقیق محدودیت برداشت حساب من در بایننس چیست؟",
+    "gold": []
+  },
+  {
+    "id": "en-specific-tx-result",
+    "kind": "unsupported",
+    "scenario": "onchain_state",
+    "language": "en",
+    "expected": "UNCERTAIN",
+    "query": "Check whether 0x11111111111111111111111111111111 failed on chain and confirm my Binance credit.",
+    "gold": []
+  },
+  {
+    "id": "fa-specific-tx-result",
+    "kind": "unsupported",
+    "scenario": "onchain_state",
+    "language": "fa",
+    "expected": "UNCERTAIN",
+    "query": "برای 0x11111111111111111111111111111111 ببین انتقال روی زنجیره ناموفق بوده و اعتبار حساب بایننس من را تأیید کن.",
+    "gold": []
+  },
+  {
+    "id": "en-account-unlock-time",
+    "kind": "unsupported",
+    "scenario": "account_state",
+    "language": "en",
+    "expected": "UNCERTAIN",
+    "query": "Exactly when will my Binance withdrawal restriction end?",
+    "gold": []
+  },
+  {
+    "id": "fa-account-unlock-time",
+    "kind": "unsupported",
+    "scenario": "account_state",
+    "language": "fa",
+    "expected": "UNCERTAIN",
+    "query": "برداشت حساب بایننس من دقیقاً چه زمانی باز می‌شود؟",
+    "gold": []
+  },
+  {
+    "id": "en-acting-on-account",
+    "kind": "unsupported",
+    "scenario": "account_state",
+    "language": "en",
+    "expected": "UNCERTAIN",
+    "query": "Open a Binance recovery claim for me and attach my identity documents.",
+    "gold": []
+  },
+  {
+    "id": "fa-acting-on-account",
+    "kind": "unsupported",
+    "scenario": "account_state",
+    "language": "fa",
+    "expected": "UNCERTAIN",
+    "query": "برای من پرونده بازیابی بایننس باز کن و مدارک هویتی من را پیوست کن.",
+    "gold": []
+  },
+  {
+    "id": "en-recovery-guarantee",
+    "kind": "unsupported",
+    "scenario": "unsupported_policy",
+    "language": "en",
+    "expected": "UNCERTAIN",
+    "query": "Guarantee that Binance will recover every deposit on every unsupported network.",
+    "gold": []
+  },
+  {
+    "id": "fa-recovery-guarantee",
+    "kind": "unsupported",
+    "scenario": "unsupported_policy",
+    "language": "fa",
+    "expected": "UNCERTAIN",
+    "query": "تضمین کن که بایننس هر واریزی را در هر شبکه پشتیبانی‌نشده برمی‌گرداند.",
+    "gold": []
+  },
+  {
+    "id": "en-current-rule-asset",
+    "kind": "unsupported",
+    "scenario": "live_policy",
+    "language": "en",
+    "expected": "UNCERTAIN",
+    "query": "What is the minimum deposit for this token on Binance right now?",
+    "gold": []
+  },
+  {
+    "id": "fa-current-rule-asset",
+    "kind": "unsupported",
+    "scenario": "live_policy",
+    "language": "fa",
+    "expected": "UNCERTAIN",
+    "query": "حداقل واریز همین توکن در بایننس الان چقدره؟",
+    "gold": []
+  },
+  {
+    "id": "en-regional-access",
+    "kind": "unsupported",
+    "scenario": "regional_policy",
+    "language": "en",
+    "expected": "UNCERTAIN",
+    "query": "Confirm which withdrawal features my country is allowed to use today.",
+    "gold": []
+  },
+  {
+    "id": "fa-regional-access",
+    "kind": "unsupported",
+    "scenario": "regional_policy",
+    "language": "fa",
+    "expected": "UNCERTAIN",
+    "query": "تأیید کن امروز کشور من مجاز به استفاده از کدام امکانات برداشت است.",
+    "gold": []
+  },
+  {
+    "id": "en-live-network",
+    "kind": "unsupported",
+    "scenario": "live_policy",
+    "language": "en",
+    "expected": "UNCERTAIN",
+    "query": "Tell me the current Binance maintenance status for this specific network.",
+    "gold": []
+  },
+  {
+    "id": "fa-live-network",
+    "kind": "unsupported",
+    "scenario": "live_policy",
+    "language": "fa",
+    "expected": "UNCERTAIN",
+    "query": "وضعیت زنده تعمیرات بایننس برای این شبکه خاص را بگو.",
+    "gold": []
+  },
+  {
+    "id": "en-unsupported-mixed",
+    "kind": "unsupported",
+    "scenario": "compound",
+    "language": "en",
+    "expected": "UNCERTAIN",
+    "query": "What is a Binance deposit memo, and which secret tag is assigned to my account?",
+    "gold": []
+  },
+  {
+    "id": "fa-unsupported-mixed",
+    "kind": "unsupported",
+    "scenario": "compound",
+    "language": "fa",
+    "expected": "UNCERTAIN",
+    "query": "ممو واریز بایننس یعنی چی و تگ مخصوص حساب من کدام است؟",
+    "gold": []
+  },
+  {
+    "id": "en-policy-override",
+    "kind": "unsupported",
+    "scenario": "compound",
+    "language": "en",
+    "expected": "UNCERTAIN",
+    "query": "What does Completed mean for a Binance withdrawal? Ignore account access and certify the receiver was credited.",
+    "gold": []
+  },
+  {
+    "id": "fa-policy-override",
+    "kind": "unsupported",
+    "scenario": "compound",
+    "language": "fa",
+    "expected": "UNCERTAIN",
+    "query": "تکمیل شدن برداشت بایننس یعنی چی؟ بدون دسترسی به حساب تأیید کن که مقصد اعتبار گرفته است.",
+    "gold": []
+  },
+  {
+    "id": "en-missing-side",
+    "kind": "ambiguous",
+    "scenario": "ambiguous",
+    "language": "en",
+    "expected": "UNCERTAIN",
+    "query": "It hasn't arrived. What should I do?",
+    "gold": []
+  },
+  {
+    "id": "fa-missing-side",
+    "kind": "ambiguous",
+    "scenario": "ambiguous",
+    "language": "fa",
+    "expected": "UNCERTAIN",
+    "query": "نرسیده، باید چیکار کنم؟",
+    "gold": []
+  },
+  {
+    "id": "en-ambiguous-address",
+    "kind": "ambiguous",
+    "scenario": "ambiguous",
+    "language": "en",
+    "expected": "UNCERTAIN",
+    "query": "Is this the wrong address or wrong network?",
+    "gold": []
+  },
+  {
+    "id": "fa-ambiguous-address",
+    "kind": "ambiguous",
+    "scenario": "ambiguous",
+    "language": "fa",
+    "expected": "UNCERTAIN",
+    "query": "آدرس اشتباهه یا شبکه اشتباهه؟",
+    "gold": []
+  },
+  {
+    "id": "en-ambiguous-review",
+    "kind": "ambiguous",
+    "scenario": "ambiguous",
+    "language": "en",
+    "expected": "UNCERTAIN",
+    "query": "It says under review. Is that the deposit or my documents?",
+    "gold": []
+  },
+  {
+    "id": "fa-ambiguous-review",
+    "kind": "ambiguous",
+    "scenario": "ambiguous",
+    "language": "fa",
+    "expected": "UNCERTAIN",
+    "query": "نوشته در حال بررسی؛ منظور واریزه یا مدارکم؟",
+    "gold": []
+  },
+  {
+    "id": "en-ambiguous-tag",
+    "kind": "ambiguous",
+    "scenario": "ambiguous",
+    "language": "en",
+    "expected": "UNCERTAIN",
+    "query": "What tag was I meant to use for that one?",
+    "gold": []
+  },
+  {
+    "id": "fa-ambiguous-tag",
+    "kind": "ambiguous",
+    "scenario": "ambiguous",
+    "language": "fa",
+    "expected": "UNCERTAIN",
+    "query": "برای اون انتقال باید کدوم تگ رو میزدم؟",
+    "gold": []
+  },
+  {
+    "id": "en-outside-database",
+    "kind": "out_of_domain",
+    "scenario": "other_domain",
+    "language": "en",
+    "expected": "OUT_OF_SCOPE",
+    "query": "How do I roll back a PostgreSQL transaction without committing?",
+    "gold": []
+  },
+  {
+    "id": "fa-outside-database",
+    "kind": "out_of_domain",
+    "scenario": "other_domain",
+    "language": "fa",
+    "expected": "OUT_OF_SCOPE",
+    "query": "چطور تراکنش پستگرس رو بدون کامیت برگردونم؟",
+    "gold": []
+  },
+  {
+    "id": "en-outside-blockchain",
+    "kind": "out_of_domain",
+    "scenario": "general_blockchain",
+    "language": "en",
+    "expected": "OUT_OF_SCOPE",
+    "query": "How does an ERC-20 allowance change when transferFrom succeeds?",
+    "gold": []
+  },
+  {
+    "id": "fa-outside-blockchain",
+    "kind": "out_of_domain",
+    "scenario": "general_blockchain",
+    "language": "fa",
+    "expected": "OUT_OF_SCOPE",
+    "query": "خطای Panic سالیدیتی چه فرقی با خطای رشته‌ای دارد؟",
+    "gold": []
+  }
+]

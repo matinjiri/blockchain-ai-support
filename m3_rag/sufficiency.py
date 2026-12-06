@@ -9,6 +9,7 @@ from chromadb.errors import ChromaError
 from .store import normalize_query
 
 K = 5
+CITATION_FIELDS = ("section_id", "section_title", "permalink", "source_url", "version", "line_start", "line_end")
 NORM = str.maketrans("يكى۰۱۲۳۴۵۶۷۸۹٠١٢٣٤٥٦٧٨٩\u200c", "یکی01234567890123456789 ")
 MARKS = re.compile(r"[\u064b-\u065f\u0670\u0640]")
 FOREIGN = re.compile(
@@ -124,10 +125,12 @@ def decision(status, reason, intent=None, citations=()):
 
 
 class SafetyGate:
-    def __init__(self, chunks):
+    def __init__(self, chunks, *, rules=RULES, citation_fields=CITATION_FIELDS):
         self.chunks = {chunk.id: chunk for chunk in chunks}
-        self.admissible = {rule.intent: set() for rule in RULES}
-        for rule in RULES:
+        self.rules = tuple(rules)
+        self.citation_fields = tuple(citation_fields)
+        self.admissible = {rule.intent: set() for rule in self.rules}
+        for rule in self.rules:
             for chunk in self.chunks.values():
                 for section, fragments in rule.witnesses:
                     if chunk.metadata["section_id"] == section and all(
@@ -145,7 +148,7 @@ class SafetyGate:
             if ETHEREUM.search(question):
                 return decision("UNCERTAIN", "mixed_scope")
             return decision("OUT_OF_SCOPE", "explicit_other_domain")
-        matches = [rule for rule in RULES if rule.matches(question)]
+        matches = [rule for rule in self.rules if rule.matches(question)]
         if len(matches) != 1:
             return decision("UNCERTAIN", "no_unique_bounded_intent")
         return matches[0]
@@ -166,8 +169,7 @@ class SafetyGate:
             ):
                 continue
             return decision("SUPPORTED", "pinned_passage_matches_intent", rule.intent, ({
-                key: chunk.metadata[key] for key in
-                ("section_id", "section_title", "permalink", "source_url", "version", "line_start", "line_end")
+                key: chunk.metadata[key] for key in self.citation_fields
             },))
         return decision("UNCERTAIN", "no_verified_passage_in_top_5", rule.intent)
 
