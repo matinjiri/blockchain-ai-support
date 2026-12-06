@@ -1,0 +1,743 @@
+{
+  "review_results_sha256_lf": "ec8c90d20b011a7fc23e9ee3077174bd4d66a62a1bb3747c48e9304300a631e3",
+  "threshold_ms": 1000,
+  "environment": {
+    "os": "Windows-11-10.0.26200-SP0",
+    "architecture": "AMD64",
+    "python": "3.13.2",
+    "chromadb": "1.5.9",
+    "psutil": "7.2.2",
+    "logical_cpus": 28,
+    "physical_cpus": 20,
+    "ram_total_bytes": 25463480320,
+    "ram_available_bytes": 11934318592,
+    "gpu": [
+      {
+        "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+        "used_mib": 1088,
+        "total_mib": 8151,
+        "driver": "610.74"
+      }
+    ],
+    "ollama": "0.40.13",
+    "model": {
+      "name": "bge-m3:567m-fp16",
+      "digest": "7907646426070047a77226ac3e684fbbe8410524f7b4a74d02837e43f2146bab",
+      "size": 1157672605,
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "bert",
+        "families": [
+          "bert"
+        ],
+        "parameter_size": "566.70M",
+        "quantization_level": "F16",
+        "context_length": 8192,
+        "embedding_length": 1024,
+        "runner": "ggml"
+      }
+    }
+  },
+  "resident_before": [
+    {
+      "name": "bge-m3:567m-fp16",
+      "digest": "7907646426070047a77226ac3e684fbbe8410524f7b4a74d02837e43f2146bab",
+      "size": 689187061,
+      "size_vram": 689187061,
+      "context_length": 4096
+    }
+  ],
+  "resident_after": [
+    {
+      "name": "bge-m3:567m-fp16",
+      "digest": "7907646426070047a77226ac3e684fbbe8410524f7b4a74d02837e43f2146bab",
+      "size": 689187061,
+      "size_vram": 689187061,
+      "context_length": 4096
+    }
+  ],
+  "outlier_ids": [
+    "en-pending-pool",
+    "en-pending-receipt",
+    "en-revert-state",
+    "en-unknown-status",
+    "en-set-amount"
+  ],
+  "paths": {
+    "embed_only": {
+      "count": 20,
+      "embedding_ms": {
+        "p50": 39.361999835819006,
+        "p95": 63.261735159903765,
+        "max": 71.51030004024506
+      },
+      "retrieval_ms": {
+        "p50": 39.361999835819006,
+        "p95": 63.261735159903765,
+        "max": 71.51030004024506
+      },
+      "backend_ms_median": 35.335449999999994,
+      "backend_load_ms_median": 9.9683,
+      "at_least_1s": 0
+    },
+    "full_retrieval": {
+      "count": 20,
+      "embedding_ms": {
+        "p50": 37.36259997822344,
+        "p95": 68.96574986167252,
+        "max": 74.52609995380044
+      },
+      "retrieval_ms": {
+        "p50": 69.40555013716221,
+        "p95": 95.97491470631212,
+        "max": 109.94589980691671
+      },
+      "backend_ms_median": 32.1816,
+      "backend_load_ms_median": 9.6312,
+      "at_least_1s": 0
+    }
+  },
+  "trials": [
+    {
+      "id": "en-revert-state",
+      "path": "full_retrieval",
+      "round": 2,
+      "embedding_ms": 51.01960012689233,
+      "search_ms": 21.347999572753906,
+      "total_ms": 72.36759969964623,
+      "ollama": {
+        "total_duration": 30490000,
+        "load_duration": 9973500,
+        "prompt_eval_count": 16
+      },
+      "backend_total_ms": 30.49,
+      "backend_load_ms": 9.9735,
+      "wall_minus_backend_ms": 20.52960012689233
+    },
+    {
+      "id": "fa-pending-receipt",
+      "path": "embed_only",
+      "round": 1,
+      "embedding_ms": 40.055100340396166,
+      "search_ms": 0.0,
+      "total_ms": 40.055100340396166,
+      "ollama": {
+        "total_duration": 35575700,
+        "load_duration": 7907700,
+        "prompt_eval_count": 17
+      },
+      "backend_total_ms": 35.5757,
+      "backend_load_ms": 7.9077,
+      "wall_minus_backend_ms": 4.479400340396168
+    },
+    {
+      "id": "en-revert-state",
+      "path": "embed_only",
+      "round": 2,
+      "embedding_ms": 34.96759990230203,
+      "search_ms": 0.0,
+      "total_ms": 34.96759990230203,
+      "ollama": {
+        "total_duration": 30998000,
+        "load_duration": 8706300,
+        "prompt_eval_count": 16
+      },
+      "backend_total_ms": 30.998,
+      "backend_load_ms": 8.7063,
+      "wall_minus_backend_ms": 3.9695999023020256
+    },
+    {
+      "id": "fa-pending-receipt",
+      "path": "full_retrieval",
+      "round": 2,
+      "embedding_ms": 38.56129990890622,
+      "search_ms": 30.702400021255016,
+      "total_ms": 69.26369993016124,
+      "ollama": {
+        "total_duration": 34907500,
+        "load_duration": 8360200,
+        "prompt_eval_count": 17
+      },
+      "backend_total_ms": 34.9075,
+      "backend_load_ms": 8.3602,
+      "wall_minus_backend_ms": 3.6537999089062225
+    },
+    {
+      "id": "fa-pending-pool",
+      "path": "full_retrieval",
+      "round": 2,
+      "embedding_ms": 74.52609995380044,
+      "search_ms": 16.482800245285034,
+      "total_ms": 91.00890019908547,
+      "ollama": {
+        "total_duration": 71597400,
+        "load_duration": 11509800,
+        "prompt_eval_count": 20
+      },
+      "backend_total_ms": 71.5974,
+      "backend_load_ms": 11.5098,
+      "wall_minus_backend_ms": 2.9286999538004466
+    },
+    {
+      "id": "en-pending-pool",
+      "path": "embed_only",
+      "round": 2,
+      "embedding_ms": 62.82760016620159,
+      "search_ms": 0.0,
+      "total_ms": 62.82760016620159,
+      "ollama": {
+        "total_duration": 56924700,
+        "load_duration": 9007400,
+        "prompt_eval_count": 14
+      },
+      "backend_total_ms": 56.9247,
+      "backend_load_ms": 9.0074,
+      "wall_minus_backend_ms": 5.90290016620159
+    },
+    {
+      "id": "fa-pending-pool",
+      "path": "full_retrieval",
+      "round": 1,
+      "embedding_ms": 68.67309985682368,
+      "search_ms": 26.56649984419346,
+      "total_ms": 95.23959970101714,
+      "ollama": {
+        "total_duration": 66153600,
+        "load_duration": 9288900,
+        "prompt_eval_count": 20
+      },
+      "backend_total_ms": 66.1536,
+      "backend_load_ms": 9.2889,
+      "wall_minus_backend_ms": 2.5194998568236855
+    },
+    {
+      "id": "en-pending-receipt",
+      "path": "full_retrieval",
+      "round": 2,
+      "embedding_ms": 37.74000005796552,
+      "search_ms": 16.271499916911125,
+      "total_ms": 54.01149997487664,
+      "ollama": {
+        "total_duration": 33771500,
+        "load_duration": 11141500,
+        "prompt_eval_count": 15
+      },
+      "backend_total_ms": 33.7715,
+      "backend_load_ms": 11.1415,
+      "wall_minus_backend_ms": 3.968500057965514
+    },
+    {
+      "id": "fa-unknown-status",
+      "path": "embed_only",
+      "round": 1,
+      "embedding_ms": 38.83329965174198,
+      "search_ms": 0.0,
+      "total_ms": 38.83329965174198,
+      "ollama": {
+        "total_duration": 36249700,
+        "load_duration": 12957200,
+        "prompt_eval_count": 7
+      },
+      "backend_total_ms": 36.2497,
+      "backend_load_ms": 12.9572,
+      "wall_minus_backend_ms": 2.5835996517419844
+    },
+    {
+      "id": "fa-revert-state",
+      "path": "full_retrieval",
+      "round": 1,
+      "embedding_ms": 41.440799832344055,
+      "search_ms": 12.131700292229652,
+      "total_ms": 53.57250012457371,
+      "ollama": {
+        "total_duration": 38747500,
+        "load_duration": 7662000,
+        "prompt_eval_count": 17
+      },
+      "backend_total_ms": 38.7475,
+      "backend_load_ms": 7.662,
+      "wall_minus_backend_ms": 2.693299832344053
+    },
+    {
+      "id": "en-unknown-status",
+      "path": "full_retrieval",
+      "round": 1,
+      "embedding_ms": 34.48350029066205,
+      "search_ms": 19.034599885344505,
+      "total_ms": 53.518100176006556,
+      "ollama": {
+        "total_duration": 31130700,
+        "load_duration": 7549500,
+        "prompt_eval_count": 8
+      },
+      "backend_total_ms": 31.1307,
+      "backend_load_ms": 7.5495,
+      "wall_minus_backend_ms": 3.3528002906620493
+    },
+    {
+      "id": "fa-unknown-status",
+      "path": "full_retrieval",
+      "round": 1,
+      "embedding_ms": 35.613799933344126,
+      "search_ms": 34.39370030537248,
+      "total_ms": 70.0075002387166,
+      "ollama": {
+        "total_duration": 31929800,
+        "load_duration": 10627700,
+        "prompt_eval_count": 7
+      },
+      "backend_total_ms": 31.9298,
+      "backend_load_ms": 10.6277,
+      "wall_minus_backend_ms": 3.6839999333441256
+    },
+    {
+      "id": "fa-set-amount",
+      "path": "full_retrieval",
+      "round": 2,
+      "embedding_ms": 32.92120015248656,
+      "search_ms": 18.48149998113513,
+      "total_ms": 51.40270013362169,
+      "ollama": {
+        "total_duration": 29064100,
+        "load_duration": 10320700,
+        "prompt_eval_count": 10
+      },
+      "backend_total_ms": 29.0641,
+      "backend_load_ms": 10.3207,
+      "wall_minus_backend_ms": 3.857100152486563
+    },
+    {
+      "id": "en-pending-receipt",
+      "path": "embed_only",
+      "round": 1,
+      "embedding_ms": 39.89070001989603,
+      "search_ms": 0.0,
+      "total_ms": 39.89070001989603,
+      "ollama": {
+        "total_duration": 36220900,
+        "load_duration": 13667000,
+        "prompt_eval_count": 15
+      },
+      "backend_total_ms": 36.2209,
+      "backend_load_ms": 13.667,
+      "wall_minus_backend_ms": 3.66980001989603
+    },
+    {
+      "id": "fa-unknown-status",
+      "path": "full_retrieval",
+      "round": 2,
+      "embedding_ms": 46.92339990288019,
+      "search_ms": 39.76040007546544,
+      "total_ms": 86.68379997834563,
+      "ollama": {
+        "total_duration": 30077600,
+        "load_duration": 9066400,
+        "prompt_eval_count": 7
+      },
+      "backend_total_ms": 30.0776,
+      "backend_load_ms": 9.0664,
+      "wall_minus_backend_ms": 16.84579990288019
+    },
+    {
+      "id": "fa-pending-receipt",
+      "path": "full_retrieval",
+      "round": 1,
+      "embedding_ms": 60.546400025486946,
+      "search_ms": 49.39949978142977,
+      "total_ms": 109.94589980691671,
+      "ollama": {
+        "total_duration": 34020700,
+        "load_duration": 8642800,
+        "prompt_eval_count": 17
+      },
+      "backend_total_ms": 34.0207,
+      "backend_load_ms": 8.6428,
+      "wall_minus_backend_ms": 26.525700025486948
+    },
+    {
+      "id": "fa-pending-receipt",
+      "path": "embed_only",
+      "round": 2,
+      "embedding_ms": 37.21300000324845,
+      "search_ms": 0.0,
+      "total_ms": 37.21300000324845,
+      "ollama": {
+        "total_duration": 33923200,
+        "load_duration": 8667300,
+        "prompt_eval_count": 17
+      },
+      "backend_total_ms": 33.9232,
+      "backend_load_ms": 8.6673,
+      "wall_minus_backend_ms": 3.289800003248452
+    },
+    {
+      "id": "fa-pending-pool",
+      "path": "embed_only",
+      "round": 1,
+      "embedding_ms": 51.45989963784814,
+      "search_ms": 0.0,
+      "total_ms": 51.45989963784814,
+      "ollama": {
+        "total_duration": 47727000,
+        "load_duration": 7399300,
+        "prompt_eval_count": 20
+      },
+      "backend_total_ms": 47.727,
+      "backend_load_ms": 7.3993,
+      "wall_minus_backend_ms": 3.732899637848142
+    },
+    {
+      "id": "en-revert-state",
+      "path": "full_retrieval",
+      "round": 1,
+      "embedding_ms": 30.70220025256276,
+      "search_ms": 38.668999914079905,
+      "total_ms": 69.37120016664267,
+      "ollama": {
+        "total_duration": 27653200,
+        "load_duration": 8485000,
+        "prompt_eval_count": 16
+      },
+      "backend_total_ms": 27.6532,
+      "backend_load_ms": 8.485,
+      "wall_minus_backend_ms": 3.049000252562763
+    },
+    {
+      "id": "en-revert-state",
+      "path": "embed_only",
+      "round": 1,
+      "embedding_ms": 28.47649995237589,
+      "search_ms": 0.0,
+      "total_ms": 28.47649995237589,
+      "ollama": {
+        "total_duration": 25080500,
+        "load_duration": 7717400,
+        "prompt_eval_count": 16
+      },
+      "backend_total_ms": 25.0805,
+      "backend_load_ms": 7.7174,
+      "wall_minus_backend_ms": 3.395999952375888
+    },
+    {
+      "id": "fa-unknown-status",
+      "path": "embed_only",
+      "round": 2,
+      "embedding_ms": 38.48609980195761,
+      "search_ms": 0.0,
+      "total_ms": 38.48609980195761,
+      "ollama": {
+        "total_duration": 34839800,
+        "load_duration": 11109800,
+        "prompt_eval_count": 7
+      },
+      "backend_total_ms": 34.8398,
+      "backend_load_ms": 11.1098,
+      "wall_minus_backend_ms": 3.6462998019576105
+    },
+    {
+      "id": "en-pending-pool",
+      "path": "full_retrieval",
+      "round": 1,
+      "embedding_ms": 35.67159967496991,
+      "search_ms": 18.38649995625019,
+      "total_ms": 54.0580996312201,
+      "ollama": {
+        "total_duration": 31484300,
+        "load_duration": 10057700,
+        "prompt_eval_count": 14
+      },
+      "backend_total_ms": 31.4843,
+      "backend_load_ms": 10.0577,
+      "wall_minus_backend_ms": 4.1872996749699105
+    },
+    {
+      "id": "fa-set-amount",
+      "path": "embed_only",
+      "round": 1,
+      "embedding_ms": 42.234200052917004,
+      "search_ms": 0.0,
+      "total_ms": 42.234200052917004,
+      "ollama": {
+        "total_duration": 37007900,
+        "load_duration": 13147000,
+        "prompt_eval_count": 10
+      },
+      "backend_total_ms": 37.0079,
+      "backend_load_ms": 13.147,
+      "wall_minus_backend_ms": 5.226300052917004
+    },
+    {
+      "id": "fa-pending-pool",
+      "path": "embed_only",
+      "round": 2,
+      "embedding_ms": 45.671300031244755,
+      "search_ms": 0.0,
+      "total_ms": 45.671300031244755,
+      "ollama": {
+        "total_duration": 42600500,
+        "load_duration": 11284900,
+        "prompt_eval_count": 20
+      },
+      "backend_total_ms": 42.6005,
+      "backend_load_ms": 11.2849,
+      "wall_minus_backend_ms": 3.070800031244758
+    },
+    {
+      "id": "en-pending-pool",
+      "path": "embed_only",
+      "round": 1,
+      "embedding_ms": 37.78519993647933,
+      "search_ms": 0.0,
+      "total_ms": 37.78519993647933,
+      "ollama": {
+        "total_duration": 35095200,
+        "load_duration": 14745400,
+        "prompt_eval_count": 14
+      },
+      "backend_total_ms": 35.0952,
+      "backend_load_ms": 14.7454,
+      "wall_minus_backend_ms": 2.6899999364793317
+    },
+    {
+      "id": "en-pending-receipt",
+      "path": "embed_only",
+      "round": 2,
+      "embedding_ms": 33.17609988152981,
+      "search_ms": 0.0,
+      "total_ms": 33.17609988152981,
+      "ollama": {
+        "total_duration": 31236000,
+        "load_duration": 7127800,
+        "prompt_eval_count": 15
+      },
+      "backend_total_ms": 31.236,
+      "backend_load_ms": 7.1278,
+      "wall_minus_backend_ms": 1.9400998815298074
+    },
+    {
+      "id": "en-set-amount",
+      "path": "full_retrieval",
+      "round": 2,
+      "embedding_ms": 32.58440038189292,
+      "search_ms": 36.85549972578883,
+      "total_ms": 69.43990010768175,
+      "ollama": {
+        "total_duration": 29272200,
+        "load_duration": 7901200,
+        "prompt_eval_count": 10
+      },
+      "backend_total_ms": 29.2722,
+      "backend_load_ms": 7.9012,
+      "wall_minus_backend_ms": 3.312200381892918
+    },
+    {
+      "id": "en-set-amount",
+      "path": "embed_only",
+      "round": 1,
+      "embedding_ms": 30.530599877238274,
+      "search_ms": 0.0,
+      "total_ms": 30.530599877238274,
+      "ollama": {
+        "total_duration": 26268100,
+        "load_duration": 8600000,
+        "prompt_eval_count": 10
+      },
+      "backend_total_ms": 26.2681,
+      "backend_load_ms": 8.6,
+      "wall_minus_backend_ms": 4.262499877238273
+    },
+    {
+      "id": "fa-set-amount",
+      "path": "full_retrieval",
+      "round": 1,
+      "embedding_ms": 30.948400031775236,
+      "search_ms": 28.590400237590075,
+      "total_ms": 59.53880026936531,
+      "ollama": {
+        "total_duration": 27697300,
+        "load_duration": 10047200,
+        "prompt_eval_count": 10
+      },
+      "backend_total_ms": 27.6973,
+      "backend_load_ms": 10.0472,
+      "wall_minus_backend_ms": 3.2511000317752377
+    },
+    {
+      "id": "fa-revert-state",
+      "path": "full_retrieval",
+      "round": 2,
+      "embedding_ms": 42.85550024360418,
+      "search_ms": 43.734800070524216,
+      "total_ms": 86.5903003141284,
+      "ollama": {
+        "total_duration": 37684500,
+        "load_duration": 8997900,
+        "prompt_eval_count": 17
+      },
+      "backend_total_ms": 37.6845,
+      "backend_load_ms": 8.9979,
+      "wall_minus_backend_ms": 5.171000243604183
+    },
+    {
+      "id": "en-unknown-status",
+      "path": "embed_only",
+      "round": 2,
+      "embedding_ms": 38.80580002442002,
+      "search_ms": 0.0,
+      "total_ms": 38.80580002442002,
+      "ollama": {
+        "total_duration": 35577500,
+        "load_duration": 13754400,
+        "prompt_eval_count": 8
+      },
+      "backend_total_ms": 35.5775,
+      "backend_load_ms": 13.7544,
+      "wall_minus_backend_ms": 3.2283000244200224
+    },
+    {
+      "id": "en-set-amount",
+      "path": "full_retrieval",
+      "round": 1,
+      "embedding_ms": 35.80150008201599,
+      "search_ms": 34.63710006326437,
+      "total_ms": 70.43860014528036,
+      "ollama": {
+        "total_duration": 32433400,
+        "load_duration": 9190400,
+        "prompt_eval_count": 10
+      },
+      "backend_total_ms": 32.4334,
+      "backend_load_ms": 9.1904,
+      "wall_minus_backend_ms": 3.3681000820159923
+    },
+    {
+      "id": "fa-revert-state",
+      "path": "embed_only",
+      "round": 1,
+      "embedding_ms": 71.51030004024506,
+      "search_ms": 0.0,
+      "total_ms": 71.51030004024506,
+      "ollama": {
+        "total_duration": 43327300,
+        "load_duration": 10929200,
+        "prompt_eval_count": 17
+      },
+      "backend_total_ms": 43.3273,
+      "backend_load_ms": 10.9292,
+      "wall_minus_backend_ms": 28.183000040245055
+    },
+    {
+      "id": "en-pending-pool",
+      "path": "full_retrieval",
+      "round": 2,
+      "embedding_ms": 35.9991998411715,
+      "search_ms": 14.375700149685144,
+      "total_ms": 50.37489999085665,
+      "ollama": {
+        "total_duration": 31450600,
+        "load_duration": 11911800,
+        "prompt_eval_count": 14
+      },
+      "backend_total_ms": 31.4506,
+      "backend_load_ms": 11.9118,
+      "wall_minus_backend_ms": 4.548599841171502
+    },
+    {
+      "id": "en-unknown-status",
+      "path": "embed_only",
+      "round": 1,
+      "embedding_ms": 44.18949969112873,
+      "search_ms": 0.0,
+      "total_ms": 44.18949969112873,
+      "ollama": {
+        "total_duration": 30327300,
+        "load_duration": 11521100,
+        "prompt_eval_count": 8
+      },
+      "backend_total_ms": 30.3273,
+      "backend_load_ms": 11.5211,
+      "wall_minus_backend_ms": 13.86219969112873
+    },
+    {
+      "id": "fa-revert-state",
+      "path": "embed_only",
+      "round": 2,
+      "embedding_ms": 45.985700096935034,
+      "search_ms": 0.0,
+      "total_ms": 45.985700096935034,
+      "ollama": {
+        "total_duration": 39715300,
+        "load_duration": 12172400,
+        "prompt_eval_count": 17
+      },
+      "backend_total_ms": 39.7153,
+      "backend_load_ms": 12.1724,
+      "wall_minus_backend_ms": 6.270400096935035
+    },
+    {
+      "id": "en-set-amount",
+      "path": "embed_only",
+      "round": 2,
+      "embedding_ms": 34.28270015865564,
+      "search_ms": 0.0,
+      "total_ms": 34.28270015865564,
+      "ollama": {
+        "total_duration": 30358200,
+        "load_duration": 7511000,
+        "prompt_eval_count": 10
+      },
+      "backend_total_ms": 30.3582,
+      "backend_load_ms": 7.511,
+      "wall_minus_backend_ms": 3.9245001586556434
+    },
+    {
+      "id": "en-unknown-status",
+      "path": "full_retrieval",
+      "round": 2,
+      "embedding_ms": 54.340800270438194,
+      "search_ms": 35.060799680650234,
+      "total_ms": 89.40159995108843,
+      "ollama": {
+        "total_duration": 39315300,
+        "load_duration": 15489000,
+        "prompt_eval_count": 8
+      },
+      "backend_total_ms": 39.3153,
+      "backend_load_ms": 15.489,
+      "wall_minus_backend_ms": 15.025500270438194
+    },
+    {
+      "id": "en-pending-receipt",
+      "path": "full_retrieval",
+      "round": 1,
+      "embedding_ms": 36.98519989848137,
+      "search_ms": 28.950000181794167,
+      "total_ms": 65.93520008027554,
+      "ollama": {
+        "total_duration": 33698900,
+        "load_duration": 13850600,
+        "prompt_eval_count": 15
+      },
+      "backend_total_ms": 33.6989,
+      "backend_load_ms": 13.8506,
+      "wall_minus_backend_ms": 3.286299898481367
+    },
+    {
+      "id": "fa-set-amount",
+      "path": "embed_only",
+      "round": 2,
+      "embedding_ms": 41.00879980251193,
+      "search_ms": 0.0,
+      "total_ms": 41.00879980251193,
+      "ollama": {
+        "total_duration": 27273100,
+        "load_duration": 6757200,
+        "prompt_eval_count": 10
+      },
+      "backend_total_ms": 27.2731,
+      "backend_load_ms": 6.7572,
+      "wall_minus_backend_ms": 13.735699802511931
+    }
+  ]
+}

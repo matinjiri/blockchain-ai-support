@@ -1,0 +1,41 @@
+{
+  "collection": "m3-d57890f9a895c12dbcc34ae1",
+  "count": 86,
+  "index_sha256": "7349e2821592021b6990a0b8f632bd6a4eaba49ece4878060747ab4ebb8fd0dd",
+  "source_cache_sha256": {
+    "eip-140-8d8259af8d26b91a.txt": "8d8259af8d26b91ae9aca1e5156f30b3d3f09a6f215c758ee23f883a1203cc87",
+    "eip-1559-4460ad966a22d850.txt": "4460ad966a22d8501e12d75165c2c784c61748d8128229f115ebac1bfccac59f",
+    "eip-658-dc2ae297aa9f4968.txt": "dc2ae297aa9f49680d76e2589b173a7af6caf9c422dce1d198d6381c4561fe3f",
+    "erc-20-50d0bdc535ed8987.txt": "50d0bdc535ed8987ac5c124cb5f9c39606806c97e909aae66ef4b747dd9c93dd",
+    "erc-6093-e8da1b0a5571d074.txt": "e8da1b0a5571d074d96823fb656890ebe58a889d83169438852f38f6046226fa",
+    "ethereum-blocks-9fa6a2aa14e83efb.txt": "9fa6a2aa14e83efb448634f0b398d8797033c4bd00da18b1a9256d694cc5d208",
+    "ethereum-explorers-538917eac5bd163f.txt": "538917eac5bd163fc70995a13194833d0e032f80d0618678b842fb054f5e0a61",
+    "ethereum-gas-33e670c4354e51c5.txt": "33e670c4354e51c5d9261d79c3f17c4e6d5c74bc991d514c40dcc2322926aea0",
+    "ethereum-intro-9b1c05fb1817ee74.txt": "9b1c05fb1817ee74419f70fc186e7f38c8e4810fae5bebed7ecac73074e28a8b",
+    "ethereum-pos-842d47499d41ca5f.txt": "842d47499d41ca5f174824cbbe1bf00821dfd40f43322000036c10c5f3a209a5",
+    "ethereum-rpc-849abb0a4240a2f8.txt": "849abb0a4240a2f8ee9c249ceecfd120a908b08aaa0f5f7fc63055e704fc6cbd",
+    "ethereum-transactions-6f94f8a58aab567f.txt": "6f94f8a58aab567f2466786a26a8ec53ce8a7f745d20d7861b46cd3757f24be1",
+    "openzeppelin-erc20-9f906af4cba6e7e0.txt": "9f906af4cba6e7e091dc12d45e6687e1239cf82d17678198424250fd64ab96bd",
+    "openzeppelin-safe-erc20-ac1fd9fa99b194a8.txt": "ac1fd9fa99b194a8db8dfa9ae8e3ff44feaa8f16668241fd2b66ae8b47d7c082",
+    "solidity-abi-bda1c34bf57f3c63.txt": "bda1c34bf57f3c63e426486e688bf24feda1c8fe439209df1cb4dec8c884eb79",
+    "solidity-errors-b959d662b413025b.txt": "b959d662b413025b610fb0837825714c86b1cc8e682f07e398c264b96625e809"
+  },
+  "baseline_evidence_sha256": {
+    "docs/m3-evidence/bge-m3-benchmark.json": "9353fb6c61bae95940f914a76c861ecbaa946cf4d74e3b30105ae18255f546cd",
+    "docs/m3-evidence/index-build.json": "5893b7364a176537330f5c54255610b239dbc8251da85e8e43f713bd9f8be71d",
+    "docs/m3-evidence/retrieval-results.json": "a4cf2a8845f5f3f384433baf4e5bff6e44d4dc2c566f6ebb11bdc3a99a357af7"
+  },
+  "unchanged_after_review": true,
+  "protected_chain": {
+    "unchanged": true,
+    "block_hashes": 203,
+    "mined_hashes": 202,
+    "height": 202,
+    "pending_hashes": 20
+  },
+  "protected_evidence_files": 250,
+  "model_digests": {
+    "qwen2.5:3b": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+    "bge-m3:567m-fp16": "7907646426070047a77226ac3e684fbbe8410524f7b4a74d02837e43f2146bab"
+  }
+}

@@ -81,3 +81,5 @@ See the [remediation report](M2_REMEDIATION_REPORT.md), [final audit](M2_FINAL_A
 ## M3 RAG knowledge base
 
 **M3.1–M3.3 complete and awaiting review.** The standalone local BGE-M3 and ChromaDB index covers 54 sections from 16 official documents. The frozen bilingual evaluation measured 86.4% Recall@5 and 0.927 MRR@10, with 40.4 ms median and 74.3 ms p95 retrieval latency on 44 answerable queries. The [architecture, runbook, and results](M3_RAG.md) include model resource measurements, per-query evidence, incorrect retrievals, and limitations. M3.4 and agent integration remain pending review.
+
+**M3.4 readiness review: no-go.** The standalone sufficiency gate recorded 0/56 false acceptances and 17/40 false rejections on a new bilingual set. The 29 retrieval-required requests had a 6.75 s p95, including three intermittent Ollama embedding delays. The original M3 evidence and index remain intact. See the [safety review and acceptance criteria](M3_READINESS.md).

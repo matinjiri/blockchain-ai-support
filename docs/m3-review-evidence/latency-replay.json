@@ -1,0 +1,1601 @@
+{
+  "baseline_sha256_lf": "7ec7dc01048a80a15ee980c11163907202c4c41afdc8531cfcb2d8595a22ab44",
+  "started_utc": "2026-12-06T07:38:40.069292+00:00",
+  "environment": {
+    "os": "Windows-11-10.0.26200-SP0",
+    "architecture": "AMD64",
+    "python": "3.13.2",
+    "chromadb": "1.5.9",
+    "psutil": "7.2.2",
+    "logical_cpus": 28,
+    "physical_cpus": 20,
+    "ram_total_bytes": 25463480320,
+    "ram_available_bytes": 12856434688,
+    "gpu": [
+      {
+        "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+        "used_mib": 279,
+        "total_mib": 8151,
+        "driver": "610.74"
+      }
+    ],
+    "ollama": "0.40.13",
+    "model": {
+      "name": "bge-m3:567m-fp16",
+      "digest": "7907646426070047a77226ac3e684fbbe8410524f7b4a74d02837e43f2146bab",
+      "size": 1157672605,
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "bert",
+        "families": [
+          "bert"
+        ],
+        "parameter_size": "566.70M",
+        "quantization_level": "F16",
+        "context_length": 8192,
+        "embedding_length": 1024,
+        "runner": "ggml"
+      }
+    }
+  },
+  "resident_before_first": [],
+  "resident_after": [
+    {
+      "name": "bge-m3:567m-fp16",
+      "digest": "7907646426070047a77226ac3e684fbbe8410524f7b4a74d02837e43f2146bab",
+      "size": 689187061,
+      "size_vram": 689187061,
+      "context_length": 4096
+    }
+  ],
+  "threshold_ms": 1000,
+  "baseline_outliers": [
+    {
+      "id": "en-parent-hash",
+      "embedding_ms": 4098.55159977451,
+      "search_ms": 4.987500142306089,
+      "total_ms": 4103.539099916816,
+      "ollama": {
+        "total_duration": 4080255400,
+        "load_duration": 2742200,
+        "prompt_eval_count": 18
+      },
+      "backend_total_ms": 4080.2554,
+      "backend_load_ms": 2.7422,
+      "wall_minus_backend_ms": 18.29619977450966
+    },
+    {
+      "id": "en-weather",
+      "embedding_ms": 5921.322999987751,
+      "search_ms": 4.71799960359931,
+      "total_ms": 5926.040999591351,
+      "ollama": {
+        "total_duration": 5920066500,
+        "load_duration": 2841100,
+        "prompt_eval_count": 12
+      },
+      "backend_total_ms": 5920.0665,
+      "backend_load_ms": 2.8411,
+      "wall_minus_backend_ms": 1.25649998775134
+    },
+    {
+      "id": "fa-weather",
+      "embedding_ms": 2841.6165998205543,
+      "search_ms": 5.248600151389837,
+      "total_ms": 2846.865199971944,
+      "ollama": {
+        "total_duration": 2827794000,
+        "load_duration": 2482500,
+        "prompt_eval_count": 9
+      },
+      "backend_total_ms": 2827.794,
+      "backend_load_ms": 2.4825,
+      "wall_minus_backend_ms": 13.822599820554387
+    },
+    {
+      "id": "en-bitcoin",
+      "embedding_ms": 2946.2609998881817,
+      "search_ms": 4.8157996498048306,
+      "total_ms": 2951.0767995379865,
+      "ollama": {
+        "total_duration": 2933341400,
+        "load_duration": 2321100,
+        "prompt_eval_count": 13
+      },
+      "backend_total_ms": 2933.3414,
+      "backend_load_ms": 2.3211,
+      "wall_minus_backend_ms": 12.919599888181892
+    }
+  ],
+  "first_request": {
+    "id": "en-parent-hash",
+    "embedding_ms": 2268.509400077164,
+    "search_ms": 7.143499795347452,
+    "total_ms": 2275.6528998725116,
+    "ollama": {
+      "total_duration": 2252231800,
+      "load_duration": 2174988400,
+      "prompt_eval_count": 18
+    },
+    "backend_total_ms": 2252.2318,
+    "backend_load_ms": 2174.9884,
+    "wall_minus_backend_ms": 16.277600077164152
+  },
+  "warm_summary": {
+    "original_outlier": {
+      "count": 32,
+      "embedding_ms": {
+        "p50": 43.303499929606915,
+        "p95": 70.25266995187849,
+        "max": 73.76480009406805
+      },
+      "retrieval_ms": {
+        "p50": 66.7037998791784,
+        "p95": 90.17833999823779,
+        "max": 107.589699793607
+      },
+      "backend_ms_median": 30.9394,
+      "backend_load_ms_median": 9.59095,
+      "at_least_1s": 0
+    },
+    "control": {
+      "count": 32,
+      "embedding_ms": {
+        "p50": 45.10950017720461,
+        "p95": 68.77876014914364,
+        "max": 86.99729992076755
+      },
+      "retrieval_ms": {
+        "p50": 71.74649997614324,
+        "p95": 101.13991496618837,
+        "max": 110.05750019103289
+      },
+      "backend_ms_median": 39.36965,
+      "backend_load_ms_median": 9.43375,
+      "at_least_1s": 0
+    }
+  },
+  "per_case": {
+    "en-parent-hash": {
+      "count": 8,
+      "embedding_ms": {
+        "p50": 47.61705012060702,
+        "p95": 72.5168750854209,
+        "max": 73.76480009406805
+      },
+      "retrieval_ms": {
+        "p50": 74.2105501703918,
+        "p95": 87.94225989840925,
+        "max": 88.1572999060154
+      },
+      "backend_ms_median": 36.17,
+      "backend_load_ms_median": 9.581700000000001,
+      "at_least_1s": 0
+    },
+    "en-weather": {
+      "count": 8,
+      "embedding_ms": {
+        "p50": 33.179800026118755,
+        "p95": 54.08400995656848,
+        "max": 54.207699839025736
+      },
+      "retrieval_ms": {
+        "p50": 58.77505009993911,
+        "p95": 97.32559986878186,
+        "max": 107.589699793607
+      },
+      "backend_ms_median": 29.77,
+      "backend_load_ms_median": 9.80275,
+      "at_least_1s": 0
+    },
+    "fa-weather": {
+      "count": 8,
+      "embedding_ms": {
+        "p50": 45.90170015580952,
+        "p95": 67.98150986433029,
+        "max": 70.31789980828762
+      },
+      "retrieval_ms": {
+        "p50": 65.61620021238923,
+        "p95": 88.11068010982126,
+        "max": 92.64850011095405
+      },
+      "backend_ms_median": 29.8622,
+      "backend_load_ms_median": 9.0885,
+      "at_least_1s": 0
+    },
+    "en-bitcoin": {
+      "count": 8,
+      "embedding_ms": {
+        "p50": 45.759999891743064,
+        "p95": 61.48431987967342,
+        "max": 63.43059986829758
+      },
+      "retrieval_ms": {
+        "p50": 69.98845003545284,
+        "p95": 80.24009990040213,
+        "max": 81.24529989436269
+      },
+      "backend_ms_median": 33.43665,
+      "backend_load_ms_median": 9.35975,
+      "at_least_1s": 0
+    },
+    "en-receipt-zero": {
+      "count": 8,
+      "embedding_ms": {
+        "p50": 46.0031998809427,
+        "p95": 60.557450144551694,
+        "max": 63.31230001524091
+      },
+      "retrieval_ms": {
+        "p50": 69.04249987564981,
+        "p95": 94.35611984226853,
+        "max": 97.5476996973157
+      },
+      "backend_ms_median": 40.11585,
+      "backend_load_ms_median": 9.9971,
+      "at_least_1s": 0
+    },
+    "fa-receipt-zero": {
+      "count": 8,
+      "embedding_ms": {
+        "p50": 44.20540016144514,
+        "p95": 59.2383349314332,
+        "max": 60.66840002313256
+      },
+      "retrieval_ms": {
+        "p50": 71.00440002977848,
+        "p95": 81.39263996854424,
+        "max": 82.97589980065823
+      },
+      "backend_ms_median": 35.492549999999994,
+      "backend_load_ms_median": 6.693300000000001,
+      "at_least_1s": 0
+    },
+    "en-no-receipt": {
+      "count": 8,
+      "embedding_ms": {
+        "p50": 44.5466001983732,
+        "p95": 77.04413991887122,
+        "max": 86.99729992076755
+      },
+      "retrieval_ms": {
+        "p50": 74.64060001075268,
+        "p95": 97.092425217852,
+        "max": 105.53040029481053
+      },
+      "backend_ms_median": 39.8387,
+      "backend_load_ms_median": 9.77285,
+      "at_least_1s": 0
+    },
+    "fa-no-receipt": {
+      "count": 8,
+      "embedding_ms": {
+        "p50": 44.455650029703975,
+        "p95": 71.0793201578781,
+        "max": 75.10530017316341
+      },
+      "retrieval_ms": {
+        "p50": 73.05440003983676,
+        "p95": 99.21163015533239,
+        "max": 110.05750019103289
+      },
+      "backend_ms_median": 38.736599999999996,
+      "backend_load_ms_median": 9.8538,
+      "at_least_1s": 0
+    }
+  },
+  "warm_resources": {
+    "seconds": 4.605921400245279,
+    "python_cpu_seconds": 1.578125,
+    "ollama_listener_pid": 30140,
+    "nominal_sample_interval_seconds": 0.25,
+    "python_peak_rss_bytes": 108482560,
+    "ollama_tree_peak_rss_bytes": 1251315712,
+    "host_min_available_bytes": 11640041472,
+    "gpu_device_peak_used_mib": 1086,
+    "samples": [
+      {
+        "elapsed_seconds": 6.690016016364098e-05,
+        "python_rss_bytes": 104968192,
+        "ollama_tree_rss_bytes": 1221472256,
+        "host_available_bytes": 11695693824,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1086,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 0.323329099919647,
+        "python_rss_bytes": 105697280,
+        "ollama_tree_rss_bytes": 1233256448,
+        "host_available_bytes": 11662606336,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1086,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 0.6491112001240253,
+        "python_rss_bytes": 106246144,
+        "ollama_tree_rss_bytes": 1250529280,
+        "host_available_bytes": 11640041472,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1086,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 0.9769704998470843,
+        "python_rss_bytes": 106336256,
+        "ollama_tree_rss_bytes": 1250635776,
+        "host_available_bytes": 11657973760,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1086,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 1.302808300126344,
+        "python_rss_bytes": 106631168,
+        "ollama_tree_rss_bytes": 1250672640,
+        "host_available_bytes": 11656769536,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1086,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 1.6352210999466479,
+        "python_rss_bytes": 107085824,
+        "ollama_tree_rss_bytes": 1250988032,
+        "host_available_bytes": 11652894720,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1086,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 1.9497178001329303,
+        "python_rss_bytes": 107098112,
+        "ollama_tree_rss_bytes": 1250988032,
+        "host_available_bytes": 11653074944,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1086,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 2.276863900013268,
+        "python_rss_bytes": 107098112,
+        "ollama_tree_rss_bytes": 1250988032,
+        "host_available_bytes": 11655426048,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1086,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 2.6004189997911453,
+        "python_rss_bytes": 107323392,
+        "ollama_tree_rss_bytes": 1250992128,
+        "host_available_bytes": 11641552896,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1086,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 2.9247320001013577,
+        "python_rss_bytes": 107745280,
+        "ollama_tree_rss_bytes": 1251016704,
+        "host_available_bytes": 11646693376,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1086,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 3.2511240001767874,
+        "python_rss_bytes": 107814912,
+        "ollama_tree_rss_bytes": 1251041280,
+        "host_available_bytes": 11650535424,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1086,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 3.5801670998334885,
+        "python_rss_bytes": 107880448,
+        "ollama_tree_rss_bytes": 1251041280,
+        "host_available_bytes": 11648663552,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1086,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 3.9025063002482057,
+        "python_rss_bytes": 108150784,
+        "ollama_tree_rss_bytes": 1251287040,
+        "host_available_bytes": 11649392640,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1086,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 4.22574990009889,
+        "python_rss_bytes": 108482560,
+        "ollama_tree_rss_bytes": 1251315712,
+        "host_available_bytes": 11652440064,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1086,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 4.5420539998449385,
+        "python_rss_bytes": 108457984,
+        "ollama_tree_rss_bytes": 1251315712,
+        "host_available_bytes": 11650277376,
+        "gpu": [
+          {
+            "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+            "used_mib": 1086,
+            "total_mib": 8151,
+            "driver": "610.74"
+          }
+        ]
+      }
+    ]
+  },
+  "warm_trials": [
+    {
+      "id": "en-weather",
+      "cohort": "original_outlier",
+      "round": 1,
+      "timestamp_utc": "2026-12-06T07:38:42.489751+00:00",
+      "embedding_ms": 54.207699839025736,
+      "search_ms": 24.056000169366598,
+      "total_ms": 78.26370000839233,
+      "ollama": {
+        "total_duration": 50033400,
+        "load_duration": 10657200,
+        "prompt_eval_count": 12
+      },
+      "backend_total_ms": 50.0334,
+      "backend_load_ms": 10.6572,
+      "wall_minus_backend_ms": 4.1742998390257355
+    },
+    {
+      "id": "en-no-receipt",
+      "cohort": "control",
+      "round": 1,
+      "timestamp_utc": "2026-12-06T07:38:42.571328+00:00",
+      "embedding_ms": 58.55969991534948,
+      "search_ms": 22.862200159579515,
+      "total_ms": 81.421900074929,
+      "ollama": {
+        "total_duration": 34584900,
+        "load_duration": 9529100,
+        "prompt_eval_count": 32
+      },
+      "backend_total_ms": 34.5849,
+      "backend_load_ms": 9.5291,
+      "wall_minus_backend_ms": 23.974799915349486
+    },
+    {
+      "id": "en-receipt-zero",
+      "cohort": "control",
+      "round": 1,
+      "timestamp_utc": "2026-12-06T07:38:42.669072+00:00",
+      "embedding_ms": 63.31230001524091,
+      "search_ms": 34.235399682074785,
+      "total_ms": 97.5476996973157,
+      "ollama": {
+        "total_duration": 41780600,
+        "load_duration": 15196100,
+        "prompt_eval_count": 29
+      },
+      "backend_total_ms": 41.7806,
+      "backend_load_ms": 15.1961,
+      "wall_minus_backend_ms": 21.531700015240908
+    },
+    {
+      "id": "en-bitcoin",
+      "cohort": "original_outlier",
+      "round": 1,
+      "timestamp_utc": "2026-12-06T07:38:42.741121+00:00",
+      "embedding_ms": 55.79089978709817,
+      "search_ms": 16.09650021418929,
+      "total_ms": 71.88740000128746,
+      "ollama": {
+        "total_duration": 38841000,
+        "load_duration": 7950800,
+        "prompt_eval_count": 13
+      },
+      "backend_total_ms": 38.841,
+      "backend_load_ms": 7.9508,
+      "wall_minus_backend_ms": 16.94989978709817
+    },
+    {
+      "id": "fa-weather",
+      "cohort": "original_outlier",
+      "round": 1,
+      "timestamp_utc": "2026-12-06T07:38:42.800607+00:00",
+      "embedding_ms": 41.99960036203265,
+      "search_ms": 17.385900020599365,
+      "total_ms": 59.38550038263202,
+      "ollama": {
+        "total_duration": 37319900,
+        "load_duration": 11851300,
+        "prompt_eval_count": 9
+      },
+      "backend_total_ms": 37.3199,
+      "backend_load_ms": 11.8513,
+      "wall_minus_backend_ms": 4.679700362032655
+    },
+    {
+      "id": "fa-no-receipt",
+      "cohort": "control",
+      "round": 1,
+      "timestamp_utc": "2026-12-06T07:38:42.910777+00:00",
+      "embedding_ms": 75.10530017316341,
+      "search_ms": 34.95220001786947,
+      "total_ms": 110.05750019103289,
+      "ollama": {
+        "total_duration": 45517700,
+        "load_duration": 10069800,
+        "prompt_eval_count": 31
+      },
+      "backend_total_ms": 45.5177,
+      "backend_load_ms": 10.0698,
+      "wall_minus_backend_ms": 29.587600173163416
+    },
+    {
+      "id": "fa-receipt-zero",
+      "cohort": "control",
+      "round": 1,
+      "timestamp_utc": "2026-12-06T07:38:42.989364+00:00",
+      "embedding_ms": 60.66840002313256,
+      "search_ms": 17.783900257200003,
+      "total_ms": 78.45230028033257,
+      "ollama": {
+        "total_duration": 31298900,
+        "load_duration": 6306100,
+        "prompt_eval_count": 21
+      },
+      "backend_total_ms": 31.2989,
+      "backend_load_ms": 6.3061,
+      "wall_minus_backend_ms": 29.369500023132563
+    },
+    {
+      "id": "en-parent-hash",
+      "cohort": "original_outlier",
+      "round": 1,
+      "timestamp_utc": "2026-12-06T07:38:43.077043+00:00",
+      "embedding_ms": 73.76480009406805,
+      "search_ms": 13.778099790215492,
+      "total_ms": 87.54289988428354,
+      "ollama": {
+        "total_duration": 27148700,
+        "load_duration": 13175500,
+        "prompt_eval_count": 18
+      },
+      "backend_total_ms": 27.1487,
+      "backend_load_ms": 13.1755,
+      "wall_minus_backend_ms": 46.616100094068045
+    },
+    {
+      "id": "en-bitcoin",
+      "cohort": "original_outlier",
+      "round": 2,
+      "timestamp_utc": "2026-12-06T07:38:43.145259+00:00",
+      "embedding_ms": 34.97090004384518,
+      "search_ms": 33.11860002577305,
+      "total_ms": 68.08950006961823,
+      "ollama": {
+        "total_duration": 21526500,
+        "load_duration": 7960700,
+        "prompt_eval_count": 13
+      },
+      "backend_total_ms": 21.5265,
+      "backend_load_ms": 7.9607,
+      "wall_minus_backend_ms": 13.444400043845178
+    },
+    {
+      "id": "en-no-receipt",
+      "cohort": "control",
+      "round": 2,
+      "timestamp_utc": "2026-12-06T07:38:43.250880+00:00",
+      "embedding_ms": 86.99729992076755,
+      "search_ms": 18.533100374042988,
+      "total_ms": 105.53040029481053,
+      "ollama": {
+        "total_duration": 82042100,
+        "load_duration": 10556100,
+        "prompt_eval_count": 32
+      },
+      "backend_total_ms": 82.0421,
+      "backend_load_ms": 10.5561,
+      "wall_minus_backend_ms": 4.955199920767541
+    },
+    {
+      "id": "fa-receipt-zero",
+      "cohort": "control",
+      "round": 2,
+      "timestamp_utc": "2026-12-06T07:38:43.297175+00:00",
+      "embedding_ms": 27.0495000295341,
+      "search_ms": 19.06870026141405,
+      "total_ms": 46.11820029094815,
+      "ollama": {
+        "total_duration": 24579400,
+        "load_duration": 5803100,
+        "prompt_eval_count": 21
+      },
+      "backend_total_ms": 24.5794,
+      "backend_load_ms": 5.8031,
+      "wall_minus_backend_ms": 2.470100029534102
+    },
+    {
+      "id": "en-parent-hash",
+      "cohort": "original_outlier",
+      "round": 2,
+      "timestamp_utc": "2026-12-06T07:38:43.364434+00:00",
+      "embedding_ms": 52.11160006001592,
+      "search_ms": 14.603700023144484,
+      "total_ms": 66.7153000831604,
+      "ollama": {
+        "total_duration": 24989600,
+        "load_duration": 9048500,
+        "prompt_eval_count": 18
+      },
+      "backend_total_ms": 24.9896,
+      "backend_load_ms": 9.0485,
+      "wall_minus_backend_ms": 27.122000060015917
+    },
+    {
+      "id": "en-receipt-zero",
+      "cohort": "control",
+      "round": 2,
+      "timestamp_utc": "2026-12-06T07:38:43.437921+00:00",
+      "embedding_ms": 50.254699774086475,
+      "search_ms": 23.095800075680017,
+      "total_ms": 73.35049984976649,
+      "ollama": {
+        "total_duration": 25302900,
+        "load_duration": 10229900,
+        "prompt_eval_count": 29
+      },
+      "backend_total_ms": 25.3029,
+      "backend_load_ms": 10.2299,
+      "wall_minus_backend_ms": 24.951799774086474
+    },
+    {
+      "id": "fa-weather",
+      "cohort": "original_outlier",
+      "round": 2,
+      "timestamp_utc": "2026-12-06T07:38:43.492844+00:00",
+      "embedding_ms": 31.012999825179577,
+      "search_ms": 23.806000128388405,
+      "total_ms": 54.81899995356798,
+      "ollama": {
+        "total_duration": 26817100,
+        "load_duration": 8577200,
+        "prompt_eval_count": 9
+      },
+      "backend_total_ms": 26.8171,
+      "backend_load_ms": 8.5772,
+      "wall_minus_backend_ms": 4.195899825179577
+    },
+    {
+      "id": "en-weather",
+      "cohort": "original_outlier",
+      "round": 2,
+      "timestamp_utc": "2026-12-06T07:38:43.553687+00:00",
+      "embedding_ms": 31.543999910354614,
+      "search_ms": 29.19510006904602,
+      "total_ms": 60.739099979400635,
+      "ollama": {
+        "total_duration": 28974700,
+        "load_duration": 8756500,
+        "prompt_eval_count": 12
+      },
+      "backend_total_ms": 28.9747,
+      "backend_load_ms": 8.7565,
+      "wall_minus_backend_ms": 2.5692999103546157
+    },
+    {
+      "id": "fa-no-receipt",
+      "cohort": "control",
+      "round": 2,
+      "timestamp_utc": "2026-12-06T07:38:43.600900+00:00",
+      "embedding_ms": 30.65209975466132,
+      "search_ms": 16.396500170230865,
+      "total_ms": 47.04859992489219,
+      "ollama": {
+        "total_duration": 27225900,
+        "load_duration": 4294500,
+        "prompt_eval_count": 31
+      },
+      "backend_total_ms": 27.2259,
+      "backend_load_ms": 4.2945,
+      "wall_minus_backend_ms": 3.4261997546613223
+    },
+    {
+      "id": "en-no-receipt",
+      "cohort": "control",
+      "round": 3,
+      "timestamp_utc": "2026-12-06T07:38:43.677080+00:00",
+      "embedding_ms": 44.791700318455696,
+      "search_ms": 31.22599981725216,
+      "total_ms": 76.01770013570786,
+      "ollama": {
+        "total_duration": 42147500,
+        "load_duration": 17718700,
+        "prompt_eval_count": 32
+      },
+      "backend_total_ms": 42.1475,
+      "backend_load_ms": 17.7187,
+      "wall_minus_backend_ms": 2.6442003184556953
+    },
+    {
+      "id": "en-parent-hash",
+      "cohort": "original_outlier",
+      "round": 3,
+      "timestamp_utc": "2026-12-06T07:38:43.721255+00:00",
+      "embedding_ms": 27.60769985616207,
+      "search_ms": 16.423000022768974,
+      "total_ms": 44.030699878931046,
+      "ollama": {
+        "total_duration": 23385200,
+        "load_duration": 7837100,
+        "prompt_eval_count": 18
+      },
+      "backend_total_ms": 23.3852,
+      "backend_load_ms": 7.8371,
+      "wall_minus_backend_ms": 4.22249985616207
+    },
+    {
+      "id": "fa-receipt-zero",
+      "cohort": "control",
+      "round": 3,
+      "timestamp_utc": "2026-12-06T07:38:43.786226+00:00",
+      "embedding_ms": 46.052700374275446,
+      "search_ms": 18.752799835056067,
+      "total_ms": 64.80550020933151,
+      "ollama": {
+        "total_duration": 23719600,
+        "load_duration": 6624200,
+        "prompt_eval_count": 21
+      },
+      "backend_total_ms": 23.7196,
+      "backend_load_ms": 6.6242,
+      "wall_minus_backend_ms": 22.333100374275446
+    },
+    {
+      "id": "en-receipt-zero",
+      "cohort": "control",
+      "round": 3,
+      "timestamp_utc": "2026-12-06T07:38:43.849099+00:00",
+      "embedding_ms": 43.52579964324832,
+      "search_ms": 19.19740019366145,
+      "total_ms": 62.72319983690977,
+      "ollama": {
+        "total_duration": 40463400,
+        "load_duration": 9764300,
+        "prompt_eval_count": 29
+      },
+      "backend_total_ms": 40.4634,
+      "backend_load_ms": 9.7643,
+      "wall_minus_backend_ms": 3.0623996432483196
+    },
+    {
+      "id": "en-weather",
+      "cohort": "original_outlier",
+      "round": 3,
+      "timestamp_utc": "2026-12-06T07:38:43.904736+00:00",
+      "embedding_ms": 36.72529989853501,
+      "search_ms": 18.76610005274415,
+      "total_ms": 55.49139995127916,
+      "ollama": {
+        "total_duration": 32108400,
+        "load_duration": 10023400,
+        "prompt_eval_count": 12
+      },
+      "backend_total_ms": 32.1084,
+      "backend_load_ms": 10.0234,
+      "wall_minus_backend_ms": 4.61689989853501
+    },
+    {
+      "id": "fa-weather",
+      "cohort": "original_outlier",
+      "round": 3,
+      "timestamp_utc": "2026-12-06T07:38:43.980986+00:00",
+      "embedding_ms": 50.48880027607083,
+      "search_ms": 25.599699933081865,
+      "total_ms": 76.0885002091527,
+      "ollama": {
+        "total_duration": 27537100,
+        "load_duration": 7491000,
+        "prompt_eval_count": 9
+      },
+      "backend_total_ms": 27.5371,
+      "backend_load_ms": 7.491,
+      "wall_minus_backend_ms": 22.951700276070834
+    },
+    {
+      "id": "en-bitcoin",
+      "cohort": "original_outlier",
+      "round": 3,
+      "timestamp_utc": "2026-12-06T07:38:44.032961+00:00",
+      "embedding_ms": 43.48449967801571,
+      "search_ms": 8.346700109541416,
+      "total_ms": 51.831199787557125,
+      "ollama": {
+        "total_duration": 25536400,
+        "load_duration": 8165400,
+        "prompt_eval_count": 13
+      },
+      "backend_total_ms": 25.5364,
+      "backend_load_ms": 8.1654,
+      "wall_minus_backend_ms": 17.94809967801571
+    },
+    {
+      "id": "fa-no-receipt",
+      "cohort": "control",
+      "round": 3,
+      "timestamp_utc": "2026-12-06T07:38:44.112190+00:00",
+      "embedding_ms": 63.60250012949109,
+      "search_ms": 15.466799959540367,
+      "total_ms": 79.06930008903146,
+      "ollama": {
+        "total_duration": 43426100,
+        "load_duration": 10624500,
+        "prompt_eval_count": 31
+      },
+      "backend_total_ms": 43.4261,
+      "backend_load_ms": 10.6245,
+      "wall_minus_backend_ms": 20.176400129491093
+    },
+    {
+      "id": "en-parent-hash",
+      "cohort": "original_outlier",
+      "round": 4,
+      "timestamp_utc": "2026-12-06T07:38:44.198135+00:00",
+      "embedding_ms": 70.19930006936193,
+      "search_ms": 15.588799957185984,
+      "total_ms": 85.78810002654791,
+      "ollama": {
+        "total_duration": 38426000,
+        "load_duration": 7239300,
+        "prompt_eval_count": 18
+      },
+      "backend_total_ms": 38.426,
+      "backend_load_ms": 7.2393,
+      "wall_minus_backend_ms": 31.773300069361923
+    },
+    {
+      "id": "en-no-receipt",
+      "cohort": "control",
+      "round": 4,
+      "timestamp_utc": "2026-12-06T07:38:44.257661+00:00",
+      "embedding_ms": 41.49550013244152,
+      "search_ms": 17.884499859064817,
+      "total_ms": 59.37999999150634,
+      "ollama": {
+        "total_duration": 38578000,
+        "load_duration": 8859400,
+        "prompt_eval_count": 32
+      },
+      "backend_total_ms": 38.578,
+      "backend_load_ms": 8.8594,
+      "wall_minus_backend_ms": 2.9175001324415177
+    },
+    {
+      "id": "fa-weather",
+      "cohort": "original_outlier",
+      "round": 4,
+      "timestamp_utc": "2026-12-06T07:38:44.337520+00:00",
+      "embedding_ms": 63.64249996840954,
+      "search_ms": 16.040800139307976,
+      "total_ms": 79.68330010771751,
+      "ollama": {
+        "total_duration": 38368600,
+        "load_duration": 9599800,
+        "prompt_eval_count": 9
+      },
+      "backend_total_ms": 38.3686,
+      "backend_load_ms": 9.5998,
+      "wall_minus_backend_ms": 25.273899968409538
+    },
+    {
+      "id": "en-weather",
+      "cohort": "original_outlier",
+      "round": 4,
+      "timestamp_utc": "2026-12-06T07:38:44.445261+00:00",
+      "embedding_ms": 53.854300174862146,
+      "search_ms": 53.73539961874485,
+      "total_ms": 107.589699793607,
+      "ollama": {
+        "total_duration": 31140800,
+        "load_duration": 8494500,
+        "prompt_eval_count": 12
+      },
+      "backend_total_ms": 31.1408,
+      "backend_load_ms": 8.4945,
+      "wall_minus_backend_ms": 22.713500174862148
+    },
+    {
+      "id": "en-bitcoin",
+      "cohort": "original_outlier",
+      "round": 4,
+      "timestamp_utc": "2026-12-06T07:38:44.523791+00:00",
+      "embedding_ms": 63.43059986829758,
+      "search_ms": 14.942700043320656,
+      "total_ms": 78.37329991161823,
+      "ollama": {
+        "total_duration": 39135400,
+        "load_duration": 10554100,
+        "prompt_eval_count": 13
+      },
+      "backend_total_ms": 39.1354,
+      "backend_load_ms": 10.5541,
+      "wall_minus_backend_ms": 24.29519986829758
+    },
+    {
+      "id": "fa-no-receipt",
+      "cohort": "control",
+      "round": 4,
+      "timestamp_utc": "2026-12-06T07:38:44.602800+00:00",
+      "embedding_ms": 60.26030005887151,
+      "search_ms": 18.592699896544218,
+      "total_ms": 78.85299995541573,
+      "ollama": {
+        "total_duration": 35380800,
+        "load_duration": 9231000,
+        "prompt_eval_count": 31
+      },
+      "backend_total_ms": 35.3808,
+      "backend_load_ms": 9.231,
+      "wall_minus_backend_ms": 24.879500058871507
+    },
+    {
+      "id": "en-receipt-zero",
+      "cohort": "control",
+      "round": 4,
+      "timestamp_utc": "2026-12-06T07:38:44.650169+00:00",
+      "embedding_ms": 33.740699756890535,
+      "search_ms": 13.48419999703765,
+      "total_ms": 47.224899753928185,
+      "ollama": {
+        "total_duration": 29958600,
+        "load_duration": 7769200,
+        "prompt_eval_count": 29
+      },
+      "backend_total_ms": 29.9586,
+      "backend_load_ms": 7.7692,
+      "wall_minus_backend_ms": 3.782099756890535
+    },
+    {
+      "id": "fa-receipt-zero",
+      "cohort": "control",
+      "round": 4,
+      "timestamp_utc": "2026-12-06T07:38:44.724692+00:00",
+      "embedding_ms": 42.358099948614836,
+      "search_ms": 32.025300431996584,
+      "total_ms": 74.38340038061142,
+      "ollama": {
+        "total_duration": 39163400,
+        "load_duration": 8774400,
+        "prompt_eval_count": 21
+      },
+      "backend_total_ms": 39.1634,
+      "backend_load_ms": 8.7744,
+      "wall_minus_backend_ms": 3.194699948614833
+    },
+    {
+      "id": "en-weather",
+      "cohort": "original_outlier",
+      "round": 5,
+      "timestamp_utc": "2026-12-06T07:38:44.773317+00:00",
+      "embedding_ms": 33.14629988744855,
+      "search_ms": 15.306200366467237,
+      "total_ms": 48.45250025391579,
+      "ollama": {
+        "total_duration": 29798900,
+        "load_duration": 9582100,
+        "prompt_eval_count": 12
+      },
+      "backend_total_ms": 29.7989,
+      "backend_load_ms": 9.5821,
+      "wall_minus_backend_ms": 3.3473998874485495
+    },
+    {
+      "id": "fa-receipt-zero",
+      "cohort": "control",
+      "round": 5,
+      "timestamp_utc": "2026-12-06T07:38:44.833102+00:00",
+      "embedding_ms": 38.96050015464425,
+      "search_ms": 20.729599986225367,
+      "total_ms": 59.69010014086962,
+      "ollama": {
+        "total_duration": 35474900,
+        "load_duration": 6762400,
+        "prompt_eval_count": 21
+      },
+      "backend_total_ms": 35.4749,
+      "backend_load_ms": 6.7624,
+      "wall_minus_backend_ms": 3.4856001546442528
+    },
+    {
+      "id": "en-parent-hash",
+      "cohort": "original_outlier",
+      "round": 5,
+      "timestamp_utc": "2026-12-06T07:38:44.914994+00:00",
+      "embedding_ms": 43.12250018119812,
+      "search_ms": 38.583300076425076,
+      "total_ms": 81.7058002576232,
+      "ollama": {
+        "total_duration": 41693800,
+        "load_duration": 10114900,
+        "prompt_eval_count": 18
+      },
+      "backend_total_ms": 41.6938,
+      "backend_load_ms": 10.1149,
+      "wall_minus_backend_ms": 1.428700181198117
+    },
+    {
+      "id": "en-receipt-zero",
+      "cohort": "control",
+      "round": 5,
+      "timestamp_utc": "2026-12-06T07:38:44.979438+00:00",
+      "embedding_ms": 46.39889998361468,
+      "search_ms": 17.91989989578724,
+      "total_ms": 64.31879987940192,
+      "ollama": {
+        "total_duration": 42469600,
+        "load_duration": 19421400,
+        "prompt_eval_count": 29
+      },
+      "backend_total_ms": 42.4696,
+      "backend_load_ms": 19.4214,
+      "wall_minus_backend_ms": 3.9292999836146834
+    },
+    {
+      "id": "en-no-receipt",
+      "cohort": "control",
+      "round": 5,
+      "timestamp_utc": "2026-12-06T07:38:45.057281+00:00",
+      "embedding_ms": 39.842600002884865,
+      "search_ms": 37.86090016365051,
+      "total_ms": 77.70350016653538,
+      "ollama": {
+        "total_duration": 37254200,
+        "load_duration": 9029800,
+        "prompt_eval_count": 32
+      },
+      "backend_total_ms": 37.2542,
+      "backend_load_ms": 9.0298,
+      "wall_minus_backend_ms": 2.5884000028848675
+    },
+    {
+      "id": "fa-no-receipt",
+      "cohort": "control",
+      "round": 5,
+      "timestamp_utc": "2026-12-06T07:38:45.128428+00:00",
+      "embedding_ms": 45.42730003595352,
+      "search_ms": 25.570800062268972,
+      "total_ms": 70.9981000982225,
+      "ollama": {
+        "total_duration": 41254400,
+        "load_duration": 12585500,
+        "prompt_eval_count": 31
+      },
+      "backend_total_ms": 41.2544,
+      "backend_load_ms": 12.5855,
+      "wall_minus_backend_ms": 4.172900035953525
+    },
+    {
+      "id": "fa-weather",
+      "cohort": "original_outlier",
+      "round": 5,
+      "timestamp_utc": "2026-12-06T07:38:45.178440+00:00",
+      "embedding_ms": 36.2593000754714,
+      "search_ms": 13.651200104504824,
+      "total_ms": 49.910500179976225,
+      "ollama": {
+        "total_duration": 31669500,
+        "load_duration": 7005600,
+        "prompt_eval_count": 9
+      },
+      "backend_total_ms": 31.6695,
+      "backend_load_ms": 7.0056,
+      "wall_minus_backend_ms": 4.589800075471402
+    },
+    {
+      "id": "en-bitcoin",
+      "cohort": "original_outlier",
+      "round": 5,
+      "timestamp_utc": "2026-12-06T07:38:45.245225+00:00",
+      "embedding_ms": 36.057999823242426,
+      "search_ms": 30.634299851953983,
+      "total_ms": 66.69229967519641,
+      "ollama": {
+        "total_duration": 31752100,
+        "load_duration": 11961500,
+        "prompt_eval_count": 13
+      },
+      "backend_total_ms": 31.7521,
+      "backend_load_ms": 11.9615,
+      "wall_minus_backend_ms": 4.305899823242427
+    },
+    {
+      "id": "fa-no-receipt",
+      "cohort": "control",
+      "round": 6,
+      "timestamp_utc": "2026-12-06T07:38:45.294781+00:00",
+      "embedding_ms": 40.37140030413866,
+      "search_ms": 9.066099766641855,
+      "total_ms": 49.437500070780516,
+      "ollama": {
+        "total_duration": 35710000,
+        "load_duration": 9637800,
+        "prompt_eval_count": 31
+      },
+      "backend_total_ms": 35.71,
+      "backend_load_ms": 9.6378,
+      "wall_minus_backend_ms": 4.66140030413866
+    },
+    {
+      "id": "en-bitcoin",
+      "cohort": "original_outlier",
+      "round": 6,
+      "timestamp_utc": "2026-12-06T07:38:45.350276+00:00",
+      "embedding_ms": 43.69139997288585,
+      "search_ms": 11.674900073558092,
+      "total_ms": 55.36630004644394,
+      "ollama": {
+        "total_duration": 19138900,
+        "load_duration": 5356300,
+        "prompt_eval_count": 13
+      },
+      "backend_total_ms": 19.1389,
+      "backend_load_ms": 5.3563,
+      "wall_minus_backend_ms": 24.552499972885848
+    },
+    {
+      "id": "en-receipt-zero",
+      "cohort": "control",
+      "round": 6,
+      "timestamp_utc": "2026-12-06T07:38:45.438857+00:00",
+      "embedding_ms": 55.4413003847003,
+      "search_ms": 32.98759972676635,
+      "total_ms": 88.42890011146665,
+      "ollama": {
+        "total_duration": 39768300,
+        "load_duration": 9145400,
+        "prompt_eval_count": 29
+      },
+      "backend_total_ms": 39.7683,
+      "backend_load_ms": 9.1454,
+      "wall_minus_backend_ms": 15.673000384700295
+    },
+    {
+      "id": "en-parent-hash",
+      "cohort": "original_outlier",
+      "round": 6,
+      "timestamp_utc": "2026-12-06T07:38:45.527125+00:00",
+      "embedding_ms": 64.10489976406097,
+      "search_ms": 24.052400141954422,
+      "total_ms": 88.1572999060154,
+      "ollama": {
+        "total_duration": 44181000,
+        "load_duration": 12139200,
+        "prompt_eval_count": 18
+      },
+      "backend_total_ms": 44.181,
+      "backend_load_ms": 12.1392,
+      "wall_minus_backend_ms": 19.923899764060977
+    },
+    {
+      "id": "fa-weather",
+      "cohort": "original_outlier",
+      "round": 6,
+      "timestamp_utc": "2026-12-06T07:38:45.583492+00:00",
+      "embedding_ms": 30.169600155204535,
+      "search_ms": 26.0644000954926,
+      "total_ms": 56.234000250697136,
+      "ollama": {
+        "total_duration": 27379300,
+        "load_duration": 4760700,
+        "prompt_eval_count": 9
+      },
+      "backend_total_ms": 27.3793,
+      "backend_load_ms": 4.7607,
+      "wall_minus_backend_ms": 2.790300155204534
+    },
+    {
+      "id": "fa-receipt-zero",
+      "cohort": "control",
+      "round": 6,
+      "timestamp_utc": "2026-12-06T07:38:45.654023+00:00",
+      "embedding_ms": 56.582499761134386,
+      "search_ms": 13.818200211971998,
+      "total_ms": 70.40069997310638,
+      "ollama": {
+        "total_duration": 42597100,
+        "load_duration": 10905000,
+        "prompt_eval_count": 21
+      },
+      "backend_total_ms": 42.5971,
+      "backend_load_ms": 10.905,
+      "wall_minus_backend_ms": 13.985399761134389
+    },
+    {
+      "id": "en-no-receipt",
+      "cohort": "control",
+      "round": 6,
+      "timestamp_utc": "2026-12-06T07:38:45.711074+00:00",
+      "embedding_ms": 44.3015000782907,
+      "search_ms": 12.61430000886321,
+      "total_ms": 56.91580008715391,
+      "ollama": {
+        "total_duration": 41099400,
+        "load_duration": 10016600,
+        "prompt_eval_count": 32
+      },
+      "backend_total_ms": 41.0994,
+      "backend_load_ms": 10.0166,
+      "wall_minus_backend_ms": 3.202100078290698
+    },
+    {
+      "id": "en-weather",
+      "cohort": "original_outlier",
+      "round": 6,
+      "timestamp_utc": "2026-12-06T07:38:45.771286+00:00",
+      "embedding_ms": 32.200600020587444,
+      "search_ms": 27.884600218385458,
+      "total_ms": 60.0852002389729,
+      "ollama": {
+        "total_duration": 28701100,
+        "load_duration": 9074300,
+        "prompt_eval_count": 12
+      },
+      "backend_total_ms": 28.7011,
+      "backend_load_ms": 9.0743,
+      "wall_minus_backend_ms": 3.499500020587444
+    },
+    {
+      "id": "en-bitcoin",
+      "cohort": "original_outlier",
+      "round": 7,
+      "timestamp_utc": "2026-12-06T07:38:45.852686+00:00",
+      "embedding_ms": 47.82859981060028,
+      "search_ms": 33.41670008376241,
+      "total_ms": 81.24529989436269,
+      "ollama": {
+        "total_duration": 35121200,
+        "load_duration": 10723600,
+        "prompt_eval_count": 13
+      },
+      "backend_total_ms": 35.1212,
+      "backend_load_ms": 10.7236,
+      "wall_minus_backend_ms": 12.707399810600279
+    },
+    {
+      "id": "en-receipt-zero",
+      "cohort": "control",
+      "round": 7,
+      "timestamp_utc": "2026-12-06T07:38:45.924329+00:00",
+      "embedding_ms": 42.09619993343949,
+      "search_ms": 29.420499689877033,
+      "total_ms": 71.51669962331653,
+      "ollama": {
+        "total_duration": 39575900,
+        "load_duration": 10425100,
+        "prompt_eval_count": 29
+      },
+      "backend_total_ms": 39.5759,
+      "backend_load_ms": 10.4251,
+      "wall_minus_backend_ms": 2.520299933439496
+    },
+    {
+      "id": "fa-weather",
+      "cohort": "original_outlier",
+      "round": 7,
+      "timestamp_utc": "2026-12-06T07:38:45.996314+00:00",
+      "embedding_ms": 49.80379994958639,
+      "search_ms": 22.043100092560053,
+      "total_ms": 71.84690004214644,
+      "ollama": {
+        "total_duration": 28986400,
+        "load_duration": 11021800,
+        "prompt_eval_count": 9
+      },
+      "backend_total_ms": 28.9864,
+      "backend_load_ms": 11.0218,
+      "wall_minus_backend_ms": 20.81739994958639
+    },
+    {
+      "id": "fa-receipt-zero",
+      "cohort": "control",
+      "round": 7,
+      "timestamp_utc": "2026-12-06T07:38:46.079387+00:00",
+      "embedding_ms": 46.32849991321564,
+      "search_ms": 36.64739988744259,
+      "total_ms": 82.97589980065823,
+      "ollama": {
+        "total_duration": 42144600,
+        "load_duration": 9281200,
+        "prompt_eval_count": 21
+      },
+      "backend_total_ms": 42.1446,
+      "backend_load_ms": 9.2812,
+      "wall_minus_backend_ms": 4.18389991321564
+    },
+    {
+      "id": "en-parent-hash",
+      "cohort": "original_outlier",
+      "round": 7,
+      "timestamp_utc": "2026-12-06T07:38:46.144696+00:00",
+      "embedding_ms": 40.196800138801336,
+      "search_ms": 25.01400001347065,
+      "total_ms": 65.21080015227199,
+      "ollama": {
+        "total_duration": 36188900,
+        "load_duration": 5553400,
+        "prompt_eval_count": 18
+      },
+      "backend_total_ms": 36.1889,
+      "backend_load_ms": 5.5534,
+      "wall_minus_backend_ms": 4.0079001388013396
+    },
+    {
+      "id": "en-no-receipt",
+      "cohort": "control",
+      "round": 7,
+      "timestamp_utc": "2026-12-06T07:38:46.196945+00:00",
+      "embedding_ms": 36.470900289714336,
+      "search_ms": 15.64389979466796,
+      "total_ms": 52.114800084382296,
+      "ollama": {
+        "total_duration": 32265100,
+        "load_duration": 8236500,
+        "prompt_eval_count": 32
+      },
+      "backend_total_ms": 32.2651,
+      "backend_load_ms": 8.2365,
+      "wall_minus_backend_ms": 4.20580028971434
+    },
+    {
+      "id": "fa-no-receipt",
+      "cohort": "control",
+      "round": 7,
+      "timestamp_utc": "2026-12-06T07:38:46.271314+00:00",
+      "embedding_ms": 43.48400002345443,
+      "search_ms": 30.739900190383196,
+      "total_ms": 74.22390021383762,
+      "ollama": {
+        "total_duration": 39900000,
+        "load_duration": 13857200,
+        "prompt_eval_count": 31
+      },
+      "backend_total_ms": 39.9,
+      "backend_load_ms": 13.8572,
+      "wall_minus_backend_ms": 3.584000023454429
+    },
+    {
+      "id": "en-weather",
+      "cohort": "original_outlier",
+      "round": 7,
+      "timestamp_utc": "2026-12-06T07:38:46.328916+00:00",
+      "embedding_ms": 33.21330016478896,
+      "search_ms": 24.251599796116352,
+      "total_ms": 57.46489996090531,
+      "ollama": {
+        "total_duration": 29741100,
+        "load_duration": 10141000,
+        "prompt_eval_count": 12
+      },
+      "backend_total_ms": 29.7411,
+      "backend_load_ms": 10.141,
+      "wall_minus_backend_ms": 3.472200164788962
+    },
+    {
+      "id": "en-receipt-zero",
+      "cohort": "control",
+      "round": 8,
+      "timestamp_utc": "2026-12-06T07:38:46.395616+00:00",
+      "embedding_ms": 45.60749977827072,
+      "search_ms": 20.960800349712372,
+      "total_ms": 66.5683001279831,
+      "ollama": {
+        "total_duration": 41576100,
+        "load_duration": 8266900,
+        "prompt_eval_count": 29
+      },
+      "backend_total_ms": 41.5761,
+      "backend_load_ms": 8.2669,
+      "wall_minus_backend_ms": 4.031399778270725
+    },
+    {
+      "id": "en-bitcoin",
+      "cohort": "original_outlier",
+      "round": 8,
+      "timestamp_utc": "2026-12-06T07:38:46.468002+00:00",
+      "embedding_ms": 57.86979990079999,
+      "search_ms": 14.391600154340267,
+      "total_ms": 72.26140005514026,
+      "ollama": {
+        "total_duration": 35323500,
+        "load_duration": 13987800,
+        "prompt_eval_count": 13
+      },
+      "backend_total_ms": 35.3235,
+      "backend_load_ms": 13.9878,
+      "wall_minus_backend_ms": 22.546299900799987
+    },
+    {
+      "id": "en-parent-hash",
+      "cohort": "original_outlier",
+      "round": 8,
+      "timestamp_utc": "2026-12-06T07:38:46.526177+00:00",
+      "embedding_ms": 40.399099700152874,
+      "search_ms": 17.632999923080206,
+      "total_ms": 58.03209962323308,
+      "ollama": {
+        "total_duration": 36151100,
+        "load_duration": 10427100,
+        "prompt_eval_count": 18
+      },
+      "backend_total_ms": 36.1511,
+      "backend_load_ms": 10.4271,
+      "wall_minus_backend_ms": 4.247999700152874
+    },
+    {
+      "id": "fa-receipt-zero",
+      "cohort": "control",
+      "round": 8,
+      "timestamp_utc": "2026-12-06T07:38:46.597921+00:00",
+      "embedding_ms": 39.159500040113926,
+      "search_ms": 32.44860004633665,
+      "total_ms": 71.60810008645058,
+      "ollama": {
+        "total_duration": 35510200,
+        "load_duration": 6432700,
+        "prompt_eval_count": 21
+      },
+      "backend_total_ms": 35.5102,
+      "backend_load_ms": 6.4327,
+      "wall_minus_backend_ms": 3.6493000401139284
+    },
+    {
+      "id": "fa-weather",
+      "cohort": "original_outlier",
+      "round": 8,
+      "timestamp_utc": "2026-12-06T07:38:46.690742+00:00",
+      "embedding_ms": 70.31789980828762,
+      "search_ms": 22.330600302666426,
+      "total_ms": 92.64850011095405,
+      "ollama": {
+        "total_duration": 30738000,
+        "load_duration": 10582500,
+        "prompt_eval_count": 9
+      },
+      "backend_total_ms": 30.738,
+      "backend_load_ms": 10.5825,
+      "wall_minus_backend_ms": 39.57989980828762
+    },
+    {
+      "id": "en-weather",
+      "cohort": "original_outlier",
+      "round": 8,
+      "timestamp_utc": "2026-12-06T07:38:46.742310+00:00",
+      "embedding_ms": 32.066499814391136,
+      "search_ms": 19.39340028911829,
+      "total_ms": 51.459900103509426,
+      "ollama": {
+        "total_duration": 29452900,
+        "load_duration": 10244100,
+        "prompt_eval_count": 12
+      },
+      "backend_total_ms": 29.4529,
+      "backend_load_ms": 10.2441,
+      "wall_minus_backend_ms": 2.6135998143911365
+    },
+    {
+      "id": "fa-no-receipt",
+      "cohort": "control",
+      "round": 8,
+      "timestamp_utc": "2026-12-06T07:38:46.814329+00:00",
+      "embedding_ms": 42.494299821555614,
+      "search_ms": 29.39060004428029,
+      "total_ms": 71.8848998658359,
+      "ollama": {
+        "total_duration": 37573200,
+        "load_duration": 9338400,
+        "prompt_eval_count": 31
+      },
+      "backend_total_ms": 37.5732,
+      "backend_load_ms": 9.3384,
+      "wall_minus_backend_ms": 4.9210998215556145
+    },
+    {
+      "id": "en-no-receipt",
+      "cohort": "control",
+      "round": 8,
+      "timestamp_utc": "2026-12-06T07:38:46.887751+00:00",
+      "embedding_ms": 46.15340009331703,
+      "search_ms": 27.11009979248047,
+      "total_ms": 73.2634998857975,
+      "ollama": {
+        "total_duration": 41827200,
+        "load_duration": 12426500,
+        "prompt_eval_count": 32
+      },
+      "backend_total_ms": 41.8272,
+      "backend_load_ms": 12.4265,
+      "wall_minus_backend_ms": 4.326200093317034
+    }
+  ]
+}
