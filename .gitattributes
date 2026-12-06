@@ -1,3 +1,5 @@
 # Frozen datasets and recorded evidence must survive checkout byte-for-byte.
 output/** -text
 package-lock.json -text
+m43/questions.json -text
+docs/m43-evidence/expected-evidence.json -text
