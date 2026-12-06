@@ -83,7 +83,8 @@ def verify():
 
     with patch("m5.api.store", isolated), patch("m5.api.agent", Mock()), patch("m5.services.Langfuse", IsolatedLangfuse):
         with TestClient(app) as browser:
-            assert browser.post("/api/admin/login", json={"password": config["M5_ADMIN_PASSWORD"]}).status_code == 200
+            credentials = {"username": config["M5_ADMIN_USERNAME"], "password": config["M5_ADMIN_PASSWORD"]}
+            assert browser.post("/api/admin/login", json=credentials).status_code == 200
             body = {"factual": 0, "complete": 5, "clarity": 4, "grounding": 3,
                     "critical": True, "comments": "Simulated critical error for annotation plumbing."}
             response = browser.put(f"/api/admin/evaluation/{id_}/review", json=body)

@@ -83,7 +83,8 @@ class TurnInput(BaseModel):
 
 
 class Login(BaseModel):
-    password: Annotated[str, Field(max_length=180)]
+    username: Annotated[str, Field(min_length=1, max_length=80)]
+    password: Annotated[str, Field(min_length=1, max_length=180)]
 
 
 Score = Annotated[int, Field(ge=0, le=5, strict=True)]
@@ -140,8 +141,10 @@ def send(conversation: UUID, body: TurnInput, owner_id=Depends(owner)):
 
 @app.post("/api/admin/login")
 def login(body: Login, response: Response):
-    if not hmac.compare_digest(body.password.encode(), ENV["M5_ADMIN_PASSWORD"].encode()):
-        raise HTTPException(401, "Incorrect local password")
+    username_ok = hmac.compare_digest(body.username.encode(), ENV["M5_ADMIN_USERNAME"].encode())
+    password_ok = hmac.compare_digest(body.password.encode(), ENV["M5_ADMIN_PASSWORD"].encode())
+    if not (username_ok and password_ok):
+        raise HTTPException(401, "Incorrect local username or password")
     expiry = str(int(time()) + 8 * 3600)
     response.set_cookie("m5_admin", f"{expiry}.{digest(expiry)}", httponly=True, samesite="strict", max_age=8 * 3600)
     return {"authenticated": True}

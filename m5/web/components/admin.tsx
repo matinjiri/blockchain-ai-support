@@ -147,6 +147,7 @@ function LanguageToggle({ onClick }: { onClick: () => void }) {
 function AdminPanel({ area, initialTrace, toggle }: { area: string; initialTrace?: string; toggle: () => void }) {
   const t = useTranslation();
   const [auth, setAuth] = useState<"loading" | "yes" | "no">("loading");
+  const [username, setUsername] = useState("");
   const [password, setPassword] = useState("");
   const [error, setError] = useState("");
   const [busy, setBusy] = useState(false);
@@ -161,18 +162,28 @@ function AdminPanel({ area, initialTrace, toggle }: { area: string; initialTrace
   useEffect(() => setSide(false), [area]);
   async function login() {
     setError(""); setBusy(true);
-    try { await api("/api/admin/login", "POST", { password }); setAuth("yes"); setPassword(""); }
-    catch (e) { setError(e instanceof Error ? e.message : t("Sign-in failed.", "ورود ناموفق بود.")); }
+    try { await api("/api/admin/login", "POST", { username: username.trim(), password }); setAuth("yes"); setPassword(""); }
+    catch (e) {
+      setError(e instanceof ApiError && e.status === 401
+        ? t("Incorrect username or password.", "نام کاربری یا گذرواژه نادرست است.")
+        : t("Sign-in failed.", "ورود ناموفق بود."));
+    }
     finally { setBusy(false); }
   }
   if (auth !== "yes") return <div className="login-shell"><div className="login-controls"><LanguageToggle onClick={toggle} /><ThemeToggle label={t("Toggle color theme", "تغییر رنگ پوسته")} /></div><div className="login-card panel">
-    <Brand small /><h1>{t("Admin sign-in", "ورود به پنل مدیریت")}</h1><p>{t("Enter the local administrator password to access this workspace.", "برای دسترسی به این پنل، گذرواژهٔ مدیر محلی را وارد کنید.")}</p>
+    <Brand small /><h1>{t("Admin sign-in", "ورود به پنل مدیریت")}</h1><p>{t("Enter your local administrator credentials.", "نام کاربری و گذرواژهٔ مدیر محلی را وارد کنید.")}</p>
     {auth === "loading" ? <Loading /> :
       <form onSubmit={event => { event.preventDefault(); void login(); }}>
-        <label htmlFor="admin-password">{t("Local password", "گذرواژهٔ محلی")}</label>
-        <input id="admin-password" type="password" autoComplete="current-password" value={password} onChange={event => setPassword(event.target.value)} />
+        <label>{t("Username", "نام کاربری")}
+          <input name="username" type="text" dir="auto" autoComplete="username" maxLength={80} required
+            value={username} onChange={event => setUsername(event.target.value)} />
+        </label>
+        <label>{t("Password", "گذرواژه")}
+          <input name="password" type="password" autoComplete="current-password" maxLength={180} required
+            value={password} onChange={event => setPassword(event.target.value)} />
+        </label>
         {error && <ErrorNotice message={error} />}
-        <button className="button primary" disabled={!password || busy}>{busy ? t("Signing in…", "در حال ورود…") : t("Sign in", "ورود")}</button>
+        <button className="button primary" disabled={!username.trim() || !password || busy}>{busy ? t("Signing in…", "در حال ورود…") : t("Sign in", "ورود")}</button>
       </form>}
     <Link href="/"><ArrowLeft size={16} className="directional-icon" /> {t("Back to support chat", "بازگشت به گفت‌وگوی پشتیبانی")}</Link>
   </div></div>;

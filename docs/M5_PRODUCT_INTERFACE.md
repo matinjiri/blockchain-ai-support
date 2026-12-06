@@ -32,7 +32,7 @@ npm.cmd run build
 npm.cmd run start
 ```
 
-Sign in at `/admin` with `M5_ADMIN_PASSWORD` from the generated `.m5/.env` file. Keep that file with the local PostgreSQL volume across restarts. The same-origin web proxy serves `/api` from FastAPI. PostgreSQL listens on `127.0.0.1:15435` in its own Compose project and volume. The existing CLI remains available from the project root.
+Sign in at `/admin` with `M5_ADMIN_USERNAME` and `M5_ADMIN_PASSWORD` from the generated `.m5/.env` file. Fresh setups use the username `admin` and a generated password. Keep the settings file with the local PostgreSQL volume across restarts. The same-origin web proxy serves `/api` from FastAPI. PostgreSQL listens on `127.0.0.1:15435` in its own Compose project and volume. The existing CLI remains available from the project root.
 
 ```powershell
 & ./.tools/m3-venv/Scripts/python.exe -B -X utf8 -m m34_integration --experimental-rag --json 'Show information for block 5 on the local Hardhat chain.'
@@ -41,6 +41,8 @@ Sign in at `/admin` with `M5_ADMIN_PASSWORD` from the generated `.m5/.env` file.
 ## Customer and admin workflows
 
 Customer chat supports English, Persian, RTL, and light and dark modes. PostgreSQL retains the question, actual answer, typed evidence, citations, response status, latency, and trace ID. The browser cookie selects the customer's conversation history. Each message reaches the agent independently. Include the relevant block, transaction, or account context in each question.
+
+Both panels serve the Vazirmatn variable font locally from the pinned frontend package. [Vazirmatn upstream](https://github.com/rastikerdar/vazirmatn/tree/v33.003)
 
 The chat labels verified local-chain observations separately from public Ethereum or Binance documentation. The Evidence Gate supplies documentation citations when the underlying agent returns supported passages. The agent has no access to private Binance accounts, ticket status, or exchange-internal transfer records. The API processes one request at a time and persists explicit busy, timeout, clarification, and error states. The product deadline is 60 seconds. The existing retrieval deadline applies inside the agent, and a late answer cannot replace a product timeout.
 

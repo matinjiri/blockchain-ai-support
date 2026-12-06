@@ -1,6 +1,6 @@
 from threading import Event
 from unittest import TestCase
-from unittest.mock import Mock
+from unittest.mock import Mock, patch
 
 from fastapi.testclient import TestClient
 from pydantic import ValidationError
@@ -16,6 +16,18 @@ class ProductTests(TestCase):
         self.assertEqual(client.get("/api/admin/evaluation").status_code, 401)
         self.assertEqual(client.get("/api/admin/health").status_code, 401)
         self.assertEqual(client.post("/api/conversations", json={}, headers={"Origin": "https://example.test"}).status_code, 403)
+
+    def test_admin_login_requires_both_configured_credentials(self):
+        env = {"M5_ADMIN_USERNAME": "test-operator", "M5_ADMIN_PASSWORD": "test-secret", "M5_SESSION_KEY": "test-key"}
+        with patch.dict("m5.api.ENV", env):
+            client = TestClient(app)
+            login = "/api/admin/login"
+            credentials = {"username": env["M5_ADMIN_USERNAME"], "password": env["M5_ADMIN_PASSWORD"]}
+            self.assertEqual(client.post(login, json={"password": credentials["password"]}).status_code, 422)
+            self.assertEqual(client.post(login, json={**credentials, "username": "wrong"}).status_code, 401)
+            self.assertEqual(client.post(login, json={**credentials, "password": "wrong"}).status_code, 401)
+            self.assertEqual(client.post(login, json=credentials).status_code, 200)
+            self.assertEqual(client.get("/api/admin/session").status_code, 200)
 
     def test_review_requires_explicit_scores_and_critical_comment(self):
         scores = dict(factual=0, complete=5, clarity=3, grounding=2, critical=False)
