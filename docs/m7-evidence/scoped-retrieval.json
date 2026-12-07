@@ -1,0 +1,42 @@
+{
+  "search_ethereum_docs": [
+    {
+      "source_url": "https://eips.ethereum.org/EIPS/eip-140",
+      "scope": "ethereum",
+      "section_id": "eip-140/revert",
+      "section_title": "REVERT opcode, rollback and error data"
+    },
+    {
+      "source_url": "https://ethereum.org/developers/docs/apis/json-rpc/",
+      "scope": "ethereum",
+      "section_id": "ethereum-rpc/nonce",
+      "section_title": "eth_getTransactionCount"
+    },
+    {
+      "source_url": "https://ethereum.org/developers/docs/apis/json-rpc/",
+      "scope": "ethereum",
+      "section_id": "ethereum-rpc/receipt",
+      "section_title": "eth_getTransactionReceipt, status and effective gas price"
+    }
+  ],
+  "search_binance_docs": [
+    {
+      "source_url": "https://www.binance.com/en/support/faq/detail/115003764971",
+      "scope": "binance",
+      "section_id": "binance/deposit-network",
+      "section_title": "Match the sending and receiving networks"
+    },
+    {
+      "source_url": "https://www.binance.com/en/support/faq/detail/115003764971",
+      "scope": "binance",
+      "section_id": "binance/deposit-address",
+      "section_title": "Find the asset-specific crypto deposit address"
+    },
+    {
+      "source_url": "https://www.binance.com/en/support/faq/detail/115003798632",
+      "scope": "binance",
+      "section_id": "binance/deposit-address-outside",
+      "section_title": "Incorrect deposit to an address Binance does not own"
+    }
+  ]
+}

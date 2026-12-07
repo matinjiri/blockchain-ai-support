@@ -1,0 +1,89 @@
+{
+  "started_utc": "2026-12-06T23:59:57.315485+00:00",
+  "protected_equal": true,
+  "fresh": {
+    "raw": {
+      "turns": 20,
+      "median_ms": 3311.07,
+      "p95_ms": 3872.4,
+      "runtime_errors": 0
+    },
+    "m62": {
+      "turns": 20,
+      "median_ms": 1011.29,
+      "p95_ms": 2252.04,
+      "runtime_errors": 0,
+      "expected_chain_facts": [
+        6,
+        6
+      ],
+      "pinned_scope": [
+        3,
+        6
+      ]
+    },
+    "m7": {
+      "turns": 20,
+      "median_ms": 2143.18,
+      "p95_ms": 8742.72,
+      "runtime_errors": 0,
+      "expected_chain_facts": [
+        3,
+        6
+      ],
+      "pinned_scope": [
+        0,
+        6
+      ]
+    }
+  },
+  "manual_m7_turns": 14,
+  "langfuse": {
+    "roots_expected": 34,
+    "roots_visible": 34,
+    "observation_fields": {
+      "m7.request": {
+        "rows": 34,
+        "input": 34,
+        "output": 34,
+        "usage": 0
+      },
+      "m7.model": {
+        "rows": 50,
+        "input": 50,
+        "output": 50,
+        "usage": 50
+      },
+      "m7.validation": {
+        "rows": 3,
+        "input": 3,
+        "output": 0,
+        "usage": 0
+      },
+      "m7.blockchain": {
+        "rows": 4,
+        "input": 4,
+        "output": 4,
+        "usage": 0
+      },
+      "m7.documents": {
+        "rows": 2,
+        "input": 2,
+        "output": 2,
+        "usage": 0
+      },
+      "m7.embeddings": {
+        "rows": 2,
+        "input": 0,
+        "output": 0,
+        "usage": 2
+      },
+      "m7.retrieval": {
+        "rows": 2,
+        "input": 0,
+        "output": 0,
+        "usage": 0
+      }
+    }
+  }
+}

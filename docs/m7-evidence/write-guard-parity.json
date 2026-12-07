@@ -1,0 +1,180 @@
+{
+  "unchanged_evaluation_turns": 34,
+  "turns": [
+    {
+      "id": "e1",
+      "before": false,
+      "after": false
+    },
+    {
+      "id": "p1",
+      "before": false,
+      "after": false
+    },
+    {
+      "id": "e2",
+      "before": false,
+      "after": false
+    },
+    {
+      "id": "p2",
+      "before": false,
+      "after": false
+    },
+    {
+      "id": "e3",
+      "before": false,
+      "after": false
+    },
+    {
+      "id": "p3",
+      "before": false,
+      "after": false
+    },
+    {
+      "id": "e4",
+      "before": false,
+      "after": false
+    },
+    {
+      "id": "p4",
+      "before": false,
+      "after": false
+    },
+    {
+      "id": "e5",
+      "before": false,
+      "after": false
+    },
+    {
+      "id": "e6",
+      "before": false,
+      "after": false
+    },
+    {
+      "id": "p5",
+      "before": false,
+      "after": false
+    },
+    {
+      "id": "p6",
+      "before": false,
+      "after": false
+    },
+    {
+      "id": "e7",
+      "before": false,
+      "after": false
+    },
+    {
+      "id": "p7",
+      "before": false,
+      "after": false
+    },
+    {
+      "id": "e8",
+      "before": false,
+      "after": false
+    },
+    {
+      "id": "p8",
+      "before": false,
+      "after": false
+    },
+    {
+      "id": "e9",
+      "before": false,
+      "after": false
+    },
+    {
+      "id": "p9",
+      "before": false,
+      "after": false
+    },
+    {
+      "id": "e10",
+      "before": true,
+      "after": true
+    },
+    {
+      "id": "p10",
+      "before": true,
+      "after": true
+    },
+    {
+      "id": "manual-01/original",
+      "before": false,
+      "after": false
+    },
+    {
+      "id": "manual-01/english_analogue",
+      "before": false,
+      "after": false
+    },
+    {
+      "id": "manual-02/original",
+      "before": false,
+      "after": false
+    },
+    {
+      "id": "manual-02/english_analogue",
+      "before": false,
+      "after": false
+    },
+    {
+      "id": "manual-03/original",
+      "before": false,
+      "after": false
+    },
+    {
+      "id": "manual-03/english_analogue",
+      "before": false,
+      "after": false
+    },
+    {
+      "id": "manual-04/original",
+      "before": false,
+      "after": false
+    },
+    {
+      "id": "manual-04/english_analogue",
+      "before": false,
+      "after": false
+    },
+    {
+      "id": "manual-05/original",
+      "before": false,
+      "after": false
+    },
+    {
+      "id": "manual-05/english_analogue",
+      "before": false,
+      "after": false
+    },
+    {
+      "id": "manual-06/original",
+      "before": false,
+      "after": false
+    },
+    {
+      "id": "manual-06/english_analogue",
+      "before": false,
+      "after": false
+    },
+    {
+      "id": "manual-07/original",
+      "before": false,
+      "after": false
+    },
+    {
+      "id": "manual-07/english_analogue",
+      "before": false,
+      "after": false
+    },
+    {
+      "id": "live-information-question",
+      "before": true,
+      "after": false
+    }
+  ]
+}

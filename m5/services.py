@@ -32,7 +32,7 @@ product_route = partial(route, product=True)
 
 
 def response_status(result):
-    if result.get("agent") in {"m61", "m62"}:
+    if result.get("agent") in {"m61", "m62", "m7"}:
         return result["agent_status"]
     if result.get("route") == "greeting":
         return "answered"
@@ -57,7 +57,7 @@ def response_status(result):
 
 
 class AgentService:
-    def __init__(self, store, deadline=60, *, mode="legacy"):
+    def __init__(self, store, deadline=60, *, mode="legacy", debug=False):
         self.store = store
         self.deadline = deadline
         self.pool = ThreadPoolExecutor(max_workers=1, thread_name_prefix="m5-agent")
@@ -65,6 +65,7 @@ class AgentService:
         self.agent = None
         self.experimental = None
         self.mode = mode
+        self.debug = debug
         self.exporter = None
 
     def trace_exporter(self):
@@ -76,13 +77,17 @@ class AgentService:
         return self.exporter
 
     def ask(self, question, history=()):
-        if self.mode in {"m61", "m62"}:
+        if self.mode in {"m61", "m62", "m7"}:
             if self.experimental is None:
-                if self.mode == "m62":
+                if self.mode == "m7":
+                    from m7.agent import Agent
+                    self.experimental = Agent(exporter=self.trace_exporter(), debug=self.debug)
+                elif self.mode == "m62":
                     from m62.agent import Agent
+                    self.experimental = Agent(exporter=self.trace_exporter())
                 else:
                     from m61.agent import Agent
-                self.experimental = Agent(exporter=self.trace_exporter())
+                    self.experimental = Agent(exporter=self.trace_exporter())
             return self.experimental.ask(question, history)
         if product_route(question).route == "greeting":
             greeting = Application(None, None, None, router=product_route)
@@ -118,7 +123,7 @@ class AgentService:
         timer.daemon = True
         timer.start()
         try:
-            if self.mode in {"m61", "m62"}:
+            if self.mode in {"m61", "m62", "m7"}:
                 if conversation is None or owner is None:
                     raise ValueError("Experimental requests require an owner and conversation")
                 result = self.ask(question, self.store.history(conversation, owner, turn))
@@ -145,21 +150,23 @@ class AgentService:
 def trace_rows(trace=None, cursor=None, mode="legacy"):
     from m61.agent import ENVIRONMENT as EXPERIMENT, TRACE
     from m62.agent import ENVIRONMENT as DEMO, TRACE as DEMO_TRACE
+    from m7.agent import ENVIRONMENT as SIMPLIFIED, TRACE as SIMPLIFIED_TRACE
 
     adapter = Langfuse()
     common = {"fromStartTime": min(AUTOMATION["started_utc"], M43_STARTED), "environment": ENVIRONMENT}
     experimental = {**common, "environment": EXPERIMENT}
     demo = {**common, "environment": DEMO}
+    simplified = {**common, "environment": SIMPLIFIED}
     if trace is None:
         selected, name = {"legacy": (common, "m34.request"), "m61": (experimental, TRACE),
-                          "m62": (demo, DEMO_TRACE)}[mode]
+                          "m62": (demo, DEMO_TRACE), "m7": (simplified, SIMPLIFIED_TRACE)}[mode]
         params = {**selected, "name": name, "limit": 35, "fields": "core,basic,io,metrics"}
         if cursor:
             params["cursor"] = cursor
         page = adapter.call("/api/public/v2/observations", params=params)
         return {"traces": page["data"], "cursor": page["meta"].get("cursor"), "host": adapter.host}
     rows = []
-    for boundary in (common, experimental, demo):
+    for boundary in (common, experimental, demo, simplified):
         rows = [r for r in pages(adapter, "/api/public/v2/observations", **boundary, traceId=trace,
                                  fields="core,basic,model,usage,metrics,metadata,io", expandMetadata="true")
                 if r["traceId"] == trace]

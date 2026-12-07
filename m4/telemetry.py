@@ -53,8 +53,8 @@ class Capture:
                 metadata = {"outcome": "unfinished_at_response"}
                 ending = end
             fields.update({f"langfuse.observation.metadata.{k}": value for k, value in metadata.items()
-                           if value is not None and k not in {"usage", "model", "error", "output"}})
-            for key in ("model", "output"):
+                           if value is not None and k not in {"usage", "model", "error", "input", "output"}})
+            for key in ("model", "input", "output"):
                 if key in metadata:
                     fields[f"langfuse.observation.{key}"] = metadata[key]
             if metadata.get("usage"):

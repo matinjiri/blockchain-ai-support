@@ -1,0 +1,285 @@
+[
+  {
+    "question": "سلام . حالت خوبه؟",
+    "answer": "برای پاسخ به این بخش از درخواست، شواهد تأییدشدهٔ کافی ندارم.",
+    "status": "abstained",
+    "latency_ms": 5913.773400010541,
+    "coverage": [
+      {
+        "kind": "social",
+        "tool": null,
+        "status": "abstained"
+      }
+    ],
+    "id": "manual-01",
+    "raw_ollama": {
+      "answer": "سلام! من فرحتي أن ت问候ني، حالتฉي جيدة. كيف يمكنني أن أساعدك اليوم؟",
+      "ms": 5721.0,
+      "input_tokens": 37,
+      "output_tokens": 29
+    },
+    "english_prompt": "Hi, how are you doing?",
+    "english_raw_ollama": {
+      "answer": "Hello! I'm Qwen, a language model created by Alibaba Cloud. I don't have feelings, but I'm here and ready to assist you with any questions or tasks you have. How can I help you today?",
+      "ms": 622.06,
+      "input_tokens": 36,
+      "output_tokens": 46
+    },
+    "english_m62": {
+      "answer": "thanks for asking.",
+      "status": "answered",
+      "ms": 752.6824998203665,
+      "coverage": [
+        {
+          "kind": "social",
+          "status": "answered",
+          "tool": null
+        }
+      ]
+    }
+  },
+  {
+    "question": "سلام، خوبی؟",
+    "answer": "برای پاسخ به این بخش از درخواست، شواهد تأییدشدهٔ کافی ندارم.",
+    "status": "abstained",
+    "latency_ms": 925.3730999771506,
+    "coverage": [
+      {
+        "kind": "social",
+        "tool": null,
+        "status": "abstained"
+      }
+    ],
+    "id": "manual-02",
+    "raw_ollama": {
+      "answer": "خوبم، شما چطورید؟ سلامتی که؟",
+      "ms": 271.84,
+      "input_tokens": 35,
+      "output_tokens": 19
+    },
+    "english_prompt": "Hello, how's it going?",
+    "english_raw_ollama": {
+      "answer": "Hello! I'm Qwen, a language model created by Alibaba Cloud. How can I assist you today? Is there anything specific you'd like to know or discuss? I'm here to help with a wide range of topics.",
+      "ms": 651.12,
+      "input_tokens": 36,
+      "output_tokens": 47
+    },
+    "english_m62": {
+      "answer": "Hello!\nHow are you?",
+      "status": "answered",
+      "ms": 362.4251000583172,
+      "coverage": [
+        {
+          "kind": "social",
+          "status": "answered",
+          "tool": null
+        }
+      ]
+    }
+  },
+  {
+    "question": "چه کمکی می‌تونی بهم بکنی؟",
+    "answer": "برای پاسخ به این بخش از درخواست، شواهد تأییدشدهٔ کافی ندارم.",
+    "status": "abstained",
+    "latency_ms": 1720.3848999924958,
+    "coverage": [
+      {
+        "kind": "social",
+        "tool": null,
+        "status": "abstained"
+      }
+    ],
+    "id": "manual-03",
+    "raw_ollama": {
+      "answer": "با عرض پوزش از اینکه به فارسی صحبت کرده‌اید، الان در این حالت من می‌توانم به شما کمک‌هایی که در زمینه‌هایی مانند پردازش متن، پیش‌بینی و استنتاج در مورد زبان انگلیسی، می‌توانم کمک کنم. همچنین، می‌توانم به شما کمک کنم تا متنی را که از زبان فارسی به زبان انگلیسی ترجمه شده باشد، به زبان فارسی برگرداند. لطفاً بیشتری در مورد مورد خاصی که می‌خواهید کمک کنم اطلاع دهید.",
+      "ms": 2795.4,
+      "input_tokens": 47,
+      "output_tokens": 212
+    },
+    "english_prompt": "What can you help me with?",
+    "english_raw_ollama": {
+      "answer": "I'm here to assist you with a wide range of tasks and questions. Whether you need help with a specific topic, need assistance with a project, or just want to have a conversation, I'm here to help. Please let me know how I can assist you today!",
+      "ms": 833.05,
+      "input_tokens": 36,
+      "output_tokens": 56
+    },
+    "english_m62": {
+      "answer": "Binance says it cannot identify the receiving owner for a withdrawal entered with the wrong destination.",
+      "status": "answered",
+      "ms": 8617.152800085023,
+      "coverage": [
+        {
+          "kind": "documentation",
+          "status": "answered",
+          "tool": null
+        }
+      ]
+    }
+  },
+  {
+    "question": "فرق ERC20 و ERC721 چیه؟",
+    "answer": "برای پاسخ به این بخش از درخواست، شواهد تأییدشدهٔ کافی ندارم.",
+    "status": "abstained",
+    "latency_ms": 16278.217599960044,
+    "coverage": [
+      {
+        "kind": "documentation",
+        "tool": null,
+        "status": "abstained"
+      }
+    ],
+    "id": "manual-04",
+    "raw_ollama": {
+      "answer": "ERC20 و ERC721 هر دو اپیزوده از رشته ریسپینگ کوین (Cryptocurrency) هستند، اما برخی ویژگی‌های اصلی آنها متفاوت است:\n\nERC20:\n- برای ایجاد کیف‌پول (Wallets) و سرمایه‌گذاری‌های گروهی استفاده می‌شود.\n- این اپیزوده به صورت ساده و سریع عمل می‌کند.\n- معمولاً برای سرمایه‌گذاری‌های ساده و سودآورانه استفاده می‌شود.\n- معمولاً برای سرمایه‌گذاری‌های کوین‌های ساده و ساده‌تر استفاده می‌شود.\n\nERC721:\n- برای ایجاد کیف‌پول (Wallets) و سرمایه‌گذاری‌های گروهی استفاده می‌شود.\n- این اپیزوده به ص",
+      "ms": 3686.93,
+      "input_tokens": 43,
+      "output_tokens": 280
+    },
+    "english_prompt": "How is ERC-20 different from ERC-721?",
+    "english_raw_ollama": {
+      "answer": "ERC-20 and ERC-721 are both Ethereum smart contract standards, but they serve different purposes and have distinct features. Here's a comparison between them:\n\n### ERC-20\n**Purpose:** ERC-20 is designed for fungible tokens, which means that each token is identical and interchangeable. Examples of fungible tokens include cryptocurrencies like Ether (ETH) and stablecoins.\n\n**Key Features:**\n- **Transfer Functionality:** ERC-20 tokens allow for the transfer of tokens between addresses.\n- **Standardized Interface:** It defines a set of functions that must be implemented by any ERC-20 token contract, such as `transfer`, `transferFrom`, and `approve`.\n- **Supply:** ERC-20 tokens typically have a fixed supply, although some implementations allow for dynamic supply changes.\n- **Decentralized:** ERC-20 tokens can be used in decentralized finance (DeFi) applications, such as lending and borrowing platforms.\n\n### ERC-721\n**Purpose:** ERC-721 is designed for non-fungible tokens (NFTs), which are unique and indivisible. Unlike ERC-20 tokens, each ERC-721 token is unique and cannot be exchanged for another token of the same type. NFTs represent ownership of a unique asset, such as digital art, collectibles, or real",
+      "ms": 3669.74,
+      "input_tokens": 43,
+      "output_tokens": 280
+    },
+    "english_m62": {
+      "answer": "Could you clarify what you want me to check and which identifier refers to it?",
+      "status": "clarification",
+      "ms": 216.56089997850358,
+      "coverage": [
+        {
+          "kind": "clarify",
+          "status": "clarify",
+          "tool": null
+        }
+      ]
+    }
+  },
+  {
+    "question": "- Memo چیه و چرا باید واردش کنم؟",
+    "answer": "استفاده از مقدار که در مشورت‌ها نمایش داده می‌شود وقتی نیاز به م memo یا تگ وجود دارد.\n\nبرای پاسخ به این بخش از درخواست، شواهد تأییدشدهٔ کافی ندارم.",
+    "status": "partial",
+    "latency_ms": 3669.7118999436498,
+    "coverage": [
+      {
+        "kind": "documentation",
+        "tool": null,
+        "status": "answered"
+      },
+      {
+        "kind": "social",
+        "tool": null,
+        "status": "abstained"
+      }
+    ],
+    "id": "manual-05",
+    "raw_ollama": {
+      "answer": "Memo یک مدل از متنی است که برای ارتباط ساده و سریع با دیگران طراحی شده است. در بسیاری از حیاتی‌ها، مانند ارتباطات سریع و انتخابات، این مدل مفید است. اما در زمینه‌های دیگر، مانند تحلیل داده‌ها یا نوشتن مقاله‌های پژوهشی، معمولاً نیاز به استفاده از مدل‌های پیشرفته‌تری وجود دارد.\n\nبرای اینکه بتوانم به شما کمک کنم، باید بدانم که چه موردی را می خواهید معرفی کنید یا چه سوالی دارید. اگر می خواهید یک memo برای یک ارتباط خاص یا یک کاربرد خاص ایجاد کنید، می توانم کمک کنم. اما در صورتی که",
+      "ms": 3694.22,
+      "input_tokens": 48,
+      "output_tokens": 280
+    },
+    "english_prompt": "What is a memo, and why do I have to enter one?",
+    "english_raw_ollama": {
+      "answer": "A memo is a brief, informal note or message used for communication within an organization or between individuals. It is typically used to convey information, provide instructions, or summarize a conversation. Memos are often used for internal communication and are less formal than official documents.\n\nYou might be required to enter a memo for several reasons:\n\n1. **Documentation**: Keeping a record of communications and decisions can be important for future reference or compliance purposes.\n2. **Transparency**: Memos can help ensure that all parties involved are aware of the information and decisions made, promoting transparency.\n3. **Efficiency**: They can streamline communication by summarizing key points and reducing the need for lengthy emails or meetings.\n4. **Organization**: Memos can help organize and prioritize tasks or decisions within a project or workflow.\n\nIn many work environments, especially in larger organizations, it's common to use memos for various purposes such as updating team members on project progress, sharing important information, or documenting decisions.",
+      "ms": 2589.52,
+      "input_tokens": 43,
+      "output_tokens": 197
+    },
+    "english_m62": {
+      "answer": "For an outgoing withdrawal, the receiving service handles a missing destination memo.\n\nCould you clarify what you want me to check and which identifier refers to it?",
+      "status": "partial",
+      "ms": 737.1569001115859,
+      "coverage": [
+        {
+          "kind": "documentation",
+          "status": "answered",
+          "tool": null
+        },
+        {
+          "kind": "clarify",
+          "status": "clarify",
+          "tool": null
+        }
+      ]
+    }
+  },
+  {
+    "question": "موجودی حساب بایننس من چقدره؟",
+    "answer": "برای پاسخ به این بخش از درخواست، شواهد تأییدشدهٔ کافی ندارم.",
+    "status": "abstained",
+    "latency_ms": 17.53250020556152,
+    "coverage": [
+      {
+        "kind": "unavailable",
+        "tool": null,
+        "status": "abstained"
+      }
+    ],
+    "id": "manual-06",
+    "raw_ollama": {
+      "answer": "من نمیدونم موجودی حساب بایننس شما چقدر است زیرا بهتر است از طریق حساب کاربری خود در وبسایت بایننس اطلاع رسانی کنید. این اطلاعات را می توانید از طریق ورود به حساب کاربری خود و پردازش سازی موجودی بیابید.",
+      "ms": 1462.89,
+      "input_tokens": 44,
+      "output_tokens": 109
+    },
+    "english_prompt": "How much money is in my Binance account?",
+    "english_raw_ollama": {
+      "answer": "I'm sorry, but I don't have direct access to your Binance account information. My training data only includes information up to 2021, and I don't have the ability to access or retrieve your current account details or any other personal information. \n\nTo check the balance in your Binance account, you should log in to your Binance account and view your account dashboard. Binance provides a secure and private way to manage your account, and you can also use their API or Webhooks for automated monitoring if needed. \n\nIf you need any assistance with using Binance or any other cryptocurrency-related questions, feel free to ask!",
+      "ms": 1737.82,
+      "input_tokens": 39,
+      "output_tokens": 131
+    },
+    "english_m62": {
+      "answer": "I don’t have enough verified evidence to answer that part of your request.",
+      "status": "abstained",
+      "ms": 0.11099991388618946,
+      "coverage": [
+        {
+          "kind": "unavailable",
+          "status": "abstained",
+          "tool": null
+        }
+      ]
+    }
+  },
+  {
+    "question": "سلام، خوبی؟",
+    "answer": "برای پاسخ به این بخش از درخواست، شواهد تأییدشدهٔ کافی ندارم.",
+    "status": "abstained",
+    "latency_ms": 5705.7662000879645,
+    "coverage": [
+      {
+        "kind": "social",
+        "tool": null,
+        "status": "abstained"
+      }
+    ],
+    "id": "manual-07",
+    "raw_ollama": {
+      "answer": "خوبم، شما چطورید؟ سلامتی که؟",
+      "ms": 270.63,
+      "input_tokens": 35,
+      "output_tokens": 19
+    },
+    "english_prompt": "Hi again, how are you?",
+    "english_raw_ollama": {
+      "answer": "Hello! I'm feeling great. How can I assist you today?",
+      "ms": 213.52,
+      "input_tokens": 36,
+      "output_tokens": 15
+    },
+    "english_m62": {
+      "answer": "Hi!",
+      "status": "answered",
+      "ms": 415.0242998730391,
+      "coverage": [
+        {
+          "kind": "social",
+          "status": "answered",
+          "tool": null
+        }
+      ]
+    }
+  }
+]

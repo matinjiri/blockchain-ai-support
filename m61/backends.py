@@ -83,7 +83,7 @@ class Documents:
             reader = Retriever(KNOWLEDGE / "chroma", index_key(manifest() + extra), self.embedder)
             self.readers["ethereum"] = CorpusReader(chunks, reader)
 
-    def search(self, query, deadline, *, k=4, rank=None, per_section=1, prefix="m61"):
+    def search(self, query, deadline, *, k=4, rank=None, per_section=1, prefix="m61", scope=None):
         with span(prefix + ".retrieval", "retriever") as observed:
             observed.update(query_digest=sha256(query.encode()).hexdigest()[:16], query_chars=len(query))
             if self.readers is None:
@@ -93,7 +93,9 @@ class Documents:
                 vector = self.embedder.embed_until(query, deadline)
             rows = []
             seen = set()
-            for reader in self.readers.values():
+            for name, reader in self.readers.items():
+                if scope is not None and name != scope:
+                    continue
                 remaining(deadline)
                 raw = reader.reader.collection.query(query_embeddings=[vector], n_results=reader.reader.count,
                                                     include=["documents", "metadatas", "distances"])

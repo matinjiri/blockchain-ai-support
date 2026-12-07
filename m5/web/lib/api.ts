@@ -15,9 +15,10 @@ export async function api<T>(url: string, method = "GET", data?: object): Promis
   return response.json();
 }
 
-export type Citation = { section_title: string; section_id: string; source_url: string; permalink?: string };
+export type Citation = { section_title: string; section_id: string; source_url: string; permalink?: string; scope?: string; corpus?: string };
 export type Evidence = {
   route: string; route_reason: string; scope: string | null;
+  grounding?: string;
   citations: Citation[]; retrieval: { status: string; reason: string; evidence_class?: string } | null;
   state_boundary: { local_chain_observation: string; exchange_internal_state: string };
   m2: { action: string; calls: { tool: string; arguments: Record<string, unknown> }[] } | null;

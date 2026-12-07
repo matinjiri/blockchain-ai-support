@@ -1,0 +1,108 @@
+{
+  "pages": {
+    "customer": 200,
+    "admin": 200
+  },
+  "mode": "m7",
+  "customer_turns": [
+    {
+      "question": "سلام، امروز حالت چطوره؟",
+      "status": "answered",
+      "response": {
+        "m2": null,
+        "agent": "m7",
+        "route": "conversation",
+        "scope": null,
+        "answer": "سلام! من یک ربات هستم که به شما در مورد بسیاری از موضوعات مرتبط با بسیاری از پروتکل‌های بسیاری کمک می کنم، اما امروزی حالت ندارم. هرگز در حال انجام یک کار خاص هستم. اگر سوالی داشته باشید یا نیاز به کمکی داشته باشید، خوشحالم که می توانم کمک کنم.",
+        "language": "fa",
+        "citations": [],
+        "grounding": "model_only",
+        "retrieval": null,
+        "request_id": "182eb8be3cff2f6c8fe2d4b155a8c163",
+        "validation": [],
+        "duration_ms": 2055.871499935165,
+        "agent_status": "answered",
+        "route_reason": "native_tool_loop",
+        "state_boundary": {
+          "exchange_internal_state": "UNAVAILABLE",
+          "local_chain_observation": "NOT_VERIFIED"
+        }
+      },
+      "elapsed_ms": 2254.2944999877363
+    },
+    {
+      "question": "برای بررسی تراکنش محلی چی باید بفرستم؟",
+      "status": "answered",
+      "response": {
+        "m2": null,
+        "agent": "m7",
+        "route": "conversation",
+        "scope": null,
+        "answer": "برای بررسی تراکنش محلی، باید از یک مدل یا کتابخانه مانند Hardhat استفاده کنید که تراکنش را انجام دهد و سپس اطلاعات خروجی آن را به من بفرستید. این اطلاعات می‌تواند شامل مبلغ تراکنش، اطلاعات پیام‌کار، و سایر اطلاعات مربوط به تراکنش باشد. اگر می‌خواهید کمکی کنم، لطفاً اطلاعات خروجی Hardhat را به من بفرستید.",
+        "language": "fa",
+        "citations": [],
+        "grounding": "model_only",
+        "retrieval": null,
+        "request_id": "87e15d24a9ce316de380e9e9193cfcf5",
+        "validation": [],
+        "duration_ms": 2360.435700044036,
+        "agent_status": "answered",
+        "route_reason": "native_tool_loop",
+        "state_boundary": {
+          "exchange_internal_state": "UNAVAILABLE",
+          "local_chain_observation": "NOT_VERIFIED"
+        }
+      },
+      "elapsed_ms": 2377.4371999315917
+    },
+    {
+      "question": "از راهنمای رسمی بایننس بگو شبکهٔ واریز باید چه ارتباطی با شبکه کیف پول فرستنده داشته باشد.",
+      "status": "abstained",
+      "response": {
+        "m2": null,
+        "agent": "m7",
+        "route": "conversation",
+        "scope": null,
+        "answer": "اطلاعات قابل تأیید کافی برای این بخش ندارم.",
+        "language": "fa",
+        "citations": [],
+        "grounding": "model_only",
+        "retrieval": null,
+        "request_id": "4f8e5cc272e08fcae89bc23aa305cbf7",
+        "validation": [
+          "binance_policy_without_pinned_source"
+        ],
+        "duration_ms": 5840.846200007945,
+        "agent_status": "abstained",
+        "route_reason": "native_tool_loop",
+        "state_boundary": {
+          "exchange_internal_state": "UNAVAILABLE",
+          "local_chain_observation": "NOT_VERIFIED"
+        }
+      },
+      "elapsed_ms": 5857.217000098899
+    }
+  ],
+  "admin_authenticated_readback": true,
+  "debug_enabled": false,
+  "traces": [
+    {
+      "id": "182eb8be3cff2f6c8fe2d4b155a8c163",
+      "observations": 2,
+      "raw_fields_present": false,
+      "has_token_usage": true
+    },
+    {
+      "id": "87e15d24a9ce316de380e9e9193cfcf5",
+      "observations": 2,
+      "raw_fields_present": false,
+      "has_token_usage": true
+    },
+    {
+      "id": "4f8e5cc272e08fcae89bc23aa305cbf7",
+      "observations": 3,
+      "raw_fields_present": false,
+      "has_token_usage": true
+    }
+  ]
+}

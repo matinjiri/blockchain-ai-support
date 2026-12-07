@@ -11,13 +11,14 @@ import { Answer, Brand, ErrorNotice, Loading, Sources, Status, ThemeToggle } fro
 const en = {
   conversation: "New conversation", history: "Recent conversations", chat: "Support chat", experimental: "Local experiment",
   title: "How can we help?", intro: "Check a local transaction or find evidence-backed Ethereum and Binance support guidance.",
-  placeholder: "Ask a blockchain support question…", hint: "Single-turn agent · Include the details in each message",
+  placeholder: "Ask a blockchain support question…", hint: "For local checks, include the transaction hash, wallet address or block number.",
   disclaimer: "Independent experimental workspace. No affiliation with Binance.",
   admin: "Admin workspace", open: "Open conversation history", close: "Close sidebar", earlier: "Earlier conversations",
   loading: "Checking available evidence…", offline: "The local support service is unavailable. Try again.",
   error: "The local agent could not complete this request.", timeout: "The lookup timed out. You can resend the question.",
   busy: "The agent is handling another request. Try again.", verified: "Verified local chain",
   binance: "Public Binance guidance", ethereum: "Public Ethereum documentation", sources: "Verified sources",
+  general: "General model response",
   user: "You", assistant: "Ledger Desk", send: "Send message", clarify: "Needs clarification",
   partial: "Partial response", unsupported: "Insufficient evidence",
   examples: [
@@ -29,13 +30,14 @@ const en = {
 const fa: typeof en = {
   conversation: "گفت‌وگوی جدید", history: "گفت‌وگوهای اخیر", chat: "گفت‌وگوی پشتیبانی", experimental: "آزمایش محلی",
   title: "چطور می‌توانیم کمک کنیم؟", intro: "تراکنش محلی را بررسی کنید یا راهنمای مستند اتریوم و بایننس را بخوانید.",
-  placeholder: "پرسش بلاکچینی خود را بنویسید…", hint: "عامل تک‌نوبتی است. جزئیات را در هر پیام وارد کنید.",
+  placeholder: "پرسش بلاکچینی خود را بنویسید…", hint: "برای بررسی محلی، هش تراکنش، آدرس کیف پول یا شمارهٔ بلوک را وارد کنید.",
   disclaimer: "محیط آزمایشی مستقل که وابسته به بایننس نیست.",
   admin: "پنل مدیریت", open: "باز کردن تاریخچه", close: "بستن نوار کناری", earlier: "گفت‌وگوهای قدیمی‌تر",
   loading: "در حال بررسی شواهد…", offline: "سرویس محلی در دسترس نیست. دوباره تلاش کنید.",
   error: "عامل محلی نتوانست این درخواست را کامل کند.", timeout: "مهلت بررسی تمام شد. می‌توانید دوباره بپرسید.",
   busy: "عامل مشغول بررسی پیام دیگری است.", verified: "شواهد تأییدشدهٔ زنجیرهٔ محلی",
   binance: "راهنمای عمومی بایننس", ethereum: "مستندات عمومی اتریوم", sources: "منابع تأییدشده",
+  general: "پاسخ عمومی مدل",
   user: "شما", assistant: "Ledger Desk", send: "ارسال پیام", clarify: "نیاز به توضیح بیشتر",
   partial: "پاسخ ناقص", unsupported: "شواهد ناکافی",
   examples: [
@@ -47,7 +49,10 @@ const fa: typeof en = {
 
 function ChatTurn({ turn, words }: { turn: Turn; words: typeof en }) {
   const verified = turn.result?.state_boundary.local_chain_observation === "VERIFIED";
-  const documented = turn.result?.retrieval?.status === "SUPPORTED";
+  const documented = ["SUPPORTED", "CONTEXT"].includes(turn.result?.retrieval?.status || "");
+  const sources = new Set((turn.result?.citations || []).map(citation =>
+    citation.scope === "binance" || citation.corpus === "binance_support" ||
+    citation.section_id.startsWith("binance/") ? "binance" : "ethereum"));
   const warning = turn.error_code === "agent_busy" ? words.busy : turn.status === "timeout" ? words.timeout : words.error;
   const label = { clarification: words.clarify, partial: words.partial, abstained: words.unsupported }[turn.status];
   return <article className="turn">
@@ -59,8 +64,10 @@ function ChatTurn({ turn, words }: { turn: Turn; words: typeof en }) {
       {turn.status === "pending" ? <Loading label={words.loading} /> : <>
         <div className="answer-badges">
           {verified && <span className="evidence-badge chain"><ShieldCheck size={14} />{words.verified}</span>}
-          {documented && <span className="evidence-badge docs"><BookOpen size={14} />
-            {turn.result?.scope === "binance" ? words.binance : words.ethereum}</span>}
+          {documented && [...sources].map(source => <span className="evidence-badge docs" key={source}>
+            <BookOpen size={14} />{words[source]}</span>)}
+          {turn.result?.grounding === "model_only" && turn.status === "answered" &&
+            <span className="evidence-badge docs">{words.general}</span>}
         </div>
         {turn.answer ? <Answer text={turn.answer} /> : <ErrorNotice message={warning} />}
         <Sources citations={turn.result?.citations || []} label={words.sources} />

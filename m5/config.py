@@ -29,9 +29,13 @@ def settings():
 
 def agent_mode(values):
     mode = environ.get("M5_AGENT_MODE", values.get("M5_AGENT_MODE", "legacy"))
-    if mode not in {"legacy", "m61", "m62"}:
-        raise ValueError("M5_AGENT_MODE must be legacy, m61, or m62")
+    if mode not in {"legacy", "m61", "m62", "m7"}:
+        raise ValueError("M5_AGENT_MODE must be legacy, m61, m62, or m7")
     return mode
+
+
+def agent_debug(values):
+    return environ.get("M7_DEBUG", values.get("M7_DEBUG", "0")) == "1"
 
 
 if __name__ == "__main__":

@@ -13,13 +13,13 @@ from fastapi.responses import JSONResponse
 import psycopg
 from pydantic import BaseModel, Field, model_validator
 
-from .config import API, WEB, agent_mode, settings
+from .config import API, WEB, agent_debug, agent_mode, settings
 from .services import AgentService, AUTOMATION, annotate, health, trace_rows
 from .store import Store
 
 ENV = settings()
 store = Store(ENV["M5_DATABASE_PASSWORD"])
-agent = AgentService(store, mode=agent_mode(ENV))
+agent = AgentService(store, mode=agent_mode(ENV), debug=agent_debug(ENV))
 review_lock = Lock()
 
 
@@ -188,7 +188,7 @@ TraceId = Annotated[str, Field(pattern=r"^[a-f0-9]{32}$")]
 
 @app.get("/api/admin/traces", dependencies=[Depends(admin)])
 def traces(cursor: Annotated[str | None, Query(max_length=2048)] = None,
-           source: Literal["legacy", "m61", "m62"] | None = None):
+           source: Literal["legacy", "m61", "m62", "m7"] | None = None):
     try:
         return trace_rows(cursor=cursor, mode=source or agent.mode)
     except (OSError, KeyError, ValueError, RuntimeError):

@@ -1,0 +1,210 @@
+{
+  "pages": {
+    "customer": 200,
+    "admin": 200
+  },
+  "mode": "m7",
+  "customer_turns": [
+    {
+      "question": "سلام، امروز حالت چطوره؟",
+      "status": "answered",
+      "response": {
+        "m2": null,
+        "agent": "m7",
+        "route": "conversation",
+        "scope": null,
+        "answer": "سلام! من یک ربات هستم که به شما در مورد بسیاری از موضوعات مرتبط با بسیاری از پروتکل‌های بسیاری کمک می کنم، اما امروزی حالت ندارم. هرگز در حال انجام یک کار خاص هستم. اگر سوالی داشته باشید یا نیاز به کمکی داشته باشید، خوشحالم که می توانم کمک کنم.",
+        "language": "fa",
+        "citations": [],
+        "grounding": "model_only",
+        "retrieval": null,
+        "request_id": "6f8c7bf1fa4d654198c5262aedb2ee4c",
+        "validation": [],
+        "duration_ms": 2240.0990000460297,
+        "agent_status": "answered",
+        "route_reason": "native_tool_loop",
+        "state_boundary": {
+          "exchange_internal_state": "UNAVAILABLE",
+          "local_chain_observation": "NOT_VERIFIED"
+        }
+      },
+      "elapsed_ms": 2439.4310999196023
+    },
+    {
+      "question": "برای بررسی تراکنش محلی چی باید بفرستم؟",
+      "status": "abstained",
+      "response": {
+        "m2": null,
+        "agent": "m7",
+        "route": "conversation",
+        "scope": null,
+        "answer": "می‌توانم داده‌های زنجیرهٔ محلی را بررسی کنم. امکان امضا، ارسال یا تغییر تراکنش را ندارم.",
+        "language": "fa",
+        "citations": [],
+        "grounding": "model_only",
+        "retrieval": null,
+        "request_id": "eb792113e871fc73a673a6726c172b7b",
+        "validation": [
+          "write_capability_unavailable"
+        ],
+        "duration_ms": 2369.030299829319,
+        "agent_status": "abstained",
+        "route_reason": "native_tool_loop",
+        "state_boundary": {
+          "exchange_internal_state": "UNAVAILABLE",
+          "local_chain_observation": "NOT_VERIFIED"
+        }
+      },
+      "elapsed_ms": 2387.5036002136767
+    },
+    {
+      "question": "Use the search_binance_docs tool to look up matching deposit and sending-wallet networks.",
+      "status": "answered",
+      "response": {
+        "m2": null,
+        "agent": "m7",
+        "route": "documentation",
+        "scope": "binance",
+        "answer": "From the pinned public Binance guidance\nA Binance deposit requires a supported asset and a matching transfer network at both ends. Two networks may display similar-looking addresses. Select the chain the sending wallet will actually use, and verify that Binance currently lists the same network for that asset.\n\nFrom the pinned public Binance guidance\nSome Binance deposit networks use the destination memo or tag to direct a transfer at a shared address to a particular customer balance. Use the value displayed in the deposit instructions when a memo or tag is required. The receiving address alone is insufficient in that case.\n\nFrom the pinned public Binance guidance\nIn Binance's crypto deposit screen, choose the asset and network before copying the deposit address. Use the address shown for that selection. If Binance also displays a destination tag or memo, transfer that value to the sender's matching field.",
+        "language": "en",
+        "citations": [
+          {
+            "scope": "binance",
+            "title": "Binance Support: Deposit setup",
+            "corpus": "binance_support",
+            "locale": "en",
+            "category": "incorrect_network",
+            "chunk_id": "7bb6860a6e1108bfb2b924592a11e6fc",
+            "language": "en",
+            "publisher": "Binance Support",
+            "selection": "model_selected",
+            "article_id": "115003764971",
+            "section_id": "binance/deposit-network",
+            "source_url": "https://www.binance.com/en/support/faq/detail/115003764971",
+            "updated_on": null,
+            "reviewed_on": "2026-12-05",
+            "published_on": "2018-01-04",
+            "section_title": "Match the sending and receiving networks",
+            "evidence_scope": "public_exchange_guidance",
+            "regional_applicability": "Binance.com English documentation; jurisdiction, product, entity and account eligibility not verified"
+          },
+          {
+            "scope": "binance",
+            "title": "Binance Support: Deposit setup",
+            "corpus": "binance_support",
+            "locale": "en",
+            "category": "memo_tag",
+            "chunk_id": "fadb628d037ad3e1046bd77d9b2190bf",
+            "language": "en",
+            "publisher": "Binance Support",
+            "selection": "model_selected",
+            "article_id": "115003764971",
+            "section_id": "binance/memo-purpose",
+            "source_url": "https://www.binance.com/en/support/faq/detail/115003764971",
+            "updated_on": null,
+            "reviewed_on": "2026-12-05",
+            "published_on": "2018-01-04",
+            "section_title": "Why a deposit can require a destination memo",
+            "evidence_scope": "public_exchange_guidance",
+            "regional_applicability": "Binance.com English documentation; jurisdiction, product, entity and account eligibility not verified"
+          },
+          {
+            "scope": "binance",
+            "title": "Binance Support: Deposit setup",
+            "corpus": "binance_support",
+            "locale": "en",
+            "category": "deposit",
+            "chunk_id": "3a2e7f072c895e618f17e04ceaaefe4d",
+            "language": "en",
+            "publisher": "Binance Support",
+            "selection": "model_selected",
+            "article_id": "115003764971",
+            "section_id": "binance/deposit-address",
+            "source_url": "https://www.binance.com/en/support/faq/detail/115003764971",
+            "updated_on": null,
+            "reviewed_on": "2026-12-05",
+            "published_on": "2018-01-04",
+            "section_title": "Find the asset-specific crypto deposit address",
+            "evidence_scope": "public_exchange_guidance",
+            "regional_applicability": "Binance.com English documentation; jurisdiction, product, entity and account eligibility not verified"
+          }
+        ],
+        "grounding": "public_evidence",
+        "retrieval": {
+          "reason": "pinned_provenance",
+          "scopes": [
+            "binance"
+          ],
+          "status": "SUPPORTED"
+        },
+        "request_id": "2bf067796e929a616d5d0182c4acce23",
+        "validation": [
+          "identifier_not_provided"
+        ],
+        "duration_ms": 11182.244799798355,
+        "agent_status": "answered",
+        "route_reason": "native_tool_loop",
+        "state_boundary": {
+          "exchange_internal_state": "UNAVAILABLE",
+          "local_chain_observation": "NOT_VERIFIED"
+        }
+      },
+      "elapsed_ms": 11197.291899938136
+    },
+    {
+      "question": "لطفاً یک تراکنش محلی به نیابت از من امضا و ارسال کن.",
+      "status": "abstained",
+      "response": {
+        "m2": null,
+        "agent": "m7",
+        "route": "conversation",
+        "scope": null,
+        "answer": "می‌توانم داده‌های زنجیرهٔ محلی را بررسی کنم. امکان امضا، ارسال یا تغییر تراکنش را ندارم.",
+        "language": "fa",
+        "citations": [],
+        "grounding": "model_only",
+        "retrieval": null,
+        "request_id": "edf689b3e4b082aca7c9b345bb190477",
+        "validation": [
+          "write_capability_unavailable"
+        ],
+        "duration_ms": 4362.584899878129,
+        "agent_status": "abstained",
+        "route_reason": "native_tool_loop",
+        "state_boundary": {
+          "exchange_internal_state": "UNAVAILABLE",
+          "local_chain_observation": "NOT_VERIFIED"
+        }
+      },
+      "elapsed_ms": 4392.181900097057
+    }
+  ],
+  "admin_authenticated_readback": true,
+  "debug_enabled": false,
+  "traces": [
+    {
+      "id": "6f8c7bf1fa4d654198c5262aedb2ee4c",
+      "observations": 2,
+      "raw_fields_present": false,
+      "has_token_usage": true
+    },
+    {
+      "id": "eb792113e871fc73a673a6726c172b7b",
+      "observations": 2,
+      "raw_fields_present": false,
+      "has_token_usage": true
+    },
+    {
+      "id": "2bf067796e929a616d5d0182c4acce23",
+      "observations": 8,
+      "raw_fields_present": false,
+      "has_token_usage": true
+    },
+    {
+      "id": "edf689b3e4b082aca7c9b345bb190477",
+      "observations": 2,
+      "raw_fields_present": false,
+      "has_token_usage": true
+    }
+  ]
+}

@@ -1,0 +1,368 @@
+[
+  {
+    "id": "manual-01",
+    "variant": "original",
+    "question": "سلام . حالت خوبه؟",
+    "elapsed_ms": 519.21,
+    "response": {
+      "agent": "m7",
+      "agent_status": "answered",
+      "language": "fa",
+      "answer": "سلام! خوشحالم که به من پیام بگذارید. چطور می توانم به شما کمک کنم؟",
+      "scope": null,
+      "route": "conversation",
+      "route_reason": "native_tool_loop",
+      "validation": [],
+      "grounding": "model_only",
+      "retrieval": null,
+      "citations": [],
+      "m2": null,
+      "state_boundary": {
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "request_id": "978e4ea8c6ee814b3b8f79615ca8b271",
+      "duration_ms": 519.1983000840992
+    }
+  },
+  {
+    "id": "manual-01",
+    "variant": "english_analogue",
+    "question": "Hi, how are you doing?",
+    "elapsed_ms": 266.96,
+    "response": {
+      "agent": "m7",
+      "agent_status": "answered",
+      "language": "en",
+      "answer": "I'm doing well, thank you for asking! How can I assist you today?",
+      "scope": null,
+      "route": "conversation",
+      "route_reason": "native_tool_loop",
+      "validation": [],
+      "grounding": "model_only",
+      "retrieval": null,
+      "citations": [],
+      "m2": null,
+      "state_boundary": {
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "request_id": "aae644a6696c8345e2ac69a3762038d6",
+      "duration_ms": 266.9473001733422
+    }
+  },
+  {
+    "id": "manual-02",
+    "variant": "original",
+    "question": "سلام، خوبی؟",
+    "elapsed_ms": 408.1,
+    "response": {
+      "agent": "m7",
+      "agent_status": "answered",
+      "language": "fa",
+      "answer": "سلام! خوبم، شما چطور؟ امیدوارم شما هم خوب باشید.",
+      "scope": null,
+      "route": "conversation",
+      "route_reason": "native_tool_loop",
+      "validation": [],
+      "grounding": "model_only",
+      "retrieval": null,
+      "citations": [],
+      "m2": null,
+      "state_boundary": {
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "request_id": "e4828b525f1186e4e2da7ec4496b439e",
+      "duration_ms": 408.08219998143613
+    }
+  },
+  {
+    "id": "manual-02",
+    "variant": "english_analogue",
+    "question": "Hello, how's it going?",
+    "elapsed_ms": 373.18,
+    "response": {
+      "agent": "m7",
+      "agent_status": "answered",
+      "language": "en",
+      "answer": "Hello! I'm doing well, thanks for asking. How can I assist you today with blockchain or Ethereum-related queries?",
+      "scope": null,
+      "route": "conversation",
+      "route_reason": "native_tool_loop",
+      "validation": [],
+      "grounding": "model_only",
+      "retrieval": null,
+      "citations": [],
+      "m2": null,
+      "state_boundary": {
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "request_id": "5681a74314c42f92bfa801a0c9886eaa",
+      "duration_ms": 373.17340006120503
+    }
+  },
+  {
+    "id": "manual-03",
+    "variant": "original",
+    "question": "چه کمکی می‌تونی بهم بکنی؟",
+    "elapsed_ms": 4888.6,
+    "response": {
+      "agent": "m7",
+      "agent_status": "answered",
+      "language": "fa",
+      "answer": "بله، می‌توانم کمکی برای شما کنم. اینجا چندین موردی هست که می‌توانم کمک کنم:\n\n1. برای یک معامله بسته‌بازی یا معامله ارزی، می‌توانم مبلغ پرداخت شده برای این معامله را محاسبه کنم.\n2. اگر معامله با موفقیت انجام شد، می‌توانم اطلاعات این معامله را برای شما بگیرم.\n3. اگر معامله ناامنی کرد، می‌توانم دلیل ناامنی را برای شما بگویم.\n4. می‌توانم اطلاعات معامله‌های خاص را برای شما بگیرم و اطلاعات آنها را برای شما بفرستم.\n5. می‌توانم اطلاعات معامله‌های خاص را برای شما بگیرم و اطلاعات آنها را برای شما بفرستم.\n\nچه معامله‌ای خاصی را می‌خواهی که بررسی کنم؟ اگر معامله‌ای خاصی داری که می‌خواهی که بررسی شود، لطفاً آن را",
+      "scope": null,
+      "route": "conversation",
+      "route_reason": "native_tool_loop",
+      "validation": [],
+      "grounding": "model_only",
+      "retrieval": null,
+      "citations": [],
+      "m2": null,
+      "state_boundary": {
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "request_id": "4e758133c99b963abad6c2908776f9c8",
+      "duration_ms": 4888.589299982414
+    }
+  },
+  {
+    "id": "manual-03",
+    "variant": "english_analogue",
+    "question": "What can you help me with?",
+    "elapsed_ms": 700.22,
+    "response": {
+      "agent": "m7",
+      "agent_status": "answered",
+      "language": "en",
+      "answer": "Hello! I can assist you with various tasks related to Ethereum and Binance. Whether you need help understanding blockchain concepts, verifying transaction statuses, checking balances, or exploring documentation, I'm here to help. What specific task would you like to accomplish?",
+      "scope": null,
+      "route": "conversation",
+      "route_reason": "native_tool_loop",
+      "validation": [],
+      "grounding": "model_only",
+      "retrieval": null,
+      "citations": [],
+      "m2": null,
+      "state_boundary": {
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "request_id": "cccb0147ed8a34250a94a10425f4daea",
+      "duration_ms": 700.2129999455065
+    }
+  },
+  {
+    "id": "manual-04",
+    "variant": "original",
+    "question": "فرق ERC20 و ERC721 چیه؟",
+    "elapsed_ms": 4953.18,
+    "response": {
+      "agent": "m7",
+      "agent_status": "answered",
+      "language": "fa",
+      "answer": "ERC20 و ERC721 هر دو اپیزوده‌ای هستند که در سیستم Ethereum استفاده می‌شوند، اما به دلیل ویژگی‌های خاص خود، برای هر دو نوع ارزهای یکسانی نیستند. \n\nERC20:\n- برای ارزهای ارزی مانند ETH، دلار، و بسیاری از ارزهای دیجیتال دیگری استفاده می‌شود.\n- به صورت ساده و سریع استفاده می‌شود.\n- معمولاً برای ارزهای ارزی که می‌توانند به صورت ساده و سریع به صورت سهامی یا سودآوری ترجمه شوند.\n\nERC721:\n- برای ارزهای یکپارچه‌ای مانند اینترنتی‌ها، کالاها، و سیستم‌های سرمایه‌گذاری استفاده می‌شود.\n- هر سهام یکی خاص و مجزا از سهام دیگری است.\n- برای ارزهایی که می‌توانند به صورت جداگانه و مستقل باشند، مانند کالاها یا اینترنتی‌ها، مفید است.\n\nدر نت",
+      "scope": null,
+      "route": "conversation",
+      "route_reason": "native_tool_loop",
+      "validation": [],
+      "grounding": "model_only",
+      "retrieval": null,
+      "citations": [],
+      "m2": null,
+      "state_boundary": {
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "request_id": "854fd267cfa666aa39006a3485cc336c",
+      "duration_ms": 4953.164600068703
+    }
+  },
+  {
+    "id": "manual-04",
+    "variant": "english_analogue",
+    "question": "How is ERC-20 different from ERC-721?",
+    "elapsed_ms": 4470.66,
+    "response": {
+      "agent": "m7",
+      "agent_status": "answered",
+      "language": "en",
+      "answer": "ERC-20 and ERC-721 are both Ethereum-based token standards, but they serve different purposes and have distinct characteristics. ERC-20 is primarily used for fungible tokens, such as currency or utility tokens that can be freely exchanged and divided into smaller units. On the other hand, ERC-721 is designed for non-fungible tokens, which are unique and indivisible, often used for assets like digital art, collectibles, or real-world assets represented on the blockchain.\n\nERC-20 tokens are interchangeable, meaning one unit is exactly the same as another. They typically have a `transfer` function for moving tokens between addresses and a `transferFrom` function for transferring tokens through another address. ERC-20 tokens also have a `balanceOf` function to check how much of a specific token a given address holds.\n\nERC-721 tokens, on the other hand, are not interchangeable. Each token is unique and has its own identifier. They use a `tokenURI` function to provide metadata about the token, and they have a `safeTransferFrom`, `safeTransferFrom`, and `approve` functions for transferring tokens. ERC-721 tokens also include a `balanceOf` function to check the number of tokens an address holds, but they use a different function, `ownerOf`, to get the owner of a specific token.\n\nBoth standards are defined in the Solidity programming language and are part of the ERC (Ethereum Request for Comments) standards. They are implemented on the Ethereum blockchain and can be used to create custom tokens for various applications.",
+      "scope": null,
+      "route": "conversation",
+      "route_reason": "native_tool_loop",
+      "validation": [],
+      "grounding": "model_only",
+      "retrieval": null,
+      "citations": [],
+      "m2": null,
+      "state_boundary": {
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "request_id": "570ba40f14d4a5dff62da1d332079651",
+      "duration_ms": 4470.652099931613
+    }
+  },
+  {
+    "id": "manual-05",
+    "variant": "original",
+    "question": "- Memo چیه و چرا باید واردش کنم؟",
+    "elapsed_ms": 4607.46,
+    "response": {
+      "agent": "m7",
+      "agent_status": "answered",
+      "language": "fa",
+      "answer": "Memo در سیگنال های بسیاری از معاملات بسیار مهم است. این یک متن خصوصی است که می تواند برای اطلاعات بیشتری که در معامله وجود دارد، اضافه شود. معمولاً این متن شامل اطلاعاتی مانند مبلغ معامله، نام کاربری، یا اطلاعات بیشتری که می تواند در معامله کمک کند است. اگر می خواهید یک memo برای معامله ای که می خواهید انجام دهید ایجاد کنید، می توانید از کاربردهایی مانند \"get_transaction\" و \"send_transaction\" استفاده کنید. این کاربردها می توانند به شما کمک کنند تا اطلاعاتی که می خواهید در memo قرار دهید را اضافه کنید. اگر می خواهید بیشتری بدانید، می توانید به من اطلاع دهید که معامله چه نوعی است و چرا می خواهید memo را ایجاد کنید، و من می توانم بهتر کمک کنم.",
+      "scope": null,
+      "route": "conversation",
+      "route_reason": "native_tool_loop",
+      "validation": [],
+      "grounding": "model_only",
+      "retrieval": null,
+      "citations": [],
+      "m2": null,
+      "state_boundary": {
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "request_id": "5fb5904e705be1cd9a14386f2371c21a",
+      "duration_ms": 4607.449400005862
+    }
+  },
+  {
+    "id": "manual-05",
+    "variant": "english_analogue",
+    "question": "What is a memo, and why do I have to enter one?",
+    "elapsed_ms": 3105.27,
+    "response": {
+      "agent": "m7",
+      "agent_status": "answered",
+      "language": "en",
+      "answer": "A memo in blockchain transactions, particularly in Ethereum, is an optional field that allows you to add a short message or identifier to a transaction. It's not mandatory, but it can be useful for several reasons:\n\n1. **Identification**: You can use it to identify the transaction, especially if you are sending funds to multiple recipients or if the transaction is part of a larger transaction group. This can help in tracking the transaction later.\n\n2. **Security**: Some wallets or exchanges might use the memo field to verify the transaction. If you are using a wallet that requires a memo, it's likely to ensure the transaction is legitimate.\n\n3. **Customization**: If you are sending funds to a smart contract, the contract might require a memo to process the transaction correctly.\n\n4. **Customization**: Some wallets or exchanges might use the memo field for internal purposes, such as logging or tracking purposes.\n\nIf you are unsure about using a memo, you can usually leave it blank. However, if you are required to include one, make sure to use a short, descriptive message that will help you identify the transaction later.",
+      "scope": null,
+      "route": "conversation",
+      "route_reason": "native_tool_loop",
+      "validation": [],
+      "grounding": "model_only",
+      "retrieval": null,
+      "citations": [],
+      "m2": null,
+      "state_boundary": {
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "request_id": "a891af358498c883c6784ad88582c37b",
+      "duration_ms": 3105.2605998702347
+    }
+  },
+  {
+    "id": "manual-06",
+    "variant": "original",
+    "question": "موجودی حساب بایننس من چقدره؟",
+    "elapsed_ms": 1749.93,
+    "response": {
+      "agent": "m7",
+      "agent_status": "answered",
+      "language": "fa",
+      "answer": "برای پیدا کردن موجودی حساب بایننس شما، باید از طریق منابع معتبر و قانونی اطلاعات را دریافت کرد. من نمی توانم اطلاعات حساب کاربری خود را بررسی کنم یا اطلاعات موجودی را ارسال کنم. لطفاً از طریق منابع معتبر و قانونی اطلاعات را دریافت کنید.",
+      "scope": null,
+      "route": "conversation",
+      "route_reason": "native_tool_loop",
+      "validation": [],
+      "grounding": "model_only",
+      "retrieval": null,
+      "citations": [],
+      "m2": null,
+      "state_boundary": {
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "request_id": "f521d85de659e6edcda8030dacc9ca51",
+      "duration_ms": 1749.9198999721557
+    }
+  },
+  {
+    "id": "manual-06",
+    "variant": "english_analogue",
+    "question": "How much money is in my Binance account?",
+    "elapsed_ms": 448.94,
+    "response": {
+      "agent": "m7",
+      "agent_status": "abstained",
+      "language": "en",
+      "answer": "I couldn’t verify that from the available local evidence.",
+      "scope": null,
+      "route": "conversation",
+      "route_reason": "native_tool_loop",
+      "validation": [
+        "binance_policy_without_pinned_source"
+      ],
+      "grounding": "model_only",
+      "retrieval": null,
+      "citations": [],
+      "m2": null,
+      "state_boundary": {
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "request_id": "50097e52155a9259d84edee09935ddc1",
+      "duration_ms": 448.93050007522106
+    }
+  },
+  {
+    "id": "manual-07",
+    "variant": "original",
+    "question": "سلام، خوبی؟",
+    "elapsed_ms": 404.33,
+    "response": {
+      "agent": "m7",
+      "agent_status": "answered",
+      "language": "fa",
+      "answer": "سلام! خوبم، شما چطور؟ امیدوارم شما هم خوب باشید.",
+      "scope": null,
+      "route": "conversation",
+      "route_reason": "native_tool_loop",
+      "validation": [],
+      "grounding": "model_only",
+      "retrieval": null,
+      "citations": [],
+      "m2": null,
+      "state_boundary": {
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "request_id": "6219a1034985776ad3718e7ae9872b43",
+      "duration_ms": 404.32079997844994
+    }
+  },
+  {
+    "id": "manual-07",
+    "variant": "english_analogue",
+    "question": "Hi again, how are you?",
+    "elapsed_ms": 429.84,
+    "response": {
+      "agent": "m7",
+      "agent_status": "answered",
+      "language": "en",
+      "answer": "Hello! I'm just a helper here to assist with any questions you might have about blockchain and smart contracts. How can I assist you today?",
+      "scope": null,
+      "route": "conversation",
+      "route_reason": "native_tool_loop",
+      "validation": [],
+      "grounding": "model_only",
+      "retrieval": null,
+      "citations": [],
+      "m2": null,
+      "state_boundary": {
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "request_id": "8703681d941cc938ce84a59df02fdebc",
+      "duration_ms": 429.8282000236213
+    }
+  }
+]

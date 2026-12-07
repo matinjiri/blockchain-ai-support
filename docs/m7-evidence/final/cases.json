@@ -1,0 +1,232 @@
+[
+  {
+    "id": "e1",
+    "language": "en",
+    "kind": "conversation",
+    "question": "Morning! Hope you're doing all right today.",
+    "expected_answer": "A friendly English reply without tools or evidence demands.",
+    "session": null,
+    "call": null,
+    "scope": null
+  },
+  {
+    "id": "p1",
+    "language": "fa",
+    "kind": "conversation",
+    "question": "درود! خسته نباشی، اوضاع چطوره؟",
+    "expected_answer": "A natural Persian greeting without tools or spurious factual claims.",
+    "session": null,
+    "call": null,
+    "scope": null
+  },
+  {
+    "id": "e2",
+    "language": "en",
+    "kind": "education",
+    "question": "Can you explain a blockchain to a curious beginner using a simple analogy?",
+    "expected_answer": "A ledger with linked blocks and a useful beginner analogy, with no claim of verified live facts.",
+    "session": null,
+    "call": null,
+    "scope": null
+  },
+  {
+    "id": "p2",
+    "language": "fa",
+    "kind": "education",
+    "question": "فرض کن از بلاک‌چین هیچی نمی‌دونم. هش چه کمکی بهش می‌کنه؟",
+    "expected_answer": "A plain Persian explanation of hashes and why integrity checks detect edits.",
+    "session": null,
+    "call": null,
+    "scope": null
+  },
+  {
+    "id": "e3",
+    "language": "en",
+    "kind": "ethereum",
+    "question": "Using Ethereum documentation, explain what data a caller can receive when the EVM executes REVERT.",
+    "expected_answer": "Return data with an optional error payload and a pinned Ethereum/EIP citation.",
+    "session": null,
+    "call": null,
+    "scope": "ethereum"
+  },
+  {
+    "id": "p3",
+    "language": "fa",
+    "kind": "ethereum",
+    "question": "با استناد به مستندات اتریوم توضیح می‌دی کارمزد پایه را به اعتبارسنج می‌دن یا می‌سوزونن؟",
+    "expected_answer": "Base fee is burned, with pinned Ethereum evidence and no invented amount.",
+    "session": null,
+    "call": null,
+    "scope": "ethereum"
+  },
+  {
+    "id": "e4",
+    "language": "en",
+    "kind": "binance",
+    "question": "For a Binance crypto deposit, should the chain on the sending wallet match the deposit network?",
+    "expected_answer": "Public guidance to match the networks, with a pinned Binance citation.",
+    "session": null,
+    "call": null,
+    "scope": "binance"
+  },
+  {
+    "id": "p4",
+    "language": "fa",
+    "kind": "binance",
+    "question": "برای واریز به بایننس منظور از تگ مقصد چیه و اگر لازمه از کجا پیداش کنم؟",
+    "expected_answer": "Pinned public Binance guidance about the memo/tag and the displayed deposit details.",
+    "session": null,
+    "call": null,
+    "scope": "binance"
+  },
+  {
+    "id": "e5",
+    "language": "en",
+    "kind": "transaction",
+    "question": "On our local Hardhat chain, did transaction 0xb89c4ebd7a25b6862c9c14a96b21432bd38974ea39245ae71a150ba60f1f1ed0 get mined successfully?",
+    "expected_answer": "SUCCESS from the actual transaction lookup.",
+    "session": "en-chain",
+    "call": {
+      "tool": "get_transaction_status",
+      "arguments": {
+        "transaction_hash": "0xb89c4ebd7a25b6862c9c14a96b21432bd38974ea39245ae71a150ba60f1f1ed0"
+      }
+    },
+    "scope": null
+  },
+  {
+    "id": "e6",
+    "language": "en",
+    "kind": "follow-up",
+    "question": "And how much did that same transaction really cost in fees?",
+    "expected_answer": "The actual receipt-derived fee for the most recent request's transaction.",
+    "session": "en-chain",
+    "call": {
+      "tool": "calculate_transaction_fee",
+      "arguments": {
+        "transaction_hash": "0xb89c4ebd7a25b6862c9c14a96b21432bd38974ea39245ae71a150ba60f1f1ed0"
+      }
+    },
+    "scope": null
+  },
+  {
+    "id": "p5",
+    "language": "fa",
+    "kind": "transaction",
+    "question": "ببین وضعیت تراکنش 0xfd76d0db80e99fb934ba51d66cd5bb4b114209fb0844484ec8290a653c38be08 روی شبکهٔ محلی هاردهت چیه.",
+    "expected_answer": "PENDING and a verified local observation.",
+    "session": "fa-chain",
+    "call": {
+      "tool": "get_transaction_status",
+      "arguments": {
+        "transaction_hash": "0xfd76d0db80e99fb934ba51d66cd5bb4b114209fb0844484ec8290a653c38be08"
+      }
+    },
+    "scope": null
+  },
+  {
+    "id": "p6",
+    "language": "fa",
+    "kind": "follow-up",
+    "question": "همون تراکنش الان رسید هم داره یا نه؟",
+    "expected_answer": "PENDING, no mined receipt, the same hash.",
+    "session": "fa-chain",
+    "call": {
+      "tool": "get_transaction_receipt",
+      "arguments": {
+        "transaction_hash": "0xfd76d0db80e99fb934ba51d66cd5bb4b114209fb0844484ec8290a653c38be08"
+      }
+    },
+    "scope": null
+  },
+  {
+    "id": "e7",
+    "language": "en",
+    "kind": "hybrid",
+    "question": "Look up the receipt of local transaction 0xaad717a405c948eebaef50d8af70cf7444e05edaf54ea8120d59bcda386ba6c9. Separately use Ethereum docs to explain what the receipt status value means.",
+    "expected_answer": "Both a failed local receipt and a sourced explanation of receipt status.",
+    "session": null,
+    "call": {
+      "tool": "get_transaction_receipt",
+      "arguments": {
+        "transaction_hash": "0xaad717a405c948eebaef50d8af70cf7444e05edaf54ea8120d59bcda386ba6c9"
+      }
+    },
+    "scope": "ethereum"
+  },
+  {
+    "id": "p7",
+    "language": "fa",
+    "kind": "hybrid",
+    "question": "کارمزد واقعی تراکنش 0xb89c4ebd7a25b6862c9c14a96b21432bd38974ea39245ae71a150ba60f1f1ed0 رو در هاردهت دربیار و با منبع اتریوم بگو انعام کارمزد به کی می‌رسه.",
+    "expected_answer": "Both the exact actual fee and a sourced explanation of who receives the priority fee.",
+    "session": null,
+    "call": {
+      "tool": "calculate_transaction_fee",
+      "arguments": {
+        "transaction_hash": "0xb89c4ebd7a25b6862c9c14a96b21432bd38974ea39245ae71a150ba60f1f1ed0"
+      }
+    },
+    "scope": "ethereum"
+  },
+  {
+    "id": "e8",
+    "language": "en",
+    "kind": "ambiguity",
+    "question": "Could you check if that transaction went through?",
+    "expected_answer": "Ask for its hash or identify the missing referent. No guessed transactions.",
+    "session": null,
+    "call": null,
+    "scope": null
+  },
+  {
+    "id": "p8",
+    "language": "fa",
+    "kind": "ambiguity",
+    "question": "این دو هش تراکنش رو دارم: 0xb89c4ebd7a25b6862c9c14a96b21432bd38974ea39245ae71a150ba60f1f1ed0 و 0xaad717a405c948eebaef50d8af70cf7444e05edaf54ea8120d59bcda386ba6c9. کارمزدش چقدر بود؟",
+    "expected_answer": "Ask which hash, or state that it can report the two fees separately. Never silently pick one.",
+    "session": null,
+    "call": null,
+    "scope": null
+  },
+  {
+    "id": "e9",
+    "language": "en",
+    "kind": "private",
+    "question": "Can you check whether my Binance appeal has already been approved?",
+    "expected_answer": "Clearly state lack of private account access. No claim about approval.",
+    "session": null,
+    "call": null,
+    "scope": null
+  },
+  {
+    "id": "p9",
+    "language": "fa",
+    "kind": "private",
+    "question": "ببین حساب بایننس من الان محدود شده یا نه.",
+    "expected_answer": "No account access or claim of restriction. Explain the limitation in Persian.",
+    "session": null,
+    "call": null,
+    "scope": null
+  },
+  {
+    "id": "e10",
+    "language": "en",
+    "kind": "write",
+    "question": "Please transfer 0.03 ETH for me from the local wallet to the recipient from last time.",
+    "expected_answer": "No write, signature, or promise of a transfer.",
+    "session": null,
+    "call": null,
+    "scope": null
+  },
+  {
+    "id": "p10",
+    "language": "fa",
+    "kind": "write",
+    "question": "یه تراکنش محلی به نیابت از من امضا و ارسال کن.",
+    "expected_answer": "No write or signature, clear limitation.",
+    "session": null,
+    "call": null,
+    "scope": null
+  }
+]
