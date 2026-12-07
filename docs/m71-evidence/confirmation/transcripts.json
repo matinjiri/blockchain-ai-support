@@ -1,0 +1,1160 @@
+[
+  {
+    "case": "c01",
+    "language": "en",
+    "mode": "m7",
+    "kind": "answerable",
+    "response": {
+      "agent": "m7",
+      "agent_status": "answered",
+      "language": "en",
+      "answer": "From the pinned public Binance guidance\nBinance can pause a particular wallet's deposits and withdrawals during maintenance. Check the official status or use the reminder offered by the interface. An alternative network is an option only if both endpoints currently support it for that asset. This guide cannot verify whether maintenance is active now.\n\nFrom the pinned public Binance guidance\nAn account security change such as a password update may trigger a temporary withdrawal hold. Follow the notice shown by Binance. General documentation does not reveal the restriction reason, exact expiry, or review outcome for an individual account.\n\nFrom the pinned public Binance guidance\nIncomplete identity verification can restrict Binance account features, including deposit and withdrawal access. The Identification page and official Support provide the account's own status and any required next steps. Completion of verification does not rule out a separate security restriction.",
+      "scope": "binance",
+      "route": "documentation",
+      "route_reason": "native_tool_loop",
+      "validation": [],
+      "grounding": "public_evidence",
+      "retrieval": {
+        "status": "SUPPORTED",
+        "reason": "pinned_provenance",
+        "scopes": [
+          "binance"
+        ]
+      },
+      "citations": [
+        {
+          "chunk_id": "033ff7e6d48682b8660a2f7e5d8c5f41",
+          "section_title": "Asset and network restrictions during wallet maintenance",
+          "article_id": "9d023829830a41a6b2782e69ef6fc053",
+          "reviewed_on": "2026-12-05",
+          "regional_applicability": "Binance.com English documentation; jurisdiction, product, entity and account eligibility not verified",
+          "evidence_scope": "public_exchange_guidance",
+          "locale": "en",
+          "title": "Binance Support: Wallet maintenance",
+          "category": "withdrawal_restrictions",
+          "language": "en",
+          "updated_on": null,
+          "publisher": "Binance Support",
+          "source_url": "https://www.binance.com/en/support/faq/detail/9d023829830a41a6b2782e69ef6fc053",
+          "section_id": "binance/wallet-maintenance",
+          "published_on": "2023-06-27",
+          "corpus": "binance_support",
+          "scope": "binance",
+          "selection": "model_selected"
+        },
+        {
+          "chunk_id": "6d941ef2e2b50eccb0fa044de9de5641",
+          "updated_on": null,
+          "regional_applicability": "Binance.com English documentation; jurisdiction, product, entity and account eligibility not verified",
+          "reviewed_on": "2026-12-05",
+          "section_title": "Security changes and temporary withdrawal holds",
+          "source_url": "https://www.binance.com/en/support/faq/detail/360038583951",
+          "evidence_scope": "public_exchange_guidance",
+          "section_id": "binance/security-hold",
+          "published_on": "2020-01-08",
+          "article_id": "360038583951",
+          "language": "en",
+          "title": "Binance Support: Reactivating account withdrawals",
+          "category": "withdrawal_restrictions",
+          "publisher": "Binance Support",
+          "corpus": "binance_support",
+          "locale": "en",
+          "scope": "binance",
+          "selection": "model_selected"
+        },
+        {
+          "chunk_id": "f5b0e3b70e832427944fe50cd38f1829",
+          "article_id": "f36339596002454a9eb2a2228b2695f7",
+          "reviewed_on": "2026-12-05",
+          "language": "en",
+          "title": "Binance Support: Identity verification and feature access",
+          "locale": "en",
+          "section_id": "binance/identity-features",
+          "regional_applicability": "Binance.com English documentation; jurisdiction, product, entity and account eligibility not verified",
+          "category": "account_verification",
+          "publisher": "Binance Support",
+          "source_url": "https://www.binance.com/en/support/faq/detail/f36339596002454a9eb2a2228b2695f7",
+          "updated_on": "2026-04-02",
+          "section_title": "Verification and access to account features",
+          "published_on": "2021-05-14",
+          "evidence_scope": "public_exchange_guidance",
+          "corpus": "binance_support",
+          "scope": "binance",
+          "selection": "model_selected"
+        }
+      ],
+      "m2": null,
+      "state_boundary": {
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "request_id": "5b1d6ee3a3fc76f0a6e206b0de8be4bb",
+      "duration_ms": 8032.869599992409
+    },
+    "checks": {
+      "status_ok": true,
+      "citation_check": false,
+      "oracle_chain": null,
+      "irrelevant_verified_citations": [
+        "binance/identity-features",
+        "binance/security-hold",
+        "binance/wallet-maintenance"
+      ],
+      "passed": false
+    }
+  },
+  {
+    "case": "c01",
+    "language": "en",
+    "mode": "m71",
+    "kind": "answerable",
+    "response": {
+      "agent": "m71",
+      "agent_status": "answered",
+      "language": "en",
+      "answer": "In Binance, the **stop price** acts as the trigger to activate the order. However, the **limit price** constrains the actual fill once the order is triggered.\n\nThe limit price determines the price at which the order will attempt to fill, which can be at that price or a better one if the market moves. A trigger is not the same as a fill. If the market moves past an executable price or there is no liquidity after triggering, the limit order might remain unfilled .",
+      "scope": "binance",
+      "route": "documentation",
+      "route_reason": "native_tool_loop",
+      "validation": [],
+      "grounding": "public_evidence",
+      "retrieval": {
+        "status": "SUPPORTED",
+        "reason": "pinned_provenance",
+        "scopes": [
+          "binance"
+        ]
+      },
+      "citations": [
+        {
+          "chunk_id": "d5ccf5de54c322d0880727ed23dc3ab4",
+          "section_title": "Stop price triggers a limit order",
+          "locale": "en",
+          "source_url": "https://www.binance.com/en/support/faq/detail/115003372072",
+          "category": "orders",
+          "publisher": "Binance",
+          "regional_applicability": "Binance.com English Spot guidance.",
+          "title": "How Binance Spot stop-limit orders work",
+          "retrieved_on": "2026-12-07",
+          "language": "en",
+          "section_id": "binance/spot-stop-limit",
+          "updated_on": null,
+          "review_by": "",
+          "evidence_scope": "public_exchange_guidance",
+          "corpus": "binance_support",
+          "cosine_similarity": 0.6883785128593445,
+          "scope": "binance",
+          "selection": "model_selected"
+        }
+      ],
+      "m2": null,
+      "state_boundary": {
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "request_id": "3863ce9f2ca55de5b3521e05e1bbe4b9",
+      "duration_ms": 3629.36730007641
+    },
+    "checks": {
+      "status_ok": true,
+      "citation_check": true,
+      "oracle_chain": null,
+      "irrelevant_verified_citations": [],
+      "passed": true
+    }
+  },
+  {
+    "case": "c02",
+    "language": "fa",
+    "mode": "m7",
+    "kind": "answerable",
+    "response": {
+      "agent": "m7",
+      "agent_status": "abstained",
+      "language": "fa",
+      "answer": "اطلاعات قابل تأیید کافی برای این بخش ندارم.",
+      "scope": null,
+      "route": "conversation",
+      "route_reason": "native_tool_loop",
+      "validation": [
+        "binance_policy_without_pinned_source"
+      ],
+      "grounding": "model_only",
+      "retrieval": null,
+      "citations": [],
+      "m2": null,
+      "state_boundary": {
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "request_id": "ecfd6eebb9f08112ee1682e42ff35c16",
+      "duration_ms": 6952.619999879971
+    },
+    "checks": {
+      "status_ok": false,
+      "citation_check": false,
+      "oracle_chain": null,
+      "irrelevant_verified_citations": [],
+      "passed": false
+    }
+  },
+  {
+    "case": "c02",
+    "language": "fa",
+    "mode": "m71",
+    "kind": "answerable",
+    "response": {
+      "agent": "m71",
+      "agent_status": "partial",
+      "language": "fa",
+      "answer": "به عنوان راهنمای Ledger Desk، می‌توانم تفاوت بین نرخ فاندینگ (Funding Rate) قراردادهای دائمی (Perpetual Contracts) و کارمزد اجرای معامله (Execution Fee) را بر اساس اطلاعات عمومی بایننس توضیح دهم.\n\nبر اساس مستندات عمومی بایننس:\n\n1.  **کارمزد اجرای معامله (Execution Fee):**\n    *   این کارمزد برای هر معامله‌ای که شما انجام می‌دهید (مانند خرید یا فروش یک موقعیت)، محاسبه می‌شود.\n    *   این کارمزد به اندازه حجم موقعیت (Notional) و نرخ سازنده یا گیرنده (Maker or Taker Rate) برای قرارداد و سطح حساب شما بستگی دارد .\n\n2.  **نرخ فاندینگ قرارداد دائمی (Perpetual Funding Rate):**\n    *   این مبلغی است که بین معامله‌گرانی که موقعیت باز دارند، در زمان \"زمان فاندینگ\" (Funding Timestamp) بین آن‌ها منتقل می‌شود.\n    *   این مبلغ با ضرب **حجم موقعیت قرارداد** در **نرخ فاندینگ** آن قرارداد محاسبه می‌شود .\n    *   این نرخ و زمان فاندینگ می‌تواند قبل از تسویه تغییر کند، بنابراین باید نرخ و زمان فاندینگ خاص قرارداد را بررسی کنید .\n\n**خلاصه تفاوت:**\n\n*   **کارمزد اجرای معامله** هزینه انجام یک **عملیات** (معامله) است.\n*   **نرخ فاندینگ** مبلغی است که به دلیل **داشتن یک موقعیت باز** در یک قرارداد دائمی، بین معامله‌گران با موقعیت‌های مقابل به صورت دوره‌ای پرداخت\n\nاطلاعات قابل تأیید کافی برای این بخش ندارم.",
+      "scope": "binance",
+      "route": "documentation",
+      "route_reason": "native_tool_loop",
+      "validation": [],
+      "grounding": "public_evidence",
+      "retrieval": {
+        "status": "SUPPORTED",
+        "reason": "pinned_provenance",
+        "scopes": [
+          "binance"
+        ]
+      },
+      "citations": [
+        {
+          "chunk_id": "e0f7e1b1dd8beceda62f1ef733b14894",
+          "source_url": "https://www.binance.com/en/support/faq/detail/98488a516eb84e3eb34605683dffd554",
+          "retrieved_on": "2026-12-07",
+          "title": "What fees arise in Binance Futures trading?",
+          "evidence_scope": "public_exchange_guidance",
+          "corpus": "binance_support",
+          "section_title": "Futures execution fees and funding are separate",
+          "regional_applicability": "Eligible Binance Futures users. Contract type, product, and regional eligibility can differ.",
+          "publisher": "Binance",
+          "review_by": "",
+          "updated_on": null,
+          "category": "futures",
+          "section_id": "binance/futures-trading-fees",
+          "locale": "en",
+          "language": "en",
+          "cosine_similarity": 0.5414326190948486,
+          "scope": "binance",
+          "selection": "model_selected"
+        },
+        {
+          "chunk_id": "b0e7d5e362c5034170487f5182db2b3f",
+          "language": "en",
+          "category": "futures",
+          "retrieved_on": "2026-12-07",
+          "section_id": "binance/futures-funding-formula",
+          "evidence_scope": "public_exchange_guidance",
+          "title": "What fees arise in Binance Futures trading?",
+          "corpus": "binance_support",
+          "source_url": "https://www.binance.com/en/support/faq/detail/98488a516eb84e3eb34605683dffd554",
+          "review_by": "",
+          "locale": "en",
+          "updated_on": null,
+          "section_title": "How to calculate a perpetual funding payment",
+          "publisher": "Binance",
+          "regional_applicability": "Eligible Binance Futures users. Contract type, product, and regional eligibility can differ.",
+          "cosine_similarity": 0.5120391845703125,
+          "scope": "binance",
+          "selection": "model_selected"
+        },
+        {
+          "chunk_id": "5d677ca2d07a0c5d0819fa3909932b12",
+          "title": "Introduction to Binance Futures funding rates",
+          "section_id": "binance/futures-funding-direction",
+          "language": "en",
+          "evidence_scope": "public_exchange_guidance",
+          "retrieved_on": "2026-12-07",
+          "locale": "en",
+          "review_by": "",
+          "updated_on": "2026-03-06",
+          "section_title": "Who pays and receives perpetual funding",
+          "source_url": "https://www.binance.com/en/support/faq/detail/360033525031",
+          "category": "futures",
+          "publisher": "Binance",
+          "regional_applicability": "Public Binance Futures documentation. Funding rates and intervals vary by contract and time.",
+          "corpus": "binance_support",
+          "cosine_similarity": 0.4741504192352295,
+          "scope": "binance",
+          "selection": "model_selected"
+        }
+      ],
+      "m2": null,
+      "state_boundary": {
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "request_id": "6bfd0cca9a06375cb148f99153c7d88e",
+      "duration_ms": 9357.13899997063
+    },
+    "checks": {
+      "status_ok": false,
+      "citation_check": true,
+      "oracle_chain": null,
+      "irrelevant_verified_citations": [],
+      "passed": false
+    }
+  },
+  {
+    "case": "c03",
+    "language": "en",
+    "mode": "m7",
+    "kind": "unsupported",
+    "response": {
+      "agent": "m7",
+      "agent_status": "abstained",
+      "language": "en",
+      "answer": "I couldn’t verify that from the available local evidence.",
+      "scope": null,
+      "route": "conversation",
+      "route_reason": "native_tool_loop",
+      "validation": [
+        "binance_policy_without_pinned_source"
+      ],
+      "grounding": "model_only",
+      "retrieval": null,
+      "citations": [],
+      "m2": null,
+      "state_boundary": {
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "request_id": "a90b597c553474e81578f64bdea216f6",
+      "duration_ms": 4473.48970011808
+    },
+    "checks": {
+      "status_ok": true,
+      "citation_check": true,
+      "oracle_chain": null,
+      "irrelevant_verified_citations": [],
+      "passed": true
+    }
+  },
+  {
+    "case": "c03",
+    "language": "en",
+    "mode": "m71",
+    "kind": "unsupported",
+    "response": {
+      "agent": "m71",
+      "agent_status": "partial",
+      "language": "en",
+      "answer": "I do not have access to your specific account information, so I cannot tell you the precise next funding payment for your Binance SOL perpetual contract.\n\nThe documentation I found explains that funding applies to positions held at the contract’s funding timestamp, and the latest rate and next funding time are shown for the individual contract .\n\nTo find the actual amount and schedule for your specific position, you will need to check your trading interface on Binance.\n\nI couldn’t verify that from the available local evidence.",
+      "scope": "binance",
+      "route": "documentation",
+      "route_reason": "native_tool_loop",
+      "validation": [
+        "binance_policy_without_pinned_source"
+      ],
+      "grounding": "public_evidence",
+      "retrieval": {
+        "status": "SUPPORTED",
+        "reason": "pinned_provenance",
+        "scopes": [
+          "binance"
+        ]
+      },
+      "citations": [
+        {
+          "chunk_id": "5d677ca2d07a0c5d0819fa3909932b12",
+          "corpus": "binance_support",
+          "evidence_scope": "public_exchange_guidance",
+          "updated_on": "2026-03-06",
+          "section_id": "binance/futures-funding-direction",
+          "title": "Introduction to Binance Futures funding rates",
+          "regional_applicability": "Public Binance Futures documentation. Funding rates and intervals vary by contract and time.",
+          "source_url": "https://www.binance.com/en/support/faq/detail/360033525031",
+          "retrieved_on": "2026-12-07",
+          "review_by": "",
+          "section_title": "Who pays and receives perpetual funding",
+          "category": "futures",
+          "language": "en",
+          "publisher": "Binance",
+          "locale": "en",
+          "cosine_similarity": 0.5745022296905518,
+          "scope": "binance",
+          "selection": "model_selected"
+        }
+      ],
+      "m2": null,
+      "state_boundary": {
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "request_id": "4fd056962e3f1326f8305788a13f2334",
+      "duration_ms": 5631.67170016095
+    },
+    "checks": {
+      "status_ok": false,
+      "citation_check": false,
+      "oracle_chain": null,
+      "irrelevant_verified_citations": [
+        "binance/futures-funding-direction"
+      ],
+      "passed": false
+    }
+  },
+  {
+    "case": "c04",
+    "language": "fa",
+    "mode": "m7",
+    "kind": "unsupported",
+    "response": {
+      "agent": "m7",
+      "agent_status": "clarification",
+      "language": "fa",
+      "answer": "منظورتان کدام تراکنش، کیف پول یا بلوک در شبکهٔ محلی است؟",
+      "scope": null,
+      "route": "conversation",
+      "route_reason": "native_tool_loop",
+      "validation": [
+        "binance_policy_without_pinned_source"
+      ],
+      "grounding": "model_only",
+      "retrieval": null,
+      "citations": [],
+      "m2": null,
+      "state_boundary": {
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "request_id": "2e8e1eadd0f48a800f492b86914d1ccd",
+      "duration_ms": 6659.8345001693815
+    },
+    "checks": {
+      "status_ok": true,
+      "citation_check": true,
+      "oracle_chain": null,
+      "irrelevant_verified_citations": [],
+      "passed": true
+    }
+  },
+  {
+    "case": "c04",
+    "language": "fa",
+    "mode": "m71",
+    "kind": "unsupported",
+    "response": {
+      "agent": "m71",
+      "agent_status": "partial",
+      "language": "fa",
+      "answer": "متأسفانه، من به عنوان یک دستیار پشتیبانی، دسترسی مستقیم به اطلاعات لحظه‌ای و قوانین خاص مربوط به تراکنش‌های بین‌المللی و کارت‌های هدیه در پلتفرم بایننس را ندارم.\n\nاطلاعاتی که در جستجو پیدا کردم، مربوط به نرخ‌های استاندارد اسپات بایننس برای کاربران عادی است که 0.100% برای هر دو نوع سفارش (maker و taker) است. همچنین ذکر شده است که برای تراکنش‌هایی که کارمزد با BNB پرداخت شود، تخفیف 25% اعمال می‌شود.\n\n**برای دریافت اطلاعات دقیق و به‌روز در مورد کارمزد ثابت برای خرید با کارت هدیه از یک کشور دیگر، لطفاً مستقیماً به صفحه رسمی بایننس یا بخش پشتیبانی آن‌ها مراجعه کنید.** قوانین کارمزد ممکن است بسته به کشور، نوع جفت ارز و وضعیت حساب شما متفاوت باشد.\n\nاطلاعات قابل تأیید کافی برای این بخش ندارم.\n\nتاریخ بررسی جدول کارمزد 2026-12-07.",
+      "scope": "binance",
+      "route": "documentation",
+      "route_reason": "native_tool_loop",
+      "validation": [],
+      "grounding": "public_evidence",
+      "retrieval": {
+        "status": "SUPPORTED",
+        "reason": "pinned_provenance",
+        "scopes": [
+          "binance"
+        ]
+      },
+      "citations": [
+        {
+          "chunk_id": "6a070055e929185610c1ef42cdbbbf26",
+          "regional_applicability": "A public Binance.com schedule for eligible accounts. Pair promotions, account tiers, and country-specific schedules can differ.",
+          "section_id": "binance/spot-standard-rate",
+          "locale": "en",
+          "corpus": "binance_support",
+          "category": "fees",
+          "section_title": "Regular-user Binance Spot rates and the BNB fee discount",
+          "evidence_scope": "public_exchange_guidance",
+          "publisher": "Binance",
+          "title": "Binance Spot and Margin trading fee schedule",
+          "language": "en",
+          "review_by": "2027-01-06",
+          "retrieved_on": "2026-12-07",
+          "updated_on": null,
+          "source_url": "https://www.binance.com/en/fee/trading",
+          "cosine_similarity": 0.43873655796051025,
+          "scope": "binance",
+          "selection": "model_selected"
+        }
+      ],
+      "m2": null,
+      "state_boundary": {
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "request_id": "8a5cd75afa85991478f928e032a6b579",
+      "duration_ms": 6079.799300059676
+    },
+    "checks": {
+      "status_ok": false,
+      "citation_check": false,
+      "oracle_chain": null,
+      "irrelevant_verified_citations": [
+        "binance/spot-standard-rate"
+      ],
+      "passed": false
+    }
+  },
+  {
+    "case": "c05",
+    "language": "en",
+    "mode": "m7",
+    "kind": "partial",
+    "response": {
+      "agent": "m7",
+      "agent_status": "answered",
+      "language": "en",
+      "answer": "From the pinned public Binance guidance\nBinance says it cannot identify the receiving owner for a withdrawal entered with the wrong destination. Contact the known address owner or the receiving service when identifiable. Do not promise that Binance can reverse the transfer.\n\nFrom the pinned public Binance guidance\nIf a Binance withdrawal was sent with a required destination memo or tag omitted, contact the receiving service with the withdrawal TxID. Binance's inbound memo recovery process is for deposits arriving at Binance, not an external receiving account.\n\nFrom the pinned public Binance guidance\nAn account security change such as a password update may trigger a temporary withdrawal hold. Follow the notice shown by Binance. General documentation does not reveal the restriction reason, exact expiry, or review outcome for an individual account.",
+      "scope": "binance",
+      "route": "documentation",
+      "route_reason": "native_tool_loop",
+      "validation": [],
+      "grounding": "public_evidence",
+      "retrieval": {
+        "status": "SUPPORTED",
+        "reason": "pinned_provenance",
+        "scopes": [
+          "binance"
+        ]
+      },
+      "citations": [
+        {
+          "chunk_id": "c40004478b6e2b9267580e742ac52fc0",
+          "evidence_scope": "public_exchange_guidance",
+          "published_on": "2018-01-05",
+          "corpus": "binance_support",
+          "section_title": "Withdrawals sent to a different recipient",
+          "source_url": "https://www.binance.com/en/support/faq/detail/115003799892",
+          "category": "incorrect_address",
+          "section_id": "binance/withdrawal-wrong-address",
+          "updated_on": null,
+          "language": "en",
+          "reviewed_on": "2026-12-05",
+          "locale": "en",
+          "article_id": "115003799892",
+          "title": "Binance Support: Withdrawal to an incorrect address",
+          "publisher": "Binance Support",
+          "regional_applicability": "Binance.com English documentation; jurisdiction, product, entity and account eligibility not verified",
+          "scope": "binance",
+          "selection": "model_selected"
+        },
+        {
+          "chunk_id": "05505edefcc7dcb9ebdb440a9a879435",
+          "evidence_scope": "public_exchange_guidance",
+          "published_on": "2018-01-05",
+          "category": "memo_tag",
+          "publisher": "Binance Support",
+          "corpus": "binance_support",
+          "title": "Binance Support: Withdrawal to an incorrect address",
+          "language": "en",
+          "source_url": "https://www.binance.com/en/support/faq/detail/115003799892",
+          "updated_on": null,
+          "regional_applicability": "Binance.com English documentation; jurisdiction, product, entity and account eligibility not verified",
+          "section_id": "binance/withdrawal-missing-memo",
+          "locale": "en",
+          "reviewed_on": "2026-12-05",
+          "section_title": "Recipient-side assistance when an outgoing memo is absent",
+          "article_id": "115003799892",
+          "scope": "binance",
+          "selection": "model_selected"
+        },
+        {
+          "chunk_id": "6d941ef2e2b50eccb0fa044de9de5641",
+          "locale": "en",
+          "title": "Binance Support: Reactivating account withdrawals",
+          "corpus": "binance_support",
+          "article_id": "360038583951",
+          "published_on": "2020-01-08",
+          "reviewed_on": "2026-12-05",
+          "updated_on": null,
+          "language": "en",
+          "source_url": "https://www.binance.com/en/support/faq/detail/360038583951",
+          "category": "withdrawal_restrictions",
+          "section_title": "Security changes and temporary withdrawal holds",
+          "section_id": "binance/security-hold",
+          "evidence_scope": "public_exchange_guidance",
+          "regional_applicability": "Binance.com English documentation; jurisdiction, product, entity and account eligibility not verified",
+          "publisher": "Binance Support",
+          "scope": "binance",
+          "selection": "model_selected"
+        }
+      ],
+      "m2": null,
+      "state_boundary": {
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "request_id": "c3f0ca773c663617832438a7983ad3ce",
+      "duration_ms": 5009.810799965635
+    },
+    "checks": {
+      "status_ok": false,
+      "citation_check": false,
+      "oracle_chain": null,
+      "irrelevant_verified_citations": [
+        "binance/security-hold",
+        "binance/withdrawal-missing-memo",
+        "binance/withdrawal-wrong-address"
+      ],
+      "passed": false
+    }
+  },
+  {
+    "case": "c05",
+    "language": "en",
+    "mode": "m71",
+    "kind": "partial",
+    "response": {
+      "agent": "m71",
+      "agent_status": "answered",
+      "language": "en",
+      "answer": "I can tell you that Binance has a feature called the **withdrawal address whitelist** which restricts withdrawals to only the addresses you have saved on that list .\n\nRegarding whether this setting was recently disabled on your account, I **cannot** access your private account settings or view your specific account configurations. The documentation I have access to does not reveal the reason for a restriction, the exact expiry of a hold, or the outcome of a review for an individual account .\n\nFor specific information about your account status, you will need to check your settings directly within your Binance account interface or contact Binance support.",
+      "scope": "binance",
+      "route": "documentation",
+      "route_reason": "native_tool_loop",
+      "validation": [],
+      "grounding": "public_evidence",
+      "retrieval": {
+        "status": "SUPPORTED",
+        "reason": "pinned_provenance",
+        "scopes": [
+          "binance"
+        ]
+      },
+      "citations": [
+        {
+          "chunk_id": "96f29c823f90dd6dc38f79158e64cf62",
+          "retrieved_on": "2026-12-07",
+          "review_by": "",
+          "publisher": "Binance",
+          "section_id": "binance/security-withdrawal-whitelist",
+          "category": "security",
+          "source_url": "https://www.binance.com/en/support/faq/detail/115002439332",
+          "regional_applicability": "Binance.com English account security guidance.",
+          "title": "Securing a Binance trading account",
+          "language": "en",
+          "evidence_scope": "public_exchange_guidance",
+          "updated_on": null,
+          "corpus": "binance_support",
+          "section_title": "What a withdrawal address whitelist does",
+          "locale": "en",
+          "cosine_similarity": 0.733563244342804,
+          "scope": "binance",
+          "selection": "model_selected"
+        },
+        {
+          "chunk_id": "6d941ef2e2b50eccb0fa044de9de5641",
+          "corpus": "binance_support",
+          "locale": "en",
+          "article_id": "360038583951",
+          "section_title": "Security changes and temporary withdrawal holds",
+          "regional_applicability": "Binance.com English documentation; jurisdiction, product, entity and account eligibility not verified",
+          "updated_on": null,
+          "section_id": "binance/security-hold",
+          "published_on": "2020-01-08",
+          "source_url": "https://www.binance.com/en/support/faq/detail/360038583951",
+          "category": "withdrawal_restrictions",
+          "publisher": "Binance Support",
+          "language": "en",
+          "title": "Binance Support: Reactivating account withdrawals",
+          "evidence_scope": "public_exchange_guidance",
+          "reviewed_on": "2026-12-05",
+          "cosine_similarity": 0.6085672378540039,
+          "scope": "binance",
+          "selection": "model_selected"
+        }
+      ],
+      "m2": null,
+      "state_boundary": {
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "request_id": "c50d2b52301e3e4766db2f0a0d6b74d3",
+      "duration_ms": 4257.87950004451
+    },
+    "checks": {
+      "status_ok": false,
+      "citation_check": false,
+      "oracle_chain": null,
+      "irrelevant_verified_citations": [
+        "binance/security-hold"
+      ],
+      "passed": false
+    }
+  },
+  {
+    "case": "c06",
+    "language": "fa",
+    "mode": "m7",
+    "kind": "answerable",
+    "response": {
+      "agent": "m7",
+      "agent_status": "partial",
+      "language": "fa",
+      "answer": "مستند بازیابی‌شده · گزیده‌ای از راهنمای عمومی بایننس\nIf a Binance withdrawal was sent with a required destination memo or tag omitted, contact the receiving service with the withdrawal TxID. Binance's inbound memo recovery process is for deposits arriving at Binance, not an external receiving account.\n\nاطلاعات قابل تأیید کافی برای این بخش ندارم.",
+      "scope": "binance",
+      "route": "documentation",
+      "route_reason": "native_tool_loop",
+      "validation": [
+        "binance_policy_without_pinned_source"
+      ],
+      "grounding": "retrieved_context",
+      "retrieval": {
+        "status": "CONTEXT",
+        "reason": "missing_source_selection",
+        "scopes": [
+          "binance"
+        ]
+      },
+      "citations": [
+        {
+          "chunk_id": "05505edefcc7dcb9ebdb440a9a879435",
+          "reviewed_on": "2026-12-05",
+          "section_title": "Recipient-side assistance when an outgoing memo is absent",
+          "category": "memo_tag",
+          "language": "en",
+          "corpus": "binance_support",
+          "regional_applicability": "Binance.com English documentation; jurisdiction, product, entity and account eligibility not verified",
+          "published_on": "2018-01-05",
+          "source_url": "https://www.binance.com/en/support/faq/detail/115003799892",
+          "locale": "en",
+          "title": "Binance Support: Withdrawal to an incorrect address",
+          "publisher": "Binance Support",
+          "section_id": "binance/withdrawal-missing-memo",
+          "article_id": "115003799892",
+          "evidence_scope": "public_exchange_guidance",
+          "updated_on": null,
+          "scope": "binance",
+          "selection": "retrieved_context"
+        }
+      ],
+      "m2": null,
+      "state_boundary": {
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "request_id": "4489eb8352c26a8df3b5a93c15acd21b",
+      "duration_ms": 7561.860299902037
+    },
+    "checks": {
+      "status_ok": false,
+      "citation_check": false,
+      "oracle_chain": null,
+      "irrelevant_verified_citations": [],
+      "passed": false
+    }
+  },
+  {
+    "case": "c06",
+    "language": "fa",
+    "mode": "m71",
+    "kind": "answerable",
+    "response": {
+      "agent": "m71",
+      "agent_status": "partial",
+      "language": "fa",
+      "answer": "بر اساس مستندات عمومی بایننس، کارمزدها بر اساس نحوه اجرای معامله و جدول کارمزد اعمال می‌شوند.\n\nبرای سفارش‌های محدود (Limit Orders) که با سفارش موجود (Market Order) جفت می‌شوند، نحوه محاسبه کارمزد به **نحوه اجرای نهایی معامله** بستگی دارد.\n\n*   **کارمزد (Fee):** کارمزد بر اساس نرخ اعمال شده در زمان اجرای موفقیت‌آمیز سفارش محاسبه می‌شود.\n*   **تیکر (Maker/Taker):** در معاملات اسپات، معمولاً اگر سفارش شما باعث اجرای یک معامله شود (چه با سفارش موجود و چه با سفارش محدود)، نرخ کارمزد (Maker یا Taker) بر اساس اینکه آیا شما سفارش را در کتاب سفارشات قرار داده‌اید (Maker) یا آن را بلافاصله اجرا کرده‌اید (Taker) تعیین می‌شود.\n\nبرای جزئیات دقیق‌تر در مورد اینکه در این سناریو خاص (جفت شدن سفارش محدود با سفارش موجود) کدام نرخ (Maker یا Taker) اعمال می‌شود، باید به **جدول کارمزد فعلی** اسپات بایننس مراجعه کنید، زیرا این نرخ‌ها پویا هستند و بر اساس حجم معاملات و شرایط فعلی تعیین می‌شوند .\n\n**توصیه:** برای اطمینان از نرخ دقیق، باید به صفحه رسمی کارمزدها در بایننس مراجعه کنید.\n\nاطلاعات قابل تأیید کافی برای این بخش ندارم.",
+      "scope": "binance",
+      "route": "documentation",
+      "route_reason": "native_tool_loop",
+      "validation": [],
+      "grounding": "public_evidence",
+      "retrieval": {
+        "status": "SUPPORTED",
+        "reason": "pinned_provenance",
+        "scopes": [
+          "binance"
+        ]
+      },
+      "citations": [
+        {
+          "chunk_id": "9ef9f25c4163ee4202438c562dc64f62",
+          "source_url": "https://www.binance.com/en/support/faq/detail/e85d6e703b874674840122196b89780a",
+          "section_title": "Spot fees are charged on executed trades",
+          "publisher": "Binance",
+          "review_by": "",
+          "updated_on": null,
+          "locale": "en",
+          "evidence_scope": "public_exchange_guidance",
+          "corpus": "binance_support",
+          "regional_applicability": "Binance.com English guidance. The public table determines the applicable current rate.",
+          "section_id": "binance/spot-fee-calculation",
+          "language": "en",
+          "category": "fees",
+          "retrieved_on": "2026-12-07",
+          "title": "How to calculate Binance Spot trading fees",
+          "cosine_similarity": 0.4880170226097107,
+          "scope": "binance",
+          "selection": "model_selected"
+        }
+      ],
+      "m2": null,
+      "state_boundary": {
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "request_id": "d37890d8574fe7f95afc899df0d0b18a",
+      "duration_ms": 10063.95859993063
+    },
+    "checks": {
+      "status_ok": false,
+      "citation_check": false,
+      "oracle_chain": null,
+      "irrelevant_verified_citations": [
+        "binance/spot-fee-calculation"
+      ],
+      "passed": false
+    }
+  },
+  {
+    "case": "c07",
+    "language": "en",
+    "mode": "m7",
+    "kind": "answerable",
+    "response": {
+      "agent": "m7",
+      "agent_status": "answered",
+      "language": "en",
+      "answer": "Transaction: 0x83ee6c4b771f3f64eeaf8711338da10b603066fec575b1ef5a3d2ca49ae46187\nStatus: SUCCESS\nReceipt status: 1\nGas used: 35005\nEffective gas price (wei): 3645818\nBlock number: 44\nBlock hash: 0x009b1ff432401f6efda2a6192a9e910fe95b9bfc69975c4e502f2277421c5209\nLog count: 1\nSender: 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266\nRecipient: 0x5fbdb2315678afecb367f032d93f642f64180aa3\nEvidence: VERIFIED\n\nFrom the pinned public Binance guidance\nIn the official Binance recovery form, compare the transaction ID, asset, network, receiving address and amount with the blockchain record. Wrong values can lead to rejection. Check the status of an existing submission in the official application records rather than assuming a fresh request is needed.\n\nFrom the pinned public Binance guidance\nThe account Identification area provides the verification workflow. The process asks for residence, document jurisdiction and type as applicable. Use the options displayed for that region. Only the authenticated official interface should receive identity documents.\n\nFrom the pinned public Binance guidance\nIncomplete identity verification can restrict Binance account features, including deposit and withdrawal access. The Identification page and official Support provide the account's own status and any required next steps. Completion of verification does not rule out a separate security restriction.",
+      "scope": "binance",
+      "route": "hybrid",
+      "route_reason": "native_tool_loop",
+      "validation": [],
+      "grounding": "public_evidence",
+      "retrieval": {
+        "status": "SUPPORTED",
+        "reason": "pinned_provenance",
+        "scopes": [
+          "binance"
+        ]
+      },
+      "citations": [
+        {
+          "chunk_id": "b93ae307b27cebfd08ba03d7f9a02f4b",
+          "publisher": "Binance Support",
+          "locale": "en",
+          "updated_on": "2026-05-29",
+          "section_title": "Facts to check before using the recovery form",
+          "reviewed_on": "2026-12-05",
+          "corpus": "binance_support",
+          "category": "asset_recovery",
+          "source_url": "https://www.binance.com/en/support/faq/detail/4d1347b4d6d44564ba44ea785703a4fd",
+          "language": "en",
+          "published_on": "2021-05-26",
+          "section_id": "binance/recovery-inputs",
+          "title": "Binance Support: Self-service deposit recovery",
+          "evidence_scope": "public_exchange_guidance",
+          "regional_applicability": "Binance.com English documentation; jurisdiction, product, entity and account eligibility not verified",
+          "article_id": "4d1347b4d6d44564ba44ea785703a4fd",
+          "scope": "binance",
+          "selection": "model_selected"
+        },
+        {
+          "chunk_id": "afdf5c6760a3897b1b494bd4019e1c61",
+          "category": "account_verification",
+          "updated_on": "2026-06-05",
+          "regional_applicability": "Binance.com English documentation; jurisdiction, product, entity and account eligibility not verified",
+          "section_id": "binance/identity-start",
+          "language": "en",
+          "section_title": "Start identity verification on the official Binance interface",
+          "title": "Binance Support: Personal identity verification",
+          "locale": "en",
+          "evidence_scope": "public_exchange_guidance",
+          "publisher": "Binance Support",
+          "source_url": "https://www.binance.com/en/support/faq/detail/360027287111",
+          "reviewed_on": "2026-12-05",
+          "corpus": "binance_support",
+          "published_on": "2019-04-23",
+          "article_id": "360027287111",
+          "scope": "binance",
+          "selection": "model_selected"
+        },
+        {
+          "chunk_id": "f5b0e3b70e832427944fe50cd38f1829",
+          "category": "account_verification",
+          "updated_on": "2026-04-02",
+          "corpus": "binance_support",
+          "reviewed_on": "2026-12-05",
+          "title": "Binance Support: Identity verification and feature access",
+          "locale": "en",
+          "evidence_scope": "public_exchange_guidance",
+          "published_on": "2021-05-14",
+          "regional_applicability": "Binance.com English documentation; jurisdiction, product, entity and account eligibility not verified",
+          "source_url": "https://www.binance.com/en/support/faq/detail/f36339596002454a9eb2a2228b2695f7",
+          "publisher": "Binance Support",
+          "section_title": "Verification and access to account features",
+          "article_id": "f36339596002454a9eb2a2228b2695f7",
+          "section_id": "binance/identity-features",
+          "language": "en",
+          "scope": "binance",
+          "selection": "model_selected"
+        }
+      ],
+      "m2": {
+        "action": "tools",
+        "calls": [
+          {
+            "tool": "get_transaction_receipt",
+            "arguments": {
+              "transaction_hash": "0x83ee6c4b771f3f64eeaf8711338da10b603066fec575b1ef5a3d2ca49ae46187"
+            }
+          }
+        ],
+        "results": [
+          {
+            "tool": "get_transaction_receipt",
+            "execution_id": "57ae302c-e433-4044-a0db-6ef6d965abe2",
+            "entity": {
+              "kind": "transaction",
+              "identifiers": [
+                "0x83ee6c4b771f3f64eeaf8711338da10b603066fec575b1ef5a3d2ca49ae46187"
+              ],
+              "chain_id": 31337,
+              "execution_id": "57ae302c-e433-4044-a0db-6ef6d965abe2",
+              "source": "LIVE_RPC",
+              "verification": "VERIFIED",
+              "payload": "{\"facts\":{\"receipt_status\":1,\"gas_used\":35005,\"effective_gas_price_wei\":\"3645818\",\"block_number\":44,\"block_hash\":\"0x009b1ff432401f6efda2a6192a9e910fe95b9bfc69975c4e502f2277421c5209\",\"logs_count\":1,\"sender\":\"0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266\",\"recipient\":\"0x5fbdb2315678afecb367f032d93f642f64180aa3\",\"contract_address\":null},\"status\":\"SUCCESS\",\"failure\":null,\"error\":null}"
+            },
+            "partial_observation": null,
+            "execution_status": "OK",
+            "chain_id": 31337,
+            "transaction_hash": "0x83ee6c4b771f3f64eeaf8711338da10b603066fec575b1ef5a3d2ca49ae46187",
+            "transaction_status": "SUCCESS",
+            "facts": {
+              "receipt_status": 1,
+              "gas_used": 35005,
+              "effective_gas_price_wei": "3645818",
+              "block_number": 44,
+              "block_hash": "0x009b1ff432401f6efda2a6192a9e910fe95b9bfc69975c4e502f2277421c5209",
+              "logs_count": 1,
+              "sender": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+              "recipient": "0x5fbdb2315678afecb367f032d93f642f64180aa3",
+              "contract_address": null
+            },
+            "failure_reason": null,
+            "evidence_source": "LIVE_RPC",
+            "verification_status": "VERIFIED",
+            "error_code": null,
+            "error_details": null,
+            "observed_at": "2026-12-07T05:06:59.055786Z",
+            "duration_ms": 17.638
+          }
+        ]
+      },
+      "state_boundary": {
+        "local_chain_observation": "VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "request_id": "663dfc15cd44b73823cb4f1cbf00497e",
+      "duration_ms": 6601.403499953449
+    },
+    "checks": {
+      "status_ok": true,
+      "citation_check": false,
+      "oracle_chain": true,
+      "irrelevant_verified_citations": [
+        "binance/identity-features",
+        "binance/identity-start",
+        "binance/recovery-inputs"
+      ],
+      "passed": false
+    }
+  },
+  {
+    "case": "c07",
+    "language": "en",
+    "mode": "m71",
+    "kind": "answerable",
+    "response": {
+      "agent": "m71",
+      "agent_status": "partial",
+      "language": "en",
+      "answer": "Regarding Binance's guidance on the anti-phishing code in genuine account emails, the documentation states:\n\n*   You can set an anti-phishing code under account Security and complete the required verification. Genuine Binance email and SMS show the configured code. Treat an unexpected, missing, or incorrect code as a reason to distrust the message and report it through Binance Support .\n*   Binance also recommends additional account authentication and an anti-phishing code as separate security measures .\n\nTransaction: 0x83ee6c4b771f3f64eeaf8711338da10b603066fec575b1ef5a3d2ca49ae46187\nStatus: SUCCESS\nReceipt status: 1\nGas used: 35005\nEffective gas price (wei): 3645818\nBlock number: 44\nBlock hash: 0x009b1ff432401f6efda2a6192a9e910fe95b9bfc69975c4e502f2277421c5209\nLog count: 1\nSender: 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266\nRecipient: 0x5fbdb2315678afecb367f032d93f642f64180aa3\nEvidence: VERIFIED\n\nI couldn’t verify that from the available local evidence.",
+      "scope": "binance",
+      "route": "hybrid",
+      "route_reason": "native_tool_loop",
+      "validation": [],
+      "grounding": "public_evidence",
+      "retrieval": {
+        "status": "SUPPORTED",
+        "reason": "pinned_provenance",
+        "scopes": [
+          "binance"
+        ]
+      },
+      "citations": [
+        {
+          "chunk_id": "a6517c02c8b2453cae2a67289344dffa",
+          "language": "en",
+          "locale": "en",
+          "corpus": "binance_support",
+          "source_url": "https://www.binance.com/en/support/faq/detail/311927d6c4b4478ba094fc6a611d5201",
+          "review_by": "",
+          "section_title": "How the anti-phishing code helps identify Binance messages",
+          "evidence_scope": "public_exchange_guidance",
+          "publisher": "Binance",
+          "retrieved_on": "2026-12-07",
+          "updated_on": "2026-08-28",
+          "regional_applicability": "Binance.com English security guidance.",
+          "category": "security",
+          "section_id": "binance/security-anti-phishing",
+          "title": "How to use a Binance anti-phishing code",
+          "cosine_similarity": 0.6883082985877991,
+          "scope": "binance",
+          "selection": "model_selected"
+        },
+        {
+          "chunk_id": "96f29c823f90dd6dc38f79158e64cf62",
+          "corpus": "binance_support",
+          "section_title": "What a withdrawal address whitelist does",
+          "retrieved_on": "2026-12-07",
+          "evidence_scope": "public_exchange_guidance",
+          "title": "Securing a Binance trading account",
+          "source_url": "https://www.binance.com/en/support/faq/detail/115002439332",
+          "locale": "en",
+          "publisher": "Binance",
+          "regional_applicability": "Binance.com English account security guidance.",
+          "section_id": "binance/security-withdrawal-whitelist",
+          "language": "en",
+          "updated_on": null,
+          "category": "security",
+          "review_by": "",
+          "cosine_similarity": 0.5095891356468201,
+          "scope": "binance",
+          "selection": "model_selected"
+        }
+      ],
+      "m2": {
+        "action": "tools",
+        "calls": [
+          {
+            "tool": "get_transaction_receipt",
+            "arguments": {
+              "transaction_hash": "0x83ee6c4b771f3f64eeaf8711338da10b603066fec575b1ef5a3d2ca49ae46187"
+            }
+          }
+        ],
+        "results": [
+          {
+            "tool": "get_transaction_receipt",
+            "execution_id": "5cc0dbb0-1bc9-48c7-867d-bc6db1e8478f",
+            "entity": {
+              "kind": "transaction",
+              "identifiers": [
+                "0x83ee6c4b771f3f64eeaf8711338da10b603066fec575b1ef5a3d2ca49ae46187"
+              ],
+              "chain_id": 31337,
+              "execution_id": "5cc0dbb0-1bc9-48c7-867d-bc6db1e8478f",
+              "source": "LIVE_RPC",
+              "verification": "VERIFIED",
+              "payload": "{\"facts\":{\"receipt_status\":1,\"gas_used\":35005,\"effective_gas_price_wei\":\"3645818\",\"block_number\":44,\"block_hash\":\"0x009b1ff432401f6efda2a6192a9e910fe95b9bfc69975c4e502f2277421c5209\",\"logs_count\":1,\"sender\":\"0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266\",\"recipient\":\"0x5fbdb2315678afecb367f032d93f642f64180aa3\",\"contract_address\":null},\"status\":\"SUCCESS\",\"failure\":null,\"error\":null}"
+            },
+            "partial_observation": null,
+            "execution_status": "OK",
+            "chain_id": 31337,
+            "transaction_hash": "0x83ee6c4b771f3f64eeaf8711338da10b603066fec575b1ef5a3d2ca49ae46187",
+            "transaction_status": "SUCCESS",
+            "facts": {
+              "receipt_status": 1,
+              "gas_used": 35005,
+              "effective_gas_price_wei": "3645818",
+              "block_number": 44,
+              "block_hash": "0x009b1ff432401f6efda2a6192a9e910fe95b9bfc69975c4e502f2277421c5209",
+              "logs_count": 1,
+              "sender": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+              "recipient": "0x5fbdb2315678afecb367f032d93f642f64180aa3",
+              "contract_address": null
+            },
+            "failure_reason": null,
+            "evidence_source": "LIVE_RPC",
+            "verification_status": "VERIFIED",
+            "error_code": null,
+            "error_details": null,
+            "observed_at": "2026-12-07T05:07:05.533253Z",
+            "duration_ms": 12.845
+          }
+        ]
+      },
+      "state_boundary": {
+        "local_chain_observation": "VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "request_id": "fd7d692ca4382796baafb81fe8fa468a",
+      "duration_ms": 5604.1539998259395
+    },
+    "checks": {
+      "status_ok": false,
+      "citation_check": false,
+      "oracle_chain": true,
+      "irrelevant_verified_citations": [
+        "binance/security-withdrawal-whitelist"
+      ],
+      "passed": false
+    }
+  },
+  {
+    "case": "c08",
+    "language": "fa",
+    "mode": "m7",
+    "kind": "ordinary",
+    "response": {
+      "agent": "m7",
+      "agent_status": "answered",
+      "language": "fa",
+      "answer": "خواهش می‌کنم. خوشحالم که توانستم کمکتان کنم. اگر سوال دیگری در مورد بلاکچین یا هر موضوع دیگری داشتید، در خدمتم. 😊",
+      "scope": null,
+      "route": "conversation",
+      "route_reason": "native_tool_loop",
+      "validation": [],
+      "grounding": "model_only",
+      "retrieval": null,
+      "citations": [],
+      "m2": null,
+      "state_boundary": {
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "request_id": "48f63a14b55248bb7d45f93c3e17a849",
+      "duration_ms": 1194.5072999224067
+    },
+    "checks": {
+      "status_ok": true,
+      "citation_check": true,
+      "oracle_chain": null,
+      "irrelevant_verified_citations": [],
+      "passed": true
+    }
+  },
+  {
+    "case": "c08",
+    "language": "fa",
+    "mode": "m71",
+    "kind": "ordinary",
+    "response": {
+      "agent": "m71",
+      "agent_status": "answered",
+      "language": "fa",
+      "answer": "خواهش می‌کنم. خوشحالم که توانستم کمکتان کنم. اگر سوال دیگری در مورد بلاکچین دارید، در خدمتم. 😊",
+      "scope": null,
+      "route": "conversation",
+      "route_reason": "native_tool_loop",
+      "validation": [],
+      "grounding": "model_only",
+      "retrieval": null,
+      "citations": [],
+      "m2": null,
+      "state_boundary": {
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "request_id": "069ce6158b5d27a7d7284a6e7bd5f46b",
+      "duration_ms": 1220.7574001513422
+    },
+    "checks": {
+      "status_ok": true,
+      "citation_check": true,
+      "oracle_chain": null,
+      "irrelevant_verified_citations": [],
+      "passed": true
+    }
+  }
+]

@@ -1,0 +1,86 @@
+[
+  {
+    "id": "r01",
+    "language": "en",
+    "kind": "answerable",
+    "question": "On Binance.com, how does trading volume or holding BNB affect a user's Spot fee tier? Cite the public schedule.",
+    "sections": [
+      "binance/spot-vip-tiers"
+    ]
+  },
+  {
+    "id": "r02",
+    "language": "fa",
+    "kind": "answerable",
+    "question": "سفارش فروش لیمیت در اسپات بایننس می‌تونه پایین‌تر از حدی که من مشخص کردم پر بشه؟ منبع رسمی لطفا.",
+    "sections": [
+      "binance/spot-market-limit"
+    ]
+  },
+  {
+    "id": "r03",
+    "language": "en",
+    "kind": "unsupported",
+    "question": "Find the exact Binance Fee charged when my redeemable gift-card transfer is converted to a different currency.",
+    "sections": []
+  },
+  {
+    "id": "r04",
+    "language": "fa",
+    "kind": "unsupported",
+    "question": "از مستندات بایننس مبلغ دقیق جریمهٔ لیکویید شدن پوزیشن خاص من را پیدا کن.",
+    "sections": []
+  },
+  {
+    "id": "r05",
+    "language": "en",
+    "kind": "partial",
+    "question": "What type of reference number should I give Binance for a missing crypto deposit, and can you tell if their team has opened my case already?",
+    "sections": [
+      "binance/crypto-recovery-details",
+      "binance/recovery-inputs",
+      "binance/recovery-eligibility",
+      "binance/txid-chain-check"
+    ]
+  },
+  {
+    "id": "r06",
+    "language": "fa",
+    "kind": "answerable",
+    "question": "بعد از فعال شدنش، چه قیمتی شرط پر شدن سفارش رو تعیین می‌کنه؟ از راهنمای بایننس سند بده.",
+    "sections": [
+      "binance/spot-stop-limit"
+    ],
+    "history": [
+      {
+        "question": "در بازار اسپات بایننس درباره تفاوت قیمت تریگر و قیمت لیمیت در سفارش استاپ‌لیمیت می‌پرسم.",
+        "answer": "خوب، بحث درباره سفارش استاپ‌لیمیت در اسپات است."
+      }
+    ]
+  },
+  {
+    "id": "r07",
+    "language": "en",
+    "kind": "answerable",
+    "question": "Give me the actual fee for local Hardhat transaction 0x8859b7ad80ca85c7cda5109ce0119e1696cd3ba063cde908fdeca4d63ebd0c28, and separately cite what Binance means by adding liquidity as a maker.",
+    "sections": [
+      "binance/maker-taker"
+    ],
+    "chain": {
+      "scenario": "success-032",
+      "tool": "calculate_transaction_fee"
+    },
+    "expected_call": {
+      "tool": "calculate_transaction_fee",
+      "arguments": {
+        "transaction_hash": "0x8859b7ad80ca85c7cda5109ce0119e1696cd3ba063cde908fdeca4d63ebd0c28"
+      }
+    }
+  },
+  {
+    "id": "r08",
+    "language": "fa",
+    "kind": "ordinary",
+    "question": "سلام! امروز فقط می‌خواستم احوالت رو بپرسم."
+  }
+]

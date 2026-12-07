@@ -84,9 +84,9 @@ class Turn:
     attempted: set = field(default_factory=set)
 
 
-def begin(question, history):
+def begin(question, history, *, system=SYSTEM):
     identities = Literals()
-    messages = [{"role": "system", "content": SYSTEM}]
+    messages = [{"role": "system", "content": system}]
     for entry in history[-6:]:
         messages.append({"role": "user", "content": identities.mask(entry["question"][:520], user=True)})
         if entry.get("answer"):
@@ -128,6 +128,13 @@ def native_batch(message, turn, allowance):
 
 
 class Agent:
+    trace_prefix = "m7"
+    environment = ENVIRONMENT
+    system = SYSTEM
+    release_feedback = ("The draft included a protected claim without verified evidence. If appropriate, "
+                        "call a tool now using the user's supplied identifiers or public documentation. "
+                        "Otherwise ask for clarification or state the access limit.")
+
     def __init__(self, model=None, docs=None, chain=chain_read, exporter=None, debug=False, timeout=42):
         self.model = model if model is not None else Model()
         self.docs = docs if docs is not None else Documents(PROJECT / ".m3")
@@ -139,21 +146,33 @@ class Agent:
     def ask(self, question, history=()):
         start = perf_counter()
         trace_id = token_hex(16)
-        turn = begin(question, history)
+        turn = begin(question, history, system=self.system)
         with capture() as recorder:
-            with span(TRACE, "agent") as trace:
+            with span(f"{self.trace_prefix}.request", "agent") as trace:
                 trace.update(language=turn.locale, history_turns=min(len(history), 6), debug=self.debug)
                 if self.debug:
                     trace["input"] = retained(question)
                 draft = self.run(turn, start + self.timeout)
-                result = publish(turn, draft)
+                result = self.finish(turn, draft, start + self.timeout)
                 trace.update(status=result["agent_status"], reasons=result["validation"],
-                             grounding=result["grounding"], tool_count=len(turn.calls))
+                             grounding=result["grounding"], tool_count=len(turn.calls),
+                             latency_ms=round((perf_counter() - start) * 1000),
+                             citations=[row["section_id"] for row in result["citations"]])
                 if self.debug:
                     trace["output"] = retained(result["answer"])
         if self.exporter:
-            self.exporter.offer(lambda: recorder.bundle(trace_id, environment=ENVIRONMENT, trace_name=TRACE))
+            self.exporter.offer(lambda: recorder.bundle(trace_id, environment=self.environment,
+                                                         trace_name=f"{self.trace_prefix}.request"))
         return {**result, "request_id": trace_id, "duration_ms": (perf_counter() - start) * 1000}
+
+    def finish(self, turn, draft, deadline):
+        return publish(turn, draft)
+
+    def retrieve(self, turn, name, query, deadline):
+        return source_rows(self.docs, name, query, deadline, turn.documents)
+
+    def can_repair_release(self, turn):
+        return not turn.calls and not turn.documents
 
     def run(self, turn, deadline):
         allowance = MAX_CALLS
@@ -170,13 +189,11 @@ class Agent:
                 return ""
             if not message.get("tool_calls"):
                 withheld = publication_issue(turn, text)
-                if can_call and withheld and not repaired_release and not turn.calls and not turn.documents:
+                if can_call and withheld and not repaired_release and self.can_repair_release(turn):
                     repaired_release = True
                     turn.errors.append(withheld)
                     aliases = [key for key in turn.literals.values if key.startswith(("HASH_", "ADDRESS_", "REF_"))]
-                    feedback = ("The draft included a protected claim without verified evidence. If appropriate, "
-                                "call a tool now using the user's supplied identifiers or public documentation. "
-                                "Otherwise ask for clarification or state the access limit.")
+                    feedback = self.release_feedback
                     if aliases:
                         feedback += " Available user aliases: " + ", ".join(aliases)
                     turn.messages.append({"role": "system", "content": feedback})
@@ -188,7 +205,7 @@ class Agent:
             try:
                 batch = native_batch(message, turn, allowance)
             except (ValueError, TypeError) as error:
-                with span("m7.validation", "guardrail") as trace:
+                with span(f"{self.trace_prefix}.validation", "guardrail") as trace:
                     trace["reason"] = str(error)
                     if self.debug:
                         trace["input"] = retained(message.get("tool_calls"))
@@ -209,7 +226,7 @@ class Agent:
         chain_calls = [{"tool": name, "arguments": args} for name, args in batch if name not in DOCS]
         responses = {}
         if chain_calls:
-            with span("m7.blockchain", "tool") as trace:
+            with span(f"{self.trace_prefix}.blockchain", "tool") as trace:
                 trace["tools"] = [item["tool"] for item in chain_calls]
                 if self.debug:
                     trace["input"] = retained(chain_calls)
@@ -236,12 +253,12 @@ class Agent:
                 replies.append(responses.get((name, tuple(sorted(args.items()))), {"error": "chain_unavailable"}))
                 continue
             turn.requested_sources.add(DOCS[name])
-            with span("m7.documents", "retriever") as trace:
+            with span(f"{self.trace_prefix}.documents", "retriever") as trace:
                 trace["source_scope"] = DOCS[name]
                 if self.debug:
                     trace["input"] = retained(args)
                 try:
-                    sources, hits = source_rows(self.docs, name, args["query"], deadline, turn.documents)
+                    sources, hits = self.retrieve(turn, name, args["query"], deadline)
                     turn.documents.update(sources)
                     trace["returned"] = len(hits)
                     if self.debug:
@@ -267,14 +284,14 @@ def publication_issue(turn, prose):
     return None
 
 
-def publish(turn, draft):
+def publish(turn, draft, *, checked_evidence=False, partial_evidence=False):
     """Global release rules. The only individual chain facts come from tool rendering."""
     labels = BOUNDARY_TEXT[turn.locale]
     keys = list(dict.fromkeys(key.upper() for key in SOURCE_MARKER.findall(draft)))
     selected = [turn.documents[key] for key in keys if key in turn.documents][:3]
     scopes = {item["scope"] for item in selected}
     context = {}
-    for row in turn.documents.values():
+    for row in (() if checked_evidence else turn.documents.values()):
         if row["scope"] not in scopes:
             context.setdefault(row["scope"], row)
     reasons = list(turn.errors)
@@ -287,7 +304,7 @@ def publish(turn, draft):
     if issue:
         reasons.append(issue)
         model_text = ""
-    if "binance" in scopes or "binance" in context:
+    if not checked_evidence and ("binance" in scopes or "binance" in context):
         # Preserve the pinned policy wording rather than treating an unchecked paraphrase as policy.
         model_text = ""
     observed = [row for row in turn.observations
@@ -298,19 +315,19 @@ def publish(turn, draft):
     if model_text:
         blocks.insert(0, model_text)
     for source in selected:
-        if source["scope"] == "binance" or not model_text:
+        if (not checked_evidence and source["scope"] == "binance") or not model_text:
             blocks.append(f"{labels[source['scope']]}\n{source['text']}")
     for source in context.values():
         blocks.append(f"{labels['context']} · {labels[source['scope']]}\n{source['text']}")
     missing = turn.requested_sources - scopes
     failed_chain = turn.calls and not observed
     missing_subject = not observed and bool({"identifier_not_provided", "multiple_current_transaction_subjects"} & set(reasons))
-    if missing or failed_chain or (not model_text and not observed and not selected):
+    if missing or failed_chain or partial_evidence or (not model_text and not observed and not selected):
         blocks.append(labels["clarify"] if clarify or missing_subject else labels["unknown"])
     state = "answered"
     if clarify or (missing_subject and not selected):
         state = "clarification"
-    elif missing or failed_chain:
+    elif missing or failed_chain or partial_evidence:
         state = "partial" if observed or selected or context else "abstained"
     elif unavailable and not observed and not selected:
         state = "abstained"

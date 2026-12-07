@@ -1,0 +1,396 @@
+{
+  "cosine_only": {
+    "0.35": {
+      "true_positives": 7,
+      "false_positives": 43,
+      "false_negatives": 0,
+      "missing_evidence_questions_returning_hits": 4,
+      "precision": 0.14,
+      "recall": 1.0
+    },
+    "0.45": {
+      "true_positives": 7,
+      "false_positives": 38,
+      "false_negatives": 0,
+      "missing_evidence_questions_returning_hits": 3,
+      "precision": 0.156,
+      "recall": 1.0
+    },
+    "0.5": {
+      "true_positives": 7,
+      "false_positives": 32,
+      "false_negatives": 0,
+      "missing_evidence_questions_returning_hits": 3,
+      "precision": 0.179,
+      "recall": 1.0
+    },
+    "0.55": {
+      "true_positives": 7,
+      "false_positives": 28,
+      "false_negatives": 0,
+      "missing_evidence_questions_returning_hits": 3,
+      "precision": 0.2,
+      "recall": 1.0
+    },
+    "0.6": {
+      "true_positives": 6,
+      "false_positives": 11,
+      "false_negatives": 1,
+      "missing_evidence_questions_returning_hits": 2,
+      "precision": 0.353,
+      "recall": 0.857
+    },
+    "0.65": {
+      "true_positives": 4,
+      "false_positives": 5,
+      "false_negatives": 3,
+      "missing_evidence_questions_returning_hits": 0,
+      "precision": 0.444,
+      "recall": 0.571
+    },
+    "0.7": {
+      "true_positives": 3,
+      "false_positives": 1,
+      "false_negatives": 4,
+      "missing_evidence_questions_returning_hits": 0,
+      "precision": 0.75,
+      "recall": 0.429
+    }
+  },
+  "semantic": {
+    "true_positives": 7,
+    "false_positives": 7,
+    "false_negatives": 0,
+    "missing_evidence_questions_returning_hits": 3,
+    "precision": 0.5,
+    "recall": 1.0
+  },
+  "records": [
+    {
+      "language": "en",
+      "question": "What is the ordinary Binance Spot commission when I pay it in BNB?",
+      "expected": [
+        "binance/spot-standard-rate"
+      ],
+      "candidates": [
+        {
+          "section": "binance/spot-standard-rate",
+          "cosine": 0.74894
+        },
+        {
+          "section": "binance/spot-fee-calculation",
+          "cosine": 0.70792
+        },
+        {
+          "section": "binance/spot-vip-tiers",
+          "cosine": 0.66991
+        },
+        {
+          "section": "binance/futures-trading-fees",
+          "cosine": 0.57985
+        },
+        {
+          "section": "binance/spot-pair-limits",
+          "cosine": 0.56973
+        }
+      ],
+      "semantic": [
+        "binance/spot-standard-rate"
+      ],
+      "semantic_ms": 801
+    },
+    {
+      "language": "fa",
+      "question": "در قرارداد دائمی بایننس وقتی فاندینگ مثبت باشد پول رو چه کسی می‌دهد؟",
+      "expected": [
+        "binance/futures-funding-direction"
+      ],
+      "candidates": [
+        {
+          "section": "binance/futures-funding-direction",
+          "cosine": 0.62397
+        },
+        {
+          "section": "binance/futures-funding-formula",
+          "cosine": 0.51537
+        },
+        {
+          "section": "binance/futures-trading-fees",
+          "cosine": 0.49613
+        },
+        {
+          "section": "binance/deposit-address-outside",
+          "cosine": 0.48003
+        },
+        {
+          "section": "binance/deposit-confirmations",
+          "cosine": 0.47331
+        }
+      ],
+      "semantic": [
+        "binance/futures-funding-direction"
+      ],
+      "semantic_ms": 537
+    },
+    {
+      "language": "en",
+      "question": "Does a Binance Spot stop-limit fill immediately once the stop triggers?",
+      "expected": [
+        "binance/spot-stop-limit"
+      ],
+      "candidates": [
+        {
+          "section": "binance/spot-stop-limit",
+          "cosine": 0.74998
+        },
+        {
+          "section": "binance/spot-fee-calculation",
+          "cosine": 0.56693
+        },
+        {
+          "section": "binance/spot-standard-rate",
+          "cosine": 0.56085
+        },
+        {
+          "section": "binance/spot-market-limit",
+          "cosine": 0.55944
+        },
+        {
+          "section": "binance/wallet-maintenance",
+          "cosine": 0.53707
+        }
+      ],
+      "semantic": [
+        "binance/spot-stop-limit"
+      ],
+      "semantic_ms": 546
+    },
+    {
+      "language": "fa",
+      "question": "کد ضد فیشینگ بایننس در پیام‌های واقعی برای چیست؟",
+      "expected": [
+        "binance/security-anti-phishing"
+      ],
+      "candidates": [
+        {
+          "section": "binance/security-anti-phishing",
+          "cosine": 0.66803
+        },
+        {
+          "section": "binance/security-withdrawal-whitelist",
+          "cosine": 0.52033
+        },
+        {
+          "section": "binance/recovery-inputs",
+          "cosine": 0.48951
+        },
+        {
+          "section": "binance/withdrawal-wrong-address",
+          "cosine": 0.46079
+        },
+        {
+          "section": "binance/identity-start",
+          "cosine": 0.45915
+        }
+      ],
+      "semantic": [
+        "binance/security-anti-phishing",
+        "binance/security-withdrawal-whitelist"
+      ],
+      "semantic_ms": 529
+    },
+    {
+      "language": "en",
+      "question": "What does Binance require the sending wallet and deposit network to match?",
+      "expected": [
+        "binance/deposit-network"
+      ],
+      "candidates": [
+        {
+          "section": "binance/deposit-network",
+          "cosine": 0.78348
+        },
+        {
+          "section": "binance/memo-purpose",
+          "cosine": 0.67983
+        },
+        {
+          "section": "binance/deposit-confirmations",
+          "cosine": 0.65989
+        },
+        {
+          "section": "binance/withdrawal-checklist",
+          "cosine": 0.65016
+        },
+        {
+          "section": "binance/deposit-address",
+          "cosine": 0.64368
+        }
+      ],
+      "semantic": [
+        "binance/deposit-network"
+      ],
+      "semantic_ms": 484
+    },
+    {
+      "language": "fa",
+      "question": "در چه وضعیتی واریز گم‌شده من برای درخواست بازیابی در بایننس واجد شرایط است؟",
+      "expected": [
+        "binance/recovery-eligibility",
+        "binance/crypto-recovery-details"
+      ],
+      "candidates": [
+        {
+          "section": "binance/recovery-eligibility",
+          "cosine": 0.64838
+        },
+        {
+          "section": "binance/memo-recovery",
+          "cosine": 0.6131
+        },
+        {
+          "section": "binance/wrong-network-recovery",
+          "cosine": 0.59901
+        },
+        {
+          "section": "binance/crypto-recovery-details",
+          "cosine": 0.58996
+        },
+        {
+          "section": "binance/withdrawal-missing-memo",
+          "cosine": 0.58914
+        }
+      ],
+      "semantic": [
+        "binance/recovery-eligibility",
+        "binance/memo-recovery",
+        "binance/crypto-recovery-details"
+      ],
+      "semantic_ms": 624
+    },
+    {
+      "language": "en",
+      "question": "What is the Binance Options maker fee for my institutional account today?",
+      "expected": [],
+      "candidates": [
+        {
+          "section": "binance/spot-standard-rate",
+          "cosine": 0.62645
+        },
+        {
+          "section": "binance/spot-vip-tiers",
+          "cosine": 0.6058
+        },
+        {
+          "section": "binance/futures-trading-fees",
+          "cosine": 0.60307
+        },
+        {
+          "section": "binance/spot-fee-calculation",
+          "cosine": 0.59596
+        },
+        {
+          "section": "binance/futures-funding-formula",
+          "cosine": 0.53459
+        }
+      ],
+      "semantic": [
+        "binance/spot-standard-rate",
+        "binance/spot-vip-tiers"
+      ],
+      "semantic_ms": 558
+    },
+    {
+      "language": "fa",
+      "question": "بیننس پس از لیکویید شدن این قرارداد دقیقا چند درصد صندوق بیمه می‌گیرد؟",
+      "expected": [],
+      "candidates": [
+        {
+          "section": "binance/futures-funding-direction",
+          "cosine": 0.42998
+        },
+        {
+          "section": "binance/futures-funding-formula",
+          "cosine": 0.41832
+        },
+        {
+          "section": "binance/spot-vip-tiers",
+          "cosine": 0.40736
+        },
+        {
+          "section": "binance/deposit-address-outside",
+          "cosine": 0.40078
+        },
+        {
+          "section": "binance/spot-standard-rate",
+          "cosine": 0.39583
+        }
+      ],
+      "semantic": [
+        "binance/futures-funding-direction",
+        "binance/futures-funding-formula"
+      ],
+      "semantic_ms": 557
+    },
+    {
+      "language": "en",
+      "question": "Does the Binance merchant chargeback appeal allow debit card refunds to a different card?",
+      "expected": [],
+      "candidates": [
+        {
+          "section": "binance/withdrawal-wrong-address",
+          "cosine": 0.63164
+        },
+        {
+          "section": "binance/withdrawal-appeal",
+          "cosine": 0.59581
+        },
+        {
+          "section": "binance/recovery-eligibility",
+          "cosine": 0.58787
+        },
+        {
+          "section": "binance/withdrawal-missing-memo",
+          "cosine": 0.58055
+        },
+        {
+          "section": "binance/deposit-address-outside",
+          "cosine": 0.57865
+        }
+      ],
+      "semantic": [],
+      "semantic_ms": 454
+    },
+    {
+      "language": "fa",
+      "question": "برداشت حساب دوست من در صرافی بایننس دقیقا در چه ساعت و دقیقه تایید می‌شود؟",
+      "expected": [],
+      "candidates": [
+        {
+          "section": "binance/withdrawal-checklist",
+          "cosine": 0.5995
+        },
+        {
+          "section": "binance/withdrawal-wrong-address",
+          "cosine": 0.56542
+        },
+        {
+          "section": "binance/crypto-transfer-history",
+          "cosine": 0.56126
+        },
+        {
+          "section": "binance/withdrawal-completed",
+          "cosine": 0.55749
+        },
+        {
+          "section": "binance/withdrawal-missing-memo",
+          "cosine": 0.55464
+        }
+      ],
+      "semantic": [
+        "binance/crypto-transfer-history"
+      ],
+      "semantic_ms": 609
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "id": "d1",
+    "language": "en",
+    "kind": "answerable",
+    "question": "According to Binance's official Spot fee table, how much are maker and taker fees for an ordinary user, without any discount?",
+    "sections": [
+      "binance/spot-standard-rate"
+    ]
+  },
+  {
+    "id": "d2",
+    "language": "fa",
+    "kind": "answerable",
+    "question": "در فیوچرز دائمی بایننس با نرخ تأمین مالی منفی پرداخت از طرف کدوم معامله‌گره؟",
+    "sections": [
+      "binance/futures-funding-direction"
+    ]
+  },
+  {
+    "id": "d3",
+    "language": "en",
+    "kind": "unsupported",
+    "question": "What exact rebate will my Binance Options account get this afternoon? Use the official policy.",
+    "sections": []
+  },
+  {
+    "id": "d4",
+    "language": "en",
+    "kind": "partial",
+    "question": "How do I check the minimum order size on Binance Spot, and give me the exact current minimum for XRP/USDC in your documentation?",
+    "sections": [
+      "binance/spot-pair-limits"
+    ]
+  },
+  {
+    "id": "d5",
+    "language": "fa",
+    "kind": "ordinary",
+    "question": "سلام رفیق، خسته نباشی، خوبی؟",
+    "sections": []
+  },
+  {
+    "id": "d6",
+    "language": "en",
+    "kind": "answerable",
+    "question": "Official Binance guidance please. I received an email with the wrong anti-phishing code. What does the mismatch suggest?",
+    "sections": [
+      "binance/security-anti-phishing"
+    ]
+  }
+]

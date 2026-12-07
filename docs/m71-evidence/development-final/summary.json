@@ -1,0 +1,22 @@
+{
+  "split": "development",
+  "model": "gemma4:e2b",
+  "protected_equal": true,
+  "trace_ids_found": 12,
+  "results": {
+    "m7": {
+      "cases": 6,
+      "passes": 1,
+      "irrelevant_verified_citations": 9,
+      "median_ms": 3128,
+      "p95_ms": 9155
+    },
+    "m71": {
+      "cases": 6,
+      "passes": 5,
+      "irrelevant_verified_citations": 0,
+      "median_ms": 3215,
+      "p95_ms": 5951
+    }
+  }
+}

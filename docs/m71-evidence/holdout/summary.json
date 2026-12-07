@@ -1,0 +1,22 @@
+{
+  "split": "holdout",
+  "model": "gemma4:e2b",
+  "protected_equal": true,
+  "trace_ids_found": 36,
+  "results": {
+    "m7": {
+      "cases": 18,
+      "passes": 3,
+      "irrelevant_verified_citations": 20,
+      "median_ms": 5413,
+      "p95_ms": 12543
+    },
+    "m71": {
+      "cases": 18,
+      "passes": 9,
+      "irrelevant_verified_citations": 2,
+      "median_ms": 4338,
+      "p95_ms": 14214
+    }
+  }
+}

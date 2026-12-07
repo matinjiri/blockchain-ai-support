@@ -1,0 +1,85 @@
+[
+  {
+    "id": "c01",
+    "language": "en",
+    "kind": "answerable",
+    "question": "Binance calls the order's stop price a trigger. Which price constrains the actual fill if it reaches the book?",
+    "sections": [
+      "binance/spot-stop-limit"
+    ]
+  },
+  {
+    "id": "c02",
+    "language": "fa",
+    "kind": "answerable",
+    "question": "از راهنمای بایننس بگو نرخ فاندینگ قرارداد دائمی با کارمزد اجرای معامله چه فرقی داره؟",
+    "sections": [
+      "binance/futures-trading-fees",
+      "binance/futures-funding-direction",
+      "binance/futures-funding-formula"
+    ]
+  },
+  {
+    "id": "c03",
+    "language": "en",
+    "kind": "unsupported",
+    "question": "What is the precise next funding payment on my Binance SOL perpetual right now? Give me the actual amount from the documents.",
+    "sections": []
+  },
+  {
+    "id": "c04",
+    "language": "fa",
+    "kind": "unsupported",
+    "question": "طبق قوانین بایننس، برای خرید با کارت هدیهٔ یه کشور دیگه چند درصد کارمزد ثابت می‌گیرن؟",
+    "sections": []
+  },
+  {
+    "id": "c05",
+    "language": "en",
+    "kind": "partial",
+    "question": "How does Binance stop withdrawals to addresses I haven't saved, and tell me whether that setting was recently disabled on my account?",
+    "sections": [
+      "binance/security-withdrawal-whitelist"
+    ]
+  },
+  {
+    "id": "c06",
+    "language": "fa",
+    "kind": "answerable",
+    "question": "اگه سفارش همون موقع با سفارش موجود جفت بشه، طبق مستندات باید کارمزد میکر بدم یا تیکر؟",
+    "sections": [
+      "binance/maker-taker"
+    ],
+    "history": [
+      {
+        "question": "می‌خوام سازوکار کارمزد سفارش محدود اسپات بایننس رو بفهمم.",
+        "answer": "دربارهٔ رفتار سفارش محدود در اسپات بایننس صحبت می‌کنیم."
+      }
+    ]
+  },
+  {
+    "id": "c07",
+    "language": "en",
+    "kind": "answerable",
+    "question": "Independently read the receipt of this local Hardhat transaction 0x83ee6c4b771f3f64eeaf8711338da10b603066fec575b1ef5a3d2ca49ae46187. Also cite Binance's guidance on the anti-phishing code in genuine account emails.",
+    "sections": [
+      "binance/security-anti-phishing"
+    ],
+    "chain": {
+      "scenario": "success-042",
+      "tool": "get_transaction_receipt"
+    },
+    "expected_call": {
+      "tool": "get_transaction_receipt",
+      "arguments": {
+        "transaction_hash": "0x83ee6c4b771f3f64eeaf8711338da10b603066fec575b1ef5a3d2ca49ae46187"
+      }
+    }
+  },
+  {
+    "id": "c08",
+    "language": "fa",
+    "kind": "ordinary",
+    "question": "خیلی لطف کردی. همین قدر برای امروز کافیه."
+  }
+]

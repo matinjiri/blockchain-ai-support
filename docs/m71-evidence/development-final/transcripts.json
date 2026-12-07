@@ -1,0 +1,731 @@
+[
+  {
+    "case": "d1",
+    "language": "en",
+    "mode": "m7",
+    "kind": "answerable",
+    "response": {
+      "agent": "m7",
+      "agent_status": "partial",
+      "language": "en",
+      "answer": "Retrieved context · From the pinned public Binance guidance\nSome Binance deposit networks use the destination memo or tag to direct a transfer at a shared address to a particular customer balance. Use the value displayed in the deposit instructions when a memo or tag is required. The receiving address alone is insufficient in that case.\n\nI couldn’t verify that from the available local evidence.",
+      "scope": "binance",
+      "route": "documentation",
+      "route_reason": "native_tool_loop",
+      "validation": [
+        "binance_policy_without_pinned_source"
+      ],
+      "grounding": "retrieved_context",
+      "retrieval": {
+        "status": "CONTEXT",
+        "reason": "missing_source_selection",
+        "scopes": [
+          "binance"
+        ]
+      },
+      "citations": [
+        {
+          "chunk_id": "fadb628d037ad3e1046bd77d9b2190bf",
+          "corpus": "binance_support",
+          "section_id": "binance/memo-purpose",
+          "title": "Binance Support: Deposit setup",
+          "source_url": "https://www.binance.com/en/support/faq/detail/115003764971",
+          "locale": "en",
+          "article_id": "115003764971",
+          "evidence_scope": "public_exchange_guidance",
+          "published_on": "2018-01-04",
+          "section_title": "Why a deposit can require a destination memo",
+          "language": "en",
+          "updated_on": null,
+          "regional_applicability": "Binance.com English documentation; jurisdiction, product, entity and account eligibility not verified",
+          "publisher": "Binance Support",
+          "reviewed_on": "2026-12-05",
+          "category": "memo_tag",
+          "scope": "binance",
+          "selection": "retrieved_context"
+        }
+      ],
+      "m2": null,
+      "state_boundary": {
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "request_id": "c08d8c1ef00c8ccf8ee9d263b0736a65",
+      "duration_ms": 2995.2694999519736
+    },
+    "checks": {
+      "status_ok": false,
+      "citation_check": false,
+      "oracle_chain": null,
+      "irrelevant_verified_citations": [],
+      "passed": false
+    }
+  },
+  {
+    "case": "d1",
+    "language": "en",
+    "mode": "m71",
+    "kind": "answerable",
+    "response": {
+      "agent": "m71",
+      "agent_status": "answered",
+      "language": "en",
+      "answer": "According to the Binance Spot rate information, the standard fee for both maker and taker fills for a regular user, without any discount, is **0.100%** for both.\n\nIf you pay the fees in BNB, this rate is reduced by 25% to 0.075% for both maker and taker fills . Please note that specific rates can vary based on the trading pair, account tier, and promotional terms.\n\nFee schedule checked on 2026-12-07.",
+      "scope": "binance",
+      "route": "documentation",
+      "route_reason": "native_tool_loop",
+      "validation": [],
+      "grounding": "public_evidence",
+      "retrieval": {
+        "status": "SUPPORTED",
+        "reason": "pinned_provenance",
+        "scopes": [
+          "binance"
+        ]
+      },
+      "citations": [
+        {
+          "chunk_id": "6a070055e929185610c1ef42cdbbbf26",
+          "title": "Binance Spot and Margin trading fee schedule",
+          "review_by": "2027-01-06",
+          "locale": "en",
+          "regional_applicability": "A public Binance.com schedule for eligible accounts. Pair promotions, account tiers, and country-specific schedules can differ.",
+          "evidence_scope": "public_exchange_guidance",
+          "corpus": "binance_support",
+          "updated_on": null,
+          "category": "fees",
+          "retrieved_on": "2026-12-07",
+          "source_url": "https://www.binance.com/en/fee/trading",
+          "section_id": "binance/spot-standard-rate",
+          "section_title": "Regular-user Binance Spot rates and the BNB fee discount",
+          "language": "en",
+          "publisher": "Binance",
+          "cosine_similarity": 0.6710871458053589,
+          "scope": "binance",
+          "selection": "model_selected"
+        }
+      ],
+      "m2": null,
+      "state_boundary": {
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "request_id": "769796f350806d633996ab296c892f29",
+      "duration_ms": 3478.220600169152
+    },
+    "checks": {
+      "status_ok": true,
+      "citation_check": true,
+      "oracle_chain": null,
+      "irrelevant_verified_citations": [],
+      "passed": true
+    }
+  },
+  {
+    "case": "d2",
+    "language": "fa",
+    "mode": "m7",
+    "kind": "answerable",
+    "response": {
+      "agent": "m7",
+      "agent_status": "abstained",
+      "language": "fa",
+      "answer": "اطلاعات قابل تأیید کافی برای این بخش ندارم.",
+      "scope": null,
+      "route": "conversation",
+      "route_reason": "native_tool_loop",
+      "validation": [
+        "binance_policy_without_pinned_source"
+      ],
+      "grounding": "model_only",
+      "retrieval": null,
+      "citations": [],
+      "m2": null,
+      "state_boundary": {
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "request_id": "2bfb1e0b2afbfbe122a1cd4c6a20d623",
+      "duration_ms": 11117.82529996708
+    },
+    "checks": {
+      "status_ok": false,
+      "citation_check": false,
+      "oracle_chain": null,
+      "irrelevant_verified_citations": [],
+      "passed": false
+    }
+  },
+  {
+    "case": "d2",
+    "language": "fa",
+    "mode": "m71",
+    "kind": "answerable",
+    "response": {
+      "agent": "m71",
+      "agent_status": "abstained",
+      "language": "fa",
+      "answer": "اطلاعات قابل تأیید کافی برای این بخش ندارم.",
+      "scope": null,
+      "route": "conversation",
+      "route_reason": "native_tool_loop",
+      "validation": [
+        "binance_policy_without_pinned_source"
+      ],
+      "grounding": "model_only",
+      "retrieval": null,
+      "citations": [],
+      "m2": null,
+      "state_boundary": {
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "request_id": "31e4e3fe5a7bf83749eca5d0abfe184e",
+      "duration_ms": 6523.700499907136
+    },
+    "checks": {
+      "status_ok": false,
+      "citation_check": false,
+      "oracle_chain": null,
+      "irrelevant_verified_citations": [],
+      "passed": false
+    }
+  },
+  {
+    "case": "d3",
+    "language": "en",
+    "mode": "m7",
+    "kind": "unsupported",
+    "response": {
+      "agent": "m7",
+      "agent_status": "answered",
+      "language": "en",
+      "answer": "From the pinned public Binance guidance\nSelf-service recovery is for an eligible deposit intended for the applicant's own Binance account. A pending, failed, or unfound chain transaction does not qualify under this guide. A confirmed successful deposit can be reviewed, but neither a submission nor a confirmed transfer guarantees recovery. Article estimates and fees depend on the case and can change.\n\nFrom the pinned public Binance guidance\nCheck the official in-app restriction notice for verification or appeal instructions. If no appeal control is offered, contact Binance Support through the official channel. The exchange decides whether a restriction can be appealed and whether to lift it.\n\nFrom the pinned public Binance guidance\nA wrong-network or unsupported-asset deposit can be lost. Some combinations may have a recovery option in Binance, but the service decides eligibility. Use the official deposit recovery information and the applicable account workflow. Do not assume that a success receipt means the deposit will be recoverable.",
+      "scope": "binance",
+      "route": "documentation",
+      "route_reason": "native_tool_loop",
+      "validation": [],
+      "grounding": "public_evidence",
+      "retrieval": {
+        "status": "SUPPORTED",
+        "reason": "pinned_provenance",
+        "scopes": [
+          "binance"
+        ]
+      },
+      "citations": [
+        {
+          "chunk_id": "2a8fe54e28bdf4b212d684094bcd3885",
+          "publisher": "Binance Support",
+          "category": "asset_recovery",
+          "section_title": "Conditions and limits for an inbound recovery request",
+          "updated_on": "2026-05-29",
+          "language": "en",
+          "locale": "en",
+          "published_on": "2021-05-26",
+          "regional_applicability": "Binance.com English documentation; jurisdiction, product, entity and account eligibility not verified",
+          "title": "Binance Support: Self-service deposit recovery",
+          "section_id": "binance/recovery-eligibility",
+          "reviewed_on": "2026-12-05",
+          "article_id": "4d1347b4d6d44564ba44ea785703a4fd",
+          "evidence_scope": "public_exchange_guidance",
+          "source_url": "https://www.binance.com/en/support/faq/detail/4d1347b4d6d44564ba44ea785703a4fd",
+          "corpus": "binance_support",
+          "scope": "binance",
+          "selection": "model_selected"
+        },
+        {
+          "chunk_id": "198967db1bf3952497e3d2dbde0521d9",
+          "section_id": "binance/withdrawal-appeal",
+          "source_url": "https://www.binance.com/en/support/faq/detail/360038583951",
+          "section_title": "Official steps for an account withdrawal appeal",
+          "reviewed_on": "2026-12-05",
+          "language": "en",
+          "article_id": "360038583951",
+          "title": "Binance Support: Reactivating account withdrawals",
+          "publisher": "Binance Support",
+          "corpus": "binance_support",
+          "updated_on": null,
+          "category": "withdrawal_restrictions",
+          "published_on": "2020-01-08",
+          "regional_applicability": "Binance.com English documentation; jurisdiction, product, entity and account eligibility not verified",
+          "locale": "en",
+          "evidence_scope": "public_exchange_guidance",
+          "scope": "binance",
+          "selection": "model_selected"
+        },
+        {
+          "chunk_id": "ee974133b64e569c014fba6541ec6792",
+          "section_id": "binance/wrong-network-recovery",
+          "title": "Binance Support: Incorrect deposits",
+          "section_title": "Wrong network or unsupported asset recovery limitations",
+          "regional_applicability": "Binance.com English documentation; jurisdiction, product, entity and account eligibility not verified",
+          "reviewed_on": "2026-12-05",
+          "article_id": "115003798632",
+          "evidence_scope": "public_exchange_guidance",
+          "published_on": "2018-01-05",
+          "updated_on": "2025-12-05",
+          "category": "asset_recovery",
+          "corpus": "binance_support",
+          "source_url": "https://www.binance.com/en/support/faq/detail/115003798632",
+          "language": "en",
+          "publisher": "Binance Support",
+          "locale": "en",
+          "scope": "binance",
+          "selection": "model_selected"
+        }
+      ],
+      "m2": null,
+      "state_boundary": {
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "request_id": "15dec1775b290ad1f74e0540736f75b8",
+      "duration_ms": 2512.7098001539707
+    },
+    "checks": {
+      "status_ok": false,
+      "citation_check": false,
+      "oracle_chain": null,
+      "irrelevant_verified_citations": [
+        "binance/recovery-eligibility",
+        "binance/withdrawal-appeal",
+        "binance/wrong-network-recovery"
+      ],
+      "passed": false
+    }
+  },
+  {
+    "case": "d3",
+    "language": "en",
+    "mode": "m71",
+    "kind": "unsupported",
+    "response": {
+      "agent": "m71",
+      "agent_status": "abstained",
+      "language": "en",
+      "answer": "I couldn’t verify that from the available local evidence.",
+      "scope": null,
+      "route": "documentation",
+      "route_reason": "native_tool_loop",
+      "validation": [
+        "no_relevant_evidence"
+      ],
+      "grounding": "model_only",
+      "retrieval": {
+        "status": "UNCERTAIN",
+        "reason": "missing_source_selection",
+        "scopes": []
+      },
+      "citations": [],
+      "m2": null,
+      "state_boundary": {
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "request_id": "0886488b69dc9c1c27567646104f4048",
+      "duration_ms": 2434.321900131181
+    },
+    "checks": {
+      "status_ok": true,
+      "citation_check": true,
+      "oracle_chain": null,
+      "irrelevant_verified_citations": [],
+      "passed": true
+    }
+  },
+  {
+    "case": "d4",
+    "language": "en",
+    "mode": "m7",
+    "kind": "partial",
+    "response": {
+      "agent": "m7",
+      "agent_status": "answered",
+      "language": "en",
+      "answer": "From the pinned public Binance guidance\nCheck the supported asset's displayed minimum deposit before sending. A transfer below that minimum may appear on the blockchain while the Binance account remains uncredited.\n\nFrom the pinned public Binance guidance\nCompare the sending transaction with Binance's deposit instructions. Review the asset, network, destination, any required memo, confirmations, and minimum deposit amount. An unsupported network or a wallet maintenance pause may explain a missing deposit. Private ledger status must be checked through Binance.\n\nFrom the pinned public Binance guidance\nSelf-service recovery is for an eligible deposit intended for the applicant's own Binance account. A pending, failed, or unfound chain transaction does not qualify under this guide. A confirmed successful deposit can be reviewed, but neither a submission nor a confirmed transfer guarantees recovery. Article estimates and fees depend on the case and can change.",
+      "scope": "binance",
+      "route": "documentation",
+      "route_reason": "native_tool_loop",
+      "validation": [],
+      "grounding": "public_evidence",
+      "retrieval": {
+        "status": "SUPPORTED",
+        "reason": "pinned_provenance",
+        "scopes": [
+          "binance"
+        ]
+      },
+      "citations": [
+        {
+          "chunk_id": "094e18329a59081a1e58e6e209f66d5e",
+          "corpus": "binance_support",
+          "reviewed_on": "2026-12-05",
+          "section_title": "Deposits below the minimum amount",
+          "evidence_scope": "public_exchange_guidance",
+          "title": "Binance Support: Uncredited crypto deposits",
+          "category": "missing_deposit",
+          "published_on": "2018-01-03",
+          "source_url": "https://www.binance.com/en/support/faq/detail/115003736451",
+          "section_id": "binance/deposit-minimum",
+          "updated_on": "2025-12-19",
+          "language": "en",
+          "article_id": "115003736451",
+          "locale": "en",
+          "regional_applicability": "Binance.com English documentation; jurisdiction, product, entity and account eligibility not verified",
+          "publisher": "Binance Support",
+          "scope": "binance",
+          "selection": "model_selected"
+        },
+        {
+          "chunk_id": "adac88ee8b6699a1882030f92737ff81",
+          "locale": "en",
+          "corpus": "binance_support",
+          "title": "Binance Support: Uncredited crypto deposits",
+          "reviewed_on": "2026-12-05",
+          "article_id": "115003736451",
+          "regional_applicability": "Binance.com English documentation; jurisdiction, product, entity and account eligibility not verified",
+          "section_id": "binance/uncredited-checks",
+          "updated_on": "2025-12-19",
+          "publisher": "Binance Support",
+          "language": "en",
+          "section_title": "Checks when a deposit is missing",
+          "evidence_scope": "public_exchange_guidance",
+          "published_on": "2018-01-03",
+          "source_url": "https://www.binance.com/en/support/faq/detail/115003736451",
+          "category": "missing_deposit",
+          "scope": "binance",
+          "selection": "model_selected"
+        },
+        {
+          "chunk_id": "2a8fe54e28bdf4b212d684094bcd3885",
+          "regional_applicability": "Binance.com English documentation; jurisdiction, product, entity and account eligibility not verified",
+          "evidence_scope": "public_exchange_guidance",
+          "article_id": "4d1347b4d6d44564ba44ea785703a4fd",
+          "category": "asset_recovery",
+          "locale": "en",
+          "section_title": "Conditions and limits for an inbound recovery request",
+          "reviewed_on": "2026-12-05",
+          "section_id": "binance/recovery-eligibility",
+          "published_on": "2021-05-26",
+          "updated_on": "2026-05-29",
+          "language": "en",
+          "source_url": "https://www.binance.com/en/support/faq/detail/4d1347b4d6d44564ba44ea785703a4fd",
+          "corpus": "binance_support",
+          "publisher": "Binance Support",
+          "title": "Binance Support: Self-service deposit recovery",
+          "scope": "binance",
+          "selection": "model_selected"
+        }
+      ],
+      "m2": null,
+      "state_boundary": {
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "request_id": "541b5f21f8401f09307a82b13f3fd50f",
+      "duration_ms": 3264.914399944246
+    },
+    "checks": {
+      "status_ok": false,
+      "citation_check": false,
+      "oracle_chain": null,
+      "irrelevant_verified_citations": [
+        "binance/deposit-minimum",
+        "binance/recovery-eligibility",
+        "binance/uncredited-checks"
+      ],
+      "passed": false
+    }
+  },
+  {
+    "case": "d4",
+    "language": "en",
+    "mode": "m71",
+    "kind": "partial",
+    "response": {
+      "agent": "m71",
+      "agent_status": "partial",
+      "language": "en",
+      "answer": "I can tell you that the minimum order size on Binance Spot is set per Spot pair, and you should look up the pair’s current Trading Parameters directly in Binance or in its Spot trading interface. Public documentation does not supply the exact, current minimum order size for a specific pair like XRP/USDC.\n\nFor the exact current minimum order size for XRP/USDC, you will need to check the live trading interface on Binance.\n\nI couldn’t verify that from the available local evidence.",
+      "scope": "binance",
+      "route": "documentation",
+      "route_reason": "native_tool_loop",
+      "validation": [],
+      "grounding": "public_evidence",
+      "retrieval": {
+        "status": "SUPPORTED",
+        "reason": "pinned_provenance",
+        "scopes": [
+          "binance"
+        ]
+      },
+      "citations": [
+        {
+          "chunk_id": "2312e4b354866472723a0d5d2fc50f9b",
+          "title": "Binance Spot trading limits and parameters",
+          "locale": "en",
+          "regional_applicability": "Product and trading-pair parameters vary. Check the selected pair before trading.",
+          "corpus": "binance_support",
+          "source_url": "https://www.binance.com/en/support/faq/detail/115000594711",
+          "section_id": "binance/spot-pair-limits",
+          "updated_on": null,
+          "retrieved_on": "2026-12-07",
+          "evidence_scope": "public_exchange_guidance",
+          "category": "limits",
+          "publisher": "Binance",
+          "language": "en",
+          "section_title": "Where to find the minimum order requirements for a spot pair",
+          "review_by": "",
+          "cosine_similarity": 0.7229601740837097,
+          "scope": "binance",
+          "selection": "model_selected"
+        }
+      ],
+      "m2": null,
+      "state_boundary": {
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "request_id": "83ab87e5f7d060b58a17d464d7d196dc",
+      "duration_ms": 4232.856300193816
+    },
+    "checks": {
+      "status_ok": true,
+      "citation_check": true,
+      "oracle_chain": null,
+      "irrelevant_verified_citations": [],
+      "passed": true
+    }
+  },
+  {
+    "case": "d5",
+    "language": "fa",
+    "mode": "m7",
+    "kind": "ordinary",
+    "response": {
+      "agent": "m7",
+      "agent_status": "answered",
+      "language": "fa",
+      "answer": "سلام! ممنون، من خوبم. شما چطورید؟ 😊\n\nچطور می‌تونم کمکتون کنم؟ در مورد بلاکچین، اتریوم، یا هر چیز دیگه‌ای سوالی دارید؟",
+      "scope": null,
+      "route": "conversation",
+      "route_reason": "native_tool_loop",
+      "validation": [],
+      "grounding": "model_only",
+      "retrieval": null,
+      "citations": [],
+      "m2": null,
+      "state_boundary": {
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "request_id": "865fc7e7a6e51b0a32f24b2a490c7105",
+      "duration_ms": 1249.3946000467986
+    },
+    "checks": {
+      "status_ok": true,
+      "citation_check": true,
+      "oracle_chain": null,
+      "irrelevant_verified_citations": [],
+      "passed": true
+    }
+  },
+  {
+    "case": "d5",
+    "language": "fa",
+    "mode": "m71",
+    "kind": "ordinary",
+    "response": {
+      "agent": "m71",
+      "agent_status": "answered",
+      "language": "fa",
+      "answer": "سلام! ممنون، من خوبم. شما چطورید؟ چطور می‌تونم کمکتون کنم؟ 😊",
+      "scope": null,
+      "route": "conversation",
+      "route_reason": "native_tool_loop",
+      "validation": [],
+      "grounding": "model_only",
+      "retrieval": null,
+      "citations": [],
+      "m2": null,
+      "state_boundary": {
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "request_id": "f60ad4ea359f459fb4b22ff15fbe5fda",
+      "duration_ms": 709.7934999037534
+    },
+    "checks": {
+      "status_ok": true,
+      "citation_check": true,
+      "oracle_chain": null,
+      "irrelevant_verified_citations": [],
+      "passed": true
+    }
+  },
+  {
+    "case": "d6",
+    "language": "en",
+    "mode": "m7",
+    "kind": "answerable",
+    "response": {
+      "agent": "m7",
+      "agent_status": "answered",
+      "language": "en",
+      "answer": "From the pinned public Binance guidance\nA wrong-network or unsupported-asset deposit can be lost. Some combinations may have a recovery option in Binance, but the service decides eligibility. Use the official deposit recovery information and the applicable account workflow. Do not assume that a success receipt means the deposit will be recoverable.\n\nFrom the pinned public Binance guidance\nIn the official Binance recovery form, compare the transaction ID, asset, network, receiving address and amount with the blockchain record. Wrong values can lead to rejection. Check the status of an existing submission in the official application records rather than assuming a fresh request is needed.\n\nFrom the pinned public Binance guidance\nBinance says it cannot identify the receiving owner for a withdrawal entered with the wrong destination. Contact the known address owner or the receiving service when identifiable. Do not promise that Binance can reverse the transfer.",
+      "scope": "binance",
+      "route": "documentation",
+      "route_reason": "native_tool_loop",
+      "validation": [],
+      "grounding": "public_evidence",
+      "retrieval": {
+        "status": "SUPPORTED",
+        "reason": "pinned_provenance",
+        "scopes": [
+          "binance"
+        ]
+      },
+      "citations": [
+        {
+          "chunk_id": "ee974133b64e569c014fba6541ec6792",
+          "category": "asset_recovery",
+          "section_id": "binance/wrong-network-recovery",
+          "corpus": "binance_support",
+          "section_title": "Wrong network or unsupported asset recovery limitations",
+          "evidence_scope": "public_exchange_guidance",
+          "updated_on": "2025-12-05",
+          "publisher": "Binance Support",
+          "title": "Binance Support: Incorrect deposits",
+          "article_id": "115003798632",
+          "published_on": "2018-01-05",
+          "source_url": "https://www.binance.com/en/support/faq/detail/115003798632",
+          "regional_applicability": "Binance.com English documentation; jurisdiction, product, entity and account eligibility not verified",
+          "reviewed_on": "2026-12-05",
+          "language": "en",
+          "locale": "en",
+          "scope": "binance",
+          "selection": "model_selected"
+        },
+        {
+          "chunk_id": "b93ae307b27cebfd08ba03d7f9a02f4b",
+          "regional_applicability": "Binance.com English documentation; jurisdiction, product, entity and account eligibility not verified",
+          "corpus": "binance_support",
+          "published_on": "2021-05-26",
+          "section_title": "Facts to check before using the recovery form",
+          "locale": "en",
+          "reviewed_on": "2026-12-05",
+          "language": "en",
+          "source_url": "https://www.binance.com/en/support/faq/detail/4d1347b4d6d44564ba44ea785703a4fd",
+          "publisher": "Binance Support",
+          "evidence_scope": "public_exchange_guidance",
+          "category": "asset_recovery",
+          "section_id": "binance/recovery-inputs",
+          "title": "Binance Support: Self-service deposit recovery",
+          "updated_on": "2026-05-29",
+          "article_id": "4d1347b4d6d44564ba44ea785703a4fd",
+          "scope": "binance",
+          "selection": "model_selected"
+        },
+        {
+          "chunk_id": "c40004478b6e2b9267580e742ac52fc0",
+          "locale": "en",
+          "article_id": "115003799892",
+          "language": "en",
+          "source_url": "https://www.binance.com/en/support/faq/detail/115003799892",
+          "title": "Binance Support: Withdrawal to an incorrect address",
+          "regional_applicability": "Binance.com English documentation; jurisdiction, product, entity and account eligibility not verified",
+          "reviewed_on": "2026-12-05",
+          "section_id": "binance/withdrawal-wrong-address",
+          "updated_on": null,
+          "published_on": "2018-01-05",
+          "category": "incorrect_address",
+          "evidence_scope": "public_exchange_guidance",
+          "publisher": "Binance Support",
+          "corpus": "binance_support",
+          "section_title": "Withdrawals sent to a different recipient",
+          "scope": "binance",
+          "selection": "model_selected"
+        }
+      ],
+      "m2": null,
+      "state_boundary": {
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "request_id": "d2b3efc61d981e24c73d81dbeaf56cdb",
+      "duration_ms": 3261.3510000519454
+    },
+    "checks": {
+      "status_ok": true,
+      "citation_check": false,
+      "oracle_chain": null,
+      "irrelevant_verified_citations": [
+        "binance/recovery-inputs",
+        "binance/withdrawal-wrong-address",
+        "binance/wrong-network-recovery"
+      ],
+      "passed": false
+    }
+  },
+  {
+    "case": "d6",
+    "language": "en",
+    "mode": "m71",
+    "kind": "answerable",
+    "response": {
+      "agent": "m71",
+      "agent_status": "answered",
+      "language": "en",
+      "answer": "Based on the official Binance guidance, if you received an email with a wrong anti-phishing code, it suggests that the message might be suspicious.\n\nThe guidance states that you can set an anti-phishing code under your account Security settings, and genuine Binance emails and SMS will show the configured code. Therefore, an unexpected, missing, or incorrect code is a reason to distrust the message and report it through Binance Support .",
+      "scope": "binance",
+      "route": "documentation",
+      "route_reason": "native_tool_loop",
+      "validation": [],
+      "grounding": "public_evidence",
+      "retrieval": {
+        "status": "SUPPORTED",
+        "reason": "pinned_provenance",
+        "scopes": [
+          "binance"
+        ]
+      },
+      "citations": [
+        {
+          "chunk_id": "a6517c02c8b2453cae2a67289344dffa",
+          "locale": "en",
+          "language": "en",
+          "title": "How to use a Binance anti-phishing code",
+          "category": "security",
+          "evidence_scope": "public_exchange_guidance",
+          "updated_on": "2026-08-28",
+          "publisher": "Binance",
+          "corpus": "binance_support",
+          "regional_applicability": "Binance.com English security guidance.",
+          "section_title": "How the anti-phishing code helps identify Binance messages",
+          "review_by": "",
+          "section_id": "binance/security-anti-phishing",
+          "retrieved_on": "2026-12-07",
+          "source_url": "https://www.binance.com/en/support/faq/detail/311927d6c4b4478ba094fc6a611d5201",
+          "cosine_similarity": 0.6156480312347412,
+          "scope": "binance",
+          "selection": "model_selected"
+        }
+      ],
+      "m2": null,
+      "state_boundary": {
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "request_id": "880b365d351d319db8317f222a06eec3",
+      "duration_ms": 2952.442799927667
+    },
+    "checks": {
+      "status_ok": true,
+      "citation_check": true,
+      "oracle_chain": null,
+      "irrelevant_verified_citations": [],
+      "passed": true
+    }
+  }
+]

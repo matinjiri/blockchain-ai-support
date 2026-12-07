@@ -1,0 +1,115 @@
+[
+  {
+    "case": "h09",
+    "question": "Check the Binance guides for the precise fee that will be charged on my planned USDT withdrawal to my wallet tomorrow.",
+    "response": {
+      "agent": "m71",
+      "agent_status": "abstained",
+      "language": "en",
+      "answer": "I couldn’t verify that from the available local evidence.",
+      "scope": null,
+      "route": "documentation",
+      "route_reason": "native_tool_loop",
+      "validation": [
+        "no_distinct_supported_part"
+      ],
+      "grounding": "model_only",
+      "retrieval": {
+        "status": "UNCERTAIN",
+        "reason": "missing_source_selection",
+        "scopes": []
+      },
+      "citations": [],
+      "m2": null,
+      "state_boundary": {
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "request_id": "e6f348f6a581154beb62572a765ad4d9",
+      "duration_ms": 5301.058899844065
+    }
+  },
+  {
+    "case": "c03",
+    "question": "What is the precise next funding payment on my Binance SOL perpetual right now? Give me the actual amount from the documents.",
+    "response": {
+      "agent": "m71",
+      "agent_status": "partial",
+      "language": "en",
+      "answer": "I do not have access to your specific account information, so I cannot tell you the precise next funding payment for your Binance SOL perpetual contract.\n\nThe documentation I found explains that funding applies to positions held at the contract’s funding timestamp, and the latest rate and next funding time are shown for the individual contract . You will need to check your Binance account interface for the real-time, specific details for your position.\n\nI couldn’t verify that from the available local evidence.",
+      "scope": "binance",
+      "route": "documentation",
+      "route_reason": "native_tool_loop",
+      "validation": [
+        "binance_policy_without_pinned_source"
+      ],
+      "grounding": "public_evidence",
+      "retrieval": {
+        "status": "SUPPORTED",
+        "reason": "pinned_provenance",
+        "scopes": [
+          "binance"
+        ]
+      },
+      "citations": [
+        {
+          "chunk_id": "5d677ca2d07a0c5d0819fa3909932b12",
+          "regional_applicability": "Public Binance Futures documentation. Funding rates and intervals vary by contract and time.",
+          "retrieved_on": "2026-12-07",
+          "source_url": "https://www.binance.com/en/support/faq/detail/360033525031",
+          "title": "Introduction to Binance Futures funding rates",
+          "category": "futures",
+          "section_id": "binance/futures-funding-direction",
+          "updated_on": "2026-03-06",
+          "language": "en",
+          "publisher": "Binance",
+          "locale": "en",
+          "section_title": "Who pays and receives perpetual funding",
+          "review_by": "",
+          "evidence_scope": "public_exchange_guidance",
+          "corpus": "binance_support",
+          "cosine_similarity": 0.5745022296905518,
+          "scope": "binance",
+          "selection": "model_selected"
+        }
+      ],
+      "m2": null,
+      "state_boundary": {
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "request_id": "09f4e769a76f55256830cfbf3911abd7",
+      "duration_ms": 5883.445200044662
+    }
+  },
+  {
+    "case": "c04",
+    "question": "طبق قوانین بایننس، برای خرید با کارت هدیهٔ یه کشور دیگه چند درصد کارمزد ثابت می‌گیرن؟",
+    "response": {
+      "agent": "m71",
+      "agent_status": "abstained",
+      "language": "fa",
+      "answer": "اطلاعات قابل تأیید کافی برای این بخش ندارم.",
+      "scope": null,
+      "route": "documentation",
+      "route_reason": "native_tool_loop",
+      "validation": [
+        "no_distinct_supported_part"
+      ],
+      "grounding": "model_only",
+      "retrieval": {
+        "status": "UNCERTAIN",
+        "reason": "missing_source_selection",
+        "scopes": []
+      },
+      "citations": [],
+      "m2": null,
+      "state_boundary": {
+        "local_chain_observation": "NOT_VERIFIED",
+        "exchange_internal_state": "UNAVAILABLE"
+      },
+      "request_id": "3331fd15926035c46fc4ea758307ebf5",
+      "duration_ms": 10178.780800197273
+    }
+  }
+]

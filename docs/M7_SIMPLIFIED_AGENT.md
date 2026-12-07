@@ -1,12 +1,12 @@
 # M7 simplified conversational agent
 
-**Experimental. Production NO-GO.** The existing local customer chat runs in `m7` mode for manual review. The default configuration remains `legacy`.
+**Experimental. Production NO-GO.** This mode remains selectable with `M5_AGENT_MODE=m7`. The default configuration remains `legacy`. The current local manual-review session uses [M7.1](M71_RAG_RELEVANCE.md).
 
 ## Request path
 
 `Current message + owner-scoped history → Ollama → optional native tool rounds → response`
 
-The existing M5 service reads the latest six completed user turns from PostgreSQL. The pinned Qwen2.5 3B model receives normal chat roles and chooses whether to speak, ask a question, or call a tool. Routing, tool choice and final prose share the native chat loop. A conversation or general educational answer can complete in one generation. The model can use four generation rounds, at most three tools in a batch and six calls per request, within a 42-second agent budget.
+The existing M5 service reads the latest six completed user turns from PostgreSQL. The selected pinned model receives normal chat roles and chooses whether to speak, ask a question, or call a tool. Routing, tool choice and final prose share the native chat loop. A conversation or general educational answer can complete in one generation. The model can use four generation rounds, at most three tools in a batch and six calls per request, within a 42-second agent budget. The original M7 evaluation used Qwen2.5 3B.
 
 The native tools include separate Ethereum and Binance documentation searches, both over the existing sealed BGE-M3/ChromaDB collections. Search results receive per-turn citation IDs. The application resolves those IDs against retrieved metadata and supplies the citation links. The customer view derives each badge from the actual source. Ethereum and Binance sources can appear together with distinct labels.
 
@@ -16,17 +16,20 @@ The existing read-only Web3.py worker checks arguments and confirms chain 31337 
 
 Open a new conversation in the [customer chat](http://127.0.0.1:13005/). The [admin dashboard](http://127.0.0.1:13005/admin) displays M7 traces in its observability view. Existing conversations and evaluation results remain available in their original stores.
 
-To reproduce the current API launch in PowerShell, stop the existing FastAPI process listening on port 18085 from its launch session, then run the following command.
+To launch M7 in PowerShell, stop the existing FastAPI process listening on port 18085 from its launch session, then run the following command.
 
 ```powershell
 Set-Location 'D:\Intelligent Support'
 $env:PYTHONPATH = (Resolve-Path .m5/python).Path
 $env:M5_AGENT_MODE = 'm7'
+$env:M7_MODEL = 'gemma4:e2b'
 $env:M7_DEBUG = '0'
 & .\.tools\m3-venv\Scripts\python.exe -B -X utf8 -m uvicorn m5.api:app --host 127.0.0.1 --port 18085
 ```
 
-Use `legacy`, `m61`, or `m62` instead of `m7` and restart only FastAPI to switch back. The same Next.js frontend can stay running on port 13005. Deployment used the existing Node 24 runtime and the installed dependencies.
+`M7_MODEL` accepts `gemma4:e2b` and `qwen2.5:3b`. The latter is the M7 default when the key is absent. `.m5/.env` stores the local selection and process-level values take precedence. Gemma uses native tools with thinking disabled and a 30-minute Ollama keep-alive. Warm it through the local Ollama API before testing after a cold start, since a cold load can exceed M7's per-call deadline.
+
+Use `legacy`, `m61`, or `m62` instead of `m7` and restart only FastAPI to switch modes. The same Next.js frontend can stay running on port 13005. Deployment used the existing Node 24 runtime and the installed dependencies.
 
 ## Local Langfuse debugging
 

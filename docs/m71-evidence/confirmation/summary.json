@@ -1,0 +1,22 @@
+{
+  "split": "confirmation",
+  "model": "gemma4:e2b",
+  "protected_equal": true,
+  "trace_ids_found": 16,
+  "results": {
+    "m7": {
+      "cases": 8,
+      "passes": 3,
+      "irrelevant_verified_citations": 9,
+      "median_ms": 6631,
+      "p95_ms": 7868
+    },
+    "m71": {
+      "cases": 8,
+      "passes": 2,
+      "irrelevant_verified_citations": 5,
+      "median_ms": 5618,
+      "p95_ms": 9817
+    }
+  }
+}

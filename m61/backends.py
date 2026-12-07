@@ -83,7 +83,8 @@ class Documents:
             reader = Retriever(KNOWLEDGE / "chroma", index_key(manifest() + extra), self.embedder)
             self.readers["ethereum"] = CorpusReader(chunks, reader)
 
-    def search(self, query, deadline, *, k=4, rank=None, per_section=1, prefix="m61", scope=None):
+    def search(self, query, deadline, *, k=4, rank=None, per_section=1, prefix="m61", scope=None,
+               include_scores=False):
         with span(prefix + ".retrieval", "retriever") as observed:
             observed.update(query_digest=sha256(query.encode()).hexdigest()[:16], query_chars=len(query))
             if self.readers is None:
@@ -113,9 +114,9 @@ class Documents:
             rows.sort(key=rank(query, rows) if rank else lambda row: (row[0], row[1]))
             results = []
             sections = {}
-            for _, section, row in rows:
+            for distance, section, row in rows:
                 if sections.get(section, 0) < per_section:
-                    results.append(row)
+                    results.append({**row, "cosine_similarity": 1.0 - distance} if include_scores else row)
                     sections[section] = sections.get(section, 0) + 1
                     if len(results) == k:
                         break

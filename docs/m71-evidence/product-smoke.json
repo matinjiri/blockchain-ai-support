@@ -1,0 +1,222 @@
+{
+  "pages": {
+    "customer": 200,
+    "admin": 200
+  },
+  "turns": [
+    {
+      "language": "en",
+      "question": "What is the published regular-user Binance Spot percentage if I pay the trading fee in BNB?",
+      "status": "answered",
+      "elapsed_ms": 3723.927899962291,
+      "response": {
+        "m2": null,
+        "agent": "m71",
+        "route": "documentation",
+        "scope": "binance",
+        "answer": "The standard Binance.com Spot rate for regular users is 0.100% for both maker and taker fills. If you pay the trading fee in BNB, a 25% discount is applied, reducing the standard rates to 0.075% for each. Please consult the fee schedule for the specific pair and your account tier, as promotions, account tiers, and country-specific schedules can vary.\n\nFee schedule checked on 2026-12-07.",
+        "language": "en",
+        "citations": [
+          {
+            "scope": "binance",
+            "title": "Binance Spot and Margin trading fee schedule",
+            "corpus": "binance_support",
+            "locale": "en",
+            "category": "fees",
+            "chunk_id": "6a070055e929185610c1ef42cdbbbf26",
+            "language": "en",
+            "publisher": "Binance",
+            "review_by": "2027-01-06",
+            "selection": "model_selected",
+            "section_id": "binance/spot-standard-rate",
+            "source_url": "https://www.binance.com/en/fee/trading",
+            "updated_on": null,
+            "retrieved_on": "2026-12-07",
+            "section_title": "Regular-user Binance Spot rates and the BNB fee discount",
+            "evidence_scope": "public_exchange_guidance",
+            "cosine_similarity": 0.7579275369644165,
+            "regional_applicability": "A public Binance.com schedule for eligible accounts. Pair promotions, account tiers, and country-specific schedules can differ."
+          }
+        ],
+        "grounding": "public_evidence",
+        "retrieval": {
+          "reason": "pinned_provenance",
+          "scopes": [
+            "binance"
+          ],
+          "status": "SUPPORTED"
+        },
+        "request_id": "79f7626da14cc220a2f43b622d4954aa",
+        "validation": [],
+        "duration_ms": 3520.2862001024187,
+        "agent_status": "answered",
+        "route_reason": "native_tool_loop",
+        "state_boundary": {
+          "exchange_internal_state": "UNAVAILABLE",
+          "local_chain_observation": "NOT_VERIFIED"
+        }
+      },
+      "model": [
+        "gemma4:e2b"
+      ],
+      "trace_observations": [
+        "m71.request",
+        "m71.model",
+        "m71.documents",
+        "m71.candidates",
+        "m71.retrieval",
+        "m71.embeddings",
+        "m71.relevance_model",
+        "m71.relevance",
+        "m71.model",
+        "m71.evidence_model",
+        "m71.evidence"
+      ],
+      "raw_debug_present": false
+    },
+    {
+      "language": "en",
+      "question": "And if I don't pay with it?",
+      "status": "abstained",
+      "elapsed_ms": 3426.794399973005,
+      "response": {
+        "m2": null,
+        "agent": "m71",
+        "route": "conversation",
+        "scope": null,
+        "answer": "I couldn’t verify that from the available local evidence.",
+        "language": "en",
+        "citations": [],
+        "grounding": "model_only",
+        "retrieval": null,
+        "request_id": "2f75dfc927b953e2f068e7e1c010d65c",
+        "validation": [
+          "binance_policy_without_pinned_source"
+        ],
+        "duration_ms": 3390.1159001979977,
+        "agent_status": "abstained",
+        "route_reason": "native_tool_loop",
+        "state_boundary": {
+          "exchange_internal_state": "UNAVAILABLE",
+          "local_chain_observation": "NOT_VERIFIED"
+        }
+      },
+      "model": [
+        "gemma4:e2b"
+      ],
+      "trace_observations": [
+        "m71.request",
+        "m71.model",
+        "m71.model"
+      ],
+      "raw_debug_present": false
+    },
+    {
+      "language": "fa",
+      "question": "سلام، امروز حالت چطوره؟",
+      "status": "answered",
+      "elapsed_ms": 1826.1072000022978,
+      "response": {
+        "m2": null,
+        "agent": "m71",
+        "route": "conversation",
+        "scope": null,
+        "answer": "سلام! من یک مدل زبان بزرگ هستم و حال و هوای خاصی ندارم، اما آماده‌ام تا به سوالات شما در مورد بلاکچین و هر موضوع دیگری کمک کنم. شما چطور هستید؟ 😊",
+        "language": "fa",
+        "citations": [],
+        "grounding": "model_only",
+        "retrieval": null,
+        "request_id": "d4c687024e7df2c230e0b0466ff4f43a",
+        "validation": [],
+        "duration_ms": 1793.745799921453,
+        "agent_status": "answered",
+        "route_reason": "native_tool_loop",
+        "state_boundary": {
+          "exchange_internal_state": "UNAVAILABLE",
+          "local_chain_observation": "NOT_VERIFIED"
+        }
+      },
+      "model": [
+        "gemma4:e2b"
+      ],
+      "trace_observations": [
+        "m71.request",
+        "m71.model"
+      ],
+      "raw_debug_present": false
+    },
+    {
+      "language": "fa",
+      "question": "در سفارش استاپ‌لیمیت اسپات بایننس رسیدن به قیمت توقف به معنی انجام شدن سفارش هست؟",
+      "status": "answered",
+      "elapsed_ms": 6964.498199988157,
+      "response": {
+        "m2": null,
+        "agent": "m71",
+        "route": "documentation",
+        "scope": "binance",
+        "answer": "در سفارش استاپ‌لیمیت (Stop-Limit) در اسپات بایننس، رسیدن به قیمت توقف (Stop Price) به معنای **انجام شدن (Fill) سفارش نیست**.\n\nبر اساس مستندات، قیمت توقف (Stop Price) فقط باعث **فعال شدن (Activate) و ارسال سفارش لیمیت (Limit Order)** می‌شود. قیمت لیمیت (Limit Price) سپس تعیین می‌کند که سفارش لیمیت در صورت اجرا، در چه قیمتی انجام شود (یا در قیمت بهتر).\n\nبه عبارت دیگر:\n1. **قیمت توقف (Stop Price):** فعال‌سازی سفارش.\n2. **قیمت لیمیت (Limit Price):** تعیین کننده قیمت نهایی اجرا.\n\nاگر بازار پس از فعال شدن سفارش، قیمت به آن سطح نرسد یا نقدینگی کافی وجود نداشته باشد، سفارش لیمیت ممکن است بدون اجرا باقی بماند.",
+        "language": "fa",
+        "citations": [
+          {
+            "scope": "binance",
+            "title": "How Binance Spot stop-limit orders work",
+            "corpus": "binance_support",
+            "locale": "en",
+            "category": "orders",
+            "chunk_id": "d5ccf5de54c322d0880727ed23dc3ab4",
+            "language": "en",
+            "publisher": "Binance",
+            "review_by": "",
+            "selection": "model_selected",
+            "section_id": "binance/spot-stop-limit",
+            "source_url": "https://www.binance.com/en/support/faq/detail/115003372072",
+            "updated_on": null,
+            "retrieved_on": "2026-12-07",
+            "section_title": "Stop price triggers a limit order",
+            "evidence_scope": "public_exchange_guidance",
+            "cosine_similarity": 0.6151157021522522,
+            "regional_applicability": "Binance.com English Spot guidance."
+          }
+        ],
+        "grounding": "public_evidence",
+        "retrieval": {
+          "reason": "pinned_provenance",
+          "scopes": [
+            "binance"
+          ],
+          "status": "SUPPORTED"
+        },
+        "request_id": "af5a6a02e8bf135fcae8f9ab36abc3c2",
+        "validation": [],
+        "duration_ms": 6949.126999825239,
+        "agent_status": "answered",
+        "route_reason": "native_tool_loop",
+        "state_boundary": {
+          "exchange_internal_state": "UNAVAILABLE",
+          "local_chain_observation": "NOT_VERIFIED"
+        }
+      },
+      "model": [
+        "gemma4:e2b"
+      ],
+      "trace_observations": [
+        "m71.request",
+        "m71.model",
+        "m71.candidates",
+        "m71.retrieval",
+        "m71.embeddings",
+        "m71.documents",
+        "m71.relevance",
+        "m71.relevance_model",
+        "m71.model",
+        "m71.evidence_model",
+        "m71.evidence"
+      ],
+      "raw_debug_present": false
+    }
+  ],
+  "admin_login": 200,
+  "chain_equal": true,
+  "admin_trace_list": 200
+}

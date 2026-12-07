@@ -2,6 +2,7 @@ import unittest
 from unittest.mock import Mock
 
 from m7.agent import Agent, begin, native_batch, publish
+from m7.model import GEMMA, MODEL_DIGESTS, QWEN, Model
 from m7.privacy import retained
 from m7.tools import Literals, declared_tools, source_rows
 
@@ -12,6 +13,36 @@ WALLET = "0x" + "9" * 40
 
 def tool(name, **fields):
     return {"function": {"name": name, "arguments": fields}}
+
+
+class ModelTests(unittest.TestCase):
+    def test_gemma_and_default_qwen_use_native_tools(self):
+        for name, keep_alive in ((GEMMA, "30m"), (None, "5m")):
+            with self.subTest(model=name):
+                tag = name or QWEN
+                model = Model(name)
+                model.request = Mock(side_effect=[
+                    {"models": [{"name": tag, "digest": MODEL_DIGESTS[tag]}]},
+                    {"done": True, "message": {"content": "Hello"}},
+                ])
+                tools = declared_tools()
+                self.assertEqual(model.chat([], tools, 10), {"content": "Hello"})
+                endpoint, payload, _ = model.request.call_args.args
+                self.assertEqual(endpoint, "/api/chat")
+                self.assertEqual(payload["model"], tag)
+                self.assertEqual(payload["tools"], tools)
+                self.assertEqual(payload["keep_alive"], keep_alive)
+                if name == GEMMA:
+                    self.assertIs(payload["think"], False)
+                else:
+                    self.assertNotIn("think", payload)
+
+    def test_gemma_rejects_a_different_installed_digest(self):
+        model = Model(GEMMA)
+        model.request = Mock(return_value={"models": [{"name": GEMMA, "digest": MODEL_DIGESTS[QWEN]}]})
+        with self.assertRaisesRegex(ValueError, "pinned_model_unavailable"):
+            model.chat([], [], 10)
+        model.request.assert_called_once_with("/api/tags", None, 10)
 
 
 class NativeLoopTests(unittest.TestCase):

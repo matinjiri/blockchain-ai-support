@@ -1,0 +1,112 @@
+{
+  "development-final": {
+    "root_traces_observed": 12,
+    "target_turns": 12,
+    "protected_equal": true,
+    "protected_summary": {
+      "chain_id": 31337,
+      "latest_block": "0xca",
+      "latest_block_hash": "0x2b9ab3e4f66ce3bfac9eb1f7cc1fceb8b217311ebd5aea96c86c497dd7c91577",
+      "dataset_sha256": "338cf9b832e78fc0e547fd62081581fc3b57276369435d55dec9d11b41011b10",
+      "mined_transactions": 202,
+      "pending_transactions": 20
+    },
+    "m71_trace_fields": {
+      "model_generations_with_token_usage": 12,
+      "retrieval_queries": 5,
+      "similarity_and_relevance_decisions": 5,
+      "selected_evidence": 5,
+      "final_responses": 6,
+      "final_latency_metadata": 6,
+      "support_decisions": 3
+    }
+  },
+  "holdout": {
+    "root_traces_observed": 36,
+    "target_turns": 36,
+    "protected_equal": true,
+    "protected_summary": {
+      "chain_id": 31337,
+      "latest_block": "0xca",
+      "latest_block_hash": "0x2b9ab3e4f66ce3bfac9eb1f7cc1fceb8b217311ebd5aea96c86c497dd7c91577",
+      "dataset_sha256": "338cf9b832e78fc0e547fd62081581fc3b57276369435d55dec9d11b41011b10",
+      "mined_transactions": 202,
+      "pending_transactions": 20
+    },
+    "m71_trace_fields": {
+      "model_generations_with_token_usage": 35,
+      "retrieval_queries": 14,
+      "similarity_and_relevance_decisions": 14,
+      "selected_evidence": 14,
+      "final_responses": 18,
+      "final_latency_metadata": 18,
+      "support_decisions": 12
+    }
+  },
+  "confirmation": {
+    "root_traces_observed": 16,
+    "target_turns": 16,
+    "protected_equal": true,
+    "protected_summary": {
+      "chain_id": 31337,
+      "latest_block": "0xca",
+      "latest_block_hash": "0x2b9ab3e4f66ce3bfac9eb1f7cc1fceb8b217311ebd5aea96c86c497dd7c91577",
+      "dataset_sha256": "338cf9b832e78fc0e547fd62081581fc3b57276369435d55dec9d11b41011b10",
+      "mined_transactions": 202,
+      "pending_transactions": 20
+    },
+    "m71_trace_fields": {
+      "model_generations_with_token_usage": 16,
+      "retrieval_queries": 7,
+      "similarity_and_relevance_decisions": 7,
+      "selected_evidence": 7,
+      "final_responses": 8,
+      "final_latency_metadata": 8,
+      "support_decisions": 7
+    }
+  },
+  "holdout-final": {
+    "root_traces_observed": 36,
+    "target_turns": 36,
+    "protected_equal": true,
+    "protected_summary": {
+      "chain_id": 31337,
+      "latest_block": "0xca",
+      "latest_block_hash": "0x2b9ab3e4f66ce3bfac9eb1f7cc1fceb8b217311ebd5aea96c86c497dd7c91577",
+      "dataset_sha256": "338cf9b832e78fc0e547fd62081581fc3b57276369435d55dec9d11b41011b10",
+      "mined_transactions": 202,
+      "pending_transactions": 20
+    },
+    "m71_trace_fields": {
+      "model_generations_with_token_usage": 35,
+      "retrieval_queries": 14,
+      "similarity_and_relevance_decisions": 14,
+      "selected_evidence": 14,
+      "final_responses": 18,
+      "final_latency_metadata": 18,
+      "support_decisions": 12
+    }
+  },
+  "review": {
+    "root_traces_observed": 16,
+    "target_turns": 16,
+    "protected_equal": true,
+    "protected_summary": {
+      "chain_id": 31337,
+      "latest_block": "0xca",
+      "latest_block_hash": "0x2b9ab3e4f66ce3bfac9eb1f7cc1fceb8b217311ebd5aea96c86c497dd7c91577",
+      "dataset_sha256": "338cf9b832e78fc0e547fd62081581fc3b57276369435d55dec9d11b41011b10",
+      "mined_transactions": 202,
+      "pending_transactions": 20
+    },
+    "m71_trace_fields": {
+      "model_generations_with_token_usage": 15,
+      "retrieval_queries": 8,
+      "similarity_and_relevance_decisions": 8,
+      "selected_evidence": 8,
+      "final_responses": 8,
+      "final_latency_metadata": 8,
+      "support_decisions": 7
+    }
+  }
+}

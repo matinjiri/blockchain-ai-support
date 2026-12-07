@@ -1,0 +1,224 @@
+{
+  "sources": [
+    {
+      "url": "https://www.binance.com/en/fee/trading",
+      "title": "Binance Spot and Margin trading fee schedule",
+      "applicability": "A public Binance.com schedule for eligible accounts. Pair promotions, account tiers, and country-specific schedules can differ.",
+      "retrieved_on": "2026-12-07",
+      "review_by": "2027-01-06",
+      "notes": [
+        {
+          "id": "spot-standard-rate",
+          "category": "fees",
+          "title": "Regular-user Binance Spot rates and the BNB fee discount",
+          "text": "The standard Binance.com Spot rate for regular users is 0.100% for both maker and taker fills. For eligible fills with fees paid in BNB, a 25% discount reduces the standard rates to 0.075% each. The schedule gives separate USDC rates and certain pairs may have promotional terms. Consult the fee schedule for the pair and account tier."
+        },
+        {
+          "id": "spot-vip-tiers",
+          "category": "fees",
+          "title": "How Binance Spot VIP fee tiers affect maker and taker rates",
+          "text": "The Spot schedule lists maker and taker rates by VIP tier and uses 30-day volume in USD and BNB balance as tier criteria. For example, the standard rates listed for VIP 1 are 0.090% maker and 0.100% taker, subject to pair-specific treatment and fee discounts. The public table does not establish an individual account’s tier."
+        }
+      ]
+    },
+    {
+      "url": "https://www.binance.com/en/support/faq/detail/360007720071",
+      "title": "What are market makers and takers?",
+      "applicability": "Binance.com English guidance.",
+      "retrieved_on": "2026-12-07",
+      "notes": [
+        {
+          "id": "maker-taker",
+          "category": "fees",
+          "title": "When an order adds or removes liquidity",
+          "text": "A maker adds liquidity by placing an order that rests on the order book before a later match. A taker fills against an order already on the book, removing liquidity. A limit order that matches immediately can incur the taker rate. A post-only instruction is designed to ensure the order adds liquidity."
+        }
+      ]
+    },
+    {
+      "url": "https://www.binance.com/en/support/faq/detail/e85d6e703b874674840122196b89780a",
+      "title": "How to calculate Binance Spot trading fees",
+      "applicability": "Binance.com English guidance. The public table determines the applicable current rate.",
+      "retrieved_on": "2026-12-07",
+      "notes": [
+        {
+          "id": "spot-fee-calculation",
+          "category": "fees",
+          "title": "Spot fees are charged on executed trades",
+          "text": "For Binance Spot, apply the fee rate to the amount of the asset received for a successful fill. The rate depends on how the fill executes and the applicable fee schedule. On a buy, the received asset is the asset being bought. On a sell, it is the asset received in exchange. Where enabled and applicable, Binance can deduct the fee in BNB instead."
+        }
+      ]
+    },
+    {
+      "url": "https://www.binance.com/en/support/faq/detail/98488a516eb84e3eb34605683dffd554",
+      "title": "What fees arise in Binance Futures trading?",
+      "applicability": "Eligible Binance Futures users. Contract type, product, and regional eligibility can differ.",
+      "retrieved_on": "2026-12-07",
+      "notes": [
+        {
+          "id": "futures-trading-fees",
+          "category": "futures",
+          "title": "Futures execution fees and funding are separate",
+          "text": "Binance Futures trading commissions are charged for fills. The commission depends on the position notional and the applicable maker or taker rate for the contract and account tier. Perpetual funding is a separate exchange between traders who have positions open at the funding timestamp. Consult the current fee table for the specific contract and tier."
+        },
+        {
+          "id": "futures-funding-formula",
+          "category": "futures",
+          "title": "How to calculate a perpetual funding payment",
+          "text": "The funding amount uses the contract’s position notional multiplied by its funding rate. Binance distinguishes linear USDⓈ-M contracts from inverse COIN-M contracts when calculating notional. The funding rate and sign can change before settlement, so check the specific contract’s rate and funding time."
+        }
+      ]
+    },
+    {
+      "url": "https://www.binance.com/en/support/faq/detail/360033525031",
+      "title": "Introduction to Binance Futures funding rates",
+      "applicability": "Public Binance Futures documentation. Funding rates and intervals vary by contract and time.",
+      "retrieved_on": "2026-12-07",
+      "updated_on": "2026-03-06",
+      "notes": [
+        {
+          "id": "futures-funding-direction",
+          "category": "futures",
+          "title": "Who pays and receives perpetual funding",
+          "text": "With positive perpetual funding, long holders pay short holders. With negative funding, short holders pay long holders. Funding applies to positions held at the contract’s funding timestamp. Closing a position before that time means the holder does not participate in that funding settlement. The latest rate and next funding time are shown for the individual contract."
+        }
+      ]
+    },
+    {
+      "url": "https://www.binance.com/en/support/faq/detail/12cba755d6334ad98ced0b66ddde66ec",
+      "title": "Market and limit orders on Binance Spot",
+      "applicability": "Binance.com English Spot guidance.",
+      "retrieved_on": "2026-12-07",
+      "updated_on": "2026-01-06",
+      "notes": [
+        {
+          "id": "spot-market-limit",
+          "category": "orders",
+          "title": "Market execution versus a specified limit price",
+          "text": "A market order seeks immediate execution using available orders at current market prices. A limit order sets the worst acceptable price: a buy can fill at its limit or lower, and a sell at its limit or higher. A limit order may stay open or fill only in part when no matching liquidity is available."
+        }
+      ]
+    },
+    {
+      "url": "https://www.binance.com/en/support/faq/detail/115003372072",
+      "title": "How Binance Spot stop-limit orders work",
+      "applicability": "Binance.com English Spot guidance.",
+      "retrieved_on": "2026-12-07",
+      "notes": [
+        {
+          "id": "spot-stop-limit",
+          "category": "orders",
+          "title": "Stop price triggers a limit order",
+          "text": "The stop price activates and submits the order. The limit price constrains the subsequent fill, which can occur at that price or a better one. A trigger is not a fill. If the market moves past an executable price or lacks liquidity after triggering, the limit order may stay unfilled."
+        }
+      ]
+    },
+    {
+      "url": "https://www.binance.com/en/support/faq/detail/115000594711",
+      "title": "Binance Spot trading limits and parameters",
+      "applicability": "Product and trading-pair parameters vary. Check the selected pair before trading.",
+      "retrieved_on": "2026-12-07",
+      "notes": [
+        {
+          "id": "spot-pair-limits",
+          "category": "limits",
+          "title": "Where to find the minimum order requirements for a spot pair",
+          "text": "Minimum trade amount, minimum price movement, and minimum order size are set per Spot pair. Look up the pair’s current Trading Parameters in Binance or in its Spot trading interface. This public guidance does not supply the current minimum order size for a particular pair."
+        }
+      ]
+    },
+    {
+      "url": "https://www.binance.com/en/support/faq/detail/360027287111",
+      "title": "How to complete identity verification for a personal account",
+      "applicability": "Binance.com English guidance. Verification and limit eligibility differ by account and jurisdiction.",
+      "retrieved_on": "2026-12-07",
+      "updated_on": "2026-06-05",
+      "notes": [
+        {
+          "id": "identity-account-limits",
+          "category": "limits",
+          "title": "Where to check account trading, deposit, and withdrawal limits",
+          "text": "The Identification page shows the account’s verification level, which affects trading and deposit or withdrawal limits. Check current limits for the signed-in account and its region. Public guidance cannot determine the account’s available limit."
+        },
+        {
+          "id": "identity-verification-entry",
+          "category": "account_verification",
+          "title": "Where to start identity verification",
+          "text": "On Binance.com, open Account and then Identification. In the app, open Account Center and choose the verification option. The process may vary by country or region; follow the document and identity checks shown for the selected jurisdiction."
+        }
+      ]
+    },
+    {
+      "url": "https://www.binance.com/en/support/faq/detail/311927d6c4b4478ba094fc6a611d5201",
+      "title": "How to use a Binance anti-phishing code",
+      "applicability": "Binance.com English security guidance.",
+      "retrieved_on": "2026-12-07",
+      "updated_on": "2026-08-28",
+      "notes": [
+        {
+          "id": "security-anti-phishing",
+          "category": "security",
+          "title": "How the anti-phishing code helps identify Binance messages",
+          "text": "You can set an anti-phishing code under account Security and complete the required verification. Genuine Binance email and SMS show the configured code. Treat an unexpected, missing, or incorrect code as a reason to distrust the message and report it through Binance Support."
+        }
+      ]
+    },
+    {
+      "url": "https://www.binance.com/en/support/faq/detail/115002439332",
+      "title": "Securing a Binance trading account",
+      "applicability": "Binance.com English account security guidance.",
+      "retrieved_on": "2026-12-07",
+      "notes": [
+        {
+          "id": "security-withdrawal-whitelist",
+          "category": "security",
+          "title": "What a withdrawal address whitelist does",
+          "text": "Enabling the withdrawal address whitelist restricts withdrawals to the saved addresses on that list. Binance also recommends additional account authentication and an anti-phishing code as separate security measures. This public guidance does not reveal a user’s settings."
+        }
+      ]
+    },
+    {
+      "url": "https://www.binance.com/en/support/faq/detail/115003670492",
+      "title": "How to withdraw crypto from Binance",
+      "applicability": "Supported assets, fees, availability, and transfer limits vary by network and account.",
+      "retrieved_on": "2026-12-07",
+      "updated_on": "2026-09-18",
+      "notes": [
+        {
+          "id": "crypto-withdrawal-network",
+          "category": "network_compatibility",
+          "title": "Select the same withdrawal and receiving networks",
+          "text": "During a crypto withdrawal, select the asset, enter the recipient address, and select the same network supported for that deposit by the receiving wallet or platform. Review the amount, fee and destination information on the confirmation screen before completing the requested authentication. Choosing an incompatible network can lead to unrecoverable funds."
+        }
+      ]
+    },
+    {
+      "url": "https://www.binance.com/en/support/faq/detail/85a1c394ac1d489fb0bfac0ef2fceafd",
+      "title": "How to deposit or withdraw cryptocurrency on Binance",
+      "applicability": "Binance.com English guidance; confirmation requirements vary by asset and network.",
+      "retrieved_on": "2026-12-07",
+      "notes": [
+        {
+          "id": "crypto-transfer-history",
+          "category": "deposit",
+          "title": "Where to see deposit or withdrawal progress",
+          "text": "Binance lists deposit and withdrawal records in Asset History. For a crypto deposit, the required confirmations and credit timing depend on the blockchain and transfer. The public documentation can explain where to look, while actual account credit requires the signed-in account’s record."
+        }
+      ]
+    },
+    {
+      "url": "https://www.binance.com/en/support/faq/detail/4d1347b4d6d44564ba44ea785703a4fd",
+      "title": "Self-service recovery for a deposit that has not arrived",
+      "applicability": "Eligibility is evaluated by Binance for the asset, network, and transaction.",
+      "retrieved_on": "2026-12-07",
+      "notes": [
+        {
+          "id": "crypto-recovery-details",
+          "category": "asset_recovery",
+          "title": "Details for a missing deposit recovery application",
+          "text": "The self-service recovery page asks for the exact on-chain deposit details, including the transaction ID, asset, the network used and the deposit amount. Eligibility and the next steps depend on the details. A wrong or missing memo or tag has its own recovery workflow. Recovery is not guaranteed."
+        }
+      ]
+    }
+  ]
+}
