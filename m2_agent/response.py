@@ -29,6 +29,9 @@ LABELS = {
     "request_id": ("Request ID", "شناسه درخواست"), "rpc_code": ("RPC error code", "کد خطای RPC"),
     "rpc_message": ("Recorded RPC message", "پیام ثبت‌شده RPC"),
     "recorded_at": ("Recorded at", "زمان ثبت"),
+    "available_balance_units": ("Available token units", "واحدهای توکن در دسترس"),
+    "available_allowance_units": ("Allowed token units", "واحدهای توکن مجاز"),
+    "required_token_units": ("Required token units", "واحدهای توکن موردنیاز"),
 }
 REASONS = {
     "ERC20InsufficientAllowance": ("Insufficient token allowance", "مجوز برداشت توکن کافی نیست"),
@@ -75,6 +78,13 @@ def fact_lines(results: list[Result], lang: str):
             lines.append(f"{LABELS['status'][locale]}: {content['status']}")
         if subject.source == "HISTORICAL_DATASET":
             lines.append(("Source: recorded submission evidence", "منبع: گزارش ثبت‌شدهٔ ارسال")[locale])
+        if subject.source == "TRANSACTION_DB":
+            source = {
+                "archive": ("PostgreSQL · isolated test archive", "پستگرس‌کیوال · آرشیو آزمایشی جداگانه"),
+                "protected": ("PostgreSQL · recorded protected fixture", "پستگرس‌کیوال · دادهٔ آزمایشی ثبت‌شده"),
+            }.get(content["facts"].get("record_source"), ("PostgreSQL transaction index", "نمایهٔ تراکنش پستگرس‌کیوال"))
+            label = ("Source", "منبع")[locale]
+            lines.append(f"{label}: {source[locale]}")
         for key, value in content["facts"].items():
             if key in LABELS and value is not None:
                 lines.append(f"{LABELS[key][locale]}: {fact_text(value)}")

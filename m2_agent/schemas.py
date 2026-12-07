@@ -22,7 +22,7 @@ class Result(Strict):
     transaction_status: Status | None = None
     facts: dict[str, JsonValue] = Field(default_factory=dict)
     failure_reason: dict[str, JsonValue] | None = None
-    evidence_source: Literal["LIVE_RPC", "HISTORICAL_DATASET"] | None = None
+    evidence_source: Literal["LIVE_RPC", "HISTORICAL_DATASET", "TRANSACTION_DB"] | None = None
     verification_status: Literal["VERIFIED", "RECORDED", "UNKNOWN", "UNAVAILABLE"]
     error_code: str | None = None
     error_details: str | None = None

@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
-import { ArrowDownLeft, ArrowRight, ArrowUp, BookOpen, ChevronDown, CircleHelp, Database, Globe2, History,
+import { ArrowRight, ArrowUp, BookOpen, ChevronDown, CircleHelp, Database, Globe2, History,
   Menu, MessageSquare, Plus, ShieldCheck, X } from "lucide-react";
 import { api, type Conversation, type Detail, type Turn } from "@/lib/api";
 import { useWorkspaceLanguage } from "@/lib/language";
@@ -17,15 +17,11 @@ const en = {
   loading: "Checking available evidence…", offline: "The local support service is unavailable. Try again.",
   error: "The local agent could not complete this request.", timeout: "The lookup timed out. You can resend the question.",
   busy: "The agent is handling another request. Try again.", verified: "Verified local chain",
+  indexed: "PostgreSQL transaction index",
   binance: "Public Binance guidance", ethereum: "Public Ethereum documentation", sources: "Verified sources",
   general: "General model response",
   user: "You", assistant: "Ledger Desk", send: "Send message", clarify: "Needs clarification",
   partial: "Partial response", unsupported: "Insufficient evidence",
-  examples: [
-    { title: "Check a local block", text: "Show information for block 5 on the local Hardhat chain." },
-    { title: "Understand receipt status", text: "What does receipt status zero mean on Ethereum?" },
-    { title: "Check a deposit network", text: "Should the wallet and Binance use the same network for a crypto deposit?" },
-  ],
 };
 const fa: typeof en = {
   conversation: "گفت‌وگوی جدید", history: "گفت‌وگوهای اخیر", chat: "گفت‌وگوی پشتیبانی", experimental: "آزمایش محلی",
@@ -36,19 +32,16 @@ const fa: typeof en = {
   loading: "در حال بررسی شواهد…", offline: "سرویس محلی در دسترس نیست. دوباره تلاش کنید.",
   error: "عامل محلی نتوانست این درخواست را کامل کند.", timeout: "مهلت بررسی تمام شد. می‌توانید دوباره بپرسید.",
   busy: "عامل مشغول بررسی پیام دیگری است.", verified: "شواهد تأییدشدهٔ زنجیرهٔ محلی",
+  indexed: "نمایهٔ تراکنش پستگرس‌کیوال",
   binance: "راهنمای عمومی بایننس", ethereum: "مستندات عمومی اتریوم", sources: "منابع تأییدشده",
   general: "پاسخ عمومی مدل",
   user: "شما", assistant: "Ledger Desk", send: "ارسال پیام", clarify: "نیاز به توضیح بیشتر",
   partial: "پاسخ ناقص", unsupported: "شواهد ناکافی",
-  examples: [
-    { title: "بررسی بلوک محلی", text: "اطلاعات بلوک ۵ زنجیرهٔ محلی هاردهت را نشان بده." },
-    { title: "وضعیت رسید", text: "مقدار صفر در وضعیت رسید اتریوم چه معنایی دارد؟" },
-    { title: "ممو در واریز", text: "تو واریز بایننس ممو یعنی چی؟" },
-  ],
 };
 
 function ChatTurn({ turn, words }: { turn: Turn; words: typeof en }) {
   const verified = turn.result?.state_boundary.local_chain_observation === "VERIFIED";
+  const indexed = turn.result?.m2?.results?.some(result => result.evidence_source === "TRANSACTION_DB" && result.execution_status === "OK");
   const documented = ["SUPPORTED", "CONTEXT"].includes(turn.result?.retrieval?.status || "");
   const sources = new Set((turn.result?.citations || []).map(citation =>
     citation.scope === "binance" || citation.corpus === "binance_support" ||
@@ -64,6 +57,7 @@ function ChatTurn({ turn, words }: { turn: Turn; words: typeof en }) {
       {turn.status === "pending" ? <Loading label={words.loading} /> : <>
         <div className="answer-badges">
           {verified && <span className="evidence-badge chain"><ShieldCheck size={14} />{words.verified}</span>}
+          {indexed && <span className="evidence-badge docs"><Database size={14} />{words.indexed}</span>}
           {documented && [...sources].map(source => <span className="evidence-badge docs" key={source}>
             <BookOpen size={14} />{words[source]}</span>)}
           {turn.result?.grounding === "model_only" && turn.status === "answered" &&
@@ -115,6 +109,12 @@ export function Chat() {
     finally { if (selection.current === id) setSelecting(false); }
   }
   useEffect(() => {
+    const hash = new URLSearchParams(window.location.search).get("tx");
+    if (hash && /^0x[0-9a-f]{64}$/i.test(hash)) {
+      const persian = localStorage.getItem("desk-language") === "fa";
+      setDraft(persian ? `وضعیت تراکنش محلی هاردهت ${hash} چیست؟`
+        : `What is the status of local Hardhat transaction ${hash}?`);
+    }
     history().then(items => {
       const id = localStorage.getItem("desk-conversation");
       if (id && items.some(item => item.id === id)) void open(id);
@@ -175,7 +175,6 @@ export function Chat() {
       setPage(page + 1); setMore(result.length === 50); setRows(old => [...old, ...result]);
     } catch { setError(true); }
   }
-  const icons = [Database, BookOpen, ArrowDownLeft];
   return <div className="workspace chat-workspace">
     <aside className={`sidebar ${side ? "sidebar-open" : ""}`}>
       <div className="sidebar-top"><Brand /><button className="sidebar-close" onClick={() => setSide(false)} aria-label={words.close}><X size={20} /></button></div>
@@ -200,12 +199,6 @@ export function Chat() {
           {!detail?.turns.length ? <section className="chat-welcome">
             <div className="welcome-icon"><CircleHelp size={32} strokeWidth={1.7} /></div>
             <h1>{words.title}</h1><p>{words.intro}</p>
-            <div className="suggestions">{words.examples.map((example, i) => {
-              const Icon = icons[i];
-              return <button key={example.title} onClick={() => void send(example.text)} disabled={!ready || busy}>
-                <Icon size={20} /><span>{example.title}</span><ArrowRight size={16} className="suggestion-arrow" />
-              </button>;
-            })}</div>
           </section> : detail.turns.map(turn => <ChatTurn key={turn.id} turn={turn} words={words} />)}
           {sending && <Loading label={words.loading} />}
           {error && <ErrorNotice message={words.offline} />}

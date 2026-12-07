@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" role="img" aria-labelledby="title desc">
+<title id="title">Ledger Desk M7.1 architecture</title>
+<desc id="desc">Current local M7.1 architecture. Customer chat and admin use FastAPI and PostgreSQL. The supported retrieval path makes four separate Gemma calls through Ollama. Python routes read-only blockchain tools, validates evidence and releases or abstains. Indexing, Langfuse export and evaluation run outside the agent request path.</desc>
+<defs>
+  <linearGradient id="header" x2="1" y2="0" gradientUnits="objectBoundingBox"><stop stop-color="#142643"/><stop offset="1" stop-color="#213d62"/></linearGradient>
+  <marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto-start-reverse"><path d="M0 0L8 4.5 0 9z" fill="#647890"/></marker>
+  <marker id="blue-arrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto-start-reverse"><path d="M0 0L8 4.5 0 9z" fill="#3576a7"/></marker>
+  <marker id="teal-arrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto-start-reverse"><path d="M0 0L8 4.5 0 9z" fill="#1d827b"/></marker>
+</defs>
+<rect x="0" y="0" width="1920" height="1080" rx="0" fill="#f7f9fd" stroke="none" stroke-width="1.4"/>
+<rect x="0" y="0" width="1920" height="124" rx="0" fill="url(#header)" stroke="none" stroke-width="1.4"/>
+<rect x="47" y="31" width="7" height="62" rx="3" fill="#63d2bb" stroke="none" stroke-width="1.4"/>
+<text x="72" y="64" fill="#ffffff" font-family="Arial, sans-serif" font-size="43" font-weight="700" letter-spacing="0">Ledger Desk · M7.1 architecture</text>
+<text x="74" y="95" fill="#c9d9eb" font-family="Arial, sans-serif" font-size="20" font-weight="400" letter-spacing="0">Local support chat, retrieval and recorded transaction evidence</text>
+<path d="M1466 55H1500" fill="none" stroke="#a9c3dc" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1510" y="61" fill="#ecf4fb" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="0">Runtime flow</text>
+<path d="M1648 55H1682" fill="none" stroke="#a9c3dc" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6"/>
+<text x="1692" y="61" fill="#ecf4fb" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="0">Outside request path</text>
+<rect x="46" y="153" width="330" height="607" rx="19" fill="#f0f5fb" stroke="#d7e2ee" stroke-width="1.4"/>
+<text x="68" y="183" fill="#235c86" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="1.8">APPLICATION &amp; STATE</text>
+<rect x="395" y="153" width="998" height="607" rx="19" fill="#f0f5fb" stroke="#d7e2ee" stroke-width="1.4"/>
+<text x="417" y="183" fill="#235c86" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="1.8">AGENT REQUEST PATH</text>
+<rect x="1412" y="153" width="462" height="607" rx="19" fill="#f0f5fb" stroke="#d7e2ee" stroke-width="1.4"/>
+<text x="1434" y="183" fill="#235c86" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="1.8">RUNTIME SERVICES</text>
+<path d="M123 286V318" fill="none" stroke="#647890" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M277 286V318" fill="none" stroke="#647890" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M211 428V505" fill="none" stroke="#3576a7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#blue-arrow)" marker-start="url(#blue-arrow)"/>
+<path d="M354 344H381V248H417" fill="none" stroke="#3576a7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#blue-arrow)" marker-start="url(#blue-arrow)"/>
+<path d="M1371 239H1434" fill="none" stroke="#3576a7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#blue-arrow)" marker-start="url(#blue-arrow)"/>
+<path d="M488 294V345" fill="none" stroke="#647890" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M563 345V320H1406V353H1434" fill="none" stroke="#3576a7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#blue-arrow)" marker-start="url(#blue-arrow)"/>
+<path d="M591 409H612" fill="none" stroke="#647890" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M701 474V517" fill="none" stroke="#1d827b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#teal-arrow)"/>
+<path d="M783 564H808" fill="none" stroke="#1d827b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#teal-arrow)"/>
+<path d="M896 517V475" fill="none" stroke="#1d827b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#teal-arrow)"/>
+<path d="M983 409H1004" fill="none" stroke="#647890" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M1179 409H1200" fill="none" stroke="#647890" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M1283 475V517" fill="none" stroke="#647890" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M1185 647V674" fill="none" stroke="#647890" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M509 474V674" fill="none" stroke="#647890" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M1654 430V474" fill="none" stroke="#3576a7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#blue-arrow)"/>
+<path d="M1851 395H1863V641H1852" fill="none" stroke="#3576a7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#blue-arrow)"/>
+<rect x="66" y="207" width="135" height="79" rx="12" fill="#ffffff" stroke="#d7e2ee" stroke-width="1.4"/>
+<rect x="219" y="207" width="135" height="79" rx="12" fill="#ffffff" stroke="#d7e2ee" stroke-width="1.4"/>
+<text x="81" y="236" fill="#192b45" font-family="Arial, sans-serif" font-size="15.5" font-weight="700" letter-spacing="0">Customer Chat</text>
+<text x="81" y="260" fill="#455c76" font-family="Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="0">Message / reply</text>
+<text x="233" y="236" fill="#192b45" font-family="Arial, sans-serif" font-size="14.2" font-weight="700" letter-spacing="0">Admin Dashboard</text>
+<text x="233" y="260" fill="#455c76" font-family="Arial, sans-serif" font-size="14" font-weight="400" letter-spacing="0">Records / review</text>
+<rect x="66" y="318" width="288" height="110" rx="12" fill="#ffffff" stroke="#d7e2ee" stroke-width="1.4"/>
+<text x="84" y="352" fill="#192b45" font-family="Arial, sans-serif" font-size="23" font-weight="700" letter-spacing="0">Python · FastAPI</text>
+<text x="84" y="383" fill="#455c76" font-family="Arial, sans-serif" font-size="16" font-weight="400" letter-spacing="0">Queues turns and serves admin views</text>
+<text x="84" y="406" fill="#455c76" font-family="Arial, sans-serif" font-size="16" font-weight="400" letter-spacing="0">Chat polls the saved response</text>
+<rect x="221" y="455" width="111" height="23" rx="4" fill="#f0f5fb" stroke="none" stroke-width="1.4"/>
+<text x="225" y="472" fill="#235c86" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="0">Read / persist</text>
+<rect x="66" y="505" width="288" height="153" rx="12" fill="#ffffff" stroke="#d7e2ee" stroke-width="1.4"/>
+<text x="84" y="539" fill="#192b45" font-family="Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="0">PostgreSQL</text>
+<text x="84" y="571" fill="#455c76" font-family="Arial, sans-serif" font-size="15.3" font-weight="400" letter-spacing="0">Owner-scoped conversation history</text>
+<text x="84" y="594" fill="#455c76" font-family="Arial, sans-serif" font-size="15.3" font-weight="400" letter-spacing="0">Transaction index · recorded evidence</text>
+<text x="84" y="617" fill="#455c76" font-family="Arial, sans-serif" font-size="15.3" font-weight="400" letter-spacing="0">Evaluation cases and human reviews</text>
+<text x="67" y="702" fill="#235c86" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="0">Input</text>
+<text x="116" y="702" fill="#455c76" font-family="Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="0">Message + session</text>
+<text x="67" y="729" fill="#235c86" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="0">Output</text>
+<text x="124" y="729" fill="#455c76" font-family="Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="0">Reply + status + sources</text>
+<rect x="417" y="207" width="954" height="87" rx="13" fill="#ffffff" stroke="#d7e2ee" stroke-width="1.4"/>
+<text x="437" y="241" fill="#192b45" font-family="Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="0">Python Agent Orchestration</text>
+<text x="437" y="271" fill="#455c76" font-family="Arial, sans-serif" font-size="17" font-weight="400" letter-spacing="0">Loads up to six prior turns · validates literal tool arguments · bounds rounds and deadlines</text>
+<rect x="1107" y="224" width="243" height="26" rx="13" fill="#e8eff8" stroke="none" stroke-width="1.4"/>
+<text x="1119" y="242" fill="#235c86" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="0.8">M5_AGENT_MODE = m71</text>
+<text x="592" y="312" fill="#235c86" font-family="Arial, sans-serif" font-size="12.5" font-weight="700" letter-spacing="1.05">VALIDATED TOOL CALLS / OBSERVATIONS</text>
+<rect x="417" y="345" width="174" height="129" rx="13" fill="#f6f1fe" stroke="#dcd0f1" stroke-width="1.4"/>
+<text x="431" y="369" fill="#593b9a" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="0.9">01  GEMMA CALL</text>
+<text x="431" y="399" fill="#192b45" font-family="Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="0">Tool</text>
+<text x="431" y="421" fill="#192b45" font-family="Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="0">Selection</text>
+<text x="431" y="446" fill="#455c76" font-family="Arial, sans-serif" font-size="14" font-weight="400" letter-spacing="0">Question + history</text>
+<text x="431" y="464" fill="#455c76" font-family="Arial, sans-serif" font-size="14" font-weight="400" letter-spacing="0">→ tool calls or reply</text>
+<rect x="613" y="345" width="170" height="129" rx="13" fill="#edf9f7" stroke="#bcdedb" stroke-width="1.4"/>
+<text x="627" y="369" fill="#176e68" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="0.9">RAG RETRIEVAL</text>
+<text x="627" y="399" fill="#192b45" font-family="Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="0">Semantic</text>
+<text x="627" y="421" fill="#192b45" font-family="Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="0">Search</text>
+<text x="627" y="446" fill="#455c76" font-family="Arial, sans-serif" font-size="14" font-weight="400" letter-spacing="0">Binance or Ethereum</text>
+<text x="627" y="464" fill="#455c76" font-family="Arial, sans-serif" font-size="14" font-weight="400" letter-spacing="0">→ up to 5 candidates</text>
+<rect x="809" y="345" width="174" height="129" rx="13" fill="#f6f1fe" stroke="#dcd0f1" stroke-width="1.4"/>
+<text x="823" y="369" fill="#593b9a" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="0.9">02  GEMMA CALL</text>
+<text x="823" y="399" fill="#192b45" font-family="Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="0">Relevance</text>
+<text x="823" y="421" fill="#192b45" font-family="Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="0">Check</text>
+<text x="823" y="446" fill="#455c76" font-family="Arial, sans-serif" font-size="14" font-weight="400" letter-spacing="0">Question + candidates</text>
+<text x="823" y="464" fill="#455c76" font-family="Arial, sans-serif" font-size="14" font-weight="400" letter-spacing="0">→ relevant IDs or none</text>
+<rect x="1005" y="345" width="174" height="129" rx="13" fill="#f6f1fe" stroke="#dcd0f1" stroke-width="1.4"/>
+<text x="1019" y="369" fill="#593b9a" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="0.9">03  GEMMA CALL</text>
+<text x="1019" y="399" fill="#192b45" font-family="Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="0">Answer</text>
+<text x="1019" y="421" fill="#192b45" font-family="Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="0">Generation</text>
+<text x="1019" y="446" fill="#455c76" font-family="Arial, sans-serif" font-size="14" font-weight="400" letter-spacing="0">Selected excerpts</text>
+<text x="1019" y="464" fill="#455c76" font-family="Arial, sans-serif" font-size="14" font-weight="400" letter-spacing="0">→ draft + citations</text>
+<rect x="1201" y="345" width="170" height="129" rx="13" fill="#f6f1fe" stroke="#dcd0f1" stroke-width="1.4"/>
+<text x="1215" y="369" fill="#593b9a" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="0.9">04  GEMMA CALL</text>
+<text x="1215" y="399" fill="#192b45" font-family="Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="0">Evidence</text>
+<text x="1215" y="421" fill="#192b45" font-family="Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="0">Validation</text>
+<text x="1215" y="446" fill="#455c76" font-family="Arial, sans-serif" font-size="14" font-weight="400" letter-spacing="0">Draft + cited excerpts</text>
+<text x="1215" y="464" fill="#455c76" font-family="Arial, sans-serif" font-size="14" font-weight="400" letter-spacing="0">→ support + source IDs</text>
+<rect x="613" y="517" width="170" height="94" rx="12" fill="#edf9f7" stroke="#bcdedb" stroke-width="1.4"/>
+<text x="627" y="547" fill="#176e68" font-family="Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="0">BGE-M3</text>
+<text x="627" y="570" fill="#455c76" font-family="Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="0">Embeds the query</text>
+<text x="627" y="590" fill="#455c76" font-family="Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="0">via Ollama</text>
+<rect x="809" y="517" width="174" height="94" rx="12" fill="#edf9f7" stroke="#bcdedb" stroke-width="1.4"/>
+<text x="823" y="547" fill="#176e68" font-family="Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="0">ChromaDB</text>
+<text x="823" y="570" fill="#455c76" font-family="Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="0">Cosine ranking over</text>
+<text x="823" y="590" fill="#455c76" font-family="Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="0">sealed collections</text>
+<rect x="429" y="529" width="160" height="60" rx="9" fill="#f0f5fb" stroke="none" stroke-width="1.4"/>
+<text x="441" y="554" fill="#455c76" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="0">No tool requested</text>
+<text x="441" y="575" fill="#455c76" font-family="Arial, sans-serif" font-size="13.5" font-weight="400" letter-spacing="0">Direct reply / clarify</text>
+<rect x="1005" y="517" width="366" height="130" rx="12" fill="#ffffff" stroke="#d7e2ee" stroke-width="1.4"/>
+<text x="1020" y="543" fill="#192b45" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="0">Python release checks</text>
+<text x="1020" y="568" fill="#455c76" font-family="Arial, sans-serif" font-size="14" font-weight="400" letter-spacing="0">Python checks citation IDs and numeric literals</text>
+<text x="1020" y="588" fill="#455c76" font-family="Arial, sans-serif" font-size="14" font-weight="400" letter-spacing="0">Supported → answer + sources</text>
+<text x="1020" y="608" fill="#455c76" font-family="Arial, sans-serif" font-size="14" font-weight="400" letter-spacing="0">Partial → supported part + uncertainty</text>
+<text x="1020" y="628" fill="#455c76" font-family="Arial, sans-serif" font-size="14" font-weight="400" letter-spacing="0">Insufficient / invalid → withhold or abstain</text>
+<rect x="417" y="674" width="954" height="61" rx="12" fill="#dceaf9" stroke="#c9dbee" stroke-width="1.4"/>
+<text x="435" y="700" fill="#235c86" font-family="Arial, sans-serif" font-size="19" font-weight="700" letter-spacing="0">Final response</text>
+<text x="435" y="723" fill="#192b45" font-family="Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="0">Recorded or live tool facts · sourced prose, a direct reply, clarification or abstention</text>
+<rect x="1434" y="207" width="417" height="90" rx="12" fill="#ffffff" stroke="#d7e2ee" stroke-width="1.4"/>
+<text x="1452" y="241" fill="#192b45" font-family="Arial, sans-serif" font-size="23" font-weight="700" letter-spacing="0">Ollama · local inference</text>
+<text x="1452" y="265" fill="#455c76" font-family="Arial, sans-serif" font-size="16" font-weight="400" letter-spacing="0">Gemma 4 E2B for chat · BGE-M3 for embeddings</text>
+<rect x="1434" y="319" width="417" height="111" rx="12" fill="#ffffff" stroke="#d7e2ee" stroke-width="1.4"/>
+<text x="1452" y="350" fill="#192b45" font-family="Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="0">Python read-only tools</text>
+<text x="1452" y="376" fill="#455c76" font-family="Arial, sans-serif" font-size="16" font-weight="400" letter-spacing="0">Transaction hashes → PostgreSQL index</text>
+<text x="1452" y="398" fill="#455c76" font-family="Arial, sans-serif" font-size="16" font-weight="400" letter-spacing="0">Blocks and wallet balances → Web3.py worker</text>
+<text x="1452" y="417" fill="#235c86" font-family="Arial, sans-serif" font-size="14.5" font-weight="700" letter-spacing="0">Arguments bound to user-provided identifiers</text>
+<rect x="1434" y="474" width="417" height="72" rx="12" fill="#ffffff" stroke="#d7e2ee" stroke-width="1.4"/>
+<text x="1452" y="503" fill="#192b45" font-family="Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="0">Protected Hardhat RPC</text>
+<text x="1452" y="528" fill="#455c76" font-family="Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="0">127.0.0.1:8545 · chain 31337 · read-only methods</text>
+<rect x="1434" y="578" width="417" height="157" rx="12" fill="#ffffff" stroke="#d7e2ee" stroke-width="1.4"/>
+<text x="1452" y="610" fill="#192b45" font-family="Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="0">PostgreSQL transaction index</text>
+<text x="1452" y="638" fill="#455c76" font-family="Arial, sans-serif" font-size="16" font-weight="400" letter-spacing="0">Protected fixture + isolated test archive</text>
+<text x="1452" y="662" fill="#455c76" font-family="Arial, sans-serif" font-size="16" font-weight="400" letter-spacing="0">Recorded status, receipts, fees and revert evidence</text>
+<text x="1452" y="686" fill="#455c76" font-family="Arial, sans-serif" font-size="16" font-weight="400" letter-spacing="0">Unknown hash → NOT_FOUND in the index</text>
+<text x="1452" y="716" fill="#235c86" font-family="Arial, sans-serif" font-size="14.5" font-weight="700" letter-spacing="0">Source is identified in the reply</text>
+<path d="M46 785H1874" fill="none" stroke="#abbfd3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6"/>
+<rect x="46" y="772" width="320" height="28" rx="0" fill="#f7f9fd" stroke="none" stroke-width="1.4"/>
+<text x="47" y="792" fill="#235c86" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="1.45">OUTSIDE THE AGENT REQUEST PATH</text>
+<path d="M960 737V811" fill="none" stroke="#647890" stroke-width="1.8" stroke-dasharray="5 6" marker-end="url(#arrow)"/>
+<path d="M416 728H357" fill="none" stroke="#647890" stroke-width="1.8" marker-end="url(#arrow)"/>
+<rect x="46" y="814" width="599" height="216" rx="16" fill="#ffffff" stroke="#d7e2ee" stroke-width="1.4"/>
+<rect x="661" y="814" width="599" height="216" rx="16" fill="#ffffff" stroke="#d7e2ee" stroke-width="1.4"/>
+<rect x="1276" y="814" width="598" height="216" rx="16" fill="#ffffff" stroke="#d7e2ee" stroke-width="1.4"/>
+<rect x="66" y="836" width="30" height="4" rx="2" fill="#1d827b" stroke="none" stroke-width="1.4"/>
+<rect x="681" y="836" width="30" height="4" rx="2" fill="#5e429e" stroke="none" stroke-width="1.4"/>
+<rect x="1296" y="836" width="30" height="4" rx="2" fill="#3576a7" stroke="none" stroke-width="1.4"/>
+<text x="66" y="873" fill="#192b45" font-family="Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="0">Indexing &amp; imports</text>
+<text x="66" y="905" fill="#176e68" font-family="Arial, sans-serif" font-size="12" font-weight="400" letter-spacing="0">OFFLINE DOCUMENT BUILD</text>
+<text x="66" y="930" fill="#455c76" font-family="Arial, sans-serif" font-size="16" font-weight="400" letter-spacing="0">Official Binance + Ethereum notes → BGE-M3 → ChromaDB</text>
+<text x="66" y="966" fill="#235c86" font-family="Arial, sans-serif" font-size="12" font-weight="400" letter-spacing="0">API STARTUP IMPORT</text>
+<text x="66" y="991" fill="#455c76" font-family="Arial, sans-serif" font-size="16" font-weight="400" letter-spacing="0">Verified fixture files → checksum checks → PostgreSQL index</text>
+<text x="681" y="873" fill="#192b45" font-family="Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="0">Langfuse · AI Observability</text>
+<text x="681" y="913" fill="#455c76" font-family="Arial, sans-serif" font-size="16" font-weight="400" letter-spacing="0">Request trace + spans → background OTLP/HTTP exporter</text>
+<text x="681" y="940" fill="#455c76" font-family="Arial, sans-serif" font-size="16" font-weight="400" letter-spacing="0">Model, tools, retrieval and validation · timing and token usage</text>
+<text x="681" y="967" fill="#455c76" font-family="Arial, sans-serif" font-size="16" font-weight="400" letter-spacing="0">Metadata by default · opt-in redacted input and output</text>
+<text x="681" y="1008" fill="#593b9a" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="0">Direct HTTP client</text>
+<text x="1296" y="873" fill="#192b45" font-family="Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="0">AI Evaluation</text>
+<path d="M1578 894V1003" fill="none" stroke="#d7e2ee" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1296" y="909" fill="#235c86" font-family="Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="0">Automated</text>
+<text x="1296" y="938" fill="#455c76" font-family="Arial, sans-serif" font-size="14.6" font-weight="400" letter-spacing="0">Regression tests + bilingual holdout</text>
+<text x="1296" y="960" fill="#455c76" font-family="Arial, sans-serif" font-size="14.6" font-weight="400" letter-spacing="0">Expected citations and read-only</text>
+<text x="1296" y="982" fill="#455c76" font-family="Arial, sans-serif" font-size="14.6" font-weight="400" letter-spacing="0">RPC oracle for chain results</text>
+<text x="1600" y="909" fill="#235c86" font-family="Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="0">Manual review</text>
+<text x="1600" y="938" fill="#455c76" font-family="Arial, sans-serif" font-size="14.6" font-weight="400" letter-spacing="0">Admin scores frozen M4.3 cases</text>
+<text x="1600" y="960" fill="#455c76" font-family="Arial, sans-serif" font-size="14.6" font-weight="400" letter-spacing="0">Reviews saved in PostgreSQL</text>
+<text x="1600" y="982" fill="#455c76" font-family="Arial, sans-serif" font-size="14.6" font-weight="400" letter-spacing="0">Scores synced to Langfuse</text>
+<text x="46" y="1057" fill="#62758a" font-family="Arial, sans-serif" font-size="14.5" font-weight="400" letter-spacing="0">The four Gemma calls describe the supported RAG path. Direct answers and absent evidence can skip stages; tool rounds are bounded.</text>
+</svg>

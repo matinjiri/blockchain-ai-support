@@ -3,11 +3,11 @@ import { writeFile } from "node:fs/promises";
 import { checkChain, RpcError } from "./rpc.mjs";
 import { contracts, deploy } from "./contracts.mjs";
 import { observation, probeLookup } from "./evidence.mjs";
-import { plan } from "./plan.mjs";
+import { plan, STANDARD_PROFILE } from "./plan.mjs";
 import { randomUUID } from "node:crypto";
 import { requireDisposable } from "./disposable.mjs";
 
-export async function generate(rpc, destination) {
+export async function generate(rpc, destination, profile = STANDARD_PROFILE) {
   requireDisposable(rpc);
   const runId = randomUUID();
   const network = await checkChain(rpc);
@@ -19,11 +19,11 @@ export async function generate(rpc, destination) {
   const definitions = await contracts();
   const interfaces = Object.values(definitions).map((definition) => definition.abiInterface);
   await rpc("evm_setAutomine", true);
-  const deployments = await deploy(accounts[0], definitions, rpc);
+  const deployments = await deploy(accounts[profile.accountOffset], definitions, rpc);
   const rows = [];
-  for (const entry of plan(accounts, definitions, deployments)) {
+  for (const entry of plan(accounts, definitions, deployments, profile)) {
     const { expected, request, expectedReason } = entry;
-    if (entry.id === "pending-001") await rpc("evm_setAutomine", false);
+    if (entry.id === `${profile.prefix}pending-001`) await rpc("evm_setAutomine", false);
     request.nonce = await rpc("eth_getTransactionCount", request.from, "pending");
     let hash = null;
     let rejection = null;
@@ -48,6 +48,7 @@ export async function generate(rpc, destination) {
   assert.deepEqual(lookupObservations.map(({ outcome }) => outcome), ["NOT_FOUND", "RPC_ERROR"]);
 
   const dataset = { schemaVersion: 2, runId, network, deployments, rows, lookupObservations };
+  if (profile.name) dataset.profile = profile.name;
   await writeFile(destination, JSON.stringify(dataset) + "\n", { flag: "wx" });
   return dataset;
 }

@@ -43,21 +43,68 @@ export function Loading({ label = "Loading…" }: { label?: string }) {
 }
 
 export function Sources({ citations, label = "Verified sources" }: { citations: Citation[]; label?: string }) {
-  if (!citations.length) return null;
-  return <div className="sources"><strong>{label}</strong><div>{citations.map((citation) => {
-    const href = citation.permalink || citation.source_url;
-    return href.startsWith("https://") && <a key={citation.section_id} href={href} target="_blank" rel="noreferrer">
-      <ArrowUpRight size={14} />{citation.section_title}
-    </a>;
-  })}</div></div>;
+  const links = citations.map(citation => ({ ...citation, href: citation.permalink || citation.source_url }))
+    .filter(citation => citation.href.startsWith("https://"));
+  if (!links.length) return null;
+  return <div className="sources"><strong>{label}</strong><ul>{links.map(citation =>
+    <li key={citation.section_id} dir="auto"><a href={citation.href} target="_blank" rel="noreferrer">
+      <ArrowUpRight size={14} aria-hidden="true" />{citation.section_title}
+    </a></li>
+  )}</ul></div>;
+}
+
+const listItem = /^\s*(?:([-+*])|(\d{1,9})[.)])\s+(.+)$/u;
+
+function inline(text: string) {
+  return text.split(/(`[^`\n]+`|\*\*[^*\n]+\*\*|__[^_\n]+__|\*[^*\n]+\*)/gu).map((part, i) => {
+    if (i % 2 === 0) return part;
+    if (part.startsWith("`")) return <code key={i}>{part.slice(1, -1)}</code>;
+    if (part.startsWith("**") || part.startsWith("__")) return <strong key={i}>{part.slice(2, -2)}</strong>;
+    return <em key={i}>{part.slice(1, -1)}</em>;
+  });
+}
+
+type AnswerBlock = { kind: "paragraph" | "heading" | "gap"; text: string }
+  | { kind: "ordered" | "unordered"; items: string[]; start: number };
+
+function answerBlocks(text: string): AnswerBlock[] {
+  const blocks: AnswerBlock[] = [];
+  let list: Extract<AnswerBlock, { items: string[] }> | undefined;
+  for (const line of text.split("\n")) {
+    if (/^\s*(Sources|منابع)\s*·/u.test(line)) continue;
+    const item = listItem.exec(line);
+    if (item) {
+      const kind = item[2] ? "ordered" : "unordered";
+      if (list?.kind !== kind) {
+        list = { kind, items: [], start: item[2] ? Number(item[2]) : 1 };
+        blocks.push(list);
+      }
+      list.items.push(item[3]);
+      continue;
+    }
+    if (!line.trim()) {
+      if (!list && blocks.at(-1)?.kind !== "gap") blocks.push({ kind: "gap", text: "" });
+      continue;
+    }
+    if (list && blocks.at(-1) === list) blocks.push({ kind: "gap", text: "" });
+    list = undefined;
+    const heading = /^\*\*([^*]+)\*\*$/u.exec(line.trim());
+    blocks.push(heading ? { kind: "heading", text: heading[1] } : { kind: "paragraph", text: line });
+  }
+  return blocks;
 }
 
 export function Answer({ text }: { text: string }) {
   return <div className="answer-text">
-    {text.split("\n").filter(line => !/^\s*(Sources|منابع)\s*·/u.test(line)).map((line, i) => {
-      if (!line.trim()) return <div className="answer-gap" key={i} />;
-      const heading = /^\*\*(.+)\*\*$/.exec(line);
-      return heading ? <h3 key={i} dir="auto">{heading[1]}</h3> : <p key={i} dir="auto">{line}</p>;
+    {answerBlocks(text).map((block, i) => {
+      if ("items" in block) {
+        const items = block.items.map((item, j) => <li key={j} dir="auto">{inline(item)}</li>);
+        return block.kind === "ordered" ? <ol key={i} start={block.start} dir="auto">{items}</ol>
+          : <ul key={i} dir="auto">{items}</ul>;
+      }
+      if (block.kind === "gap") return <div className="answer-gap" key={i} />;
+      return block.kind === "heading" ? <h3 key={i} dir="auto">{block.text}</h3>
+        : <p key={i} dir="auto">{inline(block.text)}</p>;
     })}
   </div>;
 }

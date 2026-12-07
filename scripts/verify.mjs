@@ -3,7 +3,7 @@ import { readFile } from "node:fs/promises";
 import { checkChain, readOnlyRpc, RpcError } from "./rpc.mjs";
 import { contracts } from "./contracts.mjs";
 import { classify } from "./evidence.mjs";
-import { plan } from "./plan.mjs";
+import { plan, STANDARD_PROFILE } from "./plan.mjs";
 import { Interface } from "ethers";
 import { resolve } from "node:path";
 import { pathToFileURL } from "node:url";
@@ -13,6 +13,14 @@ const failureAbi = new Interface([
   "error ScenarioError(uint256 code)", "error ERC20InsufficientAllowance(address spender,uint256 allowance,uint256 needed)",
   "error ERC20InsufficientBalance(address sender,uint256 balance,uint256 needed)",
 ]);
+
+function withoutParserPosition(details) {
+  // Hardhat's JSON column includes the request ID, which can differ during independent replay.
+  const clean = (message) => typeof message === "string" ? message.replace(/ at line \d+ column \d+$/, "") : message;
+  const { data } = details;
+  return { ...details, message: clean(details.message),
+    ...(data && typeof data.message === "string" ? { data: { ...data, message: clean(data.message) } } : {}) };
+}
 
 async function verifyFailure(rpc, transaction, receipt) {
   const trace = await rpc("debug_traceTransaction", transaction.hash, {
@@ -38,11 +46,12 @@ async function verifyFailure(rpc, transaction, receipt) {
   } };
 }
 
-export async function verify(file, endpoint) {
+export async function verify(file, endpoint, profile = STANDARD_PROFILE) {
   const rpc = readOnlyRpc(endpoint);
-  const { schemaVersion, runId, network, deployments, rows, lookupObservations } =
+  const { schemaVersion, runId, network, deployments, rows, lookupObservations, profile: recordedProfile } =
     JSON.parse(await readFile(file, "utf8"));
   assert.ok([1, 2].includes(schemaVersion));
+  assert.equal(recordedProfile, profile.name);
   assert.deepEqual(network, await checkChain(rpc));
   const definitions = await contracts();
   const requestIds = new Set();
@@ -55,7 +64,7 @@ export async function verify(file, endpoint) {
   }
 
   const accounts = await rpc("eth_accounts");
-  const entries = new Map(plan(accounts, definitions, deployments).map((entry) => [entry.id, entry]));
+  const entries = new Map(plan(accounts, definitions, deployments, profile).map((entry) => [entry.id, entry]));
   const counts = { SUCCESS: 0, FAILED: 0, PENDING: 0, REJECTED: 0 };
   const hashes = new Set(Object.values(deployments).map(({ hash }) => hash));
   const pendingHashes = new Set();
@@ -173,7 +182,7 @@ export async function verify(file, endpoint) {
   }
 
   assert.equal(entries.size, 0);
-  assert.deepEqual(counts, { SUCCESS: 100, FAILED: 100, PENDING: 20, REJECTED: 20 });
+  assert.deepEqual(counts, profile.counts);
   const pending = await rpc("eth_getBlockByNumber", "pending", false);
   assert.deepEqual(new Set(pending.transactions), pendingHashes);
   const latest = Number(await rpc("eth_blockNumber"));
@@ -191,9 +200,11 @@ export async function verify(file, endpoint) {
     rawTransaction: null, rawReceipt: null, rpcError: null });
   await assert.rejects(rpc("eth_getTransactionByHash", "0x01"), (error) => {
     assert.ok(error instanceof RpcError);
-    assert.deepEqual(lookupObservations[1], { hash: "0x01", outcome: "RPC_ERROR",
-      rawTransaction: null, rawReceipt: null,
-      rpcError: { method: "eth_getTransactionByHash", ...error.details } });
+    const recorded = lookupObservations[1];
+    assert.deepEqual({ ...recorded, rpcError: withoutParserPosition(recorded.rpcError) }, {
+      hash: "0x01", outcome: "RPC_ERROR", rawTransaction: null, rawReceipt: null,
+      rpcError: { method: "eth_getTransactionByHash", ...withoutParserPosition(error.details) },
+    });
     return true;
   });
   return { verified: counts, minedIncludingDeployments: minedHashes.size,

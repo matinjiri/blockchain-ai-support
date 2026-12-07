@@ -21,7 +21,8 @@ export type Evidence = {
   grounding?: string;
   citations: Citation[]; retrieval: { status: string; reason: string; evidence_class?: string } | null;
   state_boundary: { local_chain_observation: string; exchange_internal_state: string };
-  m2: { action: string; calls: { tool: string; arguments: Record<string, unknown> }[] } | null;
+  m2: { action: string; calls: { tool: string; arguments: Record<string, unknown> }[];
+    results?: { evidence_source?: string; execution_status?: string }[] } | null;
 };
 export type Turn = {
   id: string; question: string; locale: "en" | "fa"; status: string; answer: string | null;

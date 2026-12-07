@@ -237,10 +237,11 @@ class Agent:
                         responses[call["tool"], tuple(sorted(call["arguments"].items()))] = {
                             "tool": data["tool"], "execution": data["execution_status"],
                             "verification": data["verification_status"], "status": data["transaction_status"],
-                            "error": data["error_code"], "displayed_by_application": True,
+                            "error": data["error_code"], "source": data.get("evidence_source"), "displayed_by_application": True,
                         }
                     turn.observations.extend(rows)
                     trace["result_states"] = [row["data"]["verification_status"] for row in rows]
+                    trace["evidence_sources"] = [row["data"].get("evidence_source") for row in rows]
                     if self.debug:
                         trace["output"] = retained([row["data"] for row in rows])
                 except (OSError, ValueError, TypeError, KeyError, subprocess.SubprocessError) as error:

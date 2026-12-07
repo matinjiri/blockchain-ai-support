@@ -15,6 +15,23 @@ def source_registry():
         raise AgentError("HISTORY_UNAVAILABLE", "Historical source registry is unavailable") from error
 
 
+def read_dataset(source):
+    path = (OUTPUT / source["file"]).resolve()
+    if not path.is_relative_to(OUTPUT):
+        raise AgentError("HISTORY_INTEGRITY", "Historical source is outside the evidence directory")
+    return read_verified_dataset(path, source["sha256"])
+
+
+def read_verified_dataset(path, digest):
+    try:
+        raw = path.read_bytes()
+    except OSError as error:
+        raise AgentError("HISTORY_UNAVAILABLE", "Historical evidence file is unavailable") from error
+    if hashlib.sha256(raw).hexdigest() != digest:
+        raise AgentError("HISTORY_INTEGRITY", "Historical evidence checksum mismatch")
+    return json.loads(raw)
+
+
 def rejected_attempt(identifier, run_id):
     sources = source_registry()
     if run_id is None:
@@ -25,17 +42,7 @@ def rejected_attempt(identifier, run_id):
         if run_id not in sources["runs"]:
             raise AgentError("HISTORY_NOT_FOUND", "Dataset run not found")
         source = sources["runs"][run_id]
-    path = (OUTPUT / source["file"]).resolve()
-    if not path.is_relative_to(OUTPUT):
-        raise AgentError("HISTORY_INTEGRITY", "Historical source is outside the evidence directory")
-    digest = source["sha256"]
-    try:
-        raw = path.read_bytes()
-    except OSError as error:
-        raise AgentError("HISTORY_UNAVAILABLE", "Historical evidence file is unavailable") from error
-    if hashlib.sha256(raw).hexdigest() != digest:
-        raise AgentError("HISTORY_INTEGRITY", "Historical evidence checksum mismatch")
-    dataset = json.loads(raw)
+    dataset = read_dataset(source)
     for row in dataset["rows"]:
         exchange = row.get("rejectionEvidence") or {}
         request_id = exchange.get("request", {}).get("id")

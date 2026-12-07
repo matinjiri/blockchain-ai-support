@@ -12,6 +12,8 @@ from m3_rag.sufficiency import CITATION_FIELDS
 from m5.api import Review, app
 from m5.knowledge import INTENT_CATALOG, PRODUCT_GUIDANCE
 from m5.services import AgentService, product_route, response_status
+from m5.transaction_index import TransactionIndex
+from m5.transactions import load_transaction_records
 
 
 class ProductTests(TestCase):
@@ -73,6 +75,7 @@ class ProductTests(TestCase):
     def test_admin_api_and_cross_origin_write_are_protected(self):
         client = TestClient(app)
         self.assertEqual(client.get("/api/admin/conversations").status_code, 401)
+        self.assertEqual(client.get("/api/admin/transactions").status_code, 401)
         self.assertEqual(client.get("/api/admin/evaluation").status_code, 401)
         self.assertEqual(client.get("/api/admin/health").status_code, 401)
         self.assertEqual(client.post("/api/conversations", json={}, headers={"Origin": "https://example.test"}).status_code, 403)
@@ -88,6 +91,56 @@ class ProductTests(TestCase):
             self.assertEqual(client.post(login, json={**credentials, "password": "wrong"}).status_code, 401)
             self.assertEqual(client.post(login, json=credentials).status_code, 200)
             self.assertEqual(client.get("/api/admin/session").status_code, 200)
+
+    def test_transaction_fixture_keeps_rejections_separate_if_live_receipts_are_offline(self):
+        env = {"M5_ADMIN_USERNAME": "test-operator", "M5_ADMIN_PASSWORD": "test-secret", "M5_SESSION_KEY": "test-key"}
+        with (patch("m5.transactions.chain_read", side_effect=OSError),
+              patch("m5.transactions.archived_rows", side_effect=ValueError)):
+            records, archive_unavailable = load_transaction_records()
+        catalog = {"rows": [record.view for record in records], "chain_id": 31337, "archive_unavailable": archive_unavailable}
+        with patch.dict("m5.api.ENV", env), patch("m5.api.transaction_index.catalog", return_value=catalog):
+            client = TestClient(app)
+            client.post("/api/admin/login", json={"username": env["M5_ADMIN_USERNAME"], "password": env["M5_ADMIN_PASSWORD"]})
+            response = client.get("/api/admin/transactions")
+        self.assertEqual(response.status_code, 200)
+        payload = response.json()
+        self.assertEqual(payload["chain_id"], 31337)
+        self.assertTrue(payload["archive_unavailable"])
+        rows = {row["id"]: row for row in payload["rows"]}
+        self.assertEqual(len(rows), 242)
+        self.assertEqual(rows["rejected-001"]["status"], "REJECTED")
+        self.assertEqual(rows["rejected-001"]["kind"], "eth_transfer")
+        self.assertIsNone(rows["rejected-001"]["hash"])
+        self.assertTrue(rows["rejected-001"]["rpc_message"])
+        self.assertEqual(rows["failed-021"]["failure_reason"], "OUT_OF_GAS")
+        self.assertEqual(rows["failed-021"]["kind"], "contract_call")
+        self.assertEqual(rows["deployment-token"]["source"], "unavailable")
+        self.assertEqual(rows["deployment-token"]["kind"], "contract_deployment")
+        self.assertEqual({row["kind"] for row in rows.values() if row["scenario"] == "insufficient-allowance"}, {"token_transfer"})
+        self.assertEqual({row["kind"] for row in rows.values() if row["scenario"] == "token-approval"}, {"contract_call"})
+
+    def test_status_uses_recorded_failure_from_database_and_never_falls_back_to_chain(self):
+        tx_hash = "0x" + "7" * 64
+        index = TransactionIndex(Mock())
+        record = {"dataset_id": "test-archive", "summary": {
+            "id": "extra-failed-001", "status": "FAILED", "source": "archive", "block": 3, "timestamp": None,
+        }, "evidence": {"verifiedFailureReason": {
+            "name": "ERC20InsufficientBalance", "arguments": ["sender", "0", "1"], "source": "debug_traceTransaction",
+        }}}
+        calls = [{"tool": "get_transaction_status", "arguments": {"transaction_hash": tx_hash}}]
+        with (patch.object(index, "lookup", side_effect=[{tx_hash: record}, {}]) as lookup,
+              patch("m5.transaction_index.chain_read") as live):
+            result = index.read(calls, "en", float("inf"))[0]
+            miss = index.read(calls, "en", float("inf"))[0]
+        lookup.assert_called_with([tx_hash], [])
+        live.assert_not_called()
+        self.assertEqual(result["data"]["evidence_source"], "TRANSACTION_DB")
+        self.assertEqual(result["data"]["verification_status"], "RECORDED")
+        self.assertIn("isolated test archive", result["text"])
+        self.assertIn("Available token units: 0", result["text"])
+        self.assertIn("Required token units: 1", result["text"])
+        self.assertEqual(miss["data"]["transaction_status"], "NOT_FOUND")
+        self.assertEqual(miss["data"]["verification_status"], "UNKNOWN")
 
     def test_review_requires_explicit_scores_and_critical_comment(self):
         scores = dict(factual=0, complete=5, clarity=3, grounding=2, critical=False)

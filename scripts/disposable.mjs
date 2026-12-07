@@ -26,13 +26,15 @@ export async function withDisposable(endpoint, run) {
     [cli, "--network", "node", "node", "--hostname", url.hostname, "--port", url.port],
     { cwd: root, windowsHide: true, env: { ...process.env, HARDHAT_DISABLE_TELEMETRY: "true" } });
   const closed = new Promise((resolve) => child.once("close", resolve));
-  child.stderr.resume();
   let startup = "";
+  let startupError = "";
+  const onStderr = (chunk) => { startupError = (startupError + chunk).slice(-2500); };
+  child.stderr.on("data", onStderr);
   try {
     await new Promise((resolve, reject) => {
       const timer = setTimeout(() => finish(new Error("Disposable Hardhat startup timed out")), 15000);
       const onError = (error) => finish(error);
-      const onExit = (code) => finish(new Error(`Disposable Hardhat exited during startup (${code})`));
+      const onExit = (code) => finish(new Error(`Disposable Hardhat exited during startup (${code}): ${startupError.trim()}`));
       const onOutput = (chunk) => {
         startup = (startup + chunk).slice(-4096);
         if (startup.includes(`server at ${endpoint}/`)) finish();
@@ -49,6 +51,8 @@ export async function withDisposable(endpoint, run) {
       child.once("exit", onExit);
       child.stdout.on("data", onOutput);
     });
+    child.stderr.off("data", onStderr);
+    child.stderr.resume();
     child.stdout.resume();
     const send = disposableTransport(endpoint);
     const query = (...args) => {

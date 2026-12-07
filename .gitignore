@@ -9,6 +9,8 @@ __pycache__/
 
 .env
 .env.*
+!/m4/.env.example
+!/m5/.env.example
 .envrc
 .npmrc
 .pypirc
@@ -47,6 +49,8 @@ hardhat-error.log
 /m5/web/next-env.d.ts
 /.tools/
 /RESTORATION_REPORT.txt
+/volume-checksums.csv
+/blockchain-*.tgz
 /output/restoration-2026-12-05/
 /output/m1-local-baseline-2026-12-05/promote.request
 !/output/m1-local-baseline-2026-12-05/agent-smoke.log

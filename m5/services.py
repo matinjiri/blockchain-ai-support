@@ -58,7 +58,7 @@ def response_status(result):
 
 
 class AgentService:
-    def __init__(self, store, deadline=60, *, mode="legacy", debug=False, model_name=None):
+    def __init__(self, store, deadline=60, *, mode="legacy", debug=False, model_name=None, transaction_index=None):
         self.store = store
         self.deadline = deadline
         self.pool = ThreadPoolExecutor(max_workers=1, thread_name_prefix="m5-agent")
@@ -68,6 +68,7 @@ class AgentService:
         self.mode = mode
         self.debug = debug
         self.model_name = model_name
+        self.transaction_index = transaction_index
         self.exporter = None
 
     def trace_exporter(self):
@@ -83,7 +84,8 @@ class AgentService:
             if self.experimental is None:
                 if self.mode == "m71":
                     from m71.agent import Agent
-                    self.experimental = Agent(exporter=self.trace_exporter(), debug=self.debug)
+                    options = {"chain": self.transaction_index.read} if self.transaction_index is not None else {}
+                    self.experimental = Agent(exporter=self.trace_exporter(), debug=self.debug, **options)
                 elif self.mode == "m7":
                     from m7.agent import Agent
                     from m7.model import Model

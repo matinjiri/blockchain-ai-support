@@ -1,7 +1,15 @@
 import { call } from "./contracts.mjs";
 
-export function plan(accounts, definitions, deployments) {
-  const [owner, empty, recipient, pendingSender, rejectedSender] = accounts;
+export const STANDARD_PROFILE = {
+  accountOffset: 0, prefix: "", counts: { SUCCESS: 100, FAILED: 100, PENDING: 20, REJECTED: 20 },
+};
+export const EXPANDED_PROFILE = {
+  name: "additional-mined-v1", accountOffset: 5, prefix: "extra-",
+  counts: { SUCCESS: 800, FAILED: 200, PENDING: 0, REJECTED: 0 },
+};
+
+export function plan(accounts, definitions, deployments, profile = STANDARD_PROFILE) {
+  const [owner, empty, recipient, pendingSender, rejectedSender] = accounts.slice(profile.accountOffset);
   const token = (method, ...args) => call(definitions, deployments, "token", method, ...args);
   const scenario = (method, ...args) =>
     call(definitions, deployments, "scenarios", method, ...args);
@@ -26,20 +34,20 @@ export function plan(accounts, definitions, deployments) {
   ];
 
   const groups = [
-    ["SUCCESS", success, 100],
-    ["FAILED", failure, 100],
-    ["PENDING", [["pending-eth-transfer", pendingSender, eth]], 20],
+    ["SUCCESS", success],
+    ["FAILED", failure],
+    ["PENDING", [["pending-eth-transfer", pendingSender, eth]]],
     ["REJECTED", [
       ["intrinsic-gas-too-low", rejectedSender, { ...eth, gas: "0x5207" }],
       ["insufficient-eth-funds", rejectedSender, { ...eth, value: "0x100000000000000000000" }],
-    ], 20],
+    ]],
   ];
 
-  return groups.flatMap(([expected, cases, count]) =>
-    Array.from({ length: count }, (_, index) => {
+  return groups.flatMap(([expected, cases]) =>
+    Array.from({ length: profile.counts[expected] }, (_, index) => {
       const [scenarioName, from, fields, reason] = cases[index % cases.length];
       return {
-        id: `${expected.toLowerCase()}-${String(index + 1).padStart(3, "0")}`,
+        id: `${profile.prefix}${expected.toLowerCase()}-${String(index + 1).padStart(3, "0")}`,
         scenario: scenarioName, expected, expectedReason: reason ?? null,
         request: { from, value: "0x0", gas: "0x30d40", ...fields },
         contractAddress: fields.data ? fields.to : null,

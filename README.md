@@ -1,6 +1,37 @@
 # Blockchain AI Support Agent
 
-The project will investigate Ethereum transactions, explain verified failures, check wallet balances, and answer blockchain questions from local data and domain knowledge. M1 supplies the local blockchain and transaction evidence used by later milestones.
+Ledger Desk investigates local Ethereum transactions, explains recorded failures, checks wallet balances, and answers blockchain and Binance questions using local tools and curated documentation. M7.1 is the current local experiment for manual review. **Production remains NO-GO.**
+
+## Restore and run M7.1 on Windows
+
+1. Install Git for Windows, PowerShell, `uv`, Docker Desktop in Linux container mode, and Ollama. Use Python **3.13.2**, Node.js **22.14.0** for Hardhat, and Node.js **24.19.0** for the frontend. The Python and npm lockfiles and Docker image digests are included. The root npm lock requires the Runflare mirror or a populated cache. The frontend uses the public npm registry. A cold Hardhat cache may need the Solidity compiler list.
+2. Clone `main` and follow the [Windows migration guide](docs/MIGRATION.md) to create the Python environments, install the pinned dependencies, and compile the contracts. Restore the private Docker volumes and matching settings, or generate fresh settings with `python -m m4.config` and `python -m m5.config` from the M3 environment. The Compose stacks provide product PostgreSQL (`15435`) and Langfuse (`13104`) with its own PostgreSQL, ClickHouse, Redis, and object storage.
+3. Start Ollama on `127.0.0.1:11434`. Install or transfer `gemma4:e2b` and `bge-m3:567m-fp16`. Keep `qwen2.5:3b` for the older fallback agents. Restore the ChromaDB directories or build the pinned Ethereum and Binance collections, including `python -m m71.corpus`, as shown in the migration guide.
+4. Follow the [fixture replay](docs/MIGRATION.md#recreate-the-m1-live-fixture-safely) and [transaction archive restore](docs/MIGRATION.md#restore-the-recorded-transaction-archive) steps before launching FastAPI. The read-only Hardhat relay uses port `8545`. FastAPI imports the fixture and archive into PostgreSQL at startup.
+
+Start the API from the repository root after the dependencies above are ready. The [M5 configuration template](m5/.env.example) lists the optional settings, and the [M4 template](m4/.env.example) lists the local Langfuse port override. Generate the private `.env` files before applying optional values.
+
+```powershell
+$env:PYTHONPATH = (Resolve-Path .m5/python).Path
+$env:M5_AGENT_MODE = 'm71'
+$env:M7_MODEL = 'gemma4:e2b'
+$env:M7_DEBUG = '0'
+& ./.tools/m3-venv/Scripts/python.exe -B -X utf8 -m uvicorn m5.api:app --host 127.0.0.1 --port 18085
+```
+
+In a second terminal at the repository root, with Node.js 24.19.0 active:
+
+```powershell
+Set-Location m5/web
+$env:NEXT_TELEMETRY_DISABLED = '1'
+npm.cmd ci --no-audit --no-fund --registry https://registry.npmjs.org
+npm.cmd run build
+npm.cmd run start
+```
+
+Open the [customer chat](http://127.0.0.1:13005/), [admin transaction browser](http://127.0.0.1:13005/admin/transactions), or [Langfuse](http://127.0.0.1:13104/). The admin sign-in uses the locally generated values in `.m5/.env`. The migration guide covers [private backups](docs/MIGRATION.md#make-the-private-backup-on-the-source-computer) and restoring PostgreSQL, ChromaDB, and Langfuse. Git preserves synthetic fixtures and evaluation evidence. Transfer private settings, conversations, reviews, and locally collected traces separately if needed.
+
+[M7.1 report](docs/M71_RAG_RELEVANCE.md) · [Evaluation evidence](docs/m71-evidence/) · Architecture diagram [4K PNG](output/m71-architecture/M71-architecture.png) and [SVG](output/m71-architecture/M71-architecture.svg)
 
 ## Run M1 on Windows
 
@@ -95,8 +126,8 @@ The [M5 runbook and browser evidence](docs/M5_PRODUCT_INTERFACE.md) cover the bi
 
 ## Migration checkpoint
 
-Use the [Windows migration and restoration guide](docs/MIGRATION.md) to move the local runtime and verify the restored evidence. The [Agent redesign plan](docs/AGENT_REDESIGN_PLAN.md) records the proposed follow-up for review after migration.
+Use the [Windows migration and restoration guide](docs/MIGRATION.md) to move the local runtime and verify the restored evidence. The [Agent redesign plan](docs/AGENT_REDESIGN_PLAN.md) records the earlier design proposal.
 
 ## Experimental Agent
 
-M6.1 adds a reversible local experiment alongside M5. The legacy agent remains the default. See the [M6.1 architecture, switch, and verification evidence](docs/M61_AGENT_EXPERIMENT.md). Production remains NO-GO pending product testing and independent human review.
+Available fallback values for `M5_AGENT_MODE` are `m7`, `m62`, `m61`, and `legacy`. The application defaults to `legacy` when the setting is absent. See the [M7 runbook](docs/M7_SIMPLIFIED_AGENT.md) and [M6.1 verification evidence](docs/M61_AGENT_EXPERIMENT.md).

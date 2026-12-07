@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import {
-  Activity, ArrowLeft, ArrowUpRight, BarChart3, Clock3, Gauge, Globe2, Layers3, LogOut, Menu, MessageSquare,
+  Activity, ArrowLeft, ArrowUpRight, BarChart3, Clock3, Gauge, Globe2, Layers3, List, LogOut, Menu, MessageSquare,
   Network, RefreshCw, ShieldCheck, X,
 } from "lucide-react";
 import { LocaleContext, useTranslation, useWorkspaceLanguage } from "@/lib/language";
@@ -11,9 +11,11 @@ import { api, ApiError, timeLabel, title } from "@/lib/api";
 import { Brand, ErrorNotice, Loading, Status, ThemeToggle } from "./shared";
 import { AdminConversations, AdminTraces } from "./admin-operations";
 import { AdminEvaluation, MetricTable, type Automated } from "./admin-evaluation";
+import { AdminTransactions } from "./admin-transactions";
 
 const navigation = [
   { key: "overview", label: "Overview", fa: "نمای کلی", icon: Gauge },
+  { key: "transactions", label: "Transactions", fa: "تراکنش‌ها", icon: List },
   { key: "conversations", label: "Conversations", fa: "گفت‌وگوها", icon: MessageSquare },
   { key: "observability", label: "Observability", fa: "ردیابی اجرا", icon: Network },
   { key: "evaluation", label: "Evaluation", fa: "ارزیابی", icon: BarChart3 },
@@ -208,6 +210,8 @@ function AdminPanel({ area, initialTrace, toggle }: { area: string; initialTrace
       <div className="admin-content">
         {error && <ErrorNotice message={error} />}
         {current.key === "overview" && <Overview />}
+        {current.key === "transactions" && <><PageTitle heading={t("Transactions", "تراکنش‌ها")}
+          description={t("Browse the recorded Hardhat fixture, including deployments and rejected attempts.", "تراکنش‌های ثبت‌شدهٔ هاردهت، استقرار قراردادها و تلاش‌های ردشده را مرور کنید.")} /><AdminTransactions /></>}
         {current.key === "conversations" && <><PageTitle heading={t("Conversations", "گفت‌وگوها")} description={t("Inspect saved messages, answers and their evidence.", "پیام‌ها، پاسخ‌ها و شواهد ذخیره‌شده را بررسی کنید.")} /><AdminConversations /></>}
         {current.key === "observability" && <><PageTitle heading={t("Observability", "ردیابی اجرا")} description={t("Inspect real Langfuse traces and their nested execution stages.", "ردپاهای واقعی Langfuse و مراحل اجرای آن‌ها را بررسی کنید.")} /><AdminTraces initialTrace={initialTrace} /></>}
         {current.key === "evaluation" && <><PageTitle heading={t("Evaluation", "ارزیابی")} description={t("Review the frozen automated run and score the captured human review cases.", "نتایج ثابت خودکار را مرور کنید و به موارد ارزیابی انسانی امتیاز دهید.")} /><AdminEvaluation /></>}

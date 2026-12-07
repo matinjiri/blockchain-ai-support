@@ -2,6 +2,7 @@
 from contextlib import asynccontextmanager, suppress
 import hashlib
 import hmac
+import logging
 from threading import Lock
 from time import time
 from typing import Annotated, Literal
@@ -13,13 +14,17 @@ from fastapi.responses import JSONResponse
 import psycopg
 from pydantic import BaseModel, Field, model_validator
 
+from m2_agent.errors import AgentError
 from .config import API, WEB, agent_debug, agent_mode, agent_model, settings
 from .services import AgentService, AUTOMATION, annotate, health, trace_rows
 from .store import Store
+from .transaction_index import TransactionIndex
 
 ENV = settings()
 store = Store(ENV["M5_DATABASE_PASSWORD"])
-agent = AgentService(store, mode=agent_mode(ENV), debug=agent_debug(ENV), model_name=agent_model(ENV))
+transaction_index = TransactionIndex(store)
+agent = AgentService(store, mode=agent_mode(ENV), debug=agent_debug(ENV), model_name=agent_model(ENV),
+                     transaction_index=transaction_index)
 review_lock = Lock()
 
 
@@ -27,6 +32,10 @@ review_lock = Lock()
 async def lifespan(_):
     with suppress(psycopg.Error):
         store.initialize()
+    try:
+        transaction_index.sync()
+    except (psycopg.Error, AgentError, OSError, KeyError, TypeError, ValueError) as error:
+        logging.getLogger(__name__).warning("Transaction index import failed (%s)", type(error).__name__)
     yield
     agent.close()
 
@@ -181,6 +190,11 @@ def admin_conversations(query: Annotated[str, Query(max_length=150)] = "",
 @app.get("/api/admin/conversations/{conversation}", dependencies=[Depends(admin)])
 def admin_conversation(conversation: UUID):
     return found(store.detail(conversation))
+
+
+@app.get("/api/admin/transactions", dependencies=[Depends(admin)])
+def admin_transactions():
+    return transaction_index.catalog()
 
 
 TraceId = Annotated[str, Field(pattern=r"^[a-f0-9]{32}$")]

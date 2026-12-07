@@ -1,0 +1,85 @@
+{
+  "note": "Sanitized summaries of the previously recorded product smokes. The browser check preceded the archive import.",
+  "fixture_admin_browser": {
+    "admin_page": 200,
+    "api_without_auth": 401,
+    "authenticated_api": 200,
+    "statuses": {
+      "FAILED": 100,
+      "SUCCESS": 102,
+      "REJECTED": 20,
+      "PENDING": 20
+    },
+    "chain_height": 202,
+    "protected_unchanged": true
+  },
+  "postgresql_chat": [
+    {
+      "case": "archive-failure",
+      "agent": "m71",
+      "answer_status": "answered",
+      "duration_ms": 2495.800199918449,
+      "tools": [
+        {
+          "tool": "analyze_transaction_failure",
+          "source": "TRANSACTION_DB",
+          "status": "FAILED",
+          "verification": "RECORDED",
+          "failure_reason": "ERC20InsufficientBalance"
+        }
+      ]
+    },
+    {
+      "case": "archive-fee-follow-up",
+      "agent": "m71",
+      "answer_status": "answered",
+      "duration_ms": 1862.9126001615077,
+      "tools": [
+        {
+          "tool": "get_transaction_receipt",
+          "source": "TRANSACTION_DB",
+          "status": "FAILED",
+          "verification": "RECORDED",
+          "failure_reason": "ERC20InsufficientBalance"
+        },
+        {
+          "tool": "calculate_transaction_fee",
+          "source": "TRANSACTION_DB",
+          "status": "FAILED",
+          "verification": "RECORDED",
+          "failure_reason": "ERC20InsufficientBalance"
+        }
+      ]
+    },
+    {
+      "case": "protected-fixture-status",
+      "agent": "m71",
+      "answer_status": "answered",
+      "duration_ms": 676.6037999186665,
+      "tools": [
+        {
+          "tool": "get_transaction_status",
+          "source": "TRANSACTION_DB",
+          "status": "SUCCESS",
+          "verification": "RECORDED",
+          "failure_reason": null
+        }
+      ]
+    },
+    {
+      "case": "unknown-hash",
+      "agent": "m71",
+      "answer_status": "answered",
+      "duration_ms": 792.1136999502778,
+      "tools": [
+        {
+          "tool": "get_transaction_status",
+          "source": "TRANSACTION_DB",
+          "status": "NOT_FOUND",
+          "verification": "UNKNOWN",
+          "failure_reason": null
+        }
+      ]
+    }
+  ]
+}

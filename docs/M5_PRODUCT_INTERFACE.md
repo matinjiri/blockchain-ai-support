@@ -8,12 +8,11 @@ Ledger Desk connects a bilingual customer chat and an authenticated admin dashbo
 
 ## Start the application on Windows
 
-The verified environment uses Python 3.13.2 in the existing M3 virtual environment, Node.js 24.19.0, npm 12.0.2, `uv`, and Docker Desktop. The app expects the pinned Ollama models, the existing Ethereum and Binance ChromaDB indexes, and the protected read-only Hardhat endpoint on port 8545. For the chain data and replay prerequisites, see the [M4.3 runbook](M43_HUMAN_EVALUATION.md). Start the existing [M4 Langfuse stack](M4_EVALUATION_OBSERVABILITY.md) on port 13104 if it is stopped.
+The verified environment uses Python 3.13.2 in the existing M3 virtual environment, Node.js 24.19.0, npm 12.0.2, `uv`, and Docker Desktop. The app expects the pinned Ollama models, the existing Ethereum and Binance ChromaDB indexes, and the protected read-only Hardhat endpoint on port 8545. The commands below describe the original M5 setup. Follow the [M7.1 startup](../README.md#restore-and-run-m71-on-windows) and [fixture and archive restore](MIGRATION.md#recreate-the-m1-live-fixture-safely) for the current agent. Start the existing [M4 Langfuse stack](M4_EVALUATION_OBSERVABILITY.md) on port 13104 if it is stopped.
 
 From the project root, create the M5 settings, start the dedicated product database, and launch the API. The Python overlay keeps the FastAPI and PostgreSQL packages out of the frozen agent environment.
 
 ```powershell
-Set-Location 'D:\AI Supprt'
 $m5Python = './.tools/m3-venv/Scripts/python.exe'
 & $m5Python -B -X utf8 -m m5.config
 docker compose --env-file .m5/.env -f m5/compose.yml up -d --wait
@@ -25,10 +24,10 @@ $env:PYTHONPATH = (Resolve-Path .m5/python).Path
 
 `m5.knowledge` prepares the pinned ERC-721 and wallet-transfer sources and seals a separate product index under `.m5/ethereum-knowledge`. The source fetch is a setup step. If these artifacts are missing or invalid at runtime, M5 can still use the original Ethereum and Binance knowledge. [Product-testing investigation and verification](M5_PRODUCT_TESTING.md)
 
-In a second terminal, build and start the frontend.
+In a second terminal at the repository root, build and start the frontend.
 
 ```powershell
-Set-Location 'D:\AI Supprt\m5\web'
+Set-Location m5/web
 $env:NEXT_TELEMETRY_DISABLED = '1'
 npm.cmd ci --no-audit --no-fund --registry https://registry.npmjs.org
 npm.cmd run build
